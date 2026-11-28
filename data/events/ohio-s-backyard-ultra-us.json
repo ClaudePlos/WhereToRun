@@ -13,7 +13,7 @@
   "date": "2027-03-20",
   "dateStatus": "confirmed",
   "distances": [
-    "ultra"
+    "Last Person Standing"
   ],
   "endDate": null,
   "featured": false,
@@ -27,25 +27,25 @@
   },
   "manual": false,
   "name": "Ohio's Backyard Ultra",
-  "registrationUrl": "https://ultrasignup.com/register.aspx?eid=9865",
+  "registrationUrl": "https://ultrasignup.com/register.aspx?did=69446",
   "slug": "ohio-s-backyard-ultra-us",
   "source": {
-    "fetchedAt": "2026-10-20T11:49:43.713Z",
-    "id": "runraceusa",
-    "ref": "ohio-s-backyard-ultra-oh",
-    "url": "https://ultrasignup.com/register.aspx?eid=9865"
+    "fetchedAt": "2026-11-28T15:40:38.146Z",
+    "id": "ultrasignup",
+    "ref": "9865",
+    "url": "https://ultrasignup.com/register.aspx?did=69446"
   },
   "start": {
-    "lat": 38.92,
-    "lon": -83.12,
+    "lat": 38.9187,
+    "lon": -83.1202,
     "name": null,
     "precision": "exact"
   },
   "tags": [
-    "runraceusa",
-    "ultra"
+    "road",
+    "ultrasignup"
   ],
-  "type": "ultra",
-  "updatedAt": "2026-10-20T11:49:35.893Z",
-  "website": "https://ultrasignup.com/register.aspx?eid=9865"
+  "type": "road",
+  "updatedAt": "2026-11-28T15:40:30.630Z",
+  "website": "https://www.seotrevents.com/backyardultra"
 }

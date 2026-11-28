@@ -1,0 +1,53 @@
+{
+  "content": {
+    "en": {
+      "description": "Get Lucky 50/50 is a ultramarathon. Location: Canal Fulton, United States. Date: Saturday, 20 March 2027. Distances: 80.5 km, 50 km, 25 km. Entry fee: check with the organiser. The start location is marked on the map below.",
+      "summary": "Ultramarathon — Canal Fulton, United States, Saturday, 20 March 2027"
+    },
+    "pl": {
+      "description": "Get Lucky 50/50 to ultramaraton. Lokalizacja: Canal Fulton, Stany Zjednoczone. Termin: sobota, 20 marca 2027. Dystanse: 80.5 km, 50 km, 25 km. Opłata startowa: sprawdź na stronie organizatora. Miejsce startu zaznaczone na mapie poniżej.",
+      "summary": "Ultramaraton — Canal Fulton, Stany Zjednoczone, sobota, 20 marca 2027"
+    }
+  },
+  "createdAt": "2026-11-28T15:40:30.630Z",
+  "date": "2027-03-20",
+  "dateStatus": "confirmed",
+  "distances": [
+    "80.5 km",
+    "50 km",
+    "25 km"
+  ],
+  "endDate": null,
+  "featured": false,
+  "fees": [],
+  "links": [],
+  "location": {
+    "city": "Canal Fulton",
+    "country": "United States",
+    "countryCode": "US",
+    "region": "OH"
+  },
+  "manual": false,
+  "name": "Get Lucky 50/50",
+  "registrationUrl": "https://ultrasignup.com/register.aspx?did=68920",
+  "slug": "get-lucky-50-50-us",
+  "source": {
+    "fetchedAt": "2026-11-28T15:40:38.146Z",
+    "id": "ultrasignup",
+    "ref": "9885",
+    "url": "https://ultrasignup.com/register.aspx?did=68920"
+  },
+  "start": {
+    "lat": 40.8881,
+    "lon": -81.5981,
+    "name": null,
+    "precision": "exact"
+  },
+  "tags": [
+    "ultra",
+    "ultrasignup"
+  ],
+  "type": "ultra",
+  "updatedAt": "2026-11-28T15:40:30.630Z",
+  "website": "http://www.race-brimstone.com"
+}

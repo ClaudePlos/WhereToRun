@@ -1,0 +1,51 @@
+{
+  "content": {
+    "en": {
+      "description": "MDH BUCK-FIFTY ULTRA ENDURANCE RACE is a ultramarathon. Location: Watford City, United States. Date: Friday, 30 April 2027. Distances: u100p. Entry fee: check with the organiser. The start location is marked on the map below.",
+      "summary": "Ultramarathon — Watford City, United States, Friday, 30 April 2027"
+    },
+    "pl": {
+      "description": "MDH BUCK-FIFTY ULTRA ENDURANCE RACE to ultramaraton. Lokalizacja: Watford City, Stany Zjednoczone. Termin: piątek, 30 kwietnia 2027. Dystanse: u100p. Opłata startowa: sprawdź na stronie organizatora. Miejsce startu zaznaczone na mapie poniżej.",
+      "summary": "Ultramaraton — Watford City, Stany Zjednoczone, piątek, 30 kwietnia 2027"
+    }
+  },
+  "createdAt": "2026-11-28T15:40:30.630Z",
+  "date": "2027-04-30",
+  "dateStatus": "confirmed",
+  "distances": [
+    "u100p"
+  ],
+  "endDate": null,
+  "featured": false,
+  "fees": [],
+  "links": [],
+  "location": {
+    "city": "Watford City",
+    "country": "United States",
+    "countryCode": "US",
+    "region": "ND"
+  },
+  "manual": false,
+  "name": "MDH BUCK-FIFTY ULTRA ENDURANCE RACE",
+  "registrationUrl": "https://runsignup.com/Race/ND/WatfordCity/MaahDaahHeyBuckFifty?aflt_token=mBX3jPRzwidCz6YqBWNr5yajv4IQmFEf",
+  "slug": "mdh-buck-fifty-ultra-endurance-race-us",
+  "source": {
+    "fetchedAt": "2026-11-28T15:40:38.987Z",
+    "id": "runraceusa",
+    "ref": "mdh-buck-fifty-ultra-endurance-race-nd",
+    "url": "https://runsignup.com/Race/ND/WatfordCity/MaahDaahHeyBuckFifty?aflt_token=mBX3jPRzwidCz6YqBWNr5yajv4IQmFEf"
+  },
+  "start": {
+    "lat": 47.8,
+    "lon": -103.26,
+    "name": null,
+    "precision": "exact"
+  },
+  "tags": [
+    "runraceusa",
+    "ultra"
+  ],
+  "type": "ultra",
+  "updatedAt": "2026-11-28T15:40:30.630Z",
+  "website": "https://runsignup.com/Race/ND/WatfordCity/MaahDaahHeyBuckFifty?aflt_token=mBX3jPRzwidCz6YqBWNr5yajv4IQmFEf"
+}

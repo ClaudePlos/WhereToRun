@@ -1,0 +1,53 @@
+{
+  "content": {
+    "en": {
+      "description": "Spring On The Trails Endurance Runs is a ultramarathon. Location: Lagrangeville, United States. Date: Saturday, 20 March 2027. Distances: 12 h, 6 h, 3 h. Entry fee: check with the organiser. The start location is marked on the map below.",
+      "summary": "Ultramarathon — Lagrangeville, United States, Saturday, 20 March 2027"
+    },
+    "pl": {
+      "description": "Spring On The Trails Endurance Runs to ultramaraton. Lokalizacja: Lagrangeville, Stany Zjednoczone. Termin: sobota, 20 marca 2027. Dystanse: 12 h, 6 h, 3 h. Opłata startowa: sprawdź na stronie organizatora. Miejsce startu zaznaczone na mapie poniżej.",
+      "summary": "Ultramaraton — Lagrangeville, Stany Zjednoczone, sobota, 20 marca 2027"
+    }
+  },
+  "createdAt": "2026-11-28T15:40:30.630Z",
+  "date": "2027-03-20",
+  "dateStatus": "confirmed",
+  "distances": [
+    "12 h",
+    "6 h",
+    "3 h"
+  ],
+  "endDate": null,
+  "featured": false,
+  "fees": [],
+  "links": [],
+  "location": {
+    "city": "Lagrangeville",
+    "country": "United States",
+    "countryCode": "US",
+    "region": "NY"
+  },
+  "manual": false,
+  "name": "Spring On The Trails Endurance Runs",
+  "registrationUrl": "https://ultrasignup.com/register.aspx?did=70134",
+  "slug": "spring-on-the-trails-endurance-runs-us",
+  "source": {
+    "fetchedAt": "2026-11-28T15:40:38.146Z",
+    "id": "ultrasignup",
+    "ref": "11032",
+    "url": "https://ultrasignup.com/register.aspx?did=70134"
+  },
+  "start": {
+    "lat": 41.6496,
+    "lon": -73.7634,
+    "name": null,
+    "precision": "exact"
+  },
+  "tags": [
+    "ultra",
+    "ultrasignup"
+  ],
+  "type": "ultra",
+  "updatedAt": "2026-11-28T15:40:30.630Z",
+  "website": "https://fb.me/e/zflH4c25"
+}

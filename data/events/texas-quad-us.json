@@ -10,7 +10,7 @@
     }
   },
   "createdAt": "2026-09-12T10:56:17.596Z",
-  "date": "2026-11-27",
+  "date": "2026-11-28",
   "dateStatus": "confirmed",
   "distances": [
     "21.1 km",
@@ -31,7 +31,7 @@
   "registrationUrl": "https://runsignup.com/Race/TX/Dallas/TexasQuad?aflt_token=mBX3jPRzwidCz6YqBWNr5yajv4IQmFEf",
   "slug": "texas-quad-us",
   "source": {
-    "fetchedAt": "2026-11-27T16:49:25.542Z",
+    "fetchedAt": "2026-11-28T15:40:38.987Z",
     "id": "runraceusa",
     "ref": "texas-quad-tx",
     "url": "https://runsignup.com/Race/TX/Dallas/TexasQuad?aflt_token=mBX3jPRzwidCz6YqBWNr5yajv4IQmFEf"
@@ -47,6 +47,6 @@
     "runraceusa"
   ],
   "type": "road",
-  "updatedAt": "2026-11-27T16:49:17.357Z",
+  "updatedAt": "2026-11-28T15:40:30.630Z",
   "website": "https://runsignup.com/Race/TX/Dallas/TexasQuad?aflt_token=mBX3jPRzwidCz6YqBWNr5yajv4IQmFEf"
 }

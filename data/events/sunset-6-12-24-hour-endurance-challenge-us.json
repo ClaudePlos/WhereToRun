@@ -10,7 +10,7 @@
     }
   },
   "createdAt": "2026-09-12T10:56:17.596Z",
-  "date": "2026-11-27",
+  "date": "2026-11-28",
   "dateStatus": "confirmed",
   "distances": [
     "u100m",
@@ -32,7 +32,7 @@
   "registrationUrl": "https://runsignup.com/Race/AR/Benton/Sunset61224HourEnduranceChallenge?aflt_token=mBX3jPRzwidCz6YqBWNr5yajv4IQmFEf",
   "slug": "sunset-6-12-24-hour-endurance-challenge-us",
   "source": {
-    "fetchedAt": "2026-09-12T10:56:26.076Z",
+    "fetchedAt": "2026-11-28T15:40:38.987Z",
     "id": "runraceusa",
     "ref": "sunset-6-12-24-hour-endurance-challenge-ar",
     "url": "https://runsignup.com/Race/AR/Benton/Sunset61224HourEnduranceChallenge?aflt_token=mBX3jPRzwidCz6YqBWNr5yajv4IQmFEf"
@@ -48,6 +48,6 @@
     "runraceusa"
   ],
   "type": "road",
-  "updatedAt": "2026-09-12T10:56:17.596Z",
+  "updatedAt": "2026-11-28T15:40:30.630Z",
   "website": "https://runsignup.com/Race/AR/Benton/Sunset61224HourEnduranceChallenge?aflt_token=mBX3jPRzwidCz6YqBWNr5yajv4IQmFEf"
 }

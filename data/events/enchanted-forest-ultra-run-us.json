@@ -13,7 +13,8 @@
   "date": "2027-03-20",
   "dateStatus": "confirmed",
   "distances": [
-    "ultra"
+    "3 h",
+    "6 h"
   ],
   "endDate": null,
   "featured": false,
@@ -27,25 +28,25 @@
   },
   "manual": false,
   "name": "Enchanted Forest Ultra Run",
-  "registrationUrl": "https://ultrasignup.com/register.aspx?eid=6236",
+  "registrationUrl": "https://ultrasignup.com/register.aspx?did=67380",
   "slug": "enchanted-forest-ultra-run-us",
   "source": {
-    "fetchedAt": "2026-09-16T22:54:49.121Z",
-    "id": "runraceusa",
-    "ref": "enchanted-forest-ultra-run-ct",
-    "url": "https://ultrasignup.com/register.aspx?eid=6236"
+    "fetchedAt": "2026-11-28T15:40:38.146Z",
+    "id": "ultrasignup",
+    "ref": "6236",
+    "url": "https://ultrasignup.com/register.aspx?did=67380"
   },
   "start": {
-    "lat": 41.25,
-    "lon": -73.13,
+    "lat": 41.252,
+    "lon": -73.1278,
     "name": null,
     "precision": "exact"
   },
   "tags": [
-    "runraceusa",
-    "ultra"
+    "ultra",
+    "ultrasignup"
   ],
   "type": "ultra",
-  "updatedAt": "2026-09-16T22:54:39.061Z",
-  "website": "https://ultrasignup.com/register.aspx?eid=6236"
+  "updatedAt": "2026-11-28T15:40:30.630Z",
+  "website": "https://rooseveltforestultras.com/enchanted-forest"
 }

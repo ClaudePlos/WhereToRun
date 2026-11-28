@@ -1,0 +1,52 @@
+{
+  "content": {
+    "en": {
+      "description": "2027 UW Medicine Seattle Marathon and Half Marathon is a road race. Location: Seattle, United States. Date: Sunday, 28 November 2027. Distances: 42.2 km, 21.1 km. Entry fee: check with the organiser. The map below shows the host town; check the organiser for the exact start line.",
+      "summary": "Road race — Seattle, United States, Sunday, 28 November 2027"
+    },
+    "pl": {
+      "description": "2027 UW Medicine Seattle Marathon and Half Marathon to bieg uliczny. Lokalizacja: Seattle, Stany Zjednoczone. Termin: niedziela, 28 listopada 2027. Dystanse: 42.2 km, 21.1 km. Opłata startowa: sprawdź na stronie organizatora. Mapa poniżej pokazuje miejscowość — dokładnego miejsca startu szukaj u organizatora.",
+      "summary": "Bieg uliczny — Seattle, Stany Zjednoczone, niedziela, 28 listopada 2027"
+    }
+  },
+  "createdAt": "2026-11-28T15:40:30.630Z",
+  "date": "2027-11-28",
+  "dateStatus": "confirmed",
+  "distances": [
+    "42.2 km",
+    "21.1 km"
+  ],
+  "endDate": null,
+  "featured": false,
+  "fees": [],
+  "links": [],
+  "location": {
+    "city": "Seattle",
+    "country": "United States",
+    "countryCode": "US",
+    "region": "WA"
+  },
+  "manual": false,
+  "name": "2027 UW Medicine Seattle Marathon and Half Marathon",
+  "registrationUrl": "https://raceroster.com/events/2027/166709/2027-uw-medicine-seattle-marathon-and-half-marathon",
+  "slug": "2027-uw-medicine-seattle-marathon-and-half-marathon-us",
+  "source": {
+    "fetchedAt": "2026-11-28T15:40:38.987Z",
+    "id": "runraceusa",
+    "ref": "2027-uw-medicine-seattle-marathon-and-half-marathon-wa",
+    "url": "https://raceroster.com/events/2027/166709/2027-uw-medicine-seattle-marathon-and-half-marathon"
+  },
+  "start": {
+    "lat": 47.6062,
+    "lon": -122.3321,
+    "name": null,
+    "precision": "city"
+  },
+  "tags": [
+    "road",
+    "runraceusa"
+  ],
+  "type": "road",
+  "updatedAt": "2026-11-28T15:40:30.630Z",
+  "website": "https://raceroster.com/events/2027/166709/2027-uw-medicine-seattle-marathon-and-half-marathon"
+}
