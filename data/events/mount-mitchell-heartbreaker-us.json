@@ -1,0 +1,52 @@
+{
+  "content": {
+    "en": {
+      "description": "Mount Mitchell Heartbreaker is a ultramarathon. Location: Old Fort, United States. Date: Saturday, 20 March 2027. Distances: 80.5 km, 55 Kilometer. Entry fee: check with the organiser. The start location is marked on the map below.",
+      "summary": "Ultramarathon — Old Fort, United States, Saturday, 20 March 2027"
+    },
+    "pl": {
+      "description": "Mount Mitchell Heartbreaker to ultramaraton. Lokalizacja: Old Fort, Stany Zjednoczone. Termin: sobota, 20 marca 2027. Dystanse: 80.5 km, 55 Kilometer. Opłata startowa: sprawdź na stronie organizatora. Miejsce startu zaznaczone na mapie poniżej.",
+      "summary": "Ultramaraton — Old Fort, Stany Zjednoczone, sobota, 20 marca 2027"
+    }
+  },
+  "createdAt": "2026-11-29T15:41:56.263Z",
+  "date": "2027-03-20",
+  "dateStatus": "confirmed",
+  "distances": [
+    "80.5 km",
+    "55 Kilometer"
+  ],
+  "endDate": null,
+  "featured": false,
+  "fees": [],
+  "links": [],
+  "location": {
+    "city": "Old Fort",
+    "country": "United States",
+    "countryCode": "US",
+    "region": "NC"
+  },
+  "manual": false,
+  "name": "Mount Mitchell Heartbreaker",
+  "registrationUrl": "https://ultrasignup.com/register.aspx?did=67876",
+  "slug": "mount-mitchell-heartbreaker-us",
+  "source": {
+    "fetchedAt": "2026-11-29T15:42:00.153Z",
+    "id": "ultrasignup",
+    "ref": "15886",
+    "url": "https://ultrasignup.com/register.aspx?did=67876"
+  },
+  "start": {
+    "lat": 35.6464,
+    "lon": -82.1921,
+    "name": null,
+    "precision": "exact"
+  },
+  "tags": [
+    "ultra",
+    "ultrasignup"
+  ],
+  "type": "ultra",
+  "updatedAt": "2026-11-29T15:41:56.263Z",
+  "website": "https://www.tanawhaadventures.com/mountmitchellheartbreaker"
+}

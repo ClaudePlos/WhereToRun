@@ -1,0 +1,57 @@
+{
+  "content": {
+    "en": {
+      "description": "Habanero Hundred is a road race. Location: Cat Spring, United States. Date: Friday, 20 August 2027. Distances: u100p, u100m, u100k, u50k, 42.2 km, 21.1 km, 10 km. Entry fee: check with the organiser. The start location is marked on the map below.",
+      "summary": "Road race — Cat Spring, United States, Friday, 20 August 2027"
+    },
+    "pl": {
+      "description": "Habanero Hundred to bieg uliczny. Lokalizacja: Cat Spring, Stany Zjednoczone. Termin: piątek, 20 sierpnia 2027. Dystanse: u100p, u100m, u100k, u50k, 42.2 km, 21.1 km, 10 km. Opłata startowa: sprawdź na stronie organizatora. Miejsce startu zaznaczone na mapie poniżej.",
+      "summary": "Bieg uliczny — Cat Spring, Stany Zjednoczone, piątek, 20 sierpnia 2027"
+    }
+  },
+  "createdAt": "2026-11-29T15:41:56.263Z",
+  "date": "2027-08-20",
+  "dateStatus": "confirmed",
+  "distances": [
+    "u100p",
+    "u100m",
+    "u100k",
+    "u50k",
+    "42.2 km",
+    "21.1 km",
+    "10 km"
+  ],
+  "endDate": null,
+  "featured": false,
+  "fees": [],
+  "links": [],
+  "location": {
+    "city": "Cat Spring",
+    "country": "United States",
+    "countryCode": "US",
+    "region": "TX"
+  },
+  "manual": false,
+  "name": "Habanero Hundred",
+  "registrationUrl": "https://runsignup.com/Race/TX/CatSpring/HabaneroHundred?aflt_token=mBX3jPRzwidCz6YqBWNr5yajv4IQmFEf",
+  "slug": "habanero-hundred-us",
+  "source": {
+    "fetchedAt": "2026-11-29T15:42:00.583Z",
+    "id": "runraceusa",
+    "ref": "habanero-hundred-tx",
+    "url": "https://runsignup.com/Race/TX/CatSpring/HabaneroHundred?aflt_token=mBX3jPRzwidCz6YqBWNr5yajv4IQmFEf"
+  },
+  "start": {
+    "lat": 29.75,
+    "lon": -96.39,
+    "name": null,
+    "precision": "exact"
+  },
+  "tags": [
+    "road",
+    "runraceusa"
+  ],
+  "type": "road",
+  "updatedAt": "2026-11-29T15:41:56.263Z",
+  "website": "https://runsignup.com/Race/TX/CatSpring/HabaneroHundred?aflt_token=mBX3jPRzwidCz6YqBWNr5yajv4IQmFEf"
+}

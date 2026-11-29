@@ -1,0 +1,54 @@
+{
+  "content": {
+    "en": {
+      "description": "Arlington Marathon Festival is a road race. Location: Arlington, United States. Date: Saturday, 23 October 2027. Distances: 42.2 km, 21.1 km, 10 km, 5 km. Entry fee: check with the organiser. The start location is marked on the map below.",
+      "summary": "Road race — Arlington, United States, Saturday, 23 October 2027"
+    },
+    "pl": {
+      "description": "Arlington Marathon Festival to bieg uliczny. Lokalizacja: Arlington, Stany Zjednoczone. Termin: sobota, 23 października 2027. Dystanse: 42.2 km, 21.1 km, 10 km, 5 km. Opłata startowa: sprawdź na stronie organizatora. Miejsce startu zaznaczone na mapie poniżej.",
+      "summary": "Bieg uliczny — Arlington, Stany Zjednoczone, sobota, 23 października 2027"
+    }
+  },
+  "createdAt": "2026-11-29T15:41:56.263Z",
+  "date": "2027-10-23",
+  "dateStatus": "confirmed",
+  "distances": [
+    "42.2 km",
+    "21.1 km",
+    "10 km",
+    "5 km"
+  ],
+  "endDate": null,
+  "featured": false,
+  "fees": [],
+  "links": [],
+  "location": {
+    "city": "Arlington",
+    "country": "United States",
+    "countryCode": "US",
+    "region": "TX"
+  },
+  "manual": false,
+  "name": "Arlington Marathon Festival",
+  "registrationUrl": "https://runsignup.com/Race/TX/Arlington/ArlingtonMarathon?aflt_token=mBX3jPRzwidCz6YqBWNr5yajv4IQmFEf",
+  "slug": "arlington-marathon-festival-us",
+  "source": {
+    "fetchedAt": "2026-11-29T15:42:00.583Z",
+    "id": "runraceusa",
+    "ref": "arlington-marathon-festival-tx",
+    "url": "https://runsignup.com/Race/TX/Arlington/ArlingtonMarathon?aflt_token=mBX3jPRzwidCz6YqBWNr5yajv4IQmFEf"
+  },
+  "start": {
+    "lat": 32.76,
+    "lon": -97.1,
+    "name": null,
+    "precision": "exact"
+  },
+  "tags": [
+    "road",
+    "runraceusa"
+  ],
+  "type": "road",
+  "updatedAt": "2026-11-29T15:41:56.263Z",
+  "website": "https://runsignup.com/Race/TX/Arlington/ArlingtonMarathon?aflt_token=mBX3jPRzwidCz6YqBWNr5yajv4IQmFEf"
+}

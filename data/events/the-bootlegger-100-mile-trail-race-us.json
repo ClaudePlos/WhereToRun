@@ -13,9 +13,9 @@
   "date": "2027-03-20",
   "dateStatus": "confirmed",
   "distances": [
-    "u100m",
-    "u50m",
-    "21.1 km"
+    "160.9 km",
+    "80.5 km",
+    "Sunday 12.5 Mile"
   ],
   "endDate": null,
   "featured": false,
@@ -29,25 +29,25 @@
   },
   "manual": false,
   "name": "The Bootlegger 100 Mile Trail Race",
-  "registrationUrl": "https://ultrasignup.com/register.aspx?eid=15144",
+  "registrationUrl": "https://ultrasignup.com/register.aspx?did=66203",
   "slug": "the-bootlegger-100-mile-trail-race-us",
   "source": {
-    "fetchedAt": "2026-09-16T22:54:49.121Z",
-    "id": "runraceusa",
-    "ref": "the-bootlegger-100-mile-trail-race-ga",
-    "url": "https://ultrasignup.com/register.aspx?eid=15144"
+    "fetchedAt": "2026-11-29T15:42:00.153Z",
+    "id": "ultrasignup",
+    "ref": "15144",
+    "url": "https://ultrasignup.com/register.aspx?did=66203"
   },
   "start": {
-    "lat": 33.25,
-    "lon": -83.93,
+    "lat": 33.2486,
+    "lon": -83.9283,
     "name": null,
     "precision": "exact"
   },
   "tags": [
-    "runraceusa",
-    "trail"
+    "ultra",
+    "ultrasignup"
   ],
-  "type": "trail",
-  "updatedAt": "2026-09-16T22:54:39.061Z",
-  "website": "https://ultrasignup.com/register.aspx?eid=15144"
+  "type": "ultra",
+  "updatedAt": "2026-11-29T15:41:56.263Z",
+  "website": "http://revolutionrunning.net"
 }

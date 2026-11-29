@@ -33,14 +33,14 @@
   "registrationUrl": "https://ultrasignup.com/register.aspx?did=64077",
   "slug": "return-to-lake-lure-us",
   "source": {
-    "fetchedAt": "2026-10-17T10:55:10.812Z",
+    "fetchedAt": "2026-11-29T15:42:00.153Z",
     "id": "ultrasignup",
     "ref": "15250",
     "url": "https://ultrasignup.com/register.aspx?did=64077"
   },
   "start": {
-    "lat": 35.4279,
-    "lon": -82.2048,
+    "lat": 35.4811,
+    "lon": -82.1864,
     "name": null,
     "precision": "exact"
   },
@@ -49,6 +49,6 @@
     "ultrasignup"
   ],
   "type": "ultra",
-  "updatedAt": "2026-10-17T10:55:03.631Z",
+  "updatedAt": "2026-11-29T15:41:56.263Z",
   "website": "https://dirtywolfracing.com/"
 }

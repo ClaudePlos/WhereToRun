@@ -31,14 +31,14 @@
   "registrationUrl": "https://ultrasignup.com/register.aspx?eid=15170",
   "slug": "troublesome-hollow-50k-us",
   "source": {
-    "fetchedAt": "2026-09-24T11:56:49.985Z",
+    "fetchedAt": "2026-11-29T15:42:00.583Z",
     "id": "runraceusa",
     "ref": "troublesome-hollow-50k-va",
     "url": "https://ultrasignup.com/register.aspx?eid=15170"
   },
   "start": {
-    "lat": 36.68,
-    "lon": -82.22,
+    "lat": 36.71,
+    "lon": -82.31,
     "name": null,
     "precision": "exact"
   },
@@ -47,6 +47,6 @@
     "runraceusa"
   ],
   "type": "road",
-  "updatedAt": "2026-09-24T11:56:40.673Z",
+  "updatedAt": "2026-11-29T15:41:56.263Z",
   "website": "https://ultrasignup.com/register.aspx?eid=15170"
 }

@@ -1,0 +1,52 @@
+{
+  "content": {
+    "en": {
+      "description": "The Next Loop Trail 1/2 Marathon & Marathon | January 2nd | St Louis, MO is a trail race. Location: Foristel, United States. Date: Saturday, 2 January 2027. Distances: 21.1 km, 42.2 km. Entry fee: check with the organiser. The start location is marked on the map below.",
+      "summary": "Trail race — Foristel, United States, Saturday, 2 January 2027"
+    },
+    "pl": {
+      "description": "The Next Loop Trail 1/2 Marathon & Marathon | January 2nd | St Louis, MO to bieg trailowy. Lokalizacja: Foristel, Stany Zjednoczone. Termin: sobota, 2 stycznia 2027. Dystanse: 21.1 km, 42.2 km. Opłata startowa: sprawdź na stronie organizatora. Miejsce startu zaznaczone na mapie poniżej.",
+      "summary": "Bieg trailowy — Foristel, Stany Zjednoczone, sobota, 2 stycznia 2027"
+    }
+  },
+  "createdAt": "2026-11-29T15:41:56.263Z",
+  "date": "2027-01-02",
+  "dateStatus": "confirmed",
+  "distances": [
+    "21.1 km",
+    "42.2 km"
+  ],
+  "endDate": null,
+  "featured": false,
+  "fees": [],
+  "links": [],
+  "location": {
+    "city": "Foristel",
+    "country": "United States",
+    "countryCode": "US",
+    "region": "MO"
+  },
+  "manual": false,
+  "name": "The Next Loop Trail 1/2 Marathon & Marathon | January 2nd | St Louis, MO",
+  "registrationUrl": "https://runsignup.com/Race/MO/Foristel/TheNextLoopTrailMarathonMarathonJanuaryNdStLouisMO?aflt_token=mBX3jPRzwidCz6YqBWNr5yajv4IQmFEf",
+  "slug": "the-next-loop-trail-1-2-marathon-marathon-january-2nd-st-louis-mo-us",
+  "source": {
+    "fetchedAt": "2026-11-29T15:42:00.583Z",
+    "id": "runraceusa",
+    "ref": "the-next-loop-trail-1-2-marathon-marathon-january-2nd-st-louis-mo-mo",
+    "url": "https://runsignup.com/Race/MO/Foristel/TheNextLoopTrailMarathonMarathonJanuaryNdStLouisMO?aflt_token=mBX3jPRzwidCz6YqBWNr5yajv4IQmFEf"
+  },
+  "start": {
+    "lat": 38.76,
+    "lon": -90.93,
+    "name": null,
+    "precision": "exact"
+  },
+  "tags": [
+    "runraceusa",
+    "trail"
+  ],
+  "type": "trail",
+  "updatedAt": "2026-11-29T15:41:56.263Z",
+  "website": "https://runsignup.com/Race/MO/Foristel/TheNextLoopTrailMarathonMarathonJanuaryNdStLouisMO?aflt_token=mBX3jPRzwidCz6YqBWNr5yajv4IQmFEf"
+}
