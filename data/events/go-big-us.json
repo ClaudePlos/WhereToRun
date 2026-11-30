@@ -17,7 +17,8 @@
     "160.9 km",
     "50-Miler",
     "50K Relay",
-    "50 km"
+    "50 km",
+    "25K Virtual"
   ],
   "endDate": null,
   "featured": false,
@@ -34,7 +35,7 @@
   "registrationUrl": "https://ultrasignup.com/register.aspx?did=66549",
   "slug": "go-big-us",
   "source": {
-    "fetchedAt": "2026-10-15T11:42:13.316Z",
+    "fetchedAt": "2026-11-30T19:29:12.149Z",
     "id": "ultrasignup",
     "ref": "12878",
     "url": "https://ultrasignup.com/register.aspx?did=66549"
@@ -50,6 +51,6 @@
     "ultrasignup"
   ],
   "type": "ultra",
-  "updatedAt": "2026-10-15T11:42:04.688Z",
+  "updatedAt": "2026-11-30T19:29:05.056Z",
   "website": "https://hawaiimountainrunning.org"
 }

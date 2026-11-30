@@ -26,11 +26,11 @@
     "region": "ID"
   },
   "manual": false,
-  "name": "CDA Ultra 73.2 (Trail of the Coeur D’Alenes)",
+  "name": "CDA Ultra 73.2 (Trail of the Coeur d’Alenes)",
   "registrationUrl": "https://runsignup.com/Race/ID/CoeurDAlene/CDAUltraTrailOfTheCoeurDAlenes?aflt_token=mBX3jPRzwidCz6YqBWNr5yajv4IQmFEf",
   "slug": "cda-ultra-73-2-trail-of-the-coeur-d-alenes-us",
   "source": {
-    "fetchedAt": "2026-10-13T14:22:37.944Z",
+    "fetchedAt": "2026-11-30T19:29:12.813Z",
     "id": "runraceusa",
     "ref": "cda-ultra-73-2-trail-of-the-coeur-d-alenes-id",
     "url": "https://runsignup.com/Race/ID/CoeurDAlene/CDAUltraTrailOfTheCoeurDAlenes?aflt_token=mBX3jPRzwidCz6YqBWNr5yajv4IQmFEf"
@@ -46,6 +46,6 @@
     "ultra"
   ],
   "type": "ultra",
-  "updatedAt": "2026-10-13T14:22:28.193Z",
+  "updatedAt": "2026-11-30T19:29:05.056Z",
   "website": "https://runsignup.com/Race/ID/CoeurDAlene/CDAUltraTrailOfTheCoeurDAlenes?aflt_token=mBX3jPRzwidCz6YqBWNr5yajv4IQmFEf"
 }

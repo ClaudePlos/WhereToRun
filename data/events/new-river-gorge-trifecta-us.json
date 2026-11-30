@@ -1,0 +1,51 @@
+{
+  "content": {
+    "en": {
+      "description": "New River Gorge Trifecta is a road race. Location: New River Gorge National Park, United States. Date: Saturday, 20 February 2027. Distances: NRG Trifecta. Entry fee: check with the organiser. The start location is marked on the map below.",
+      "summary": "Road race — New River Gorge National Park, United States, Saturday, 20 February 2027"
+    },
+    "pl": {
+      "description": "New River Gorge Trifecta to bieg uliczny. Lokalizacja: New River Gorge National Park, Stany Zjednoczone. Termin: sobota, 20 lutego 2027. Dystanse: NRG Trifecta. Opłata startowa: sprawdź na stronie organizatora. Miejsce startu zaznaczone na mapie poniżej.",
+      "summary": "Bieg uliczny — New River Gorge National Park, Stany Zjednoczone, sobota, 20 lutego 2027"
+    }
+  },
+  "createdAt": "2026-11-30T19:29:05.056Z",
+  "date": "2027-02-20",
+  "dateStatus": "confirmed",
+  "distances": [
+    "NRG Trifecta"
+  ],
+  "endDate": null,
+  "featured": false,
+  "fees": [],
+  "links": [],
+  "location": {
+    "city": "New River Gorge National Park",
+    "country": "United States",
+    "countryCode": "US",
+    "region": "WV"
+  },
+  "manual": false,
+  "name": "New River Gorge Trifecta",
+  "registrationUrl": "https://ultrasignup.com/register.aspx?did=69068",
+  "slug": "new-river-gorge-trifecta-us",
+  "source": {
+    "fetchedAt": "2026-11-30T19:29:12.149Z",
+    "id": "ultrasignup",
+    "ref": "17900",
+    "url": "https://ultrasignup.com/register.aspx?did=69068"
+  },
+  "start": {
+    "lat": 37.9743,
+    "lon": -81.0965,
+    "name": null,
+    "precision": "exact"
+  },
+  "tags": [
+    "road",
+    "ultrasignup"
+  ],
+  "type": "road",
+  "updatedAt": "2026-11-30T19:29:05.056Z",
+  "website": "https://www.rimtoriverendurance.com/nrgtrifecta"
+}

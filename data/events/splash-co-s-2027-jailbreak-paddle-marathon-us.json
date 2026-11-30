@@ -1,0 +1,51 @@
+{
+  "content": {
+    "en": {
+      "description": "Splash Co's 2027 Jailbreak Paddle Marathon is a road race. Location: Rancho Cordova, United States. Date: Tuesday, 1 June 2027. Distances: other. Entry fee: check with the organiser. The start location is marked on the map below.",
+      "summary": "Road race — Rancho Cordova, United States, Tuesday, 1 June 2027"
+    },
+    "pl": {
+      "description": "Splash Co's 2027 Jailbreak Paddle Marathon to bieg uliczny. Lokalizacja: Rancho Cordova, Stany Zjednoczone. Termin: wtorek, 1 czerwca 2027. Dystanse: other. Opłata startowa: sprawdź na stronie organizatora. Miejsce startu zaznaczone na mapie poniżej.",
+      "summary": "Bieg uliczny — Rancho Cordova, Stany Zjednoczone, wtorek, 1 czerwca 2027"
+    }
+  },
+  "createdAt": "2026-11-30T19:29:05.056Z",
+  "date": "2027-06-01",
+  "dateStatus": "confirmed",
+  "distances": [
+    "other"
+  ],
+  "endDate": null,
+  "featured": false,
+  "fees": [],
+  "links": [],
+  "location": {
+    "city": "Rancho Cordova",
+    "country": "United States",
+    "countryCode": "US",
+    "region": "CA"
+  },
+  "manual": false,
+  "name": "Splash Co's 2027 Jailbreak Paddle Marathon",
+  "registrationUrl": "https://runsignup.com/Race/CA/RanchoCordova/SplashCoSJailbreakPaddleMarathon?aflt_token=mBX3jPRzwidCz6YqBWNr5yajv4IQmFEf",
+  "slug": "splash-co-s-2027-jailbreak-paddle-marathon-us",
+  "source": {
+    "fetchedAt": "2026-11-30T19:29:12.813Z",
+    "id": "runraceusa",
+    "ref": "splash-co-s-2027-jailbreak-paddle-marathon-ca",
+    "url": "https://runsignup.com/Race/CA/RanchoCordova/SplashCoSJailbreakPaddleMarathon?aflt_token=mBX3jPRzwidCz6YqBWNr5yajv4IQmFEf"
+  },
+  "start": {
+    "lat": 38.61,
+    "lon": -121.28,
+    "name": null,
+    "precision": "exact"
+  },
+  "tags": [
+    "road",
+    "runraceusa"
+  ],
+  "type": "road",
+  "updatedAt": "2026-11-30T19:29:05.056Z",
+  "website": "https://runsignup.com/Race/CA/RanchoCordova/SplashCoSJailbreakPaddleMarathon?aflt_token=mBX3jPRzwidCz6YqBWNr5yajv4IQmFEf"
+}

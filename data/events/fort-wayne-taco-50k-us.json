@@ -10,11 +10,13 @@
     }
   },
   "createdAt": "2026-11-04T14:41:40.711Z",
-  "date": "2026-11-28",
+  "date": "2027-11-27",
   "dateStatus": "confirmed",
   "distances": [
     "u50k",
-    "5 km"
+    "5 km",
+    "10 km",
+    "21.1 km"
   ],
   "endDate": null,
   "featured": false,
@@ -31,7 +33,7 @@
   "registrationUrl": "https://runsignup.com/Race/IN/FortWayne/FortWayne50K?aflt_token=mBX3jPRzwidCz6YqBWNr5yajv4IQmFEf",
   "slug": "fort-wayne-taco-50k-us",
   "source": {
-    "fetchedAt": "2026-11-04T14:41:52.115Z",
+    "fetchedAt": "2026-11-30T19:29:12.813Z",
     "id": "runraceusa",
     "ref": "fort-wayne-taco-50k-in",
     "url": "https://runsignup.com/Race/IN/FortWayne/FortWayne50K?aflt_token=mBX3jPRzwidCz6YqBWNr5yajv4IQmFEf"
@@ -47,6 +49,6 @@
     "runraceusa"
   ],
   "type": "road",
-  "updatedAt": "2026-11-04T14:41:40.711Z",
+  "updatedAt": "2026-11-30T19:29:05.056Z",
   "website": "https://runsignup.com/Race/IN/FortWayne/FortWayne50K?aflt_token=mBX3jPRzwidCz6YqBWNr5yajv4IQmFEf"
 }

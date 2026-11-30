@@ -1,0 +1,52 @@
+{
+  "content": {
+    "en": {
+      "description": "Berryman 50 mile and Marathon Trail Races is a trail race. Location: Potosi, United States. Date: Saturday, 15 May 2027. Distances: u50m, 42.2 km. Entry fee: check with the organiser. The start location is marked on the map below.",
+      "summary": "Trail race — Potosi, United States, Saturday, 15 May 2027"
+    },
+    "pl": {
+      "description": "Berryman 50 mile and Marathon Trail Races to bieg trailowy. Lokalizacja: Potosi, Stany Zjednoczone. Termin: sobota, 15 maja 2027. Dystanse: u50m, 42.2 km. Opłata startowa: sprawdź na stronie organizatora. Miejsce startu zaznaczone na mapie poniżej.",
+      "summary": "Bieg trailowy — Potosi, Stany Zjednoczone, sobota, 15 maja 2027"
+    }
+  },
+  "createdAt": "2026-11-30T19:29:05.056Z",
+  "date": "2027-05-15",
+  "dateStatus": "confirmed",
+  "distances": [
+    "u50m",
+    "42.2 km"
+  ],
+  "endDate": null,
+  "featured": false,
+  "fees": [],
+  "links": [],
+  "location": {
+    "city": "Potosi",
+    "country": "United States",
+    "countryCode": "US",
+    "region": "MO"
+  },
+  "manual": false,
+  "name": "Berryman 50 mile and Marathon Trail Races",
+  "registrationUrl": "https://ultrasignup.com/register.aspx?eid=190",
+  "slug": "berryman-50-mile-and-marathon-trail-races-us",
+  "source": {
+    "fetchedAt": "2026-11-30T19:29:12.813Z",
+    "id": "runraceusa",
+    "ref": "berryman-50-mile-and-marathon-trail-races-mo",
+    "url": "https://ultrasignup.com/register.aspx?eid=190"
+  },
+  "start": {
+    "lat": 37.93,
+    "lon": -91.06,
+    "name": null,
+    "precision": "exact"
+  },
+  "tags": [
+    "runraceusa",
+    "trail"
+  ],
+  "type": "trail",
+  "updatedAt": "2026-11-30T19:29:05.056Z",
+  "website": "https://ultrasignup.com/register.aspx?eid=190"
+}

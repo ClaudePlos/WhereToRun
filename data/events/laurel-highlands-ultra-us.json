@@ -1,0 +1,52 @@
+{
+  "content": {
+    "en": {
+      "description": "Laurel Highlands Ultra is a ultramarathon. Location: Ohiopyle, United States. Date: Saturday, 12 June 2027. Distances: ultra, u50k. Entry fee: check with the organiser. The start location is marked on the map below.",
+      "summary": "Ultramarathon — Ohiopyle, United States, Saturday, 12 June 2027"
+    },
+    "pl": {
+      "description": "Laurel Highlands Ultra to ultramaraton. Lokalizacja: Ohiopyle, Stany Zjednoczone. Termin: sobota, 12 czerwca 2027. Dystanse: ultra, u50k. Opłata startowa: sprawdź na stronie organizatora. Miejsce startu zaznaczone na mapie poniżej.",
+      "summary": "Ultramaraton — Ohiopyle, Stany Zjednoczone, sobota, 12 czerwca 2027"
+    }
+  },
+  "createdAt": "2026-11-30T19:29:05.056Z",
+  "date": "2027-06-12",
+  "dateStatus": "confirmed",
+  "distances": [
+    "ultra",
+    "u50k"
+  ],
+  "endDate": null,
+  "featured": false,
+  "fees": [],
+  "links": [],
+  "location": {
+    "city": "Ohiopyle",
+    "country": "United States",
+    "countryCode": "US",
+    "region": "PA"
+  },
+  "manual": false,
+  "name": "Laurel Highlands Ultra",
+  "registrationUrl": "https://ultrasignup.com/register.aspx?eid=55",
+  "slug": "laurel-highlands-ultra-us",
+  "source": {
+    "fetchedAt": "2026-11-30T19:29:12.813Z",
+    "id": "runraceusa",
+    "ref": "laurel-highlands-ultra-pa",
+    "url": "https://ultrasignup.com/register.aspx?eid=55"
+  },
+  "start": {
+    "lat": 39.87,
+    "lon": -79.49,
+    "name": null,
+    "precision": "exact"
+  },
+  "tags": [
+    "runraceusa",
+    "ultra"
+  ],
+  "type": "ultra",
+  "updatedAt": "2026-11-30T19:29:05.056Z",
+  "website": "https://ultrasignup.com/register.aspx?eid=55"
+}

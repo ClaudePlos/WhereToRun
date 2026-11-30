@@ -1,0 +1,51 @@
+{
+  "content": {
+    "en": {
+      "description": "9 Hours for 9 Lives Ultra is a ultramarathon. Location: Shortsville, United States. Date: Saturday, 12 June 2027. Distances: ultra. Entry fee: check with the organiser. The start location is marked on the map below.",
+      "summary": "Ultramarathon — Shortsville, United States, Saturday, 12 June 2027"
+    },
+    "pl": {
+      "description": "9 Hours for 9 Lives Ultra to ultramaraton. Lokalizacja: Shortsville, Stany Zjednoczone. Termin: sobota, 12 czerwca 2027. Dystanse: ultra. Opłata startowa: sprawdź na stronie organizatora. Miejsce startu zaznaczone na mapie poniżej.",
+      "summary": "Ultramaraton — Shortsville, Stany Zjednoczone, sobota, 12 czerwca 2027"
+    }
+  },
+  "createdAt": "2026-11-30T19:29:05.056Z",
+  "date": "2027-06-12",
+  "dateStatus": "confirmed",
+  "distances": [
+    "ultra"
+  ],
+  "endDate": null,
+  "featured": false,
+  "fees": [],
+  "links": [],
+  "location": {
+    "city": "Shortsville",
+    "country": "United States",
+    "countryCode": "US",
+    "region": "NY"
+  },
+  "manual": false,
+  "name": "9 Hours for 9 Lives Ultra",
+  "registrationUrl": "https://runsignup.com/Race/NY/Shortsville/9Hoursfor9LivesUltra?aflt_token=mBX3jPRzwidCz6YqBWNr5yajv4IQmFEf",
+  "slug": "9-hours-for-9-lives-ultra-us",
+  "source": {
+    "fetchedAt": "2026-11-30T19:29:12.813Z",
+    "id": "runraceusa",
+    "ref": "9-hours-for-9-lives-ultra-ny",
+    "url": "https://runsignup.com/Race/NY/Shortsville/9Hoursfor9LivesUltra?aflt_token=mBX3jPRzwidCz6YqBWNr5yajv4IQmFEf"
+  },
+  "start": {
+    "lat": 42.98,
+    "lon": -77.24,
+    "name": null,
+    "precision": "exact"
+  },
+  "tags": [
+    "runraceusa",
+    "ultra"
+  ],
+  "type": "ultra",
+  "updatedAt": "2026-11-30T19:29:05.056Z",
+  "website": "https://runsignup.com/Race/NY/Shortsville/9Hoursfor9LivesUltra?aflt_token=mBX3jPRzwidCz6YqBWNr5yajv4IQmFEf"
+}
