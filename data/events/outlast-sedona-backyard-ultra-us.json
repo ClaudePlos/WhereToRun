@@ -1,0 +1,51 @@
+{
+  "content": {
+    "en": {
+      "description": "Outlast Sedona Backyard Ultra is a ultramarathon. Location: Sedona, United States. Date: Saturday, 20 March 2027. Distances: ultra. Entry fee: check with the organiser. The start location is marked on the map below.",
+      "summary": "Ultramarathon — Sedona, United States, Saturday, 20 March 2027"
+    },
+    "pl": {
+      "description": "Outlast Sedona Backyard Ultra to ultramaraton. Lokalizacja: Sedona, Stany Zjednoczone. Termin: sobota, 20 marca 2027. Dystanse: ultra. Opłata startowa: sprawdź na stronie organizatora. Miejsce startu zaznaczone na mapie poniżej.",
+      "summary": "Ultramaraton — Sedona, Stany Zjednoczone, sobota, 20 marca 2027"
+    }
+  },
+  "createdAt": "2026-12-01T09:21:58.666Z",
+  "date": "2027-03-20",
+  "dateStatus": "confirmed",
+  "distances": [
+    "ultra"
+  ],
+  "endDate": null,
+  "featured": false,
+  "fees": [],
+  "links": [],
+  "location": {
+    "city": "Sedona",
+    "country": "United States",
+    "countryCode": "US",
+    "region": "AZ"
+  },
+  "manual": false,
+  "name": "Outlast Sedona Backyard Ultra",
+  "registrationUrl": "https://ultrasignup.com/register.aspx?eid=21445",
+  "slug": "outlast-sedona-backyard-ultra-us",
+  "source": {
+    "fetchedAt": "2026-12-01T09:22:07.820Z",
+    "id": "runraceusa",
+    "ref": "outlast-sedona-backyard-ultra-az",
+    "url": "https://ultrasignup.com/register.aspx?eid=21445"
+  },
+  "start": {
+    "lat": 34.85,
+    "lon": -111.83,
+    "name": null,
+    "precision": "exact"
+  },
+  "tags": [
+    "runraceusa",
+    "ultra"
+  ],
+  "type": "ultra",
+  "updatedAt": "2026-12-01T09:21:58.666Z",
+  "website": "https://ultrasignup.com/register.aspx?eid=21445"
+}

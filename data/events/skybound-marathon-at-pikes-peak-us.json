@@ -1,0 +1,52 @@
+{
+  "content": {
+    "en": {
+      "description": "Skybound Marathon at Pikes Peak is a trail race. Location: Cascade, United States. Date: Saturday, 7 August 2027. Distances: 42.2 km, 21.1 km. Entry fee: check with the organiser. The start location is marked on the map below.",
+      "summary": "Trail race — Cascade, United States, Saturday, 7 August 2027"
+    },
+    "pl": {
+      "description": "Skybound Marathon at Pikes Peak to bieg trailowy. Lokalizacja: Cascade, Stany Zjednoczone. Termin: sobota, 7 sierpnia 2027. Dystanse: 42.2 km, 21.1 km. Opłata startowa: sprawdź na stronie organizatora. Miejsce startu zaznaczone na mapie poniżej.",
+      "summary": "Bieg trailowy — Cascade, Stany Zjednoczone, sobota, 7 sierpnia 2027"
+    }
+  },
+  "createdAt": "2026-12-01T09:21:58.666Z",
+  "date": "2027-08-07",
+  "dateStatus": "confirmed",
+  "distances": [
+    "42.2 km",
+    "21.1 km"
+  ],
+  "endDate": null,
+  "featured": false,
+  "fees": [],
+  "links": [],
+  "location": {
+    "city": "Cascade",
+    "country": "United States",
+    "countryCode": "US",
+    "region": "CO"
+  },
+  "manual": false,
+  "name": "Skybound Marathon at Pikes Peak",
+  "registrationUrl": "https://runsignup.com/Race/CO/Cascade/SkyboundMarathonAtPikesPeak?aflt_token=mBX3jPRzwidCz6YqBWNr5yajv4IQmFEf",
+  "slug": "skybound-marathon-at-pikes-peak-us",
+  "source": {
+    "fetchedAt": "2026-12-01T09:22:07.820Z",
+    "id": "runraceusa",
+    "ref": "skybound-marathon-at-pikes-peak-co",
+    "url": "https://runsignup.com/Race/CO/Cascade/SkyboundMarathonAtPikesPeak?aflt_token=mBX3jPRzwidCz6YqBWNr5yajv4IQmFEf"
+  },
+  "start": {
+    "lat": 38.9,
+    "lon": -104.97,
+    "name": null,
+    "precision": "exact"
+  },
+  "tags": [
+    "runraceusa",
+    "trail"
+  ],
+  "type": "trail",
+  "updatedAt": "2026-12-01T09:21:58.666Z",
+  "website": "https://runsignup.com/Race/CO/Cascade/SkyboundMarathonAtPikesPeak?aflt_token=mBX3jPRzwidCz6YqBWNr5yajv4IQmFEf"
+}

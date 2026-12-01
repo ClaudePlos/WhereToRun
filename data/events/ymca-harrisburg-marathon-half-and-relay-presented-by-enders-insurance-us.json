@@ -10,7 +10,7 @@
     }
   },
   "createdAt": "2026-09-11T11:31:46.015Z",
-  "date": "2026-11-08",
+  "date": "2027-11-14",
   "dateStatus": "confirmed",
   "distances": [
     "42.2 km",
@@ -31,7 +31,7 @@
   "registrationUrl": "https://runsignup.com/Race/PA/Harrisburg/HarrisburgMarathon?aflt_token=mBX3jPRzwidCz6YqBWNr5yajv4IQmFEf",
   "slug": "ymca-harrisburg-marathon-half-and-relay-presented-by-enders-insurance-us",
   "source": {
-    "fetchedAt": "2026-09-11T11:31:53.172Z",
+    "fetchedAt": "2026-12-01T09:22:07.820Z",
     "id": "runraceusa",
     "ref": "ymca-harrisburg-marathon-half-and-relay-presented-by-enders-insurance",
     "url": "https://runsignup.com/Race/PA/Harrisburg/HarrisburgMarathon?aflt_token=mBX3jPRzwidCz6YqBWNr5yajv4IQmFEf"
@@ -47,6 +47,6 @@
     "runraceusa"
   ],
   "type": "road",
-  "updatedAt": "2026-09-11T11:31:46.015Z",
+  "updatedAt": "2026-12-01T09:21:58.666Z",
   "website": "https://runsignup.com/Race/PA/Harrisburg/HarrisburgMarathon?aflt_token=mBX3jPRzwidCz6YqBWNr5yajv4IQmFEf"
 }

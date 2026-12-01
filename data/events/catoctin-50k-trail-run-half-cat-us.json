@@ -1,0 +1,52 @@
+{
+  "content": {
+    "en": {
+      "description": "Catoctin 50k Trail Run & Half Cat is a trail race. Location: Frederick, United States. Date: Saturday, 19 June 2027. Distances: u50k, other. Entry fee: check with the organiser. The start location is marked on the map below.",
+      "summary": "Trail race — Frederick, United States, Saturday, 19 June 2027"
+    },
+    "pl": {
+      "description": "Catoctin 50k Trail Run & Half Cat to bieg trailowy. Lokalizacja: Frederick, Stany Zjednoczone. Termin: sobota, 19 czerwca 2027. Dystanse: u50k, other. Opłata startowa: sprawdź na stronie organizatora. Miejsce startu zaznaczone na mapie poniżej.",
+      "summary": "Bieg trailowy — Frederick, Stany Zjednoczone, sobota, 19 czerwca 2027"
+    }
+  },
+  "createdAt": "2026-12-01T09:21:58.666Z",
+  "date": "2027-06-19",
+  "dateStatus": "confirmed",
+  "distances": [
+    "u50k",
+    "other"
+  ],
+  "endDate": null,
+  "featured": false,
+  "fees": [],
+  "links": [],
+  "location": {
+    "city": "Frederick",
+    "country": "United States",
+    "countryCode": "US",
+    "region": "MD"
+  },
+  "manual": false,
+  "name": "Catoctin 50k Trail Run & Half Cat",
+  "registrationUrl": "https://ultrasignup.com/register.aspx?eid=51",
+  "slug": "catoctin-50k-trail-run-half-cat-us",
+  "source": {
+    "fetchedAt": "2026-12-01T09:22:07.820Z",
+    "id": "runraceusa",
+    "ref": "catoctin-50k-trail-run-half-cat-md",
+    "url": "https://ultrasignup.com/register.aspx?eid=51"
+  },
+  "start": {
+    "lat": 39.59,
+    "lon": -77.44,
+    "name": null,
+    "precision": "exact"
+  },
+  "tags": [
+    "runraceusa",
+    "trail"
+  ],
+  "type": "trail",
+  "updatedAt": "2026-12-01T09:21:58.666Z",
+  "website": "https://ultrasignup.com/register.aspx?eid=51"
+}

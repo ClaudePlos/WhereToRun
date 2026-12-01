@@ -10,13 +10,12 @@
     }
   },
   "createdAt": "2026-09-06T22:06:37.596Z",
-  "date": "2026-09-20",
+  "date": "2027-09-19",
   "dateStatus": "confirmed",
   "distances": [
     "42.2 km",
     "21.1 km",
-    "10 km",
-    "5 km"
+    "10 km"
   ],
   "endDate": null,
   "featured": false,
@@ -33,7 +32,7 @@
   "registrationUrl": "https://runsignup.com/Race/MT/Billings/BillingsMontanaMarathon?aflt_token=mBX3jPRzwidCz6YqBWNr5yajv4IQmFEf",
   "slug": "montana-marathon-us",
   "source": {
-    "fetchedAt": "2026-09-06T22:06:46.698Z",
+    "fetchedAt": "2026-12-01T09:22:07.820Z",
     "id": "runraceusa",
     "ref": "montana-marathon-mt",
     "url": "https://runsignup.com/Race/MT/Billings/BillingsMontanaMarathon?aflt_token=mBX3jPRzwidCz6YqBWNr5yajv4IQmFEf"
@@ -49,6 +48,6 @@
     "runraceusa"
   ],
   "type": "road",
-  "updatedAt": "2026-09-06T22:06:37.596Z",
+  "updatedAt": "2026-12-01T09:21:58.666Z",
   "website": "https://runsignup.com/Race/MT/Billings/BillingsMontanaMarathon?aflt_token=mBX3jPRzwidCz6YqBWNr5yajv4IQmFEf"
 }

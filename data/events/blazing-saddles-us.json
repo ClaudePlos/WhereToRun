@@ -1,0 +1,53 @@
+{
+  "content": {
+    "en": {
+      "description": "Blazing Saddles is a ultramarathon. Location: Hanover, United States. Date: Saturday, 13 March 2027. Distances: 50 km, 25 km, 12.9 km. Entry fee: check with the organiser. The start location is marked on the map below.",
+      "summary": "Ultramarathon — Hanover, United States, Saturday, 13 March 2027"
+    },
+    "pl": {
+      "description": "Blazing Saddles to ultramaraton. Lokalizacja: Hanover, Stany Zjednoczone. Termin: sobota, 13 marca 2027. Dystanse: 50 km, 25 km, 12.9 km. Opłata startowa: sprawdź na stronie organizatora. Miejsce startu zaznaczone na mapie poniżej.",
+      "summary": "Ultramaraton — Hanover, Stany Zjednoczone, sobota, 13 marca 2027"
+    }
+  },
+  "createdAt": "2026-12-01T09:21:58.666Z",
+  "date": "2027-03-13",
+  "dateStatus": "confirmed",
+  "distances": [
+    "50 km",
+    "25 km",
+    "12.9 km"
+  ],
+  "endDate": null,
+  "featured": false,
+  "fees": [],
+  "links": [],
+  "location": {
+    "city": "Hanover",
+    "country": "United States",
+    "countryCode": "US",
+    "region": "PA"
+  },
+  "manual": false,
+  "name": "Blazing Saddles",
+  "registrationUrl": "https://ultrasignup.com/register.aspx?did=69045",
+  "slug": "blazing-saddles-us",
+  "source": {
+    "fetchedAt": "2026-12-01T09:22:07.058Z",
+    "id": "ultrasignup",
+    "ref": "17168",
+    "url": "https://ultrasignup.com/register.aspx?did=69045"
+  },
+  "start": {
+    "lat": 39.7957,
+    "lon": -76.894,
+    "name": null,
+    "precision": "exact"
+  },
+  "tags": [
+    "ultra",
+    "ultrasignup"
+  ],
+  "type": "ultra",
+  "updatedAt": "2026-12-01T09:21:58.666Z",
+  "website": "https://yorkroadrunners.com/"
+}

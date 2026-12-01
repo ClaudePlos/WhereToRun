@@ -10,7 +10,7 @@
     }
   },
   "createdAt": "2026-09-07T18:15:31.685Z",
-  "date": "2026-10-03",
+  "date": "2027-10-02",
   "dateStatus": "confirmed",
   "distances": [
     "ultra"
@@ -30,7 +30,7 @@
   "registrationUrl": "https://runsignup.com/Race/CT/Stratford/ForbiddenForestUltra?aflt_token=mBX3jPRzwidCz6YqBWNr5yajv4IQmFEf",
   "slug": "forbidden-forest-30-hour-ultra-us",
   "source": {
-    "fetchedAt": "2026-09-07T18:15:39.148Z",
+    "fetchedAt": "2026-12-01T09:22:07.820Z",
     "id": "runraceusa",
     "ref": "forbidden-forest-30-hour-ultra-ct",
     "url": "https://runsignup.com/Race/CT/Stratford/ForbiddenForestUltra?aflt_token=mBX3jPRzwidCz6YqBWNr5yajv4IQmFEf"
@@ -46,6 +46,6 @@
     "ultra"
   ],
   "type": "ultra",
-  "updatedAt": "2026-09-07T18:15:31.685Z",
+  "updatedAt": "2026-12-01T09:21:58.666Z",
   "website": "https://runsignup.com/Race/CT/Stratford/ForbiddenForestUltra?aflt_token=mBX3jPRzwidCz6YqBWNr5yajv4IQmFEf"
 }

@@ -27,16 +27,16 @@
   },
   "manual": false,
   "name": "Centurion Ultra Trail Event",
-  "registrationUrl": "https://ultrasignup.com/register.aspx?eid=13666",
+  "registrationUrl": "https://runsignup.com/Race/CT/Stratford/CenturionTrailUltra?aflt_token=mBX3jPRzwidCz6YqBWNr5yajv4IQmFEf",
   "slug": "centurion-ultra-trail-event-us",
   "source": {
-    "fetchedAt": "2026-09-20T11:34:55.622Z",
+    "fetchedAt": "2026-12-01T09:22:07.820Z",
     "id": "runraceusa",
     "ref": "centurion-ultra-trail-event-ct",
-    "url": "https://ultrasignup.com/register.aspx?eid=13666"
+    "url": "https://runsignup.com/Race/CT/Stratford/CenturionTrailUltra?aflt_token=mBX3jPRzwidCz6YqBWNr5yajv4IQmFEf"
   },
   "start": {
-    "lat": 41.25,
+    "lat": 41.22,
     "lon": -73.13,
     "name": null,
     "precision": "exact"
@@ -46,6 +46,6 @@
     "ultra"
   ],
   "type": "ultra",
-  "updatedAt": "2026-09-20T11:34:46.617Z",
-  "website": "https://ultrasignup.com/register.aspx?eid=13666"
+  "updatedAt": "2026-12-01T09:21:58.666Z",
+  "website": "https://runsignup.com/Race/CT/Stratford/CenturionTrailUltra?aflt_token=mBX3jPRzwidCz6YqBWNr5yajv4IQmFEf"
 }

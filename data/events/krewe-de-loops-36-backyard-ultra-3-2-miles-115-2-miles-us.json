@@ -13,7 +13,9 @@
   "date": "2027-01-23",
   "dateStatus": "confirmed",
   "distances": [
-    "5 km"
+    "5 km",
+    "10 km",
+    "other"
   ],
   "endDate": null,
   "featured": false,
@@ -30,7 +32,7 @@
   "registrationUrl": "https://runsignup.com/Race/LA/Benton/KreweDeLoops36?aflt_token=mBX3jPRzwidCz6YqBWNr5yajv4IQmFEf",
   "slug": "krewe-de-loops-36-backyard-ultra-3-2-miles-115-2-miles-us",
   "source": {
-    "fetchedAt": "2026-11-02T16:14:02.576Z",
+    "fetchedAt": "2026-12-01T09:22:07.820Z",
     "id": "runraceusa",
     "ref": "krewe-de-loops-36-backyard-ultra-3-2-miles-115-2-miles-la",
     "url": "https://runsignup.com/Race/LA/Benton/KreweDeLoops36?aflt_token=mBX3jPRzwidCz6YqBWNr5yajv4IQmFEf"
@@ -46,6 +48,6 @@
     "ultra"
   ],
   "type": "ultra",
-  "updatedAt": "2026-11-02T16:13:53.519Z",
+  "updatedAt": "2026-12-01T09:21:58.666Z",
   "website": "https://runsignup.com/Race/LA/Benton/KreweDeLoops36?aflt_token=mBX3jPRzwidCz6YqBWNr5yajv4IQmFEf"
 }

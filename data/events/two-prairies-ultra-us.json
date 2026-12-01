@@ -13,8 +13,8 @@
   "date": "2027-03-13",
   "dateStatus": "confirmed",
   "distances": [
-    "u50k",
-    "other"
+    "50 km",
+    "30 km"
   ],
   "endDate": null,
   "featured": false,
@@ -28,25 +28,25 @@
   },
   "manual": false,
   "name": "Two Prairies Ultra",
-  "registrationUrl": "https://ultrasignup.com/register.aspx?eid=17322",
+  "registrationUrl": "https://ultrasignup.com/register.aspx?did=68422",
   "slug": "two-prairies-ultra-us",
   "source": {
-    "fetchedAt": "2026-09-16T17:38:10.008Z",
-    "id": "runraceusa",
-    "ref": "two-prairies-ultra-fl",
-    "url": "https://ultrasignup.com/register.aspx?eid=17322"
+    "fetchedAt": "2026-12-01T09:22:07.058Z",
+    "id": "ultrasignup",
+    "ref": "17322",
+    "url": "https://ultrasignup.com/register.aspx?did=68422"
   },
   "start": {
-    "lat": 29.26,
-    "lon": -81.68,
+    "lat": 29.2574,
+    "lon": -81.6818,
     "name": null,
     "precision": "exact"
   },
   "tags": [
-    "runraceusa",
-    "ultra"
+    "ultra",
+    "ultrasignup"
   ],
   "type": "ultra",
-  "updatedAt": "2026-09-16T17:38:01.758Z",
-  "website": "https://ultrasignup.com/register.aspx?eid=17322"
+  "updatedAt": "2026-12-01T09:21:58.666Z",
+  "website": "https://www.combatracingevents.com/events"
 }

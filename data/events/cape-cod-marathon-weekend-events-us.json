@@ -10,7 +10,7 @@
     }
   },
   "createdAt": "2026-09-08T17:15:45.729Z",
-  "date": "2026-10-11",
+  "date": "2027-10-10",
   "dateStatus": "confirmed",
   "distances": [
     "5 km",
@@ -31,13 +31,13 @@
   },
   "manual": false,
   "name": "Cape Cod Marathon Weekend Events",
-  "registrationUrl": "https://raceroster.com/events/2026/107104/cape-cod-marathon-weekend-events",
+  "registrationUrl": "https://raceroster.com/events/2027/165702/cape-cod-marathon-weekend-events",
   "slug": "cape-cod-marathon-weekend-events-us",
   "source": {
-    "fetchedAt": "2026-09-08T17:15:55.317Z",
+    "fetchedAt": "2026-12-01T09:22:07.820Z",
     "id": "runraceusa",
     "ref": "cape-cod-marathon-weekend-events-ma",
-    "url": "https://raceroster.com/events/2026/107104/cape-cod-marathon-weekend-events"
+    "url": "https://raceroster.com/events/2027/165702/cape-cod-marathon-weekend-events"
   },
   "start": {
     "lat": 41.5648,
@@ -50,6 +50,6 @@
     "runraceusa"
   ],
   "type": "road",
-  "updatedAt": "2026-09-08T17:15:45.729Z",
-  "website": "https://raceroster.com/events/2026/107104/cape-cod-marathon-weekend-events"
+  "updatedAt": "2026-12-01T09:21:58.666Z",
+  "website": "https://raceroster.com/events/2027/165702/cape-cod-marathon-weekend-events"
 }
