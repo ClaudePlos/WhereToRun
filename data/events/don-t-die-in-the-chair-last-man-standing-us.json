@@ -1,0 +1,51 @@
+{
+  "content": {
+    "en": {
+      "description": "Don't Die in the Chair Last Man Standing is a road race. Location: Rome, United States. Date: Saturday, 20 March 2027. Distances: Last One Standing. Entry fee: check with the organiser. The start location is marked on the map below.",
+      "summary": "Road race — Rome, United States, Saturday, 20 March 2027"
+    },
+    "pl": {
+      "description": "Don't Die in the Chair Last Man Standing to bieg uliczny. Lokalizacja: Rome, Stany Zjednoczone. Termin: sobota, 20 marca 2027. Dystanse: Last One Standing. Opłata startowa: sprawdź na stronie organizatora. Miejsce startu zaznaczone na mapie poniżej.",
+      "summary": "Bieg uliczny — Rome, Stany Zjednoczone, sobota, 20 marca 2027"
+    }
+  },
+  "createdAt": "2026-12-02T11:48:38.381Z",
+  "date": "2027-03-20",
+  "dateStatus": "confirmed",
+  "distances": [
+    "Last One Standing"
+  ],
+  "endDate": null,
+  "featured": false,
+  "fees": [],
+  "links": [],
+  "location": {
+    "city": "Rome",
+    "country": "United States",
+    "countryCode": "US",
+    "region": "GA"
+  },
+  "manual": false,
+  "name": "Don't Die in the Chair Last Man Standing",
+  "registrationUrl": "https://ultrasignup.com/register.aspx?did=66198",
+  "slug": "don-t-die-in-the-chair-last-man-standing-us",
+  "source": {
+    "fetchedAt": "2026-12-02T11:48:45.641Z",
+    "id": "ultrasignup",
+    "ref": "19607",
+    "url": "https://ultrasignup.com/register.aspx?did=66198"
+  },
+  "start": {
+    "lat": 34.2041,
+    "lon": -85.0284,
+    "name": null,
+    "precision": "exact"
+  },
+  "tags": [
+    "road",
+    "ultrasignup"
+  ],
+  "type": "road",
+  "updatedAt": "2026-12-02T11:48:38.381Z",
+  "website": "https://www.3of7project.com/"
+}

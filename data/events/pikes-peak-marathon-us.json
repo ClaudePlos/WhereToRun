@@ -10,7 +10,7 @@
     }
   },
   "createdAt": "2026-09-06T22:06:37.596Z",
-  "date": "2026-09-20",
+  "date": "2027-09-19",
   "dateStatus": "confirmed",
   "distances": [
     "42.2 km"
@@ -27,25 +27,25 @@
   },
   "manual": false,
   "name": "Pikes Peak Marathon",
-  "registrationUrl": "https://runsignup.com/Race/CO/ManitouSprings/PikesPeakMarathon?aflt_token=mBX3jPRzwidCz6YqBWNr5yajv4IQmFEf",
+  "registrationUrl": "https://www.pikespeakmarathon.org/marathon.html",
   "slug": "pikes-peak-marathon-us",
   "source": {
-    "fetchedAt": "2026-09-06T22:06:46.698Z",
+    "fetchedAt": "2026-12-02T11:48:46.215Z",
     "id": "runraceusa",
     "ref": "pikes-peak-marathon-co",
-    "url": "https://runsignup.com/Race/CO/ManitouSprings/PikesPeakMarathon?aflt_token=mBX3jPRzwidCz6YqBWNr5yajv4IQmFEf"
+    "url": "https://www.pikespeakmarathon.org/marathon.html"
   },
   "start": {
-    "lat": 38.85,
-    "lon": -104.91,
+    "lat": 38.855,
+    "lon": -104.9058,
     "name": null,
-    "precision": "exact"
+    "precision": "city"
   },
   "tags": [
     "runraceusa",
     "trail"
   ],
   "type": "trail",
-  "updatedAt": "2026-09-06T22:06:37.596Z",
-  "website": "https://runsignup.com/Race/CO/ManitouSprings/PikesPeakMarathon?aflt_token=mBX3jPRzwidCz6YqBWNr5yajv4IQmFEf"
+  "updatedAt": "2026-12-02T11:48:38.381Z",
+  "website": "https://www.pikespeakmarathon.org/marathon.html"
 }

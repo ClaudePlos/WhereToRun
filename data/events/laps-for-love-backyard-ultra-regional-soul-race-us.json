@@ -1,0 +1,51 @@
+{
+  "content": {
+    "en": {
+      "description": "Laps For Love Backyard Ultra | Regional Soul Race is a ultramarathon. Location: Wichita, United States. Date: Saturday, 4 September 2027. Distances: ultra. Entry fee: check with the organiser. The start location is marked on the map below.",
+      "summary": "Ultramarathon — Wichita, United States, Saturday, 4 September 2027"
+    },
+    "pl": {
+      "description": "Laps For Love Backyard Ultra | Regional Soul Race to ultramaraton. Lokalizacja: Wichita, Stany Zjednoczone. Termin: sobota, 4 września 2027. Dystanse: ultra. Opłata startowa: sprawdź na stronie organizatora. Miejsce startu zaznaczone na mapie poniżej.",
+      "summary": "Ultramaraton — Wichita, Stany Zjednoczone, sobota, 4 września 2027"
+    }
+  },
+  "createdAt": "2026-12-02T11:48:38.381Z",
+  "date": "2027-09-04",
+  "dateStatus": "confirmed",
+  "distances": [
+    "ultra"
+  ],
+  "endDate": null,
+  "featured": false,
+  "fees": [],
+  "links": [],
+  "location": {
+    "city": "Wichita",
+    "country": "United States",
+    "countryCode": "US",
+    "region": "KS"
+  },
+  "manual": false,
+  "name": "Laps For Love Backyard Ultra | Regional Soul Race",
+  "registrationUrl": "https://ultrasignup.com/register.aspx?eid=19719",
+  "slug": "laps-for-love-backyard-ultra-regional-soul-race-us",
+  "source": {
+    "fetchedAt": "2026-12-02T11:48:46.215Z",
+    "id": "runraceusa",
+    "ref": "laps-for-love-backyard-ultra-regional-soul-race-ks",
+    "url": "https://ultrasignup.com/register.aspx?eid=19719"
+  },
+  "start": {
+    "lat": 37.72,
+    "lon": -97.41,
+    "name": null,
+    "precision": "exact"
+  },
+  "tags": [
+    "runraceusa",
+    "ultra"
+  ],
+  "type": "ultra",
+  "updatedAt": "2026-12-02T11:48:38.381Z",
+  "website": "https://ultrasignup.com/register.aspx?eid=19719"
+}

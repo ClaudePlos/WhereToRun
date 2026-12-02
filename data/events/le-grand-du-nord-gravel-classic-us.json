@@ -1,0 +1,53 @@
+{
+  "content": {
+    "en": {
+      "description": "Le Grand du Nord Gravel Classic is a road race. Location: Grand Marais, United States. Date: Saturday, 29 May 2027. Distances: u100m, u50m, 42.2 km. Entry fee: check with the organiser. The start location is marked on the map below.",
+      "summary": "Road race — Grand Marais, United States, Saturday, 29 May 2027"
+    },
+    "pl": {
+      "description": "Le Grand du Nord Gravel Classic to bieg uliczny. Lokalizacja: Grand Marais, Stany Zjednoczone. Termin: sobota, 29 maja 2027. Dystanse: u100m, u50m, 42.2 km. Opłata startowa: sprawdź na stronie organizatora. Miejsce startu zaznaczone na mapie poniżej.",
+      "summary": "Bieg uliczny — Grand Marais, Stany Zjednoczone, sobota, 29 maja 2027"
+    }
+  },
+  "createdAt": "2026-12-02T11:48:38.381Z",
+  "date": "2027-05-29",
+  "dateStatus": "confirmed",
+  "distances": [
+    "u100m",
+    "u50m",
+    "42.2 km"
+  ],
+  "endDate": null,
+  "featured": false,
+  "fees": [],
+  "links": [],
+  "location": {
+    "city": "Grand Marais",
+    "country": "United States",
+    "countryCode": "US",
+    "region": "MN"
+  },
+  "manual": false,
+  "name": "Le Grand du Nord Gravel Classic",
+  "registrationUrl": "https://runsignup.com/Race/MN/GrandMarais/LeGrandDuNordGravelClassic?aflt_token=mBX3jPRzwidCz6YqBWNr5yajv4IQmFEf",
+  "slug": "le-grand-du-nord-gravel-classic-us",
+  "source": {
+    "fetchedAt": "2026-12-02T11:48:46.215Z",
+    "id": "runraceusa",
+    "ref": "le-grand-du-nord-gravel-classic-mn",
+    "url": "https://runsignup.com/Race/MN/GrandMarais/LeGrandDuNordGravelClassic?aflt_token=mBX3jPRzwidCz6YqBWNr5yajv4IQmFEf"
+  },
+  "start": {
+    "lat": 47.78,
+    "lon": -90.34,
+    "name": null,
+    "precision": "exact"
+  },
+  "tags": [
+    "road",
+    "runraceusa"
+  ],
+  "type": "road",
+  "updatedAt": "2026-12-02T11:48:38.381Z",
+  "website": "https://runsignup.com/Race/MN/GrandMarais/LeGrandDuNordGravelClassic?aflt_token=mBX3jPRzwidCz6YqBWNr5yajv4IQmFEf"
+}

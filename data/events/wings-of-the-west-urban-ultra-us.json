@@ -1,0 +1,51 @@
+{
+  "content": {
+    "en": {
+      "description": "Wings of the West Urban Ultra is a ultramarathon. Location: Deland, United States. Date: Saturday, 19 June 2027. Distances: ultra. Entry fee: check with the organiser. The start location is marked on the map below.",
+      "summary": "Ultramarathon — Deland, United States, Saturday, 19 June 2027"
+    },
+    "pl": {
+      "description": "Wings of the West Urban Ultra to ultramaraton. Lokalizacja: Deland, Stany Zjednoczone. Termin: sobota, 19 czerwca 2027. Dystanse: ultra. Opłata startowa: sprawdź na stronie organizatora. Miejsce startu zaznaczone na mapie poniżej.",
+      "summary": "Ultramaraton — Deland, Stany Zjednoczone, sobota, 19 czerwca 2027"
+    }
+  },
+  "createdAt": "2026-12-02T11:48:38.381Z",
+  "date": "2027-06-19",
+  "dateStatus": "confirmed",
+  "distances": [
+    "ultra"
+  ],
+  "endDate": null,
+  "featured": false,
+  "fees": [],
+  "links": [],
+  "location": {
+    "city": "Deland",
+    "country": "United States",
+    "countryCode": "US",
+    "region": "FL"
+  },
+  "manual": false,
+  "name": "Wings of the West Urban Ultra",
+  "registrationUrl": "https://ultrasignup.com/register.aspx?eid=18796",
+  "slug": "wings-of-the-west-urban-ultra-us",
+  "source": {
+    "fetchedAt": "2026-12-02T11:48:46.215Z",
+    "id": "runraceusa",
+    "ref": "wings-of-the-west-urban-ultra-fl",
+    "url": "https://ultrasignup.com/register.aspx?eid=18796"
+  },
+  "start": {
+    "lat": 29.03,
+    "lon": -81.3,
+    "name": null,
+    "precision": "exact"
+  },
+  "tags": [
+    "runraceusa",
+    "ultra"
+  ],
+  "type": "ultra",
+  "updatedAt": "2026-12-02T11:48:38.381Z",
+  "website": "https://ultrasignup.com/register.aspx?eid=18796"
+}

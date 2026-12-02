@@ -1,0 +1,49 @@
+{
+  "content": {
+    "en": {
+      "description": "LivFree 24 Hour Hockey Marathon - North Dakota is a road race. Location: Grand Forks, United States. Date: Saturday, 13 November 2027. Entry fee: check with the organiser. The start location is marked on the map below.",
+      "summary": "Road race — Grand Forks, United States, Saturday, 13 November 2027"
+    },
+    "pl": {
+      "description": "LivFree 24 Hour Hockey Marathon - North Dakota to bieg uliczny. Lokalizacja: Grand Forks, Stany Zjednoczone. Termin: sobota, 13 listopada 2027. Opłata startowa: sprawdź na stronie organizatora. Miejsce startu zaznaczone na mapie poniżej.",
+      "summary": "Bieg uliczny — Grand Forks, Stany Zjednoczone, sobota, 13 listopada 2027"
+    }
+  },
+  "createdAt": "2026-12-02T11:48:38.381Z",
+  "date": "2027-11-13",
+  "dateStatus": "confirmed",
+  "distances": [],
+  "endDate": null,
+  "featured": false,
+  "fees": [],
+  "links": [],
+  "location": {
+    "city": "Grand Forks",
+    "country": "United States",
+    "countryCode": "US",
+    "region": "ND"
+  },
+  "manual": false,
+  "name": "LivFree 24 Hour Hockey Marathon - North Dakota",
+  "registrationUrl": "https://runsignup.com/Race/ND/GrandForks/LivSportsHourAdultHockeyMarathonNODAK?aflt_token=mBX3jPRzwidCz6YqBWNr5yajv4IQmFEf",
+  "slug": "livfree-24-hour-hockey-marathon-north-dakota-us",
+  "source": {
+    "fetchedAt": "2026-12-02T11:48:46.215Z",
+    "id": "runraceusa",
+    "ref": "livfree-24-hour-hockey-marathon-north-dakota-nd",
+    "url": "https://runsignup.com/Race/ND/GrandForks/LivSportsHourAdultHockeyMarathonNODAK?aflt_token=mBX3jPRzwidCz6YqBWNr5yajv4IQmFEf"
+  },
+  "start": {
+    "lat": 47.93,
+    "lon": -97.07,
+    "name": null,
+    "precision": "exact"
+  },
+  "tags": [
+    "road",
+    "runraceusa"
+  ],
+  "type": "road",
+  "updatedAt": "2026-12-02T11:48:38.381Z",
+  "website": "https://runsignup.com/Race/ND/GrandForks/LivSportsHourAdultHockeyMarathonNODAK?aflt_token=mBX3jPRzwidCz6YqBWNr5yajv4IQmFEf"
+}

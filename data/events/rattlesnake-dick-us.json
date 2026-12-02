@@ -1,0 +1,53 @@
+{
+  "content": {
+    "en": {
+      "description": "Rattlesnake Dick is a ultramarathon. Location: Cool, United States. Date: Saturday, 20 March 2027. Distances: 50 km, 25 km, 10 km. Entry fee: check with the organiser. The start location is marked on the map below.",
+      "summary": "Ultramarathon — Cool, United States, Saturday, 20 March 2027"
+    },
+    "pl": {
+      "description": "Rattlesnake Dick to ultramaraton. Lokalizacja: Cool, Stany Zjednoczone. Termin: sobota, 20 marca 2027. Dystanse: 50 km, 25 km, 10 km. Opłata startowa: sprawdź na stronie organizatora. Miejsce startu zaznaczone na mapie poniżej.",
+      "summary": "Ultramaraton — Cool, Stany Zjednoczone, sobota, 20 marca 2027"
+    }
+  },
+  "createdAt": "2026-12-02T11:48:38.381Z",
+  "date": "2027-03-20",
+  "dateStatus": "confirmed",
+  "distances": [
+    "50 km",
+    "25 km",
+    "10 km"
+  ],
+  "endDate": null,
+  "featured": false,
+  "fees": [],
+  "links": [],
+  "location": {
+    "city": "Cool",
+    "country": "United States",
+    "countryCode": "US",
+    "region": "CA"
+  },
+  "manual": false,
+  "name": "Rattlesnake Dick",
+  "registrationUrl": "https://ultrasignup.com/register.aspx?did=68973",
+  "slug": "rattlesnake-dick-us",
+  "source": {
+    "fetchedAt": "2026-12-02T11:48:45.641Z",
+    "id": "ultrasignup",
+    "ref": "17234",
+    "url": "https://ultrasignup.com/register.aspx?did=68973"
+  },
+  "start": {
+    "lat": 38.8893,
+    "lon": -121.017,
+    "name": null,
+    "precision": "exact"
+  },
+  "tags": [
+    "ultra",
+    "ultrasignup"
+  ],
+  "type": "ultra",
+  "updatedAt": "2026-12-02T11:48:38.381Z",
+  "website": "https://www.northforkclothing.com/"
+}

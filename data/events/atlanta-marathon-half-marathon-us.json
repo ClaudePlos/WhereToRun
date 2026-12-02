@@ -1,0 +1,52 @@
+{
+  "content": {
+    "en": {
+      "description": "Atlanta Marathon & Half Marathon is a road race. Location: Atlanta, United States. Date: Sunday, 7 March 2027. Distances: 42.2 km, 21.1 km. Entry fee: check with the organiser. The start location is marked on the map below.",
+      "summary": "Road race — Atlanta, United States, Sunday, 7 March 2027"
+    },
+    "pl": {
+      "description": "Atlanta Marathon & Half Marathon to bieg uliczny. Lokalizacja: Atlanta, Stany Zjednoczone. Termin: niedziela, 7 marca 2027. Dystanse: 42.2 km, 21.1 km. Opłata startowa: sprawdź na stronie organizatora. Miejsce startu zaznaczone na mapie poniżej.",
+      "summary": "Bieg uliczny — Atlanta, Stany Zjednoczone, niedziela, 7 marca 2027"
+    }
+  },
+  "createdAt": "2026-12-02T11:48:38.381Z",
+  "date": "2027-03-07",
+  "dateStatus": "confirmed",
+  "distances": [
+    "42.2 km",
+    "21.1 km"
+  ],
+  "endDate": null,
+  "featured": false,
+  "fees": [],
+  "links": [],
+  "location": {
+    "city": "Atlanta",
+    "country": "United States",
+    "countryCode": "US",
+    "region": "GA"
+  },
+  "manual": false,
+  "name": "Atlanta Marathon & Half Marathon",
+  "registrationUrl": "https://www.atlantatrackclub.org/2027-atlanta-marathon-weekend",
+  "slug": "atlanta-marathon-half-marathon-us",
+  "source": {
+    "fetchedAt": "2026-12-02T11:48:46.215Z",
+    "id": "runraceusa",
+    "ref": "atlanta-marathon-half-marathon-ga",
+    "url": "https://www.atlantatrackclub.org/2027-atlanta-marathon-weekend"
+  },
+  "start": {
+    "lat": 33.75,
+    "lon": -84.39,
+    "name": null,
+    "precision": "exact"
+  },
+  "tags": [
+    "road",
+    "runraceusa"
+  ],
+  "type": "road",
+  "updatedAt": "2026-12-02T11:48:38.381Z",
+  "website": "https://www.atlantatrackclub.org/2027-atlanta-marathon-weekend"
+}

@@ -10,7 +10,7 @@
     }
   },
   "createdAt": "2026-09-05T16:05:51.348Z",
-  "date": "2026-09-05",
+  "date": "2027-09-04",
   "dateStatus": "confirmed",
   "distances": [
     "u100m",
@@ -33,7 +33,7 @@
   "registrationUrl": "https://ultrasignup.com/register.aspx?eid=5042",
   "slug": "booneville-backroads-ultra-us",
   "source": {
-    "fetchedAt": "2026-09-05T16:05:58.822Z",
+    "fetchedAt": "2026-12-02T11:48:46.215Z",
     "id": "runraceusa",
     "ref": "booneville-backroads-ultra-ia",
     "url": "https://ultrasignup.com/register.aspx?eid=5042"
@@ -49,6 +49,6 @@
     "ultra"
   ],
   "type": "ultra",
-  "updatedAt": "2026-09-05T16:05:51.348Z",
+  "updatedAt": "2026-12-02T11:48:38.381Z",
   "website": "https://ultrasignup.com/register.aspx?eid=5042"
 }

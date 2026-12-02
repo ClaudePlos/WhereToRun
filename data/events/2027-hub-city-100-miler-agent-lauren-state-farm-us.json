@@ -1,0 +1,51 @@
+{
+  "content": {
+    "en": {
+      "description": "2027 Hub City 100 Miler, Agent Lauren, State Farm is a road race. Location: Hagerstown, United States. Date: Friday, 8 January 2027. Distances: u100m. Entry fee: check with the organiser. The start location is marked on the map below.",
+      "summary": "Road race — Hagerstown, United States, Friday, 8 January 2027"
+    },
+    "pl": {
+      "description": "2027 Hub City 100 Miler, Agent Lauren, State Farm to bieg uliczny. Lokalizacja: Hagerstown, Stany Zjednoczone. Termin: piątek, 8 stycznia 2027. Dystanse: u100m. Opłata startowa: sprawdź na stronie organizatora. Miejsce startu zaznaczone na mapie poniżej.",
+      "summary": "Bieg uliczny — Hagerstown, Stany Zjednoczone, piątek, 8 stycznia 2027"
+    }
+  },
+  "createdAt": "2026-12-02T11:48:38.381Z",
+  "date": "2027-01-08",
+  "dateStatus": "confirmed",
+  "distances": [
+    "u100m"
+  ],
+  "endDate": null,
+  "featured": false,
+  "fees": [],
+  "links": [],
+  "location": {
+    "city": "Hagerstown",
+    "country": "United States",
+    "countryCode": "US",
+    "region": "MD"
+  },
+  "manual": false,
+  "name": "2027 Hub City 100 Miler, Agent Lauren, State Farm",
+  "registrationUrl": "http://www.active.com/hagerstown-md/running/distance-running-races/hub-city-100-miler-agent-lauren-state-farm-2027",
+  "slug": "2027-hub-city-100-miler-agent-lauren-state-farm-us",
+  "source": {
+    "fetchedAt": "2026-12-02T11:48:46.215Z",
+    "id": "runraceusa",
+    "ref": "2027-hub-city-100-miler-agent-lauren-state-farm-md",
+    "url": "http://www.active.com/hagerstown-md/running/distance-running-races/hub-city-100-miler-agent-lauren-state-farm-2027"
+  },
+  "start": {
+    "lat": 39.65,
+    "lon": -77.71,
+    "name": null,
+    "precision": "exact"
+  },
+  "tags": [
+    "road",
+    "runraceusa"
+  ],
+  "type": "road",
+  "updatedAt": "2026-12-02T11:48:38.381Z",
+  "website": "http://www.active.com/hagerstown-md/running/distance-running-races/hub-city-100-miler-agent-lauren-state-farm-2027"
+}

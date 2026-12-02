@@ -1,0 +1,51 @@
+{
+  "content": {
+    "en": {
+      "description": "Atlanta Marathon Weekend 5K is a road race. Location: Atlanta, United States. Date: Saturday, 6 March 2027. Distances: 5 km. Entry fee: check with the organiser. The start location is marked on the map below.",
+      "summary": "Road race — Atlanta, United States, Saturday, 6 March 2027"
+    },
+    "pl": {
+      "description": "Atlanta Marathon Weekend 5K to bieg uliczny. Lokalizacja: Atlanta, Stany Zjednoczone. Termin: sobota, 6 marca 2027. Dystanse: 5 km. Opłata startowa: sprawdź na stronie organizatora. Miejsce startu zaznaczone na mapie poniżej.",
+      "summary": "Bieg uliczny — Atlanta, Stany Zjednoczone, sobota, 6 marca 2027"
+    }
+  },
+  "createdAt": "2026-12-02T11:48:38.381Z",
+  "date": "2027-03-06",
+  "dateStatus": "confirmed",
+  "distances": [
+    "5 km"
+  ],
+  "endDate": null,
+  "featured": false,
+  "fees": [],
+  "links": [],
+  "location": {
+    "city": "Atlanta",
+    "country": "United States",
+    "countryCode": "US",
+    "region": "GA"
+  },
+  "manual": false,
+  "name": "Atlanta Marathon Weekend 5K",
+  "registrationUrl": "https://www.atlantatrackclub.org/2027-atlanta-marathon-weekend",
+  "slug": "atlanta-marathon-weekend-5k-us",
+  "source": {
+    "fetchedAt": "2026-12-02T11:48:46.215Z",
+    "id": "runraceusa",
+    "ref": "atlanta-marathon-weekend-5k-ga",
+    "url": "https://www.atlantatrackclub.org/2027-atlanta-marathon-weekend"
+  },
+  "start": {
+    "lat": 33.75,
+    "lon": -84.39,
+    "name": null,
+    "precision": "exact"
+  },
+  "tags": [
+    "road",
+    "runraceusa"
+  ],
+  "type": "road",
+  "updatedAt": "2026-12-02T11:48:38.381Z",
+  "website": "https://www.atlantatrackclub.org/2027-atlanta-marathon-weekend"
+}

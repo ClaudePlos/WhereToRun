@@ -13,8 +13,8 @@
   "date": "2027-03-20",
   "dateStatus": "confirmed",
   "distances": [
-    "u100m",
-    "u50m"
+    "160.9 km",
+    "80.5 km"
   ],
   "endDate": null,
   "featured": false,
@@ -28,25 +28,25 @@
   },
   "manual": false,
   "name": "Cow Ford 100 / 50 Miler",
-  "registrationUrl": "https://ultrasignup.com/register.aspx?eid=19813",
+  "registrationUrl": "https://ultrasignup.com/register.aspx?did=68076",
   "slug": "cow-ford-100-50-miler-us",
   "source": {
-    "fetchedAt": "2026-09-16T22:54:49.121Z",
-    "id": "runraceusa",
-    "ref": "cow-ford-100-50-miler-fl",
-    "url": "https://ultrasignup.com/register.aspx?eid=19813"
+    "fetchedAt": "2026-12-02T11:48:45.641Z",
+    "id": "ultrasignup",
+    "ref": "19813",
+    "url": "https://ultrasignup.com/register.aspx?did=68076"
   },
   "start": {
-    "lat": 30.32,
-    "lon": -81.65,
+    "lat": 30.3249,
+    "lon": -81.6547,
     "name": null,
     "precision": "exact"
   },
   "tags": [
-    "road",
-    "runraceusa"
+    "ultra",
+    "ultrasignup"
   ],
-  "type": "road",
-  "updatedAt": "2026-09-16T22:54:39.061Z",
-  "website": "https://ultrasignup.com/register.aspx?eid=19813"
+  "type": "ultra",
+  "updatedAt": "2026-12-02T11:48:38.381Z",
+  "website": "https://sombrerorunning.com/events"
 }

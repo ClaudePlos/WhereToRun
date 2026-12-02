@@ -1,0 +1,52 @@
+{
+  "content": {
+    "en": {
+      "description": "Zebra Dazzle 5k Walk/Run or 100 Mile Bike 30 Day Challenge - On-Site is Saturday September 11, 2027 is a road race. Location: Washington, United States. Date: Friday, 1 January 2027. Distances: 5 km, u100m. Entry fee: check with the organiser. The start location is marked on the map below.",
+      "summary": "Road race — Washington, United States, Friday, 1 January 2027"
+    },
+    "pl": {
+      "description": "Zebra Dazzle 5k Walk/Run or 100 Mile Bike 30 Day Challenge - On-Site is Saturday September 11, 2027 to bieg uliczny. Lokalizacja: Washington, Stany Zjednoczone. Termin: piątek, 1 stycznia 2027. Dystanse: 5 km, u100m. Opłata startowa: sprawdź na stronie organizatora. Miejsce startu zaznaczone na mapie poniżej.",
+      "summary": "Bieg uliczny — Washington, Stany Zjednoczone, piątek, 1 stycznia 2027"
+    }
+  },
+  "createdAt": "2026-12-02T11:48:38.381Z",
+  "date": "2027-01-01",
+  "dateStatus": "confirmed",
+  "distances": [
+    "5 km",
+    "u100m"
+  ],
+  "endDate": null,
+  "featured": false,
+  "fees": [],
+  "links": [],
+  "location": {
+    "city": "Washington",
+    "country": "United States",
+    "countryCode": "US",
+    "region": "DC"
+  },
+  "manual": false,
+  "name": "Zebra Dazzle 5k Walk/Run or 100 Mile Bike 30 Day Challenge - On-Site is Saturday September 11, 2027",
+  "registrationUrl": "https://runsignup.com/Race/DC/Washington/ZebraDazzle5kWalkRunor100MileBike30DayChallenge?aflt_token=mBX3jPRzwidCz6YqBWNr5yajv4IQmFEf",
+  "slug": "zebra-dazzle-5k-walk-run-or-100-mile-bike-30-day-challenge-on-site-is-saturday-s",
+  "source": {
+    "fetchedAt": "2026-12-02T11:48:46.215Z",
+    "id": "runraceusa",
+    "ref": "zebra-dazzle-5k-walk-run-or-100-mile-bike-30-day-challenge-on-site-is",
+    "url": "https://runsignup.com/Race/DC/Washington/ZebraDazzle5kWalkRunor100MileBike30DayChallenge?aflt_token=mBX3jPRzwidCz6YqBWNr5yajv4IQmFEf"
+  },
+  "start": {
+    "lat": 38.95,
+    "lon": -77.02,
+    "name": null,
+    "precision": "exact"
+  },
+  "tags": [
+    "road",
+    "runraceusa"
+  ],
+  "type": "road",
+  "updatedAt": "2026-12-02T11:48:38.381Z",
+  "website": "https://runsignup.com/Race/DC/Washington/ZebraDazzle5kWalkRunor100MileBike30DayChallenge?aflt_token=mBX3jPRzwidCz6YqBWNr5yajv4IQmFEf"
+}

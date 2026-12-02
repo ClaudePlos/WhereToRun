@@ -1,0 +1,51 @@
+{
+  "content": {
+    "en": {
+      "description": "Snow Mountain Ranch Backyard Ultra is a ultramarathon. Location: Granby, United States. Date: Saturday, 21 August 2027. Distances: ultra. Entry fee: check with the organiser. The start location is marked on the map below.",
+      "summary": "Ultramarathon — Granby, United States, Saturday, 21 August 2027"
+    },
+    "pl": {
+      "description": "Snow Mountain Ranch Backyard Ultra to ultramaraton. Lokalizacja: Granby, Stany Zjednoczone. Termin: sobota, 21 sierpnia 2027. Dystanse: ultra. Opłata startowa: sprawdź na stronie organizatora. Miejsce startu zaznaczone na mapie poniżej.",
+      "summary": "Ultramaraton — Granby, Stany Zjednoczone, sobota, 21 sierpnia 2027"
+    }
+  },
+  "createdAt": "2026-12-02T11:48:38.381Z",
+  "date": "2027-08-21",
+  "dateStatus": "confirmed",
+  "distances": [
+    "ultra"
+  ],
+  "endDate": null,
+  "featured": false,
+  "fees": [],
+  "links": [],
+  "location": {
+    "city": "Granby",
+    "country": "United States",
+    "countryCode": "US",
+    "region": "CO"
+  },
+  "manual": false,
+  "name": "Snow Mountain Ranch Backyard Ultra",
+  "registrationUrl": "https://ultrasignup.com/register.aspx?eid=21465",
+  "slug": "snow-mountain-ranch-backyard-ultra-us",
+  "source": {
+    "fetchedAt": "2026-12-02T11:48:46.215Z",
+    "id": "runraceusa",
+    "ref": "snow-mountain-ranch-backyard-ultra-co",
+    "url": "https://ultrasignup.com/register.aspx?eid=21465"
+  },
+  "start": {
+    "lat": 39.99,
+    "lon": -105.92,
+    "name": null,
+    "precision": "exact"
+  },
+  "tags": [
+    "runraceusa",
+    "ultra"
+  ],
+  "type": "ultra",
+  "updatedAt": "2026-12-02T11:48:38.381Z",
+  "website": "https://ultrasignup.com/register.aspx?eid=21465"
+}
