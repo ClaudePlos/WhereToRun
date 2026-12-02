@@ -1,0 +1,52 @@
+{
+  "content": {
+    "en": {
+      "description": "Terrapin Mountain is a ultramarathon. Location: Sedalia, United States. Date: Saturday, 20 March 2027. Distances: 50 km, Half-marathon. Entry fee: check with the organiser. The start location is marked on the map below.",
+      "summary": "Ultramarathon — Sedalia, United States, Saturday, 20 March 2027"
+    },
+    "pl": {
+      "description": "Terrapin Mountain to ultramaraton. Lokalizacja: Sedalia, Stany Zjednoczone. Termin: sobota, 20 marca 2027. Dystanse: 50 km, Half-marathon. Opłata startowa: sprawdź na stronie organizatora. Miejsce startu zaznaczone na mapie poniżej.",
+      "summary": "Ultramaraton — Sedalia, Stany Zjednoczone, sobota, 20 marca 2027"
+    }
+  },
+  "createdAt": "2026-12-02T03:01:55.714Z",
+  "date": "2027-03-20",
+  "dateStatus": "confirmed",
+  "distances": [
+    "50 km",
+    "Half-marathon"
+  ],
+  "endDate": null,
+  "featured": false,
+  "fees": [],
+  "links": [],
+  "location": {
+    "city": "Sedalia",
+    "country": "United States",
+    "countryCode": "US",
+    "region": "VA"
+  },
+  "manual": false,
+  "name": "Terrapin Mountain",
+  "registrationUrl": "https://ultrasignup.com/register.aspx?did=68528",
+  "slug": "terrapin-mountain-us",
+  "source": {
+    "fetchedAt": "2026-12-02T03:02:03.027Z",
+    "id": "ultrasignup",
+    "ref": "1753",
+    "url": "https://ultrasignup.com/register.aspx?did=68528"
+  },
+  "start": {
+    "lat": 37.4905,
+    "lon": -79.4435,
+    "name": null,
+    "precision": "exact"
+  },
+  "tags": [
+    "ultra",
+    "ultrasignup"
+  ],
+  "type": "ultra",
+  "updatedAt": "2026-12-02T03:01:55.714Z",
+  "website": "https://www.windingwayrunco.com/"
+}

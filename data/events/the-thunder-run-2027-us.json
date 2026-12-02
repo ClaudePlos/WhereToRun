@@ -33,7 +33,7 @@
   "registrationUrl": "https://ultrasignup.com/register.aspx?did=69452",
   "slug": "the-thunder-run-2027-us",
   "source": {
-    "fetchedAt": "2026-10-29T13:18:23.835Z",
+    "fetchedAt": "2026-12-02T03:02:03.027Z",
     "id": "ultrasignup",
     "ref": "21209",
     "url": "https://ultrasignup.com/register.aspx?did=69452"
@@ -49,6 +49,6 @@
     "ultrasignup"
   ],
   "type": "road",
-  "updatedAt": "2026-10-29T13:18:14.753Z",
-  "website": "https://teamrwb.org/gwot100"
+  "updatedAt": "2026-12-02T03:01:55.714Z",
+  "website": "https://thethunderrun.com"
 }
