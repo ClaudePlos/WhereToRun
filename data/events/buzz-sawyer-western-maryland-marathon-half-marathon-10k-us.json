@@ -10,7 +10,7 @@
     }
   },
   "createdAt": "2026-09-09T11:33:01.537Z",
-  "date": "2026-10-18",
+  "date": "2027-10-17",
   "dateStatus": "confirmed",
   "distances": [
     "42.2 km",
@@ -32,7 +32,7 @@
   "registrationUrl": "https://runsignup.com/Race/MD/Hancock/BuzzSawyerWesternMarylandMarathonHalfMarathon10k?aflt_token=mBX3jPRzwidCz6YqBWNr5yajv4IQmFEf",
   "slug": "buzz-sawyer-western-maryland-marathon-half-marathon-10k-us",
   "source": {
-    "fetchedAt": "2026-09-09T11:33:09.746Z",
+    "fetchedAt": "2026-12-03T07:48:23.594Z",
     "id": "runraceusa",
     "ref": "buzz-sawyer-western-maryland-marathon-half-marathon-10k-md",
     "url": "https://runsignup.com/Race/MD/Hancock/BuzzSawyerWesternMarylandMarathonHalfMarathon10k?aflt_token=mBX3jPRzwidCz6YqBWNr5yajv4IQmFEf"
@@ -48,6 +48,6 @@
     "runraceusa"
   ],
   "type": "road",
-  "updatedAt": "2026-09-09T11:33:01.537Z",
+  "updatedAt": "2026-12-03T07:48:14.811Z",
   "website": "https://runsignup.com/Race/MD/Hancock/BuzzSawyerWesternMarylandMarathonHalfMarathon10k?aflt_token=mBX3jPRzwidCz6YqBWNr5yajv4IQmFEf"
 }

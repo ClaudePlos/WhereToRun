@@ -1,0 +1,51 @@
+{
+  "content": {
+    "en": {
+      "description": "The Sand Monster is a ultramarathon. Location: Columbia, United States. Date: Sunday, 21 March 2027. Distances: 6 h. Entry fee: check with the organiser. The start location is marked on the map below.",
+      "summary": "Ultramarathon — Columbia, United States, Sunday, 21 March 2027"
+    },
+    "pl": {
+      "description": "The Sand Monster to ultramaraton. Lokalizacja: Columbia, Stany Zjednoczone. Termin: niedziela, 21 marca 2027. Dystanse: 6 h. Opłata startowa: sprawdź na stronie organizatora. Miejsce startu zaznaczone na mapie poniżej.",
+      "summary": "Ultramaraton — Columbia, Stany Zjednoczone, niedziela, 21 marca 2027"
+    }
+  },
+  "createdAt": "2026-12-03T07:48:14.811Z",
+  "date": "2027-03-21",
+  "dateStatus": "confirmed",
+  "distances": [
+    "6 h"
+  ],
+  "endDate": null,
+  "featured": false,
+  "fees": [],
+  "links": [],
+  "location": {
+    "city": "Columbia",
+    "country": "United States",
+    "countryCode": "US",
+    "region": "SC"
+  },
+  "manual": false,
+  "name": "The Sand Monster",
+  "registrationUrl": "https://ultrasignup.com/register.aspx?did=66035",
+  "slug": "the-sand-monster-us",
+  "source": {
+    "fetchedAt": "2026-12-03T07:48:22.885Z",
+    "id": "ultrasignup",
+    "ref": "19083",
+    "url": "https://ultrasignup.com/register.aspx?did=66035"
+  },
+  "start": {
+    "lat": 34.087,
+    "lon": -80.9063,
+    "name": null,
+    "precision": "exact"
+  },
+  "tags": [
+    "ultra",
+    "ultrasignup"
+  ],
+  "type": "ultra",
+  "updatedAt": "2026-12-03T07:48:14.811Z",
+  "website": "http://www.facebook.com/TheSandMonster"
+}

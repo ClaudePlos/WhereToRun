@@ -1,0 +1,52 @@
+{
+  "content": {
+    "en": {
+      "description": "Dizzy Daze is a ultramarathon. Location: Seattle, United States. Date: Saturday, 27 March 2027. Distances: 12 h, 5 h. Entry fee: check with the organiser. The start location is marked on the map below.",
+      "summary": "Ultramarathon — Seattle, United States, Saturday, 27 March 2027"
+    },
+    "pl": {
+      "description": "Dizzy Daze to ultramaraton. Lokalizacja: Seattle, Stany Zjednoczone. Termin: sobota, 27 marca 2027. Dystanse: 12 h, 5 h. Opłata startowa: sprawdź na stronie organizatora. Miejsce startu zaznaczone na mapie poniżej.",
+      "summary": "Ultramaraton — Seattle, Stany Zjednoczone, sobota, 27 marca 2027"
+    }
+  },
+  "createdAt": "2026-12-03T07:48:14.811Z",
+  "date": "2027-03-27",
+  "dateStatus": "confirmed",
+  "distances": [
+    "12 h",
+    "5 h"
+  ],
+  "endDate": null,
+  "featured": false,
+  "fees": [],
+  "links": [],
+  "location": {
+    "city": "Seattle",
+    "country": "United States",
+    "countryCode": "US",
+    "region": "WA"
+  },
+  "manual": false,
+  "name": "Dizzy Daze",
+  "registrationUrl": "https://ultrasignup.com/register.aspx?did=67178",
+  "slug": "dizzy-daze-us",
+  "source": {
+    "fetchedAt": "2026-12-03T07:48:22.885Z",
+    "id": "ultrasignup",
+    "ref": "2137",
+    "url": "https://ultrasignup.com/register.aspx?did=67178"
+  },
+  "start": {
+    "lat": 47.6814,
+    "lon": -122.342,
+    "name": null,
+    "precision": "exact"
+  },
+  "tags": [
+    "ultra",
+    "ultrasignup"
+  ],
+  "type": "ultra",
+  "updatedAt": "2026-12-03T07:48:14.811Z",
+  "website": "https://www.nwenduranceevents.com/events/dizzydaze/"
+}

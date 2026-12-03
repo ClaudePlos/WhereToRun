@@ -13,8 +13,8 @@
   "date": "2027-03-27",
   "dateStatus": "confirmed",
   "distances": [
-    "u50k",
-    "other"
+    "48.3 km",
+    "16.1 km"
   ],
   "endDate": null,
   "featured": false,
@@ -28,25 +28,25 @@
   },
   "manual": false,
   "name": "Clinton Lake Ultra",
-  "registrationUrl": "https://ultrasignup.com/register.aspx?eid=147",
+  "registrationUrl": "https://ultrasignup.com/register.aspx?did=67659",
   "slug": "clinton-lake-ultra-us",
   "source": {
-    "fetchedAt": "2026-09-16T22:54:49.121Z",
-    "id": "runraceusa",
-    "ref": "clinton-lake-ultra-il",
-    "url": "https://ultrasignup.com/register.aspx?eid=147"
+    "fetchedAt": "2026-12-03T07:48:22.885Z",
+    "id": "ultrasignup",
+    "ref": "147",
+    "url": "https://ultrasignup.com/register.aspx?did=67659"
   },
   "start": {
-    "lat": 40.19,
-    "lon": -88.84,
+    "lat": 40.1883,
+    "lon": -88.8445,
     "name": null,
     "precision": "exact"
   },
   "tags": [
-    "runraceusa",
-    "ultra"
+    "ultra",
+    "ultrasignup"
   ],
   "type": "ultra",
-  "updatedAt": "2026-09-16T22:54:39.061Z",
-  "website": "https://ultrasignup.com/register.aspx?eid=147"
+  "updatedAt": "2026-12-03T07:48:14.811Z",
+  "website": "https://www.secondwindrunningclub.org/w/SecondWindRunningClub/Page/ClubRaces"
 }

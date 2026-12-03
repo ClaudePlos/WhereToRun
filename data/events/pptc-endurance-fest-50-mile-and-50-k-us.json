@@ -1,0 +1,52 @@
+{
+  "content": {
+    "en": {
+      "description": "PPTC Endurance Fest 50 Mile and 50 K is a road race. Location: Brooklyn, United States. Date: Sunday, 6 December 2026. Distances: u50m, u50k. Entry fee: check with the organiser. The start location is marked on the map below.",
+      "summary": "Road race — Brooklyn, United States, Sunday, 6 December 2026"
+    },
+    "pl": {
+      "description": "PPTC Endurance Fest 50 Mile and 50 K to bieg uliczny. Lokalizacja: Brooklyn, Stany Zjednoczone. Termin: niedziela, 6 grudnia 2026. Dystanse: u50m, u50k. Opłata startowa: sprawdź na stronie organizatora. Miejsce startu zaznaczone na mapie poniżej.",
+      "summary": "Bieg uliczny — Brooklyn, Stany Zjednoczone, niedziela, 6 grudnia 2026"
+    }
+  },
+  "createdAt": "2026-12-03T07:48:14.811Z",
+  "date": "2026-12-06",
+  "dateStatus": "confirmed",
+  "distances": [
+    "u50m",
+    "u50k"
+  ],
+  "endDate": null,
+  "featured": false,
+  "fees": [],
+  "links": [],
+  "location": {
+    "city": "Brooklyn",
+    "country": "United States",
+    "countryCode": "US",
+    "region": "NY"
+  },
+  "manual": false,
+  "name": "PPTC Endurance Fest 50 Mile and 50 K",
+  "registrationUrl": "https://runsignup.com/Race/NY/Brooklyn/PPTC50mile?aflt_token=mBX3jPRzwidCz6YqBWNr5yajv4IQmFEf",
+  "slug": "pptc-endurance-fest-50-mile-and-50-k-us",
+  "source": {
+    "fetchedAt": "2026-12-03T07:48:23.594Z",
+    "id": "runraceusa",
+    "ref": "pptc-endurance-fest-50-mile-and-50-k-ny",
+    "url": "https://runsignup.com/Race/NY/Brooklyn/PPTC50mile?aflt_token=mBX3jPRzwidCz6YqBWNr5yajv4IQmFEf"
+  },
+  "start": {
+    "lat": 40.67,
+    "lon": -73.98,
+    "name": null,
+    "precision": "exact"
+  },
+  "tags": [
+    "road",
+    "runraceusa"
+  ],
+  "type": "road",
+  "updatedAt": "2026-12-03T07:48:14.811Z",
+  "website": "https://runsignup.com/Race/NY/Brooklyn/PPTC50mile?aflt_token=mBX3jPRzwidCz6YqBWNr5yajv4IQmFEf"
+}

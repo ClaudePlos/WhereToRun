@@ -13,7 +13,10 @@
   "date": "2027-03-20",
   "dateStatus": "confirmed",
   "distances": [
-    "ultra"
+    "24hr Backyard Ultra",
+    "24hr Backyard Ultra Relay",
+    "12hr Backyard Ultra",
+    "6hr Backyard Ultra"
   ],
   "endDate": null,
   "featured": false,
@@ -27,25 +30,25 @@
   },
   "manual": false,
   "name": "Spring Awakening Backyard Ultra and Relay",
-  "registrationUrl": "https://ultrasignup.com/register.aspx?eid=21152",
+  "registrationUrl": "https://ultrasignup.com/register.aspx?did=69261",
   "slug": "spring-awakening-backyard-ultra-and-relay-us",
   "source": {
-    "fetchedAt": "2026-10-09T13:26:49.754Z",
-    "id": "runraceusa",
-    "ref": "spring-awakening-backyard-ultra-and-relay-wa",
-    "url": "https://ultrasignup.com/register.aspx?eid=21152"
+    "fetchedAt": "2026-12-03T07:48:22.885Z",
+    "id": "ultrasignup",
+    "ref": "21152",
+    "url": "https://ultrasignup.com/register.aspx?did=69261"
   },
   "start": {
-    "lat": 47.43,
-    "lon": -122.47,
+    "lat": 47.434,
+    "lon": -122.465,
     "name": null,
     "precision": "exact"
   },
   "tags": [
-    "runraceusa",
-    "ultra"
+    "road",
+    "ultrasignup"
   ],
-  "type": "ultra",
-  "updatedAt": "2026-10-09T13:26:42.112Z",
-  "website": "https://ultrasignup.com/register.aspx?eid=21152"
+  "type": "road",
+  "updatedAt": "2026-12-03T07:48:14.811Z",
+  "website": "http://www.flostaterunning.com"
 }

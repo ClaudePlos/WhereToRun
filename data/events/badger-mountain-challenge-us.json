@@ -1,0 +1,57 @@
+{
+  "content": {
+    "en": {
+      "description": "Badger Mountain Challenge is a ultramarathon. Location: Richland, United States. Date: 26 March 2027 – 27 March 2027. Distances: 160.9 km, 80.5 km, 55K Combo Ruck, 55K Combo Run, 100 km, 50 Mile Ruck, 50 Mile Run. Entry fee: check with the organiser. The start location is marked on the map below.",
+      "summary": "Ultramarathon — Richland, United States, 26 March 2027 – 27 March 2027"
+    },
+    "pl": {
+      "description": "Badger Mountain Challenge to ultramaraton. Lokalizacja: Richland, Stany Zjednoczone. Termin: 26 marca 2027 – 27 marca 2027. Dystanse: 160.9 km, 80.5 km, 55K Combo Ruck, 55K Combo Run, 100 km, 50 Mile Ruck, 50 Mile Run. Opłata startowa: sprawdź na stronie organizatora. Miejsce startu zaznaczone na mapie poniżej.",
+      "summary": "Ultramaraton — Richland, Stany Zjednoczone, 26 marca 2027 – 27 marca 2027"
+    }
+  },
+  "createdAt": "2026-12-03T07:48:14.811Z",
+  "date": "2027-03-26",
+  "dateStatus": "confirmed",
+  "distances": [
+    "160.9 km",
+    "80.5 km",
+    "55K Combo Ruck",
+    "55K Combo Run",
+    "100 km",
+    "50 Mile Ruck",
+    "50 Mile Run"
+  ],
+  "endDate": "2027-03-27",
+  "featured": false,
+  "fees": [],
+  "links": [],
+  "location": {
+    "city": "Richland",
+    "country": "United States",
+    "countryCode": "US",
+    "region": "WA"
+  },
+  "manual": false,
+  "name": "Badger Mountain Challenge",
+  "registrationUrl": "https://ultrasignup.com/register.aspx?did=66585",
+  "slug": "badger-mountain-challenge-us",
+  "source": {
+    "fetchedAt": "2026-12-03T07:48:22.885Z",
+    "id": "ultrasignup",
+    "ref": "2609",
+    "url": "https://ultrasignup.com/register.aspx?did=66585"
+  },
+  "start": {
+    "lat": 46.2381,
+    "lon": -119.307,
+    "name": null,
+    "precision": "exact"
+  },
+  "tags": [
+    "ultra",
+    "ultrasignup"
+  ],
+  "type": "ultra",
+  "updatedAt": "2026-12-03T07:48:14.811Z",
+  "website": "http://www.badgermountainchallenge.com/"
+}

@@ -1,0 +1,51 @@
+{
+  "content": {
+    "en": {
+      "description": "Frisco Backyard Ultra is a ultramarathon. Location: Frisco, United States. Date: Saturday, 11 September 2027. Distances: ultra. Entry fee: check with the organiser. The start location is marked on the map below.",
+      "summary": "Ultramarathon — Frisco, United States, Saturday, 11 September 2027"
+    },
+    "pl": {
+      "description": "Frisco Backyard Ultra to ultramaraton. Lokalizacja: Frisco, Stany Zjednoczone. Termin: sobota, 11 września 2027. Dystanse: ultra. Opłata startowa: sprawdź na stronie organizatora. Miejsce startu zaznaczone na mapie poniżej.",
+      "summary": "Ultramaraton — Frisco, Stany Zjednoczone, sobota, 11 września 2027"
+    }
+  },
+  "createdAt": "2026-12-03T07:48:14.811Z",
+  "date": "2027-09-11",
+  "dateStatus": "confirmed",
+  "distances": [
+    "ultra"
+  ],
+  "endDate": null,
+  "featured": false,
+  "fees": [],
+  "links": [],
+  "location": {
+    "city": "Frisco",
+    "country": "United States",
+    "countryCode": "US",
+    "region": "CO"
+  },
+  "manual": false,
+  "name": "Frisco Backyard Ultra",
+  "registrationUrl": "https://ultrasignup.com/register.aspx?eid=21446",
+  "slug": "frisco-backyard-ultra-us",
+  "source": {
+    "fetchedAt": "2026-12-03T07:48:23.594Z",
+    "id": "runraceusa",
+    "ref": "frisco-backyard-ultra-co",
+    "url": "https://ultrasignup.com/register.aspx?eid=21446"
+  },
+  "start": {
+    "lat": 39.58,
+    "lon": -106.06,
+    "name": null,
+    "precision": "exact"
+  },
+  "tags": [
+    "runraceusa",
+    "ultra"
+  ],
+  "type": "ultra",
+  "updatedAt": "2026-12-03T07:48:14.811Z",
+  "website": "https://ultrasignup.com/register.aspx?eid=21446"
+}

@@ -1,0 +1,51 @@
+{
+  "content": {
+    "en": {
+      "description": "2027 Midnight Sun Glacier Marathon is a road race. Location: Gemini Bridges Road, United States. Date: Thursday, 3 December 2026. Distances: 42.2 km. Entry fee: check with the organiser. The start location is marked on the map below.",
+      "summary": "Road race — Gemini Bridges Road, United States, Thursday, 3 December 2026"
+    },
+    "pl": {
+      "description": "2027 Midnight Sun Glacier Marathon to bieg uliczny. Lokalizacja: Gemini Bridges Road, Stany Zjednoczone. Termin: czwartek, 3 grudnia 2026. Dystanse: 42.2 km. Opłata startowa: sprawdź na stronie organizatora. Miejsce startu zaznaczone na mapie poniżej.",
+      "summary": "Bieg uliczny — Gemini Bridges Road, Stany Zjednoczone, czwartek, 3 grudnia 2026"
+    }
+  },
+  "createdAt": "2026-12-03T07:48:14.811Z",
+  "date": "2026-12-03",
+  "dateStatus": "confirmed",
+  "distances": [
+    "42.2 km"
+  ],
+  "endDate": null,
+  "featured": false,
+  "fees": [],
+  "links": [],
+  "location": {
+    "city": "Gemini Bridges Road",
+    "country": "United States",
+    "countryCode": "US",
+    "region": "UT"
+  },
+  "manual": false,
+  "name": "2027 Midnight Sun Glacier Marathon",
+  "registrationUrl": "http://www.active.com/moab-ut/running/distance-running/2027-midnight-sun-glacier-marathon-2026",
+  "slug": "2027-midnight-sun-glacier-marathon-us",
+  "source": {
+    "fetchedAt": "2026-12-03T07:48:23.594Z",
+    "id": "runraceusa",
+    "ref": "2027-midnight-sun-glacier-marathon-ut",
+    "url": "http://www.active.com/moab-ut/running/distance-running/2027-midnight-sun-glacier-marathon-2026"
+  },
+  "start": {
+    "lat": 38.6,
+    "lon": -109.74,
+    "name": null,
+    "precision": "exact"
+  },
+  "tags": [
+    "road",
+    "runraceusa"
+  ],
+  "type": "road",
+  "updatedAt": "2026-12-03T07:48:14.811Z",
+  "website": "http://www.active.com/moab-ut/running/distance-running/2027-midnight-sun-glacier-marathon-2026"
+}

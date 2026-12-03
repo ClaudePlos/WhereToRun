@@ -1,0 +1,49 @@
+{
+  "content": {
+    "en": {
+      "description": "LivFree 24 Hour Hockey Marathon - Boston is a road race. Location: Boston, United States. Date: Saturday, 17 July 2027. Entry fee: check with the organiser. The start location is marked on the map below.",
+      "summary": "Road race — Boston, United States, Saturday, 17 July 2027"
+    },
+    "pl": {
+      "description": "LivFree 24 Hour Hockey Marathon - Boston to bieg uliczny. Lokalizacja: Boston, Stany Zjednoczone. Termin: sobota, 17 lipca 2027. Opłata startowa: sprawdź na stronie organizatora. Miejsce startu zaznaczone na mapie poniżej.",
+      "summary": "Bieg uliczny — Boston, Stany Zjednoczone, sobota, 17 lipca 2027"
+    }
+  },
+  "createdAt": "2026-12-03T07:48:14.811Z",
+  "date": "2027-07-17",
+  "dateStatus": "confirmed",
+  "distances": [],
+  "endDate": null,
+  "featured": false,
+  "fees": [],
+  "links": [],
+  "location": {
+    "city": "Boston",
+    "country": "United States",
+    "countryCode": "US",
+    "region": "MA"
+  },
+  "manual": false,
+  "name": "LivFree 24 Hour Hockey Marathon - Boston",
+  "registrationUrl": "https://runsignup.com/Race/MA/Boston/LivSportsHourAdultHockeyMarathonWarriorIce?aflt_token=mBX3jPRzwidCz6YqBWNr5yajv4IQmFEf",
+  "slug": "livfree-24-hour-hockey-marathon-boston-us",
+  "source": {
+    "fetchedAt": "2026-12-03T07:48:23.594Z",
+    "id": "runraceusa",
+    "ref": "livfree-24-hour-hockey-marathon-boston-ma",
+    "url": "https://runsignup.com/Race/MA/Boston/LivSportsHourAdultHockeyMarathonWarriorIce?aflt_token=mBX3jPRzwidCz6YqBWNr5yajv4IQmFEf"
+  },
+  "start": {
+    "lat": 42.35,
+    "lon": -71.16,
+    "name": null,
+    "precision": "exact"
+  },
+  "tags": [
+    "road",
+    "runraceusa"
+  ],
+  "type": "road",
+  "updatedAt": "2026-12-03T07:48:14.811Z",
+  "website": "https://runsignup.com/Race/MA/Boston/LivSportsHourAdultHockeyMarathonWarriorIce?aflt_token=mBX3jPRzwidCz6YqBWNr5yajv4IQmFEf"
+}

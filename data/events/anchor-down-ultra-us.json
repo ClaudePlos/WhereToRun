@@ -1,0 +1,49 @@
+{
+  "content": {
+    "en": {
+      "description": "Anchor Down Ultra is a ultramarathon. Location: Bristol, United States. Date: Friday, 6 August 2027. Entry fee: check with the organiser. The start location is marked on the map below.",
+      "summary": "Ultramarathon — Bristol, United States, Friday, 6 August 2027"
+    },
+    "pl": {
+      "description": "Anchor Down Ultra to ultramaraton. Lokalizacja: Bristol, Stany Zjednoczone. Termin: piątek, 6 sierpnia 2027. Opłata startowa: sprawdź na stronie organizatora. Miejsce startu zaznaczone na mapie poniżej.",
+      "summary": "Ultramaraton — Bristol, Stany Zjednoczone, piątek, 6 sierpnia 2027"
+    }
+  },
+  "createdAt": "2026-12-03T07:48:14.811Z",
+  "date": "2027-08-06",
+  "dateStatus": "confirmed",
+  "distances": [],
+  "endDate": null,
+  "featured": false,
+  "fees": [],
+  "links": [],
+  "location": {
+    "city": "Bristol",
+    "country": "United States",
+    "countryCode": "US",
+    "region": "RI"
+  },
+  "manual": false,
+  "name": "Anchor Down Ultra",
+  "registrationUrl": "https://runsignup.com/Race/RI/Bristol/AnchorDownUltra?aflt_token=mBX3jPRzwidCz6YqBWNr5yajv4IQmFEf",
+  "slug": "anchor-down-ultra-us",
+  "source": {
+    "fetchedAt": "2026-12-03T07:48:23.594Z",
+    "id": "runraceusa",
+    "ref": "anchor-down-ultra-ri",
+    "url": "https://runsignup.com/Race/RI/Bristol/AnchorDownUltra?aflt_token=mBX3jPRzwidCz6YqBWNr5yajv4IQmFEf"
+  },
+  "start": {
+    "lat": 41.68,
+    "lon": -71.27,
+    "name": null,
+    "precision": "exact"
+  },
+  "tags": [
+    "runraceusa",
+    "ultra"
+  ],
+  "type": "ultra",
+  "updatedAt": "2026-12-03T07:48:14.811Z",
+  "website": "https://runsignup.com/Race/RI/Bristol/AnchorDownUltra?aflt_token=mBX3jPRzwidCz6YqBWNr5yajv4IQmFEf"
+}

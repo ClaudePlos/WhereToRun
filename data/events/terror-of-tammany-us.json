@@ -1,0 +1,52 @@
+{
+  "content": {
+    "en": {
+      "description": "Terror of Tammany! is a ultramarathon. Location: Columbia, United States. Date: Sunday, 21 March 2027. Distances: 50 km, 30 km. Entry fee: check with the organiser. The start location is marked on the map below.",
+      "summary": "Ultramarathon — Columbia, United States, Sunday, 21 March 2027"
+    },
+    "pl": {
+      "description": "Terror of Tammany! to ultramaraton. Lokalizacja: Columbia, Stany Zjednoczone. Termin: niedziela, 21 marca 2027. Dystanse: 50 km, 30 km. Opłata startowa: sprawdź na stronie organizatora. Miejsce startu zaznaczone na mapie poniżej.",
+      "summary": "Ultramaraton — Columbia, Stany Zjednoczone, niedziela, 21 marca 2027"
+    }
+  },
+  "createdAt": "2026-12-03T07:48:14.811Z",
+  "date": "2027-03-21",
+  "dateStatus": "confirmed",
+  "distances": [
+    "50 km",
+    "30 km"
+  ],
+  "endDate": null,
+  "featured": false,
+  "fees": [],
+  "links": [],
+  "location": {
+    "city": "Columbia",
+    "country": "United States",
+    "countryCode": "US",
+    "region": "NJ"
+  },
+  "manual": false,
+  "name": "Terror of Tammany!",
+  "registrationUrl": "https://ultrasignup.com/register.aspx?did=67955",
+  "slug": "terror-of-tammany-us",
+  "source": {
+    "fetchedAt": "2026-12-03T07:48:22.885Z",
+    "id": "ultrasignup",
+    "ref": "16799",
+    "url": "https://ultrasignup.com/register.aspx?did=67955"
+  },
+  "start": {
+    "lat": 41.0132,
+    "lon": -75.084,
+    "name": null,
+    "precision": "exact"
+  },
+  "tags": [
+    "ultra",
+    "ultrasignup"
+  ],
+  "type": "ultra",
+  "updatedAt": "2026-12-03T07:48:14.811Z",
+  "website": "https://athletic-equation.com/endurance-events/the-ultrail-series/terroroftammany/"
+}

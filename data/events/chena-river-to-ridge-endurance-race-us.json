@@ -1,0 +1,52 @@
+{
+  "content": {
+    "en": {
+      "description": "Chena River to Ridge Endurance Race is a trail race. Location: Fairbanks, United States. Date: Saturday, 6 March 2027. Distances: u50m, 42.2 km. Entry fee: check with the organiser. The start location is marked on the map below.",
+      "summary": "Trail race — Fairbanks, United States, Saturday, 6 March 2027"
+    },
+    "pl": {
+      "description": "Chena River to Ridge Endurance Race to bieg trailowy. Lokalizacja: Fairbanks, Stany Zjednoczone. Termin: sobota, 6 marca 2027. Dystanse: u50m, 42.2 km. Opłata startowa: sprawdź na stronie organizatora. Miejsce startu zaznaczone na mapie poniżej.",
+      "summary": "Bieg trailowy — Fairbanks, Stany Zjednoczone, sobota, 6 marca 2027"
+    }
+  },
+  "createdAt": "2026-12-03T07:48:14.811Z",
+  "date": "2027-03-06",
+  "dateStatus": "confirmed",
+  "distances": [
+    "u50m",
+    "42.2 km"
+  ],
+  "endDate": null,
+  "featured": false,
+  "fees": [],
+  "links": [],
+  "location": {
+    "city": "Fairbanks",
+    "country": "United States",
+    "countryCode": "US",
+    "region": "AK"
+  },
+  "manual": false,
+  "name": "Chena River to Ridge Endurance Race",
+  "registrationUrl": "https://ultrasignup.com/register.aspx?eid=3716",
+  "slug": "chena-river-to-ridge-endurance-race-us",
+  "source": {
+    "fetchedAt": "2026-12-03T07:48:23.594Z",
+    "id": "runraceusa",
+    "ref": "chena-river-to-ridge-endurance-race-ak",
+    "url": "https://ultrasignup.com/register.aspx?eid=3716"
+  },
+  "start": {
+    "lat": 64.9,
+    "lon": -146.63,
+    "name": null,
+    "precision": "exact"
+  },
+  "tags": [
+    "runraceusa",
+    "trail"
+  ],
+  "type": "trail",
+  "updatedAt": "2026-12-03T07:48:14.811Z",
+  "website": "https://ultrasignup.com/register.aspx?eid=3716"
+}

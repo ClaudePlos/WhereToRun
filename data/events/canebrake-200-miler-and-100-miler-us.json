@@ -13,10 +13,10 @@
   "date": "2027-03-22",
   "dateStatus": "confirmed",
   "distances": [
-    "u100p",
-    "u100m"
+    "321.9 km",
+    "160.9 km"
   ],
-  "endDate": null,
+  "endDate": "2027-03-26",
   "featured": false,
   "fees": [],
   "links": [],
@@ -28,25 +28,25 @@
   },
   "manual": false,
   "name": "Canebrake 200 Miler and 100 Miler",
-  "registrationUrl": "https://ultrasignup.com/register.aspx?eid=15192",
+  "registrationUrl": "https://ultrasignup.com/register.aspx?did=66235",
   "slug": "canebrake-200-miler-and-100-miler-us",
   "source": {
-    "fetchedAt": "2026-09-16T22:54:49.121Z",
-    "id": "runraceusa",
-    "ref": "canebrake-200-miler-and-100-miler-ga",
-    "url": "https://ultrasignup.com/register.aspx?eid=15192"
+    "fetchedAt": "2026-12-03T07:48:22.885Z",
+    "id": "ultrasignup",
+    "ref": "15192",
+    "url": "https://ultrasignup.com/register.aspx?did=66235"
   },
   "start": {
-    "lat": 33.75,
-    "lon": -84.63,
+    "lat": 33.7549,
+    "lon": -84.6308,
     "name": null,
     "precision": "exact"
   },
   "tags": [
-    "road",
-    "runraceusa"
+    "ultra",
+    "ultrasignup"
   ],
-  "type": "road",
-  "updatedAt": "2026-09-16T22:54:39.061Z",
-  "website": "https://ultrasignup.com/register.aspx?eid=15192"
+  "type": "ultra",
+  "updatedAt": "2026-12-03T07:48:14.811Z",
+  "website": "https://yetitrailrunners.com/"
 }
