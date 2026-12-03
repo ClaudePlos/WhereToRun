@@ -10,7 +10,7 @@
     }
   },
   "createdAt": "2026-09-21T12:59:25.178Z",
-  "date": "2027-03-06",
+  "date": "2027-03-13",
   "dateStatus": "confirmed",
   "distances": [
     "50 km",
@@ -33,7 +33,7 @@
   "registrationUrl": "https://ultrasignup.com/register.aspx?did=68793",
   "slug": "music-city-trail-ultra-us",
   "source": {
-    "fetchedAt": "2026-11-13T14:43:04.107Z",
+    "fetchedAt": "2026-12-03T20:32:00.838Z",
     "id": "ultrasignup",
     "ref": "3740",
     "url": "https://ultrasignup.com/register.aspx?did=68793"
@@ -49,6 +49,6 @@
     "ultrasignup"
   ],
   "type": "ultra",
-  "updatedAt": "2026-11-13T14:42:54.728Z",
+  "updatedAt": "2026-12-03T20:31:54.090Z",
   "website": "http://hardwinadventures.com/?page_id=675"
 }

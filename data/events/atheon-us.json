@@ -10,7 +10,7 @@
     }
   },
   "createdAt": "2026-11-15T14:05:09.072Z",
-  "date": "2027-03-06",
+  "date": "2027-03-13",
   "dateStatus": "confirmed",
   "distances": [
     "Last Rucker Standing"
@@ -30,7 +30,7 @@
   "registrationUrl": "https://ultrasignup.com/register.aspx?did=69330",
   "slug": "atheon-us",
   "source": {
-    "fetchedAt": "2026-11-15T14:05:17.420Z",
+    "fetchedAt": "2026-12-03T20:32:00.838Z",
     "id": "ultrasignup",
     "ref": "18435",
     "url": "https://ultrasignup.com/register.aspx?did=69330"
@@ -46,6 +46,6 @@
     "ultrasignup"
   ],
   "type": "road",
-  "updatedAt": "2026-11-15T14:05:09.072Z",
+  "updatedAt": "2026-12-03T20:31:54.090Z",
   "website": "https://hardwinadventures.com/atheon/"
 }

@@ -10,7 +10,7 @@
     }
   },
   "createdAt": "2026-10-06T01:17:17.733Z",
-  "date": "2026-12-05",
+  "date": "2027-03-13",
   "dateStatus": "confirmed",
   "distances": [
     "80.5 km",
@@ -32,7 +32,7 @@
   "registrationUrl": "https://ultrasignup.com/register.aspx?did=65552",
   "slug": "ray-miller-50-50-us",
   "source": {
-    "fetchedAt": "2026-10-06T01:17:24.362Z",
+    "fetchedAt": "2026-12-03T20:32:00.838Z",
     "id": "ultrasignup",
     "ref": "2716",
     "url": "https://ultrasignup.com/register.aspx?did=65552"
@@ -48,6 +48,6 @@
     "ultrasignup"
   ],
   "type": "ultra",
-  "updatedAt": "2026-10-06T01:17:17.733Z",
-  "website": "https://www.khraces.com/"
+  "updatedAt": "2026-12-03T20:31:54.090Z",
+  "website": "https://khraces.com/series/ray-miller/"
 }

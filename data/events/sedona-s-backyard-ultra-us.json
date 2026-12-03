@@ -1,0 +1,51 @@
+{
+  "content": {
+    "en": {
+      "description": "Sedona's Backyard Ultra is a road race. Location: Sedona, United States. Date: Saturday, 20 March 2027. Distances: Backyard Ultra Last Person Standing. Entry fee: check with the organiser. The start location is marked on the map below.",
+      "summary": "Road race — Sedona, United States, Saturday, 20 March 2027"
+    },
+    "pl": {
+      "description": "Sedona's Backyard Ultra to bieg uliczny. Lokalizacja: Sedona, Stany Zjednoczone. Termin: sobota, 20 marca 2027. Dystanse: Backyard Ultra Last Person Standing. Opłata startowa: sprawdź na stronie organizatora. Miejsce startu zaznaczone na mapie poniżej.",
+      "summary": "Bieg uliczny — Sedona, Stany Zjednoczone, sobota, 20 marca 2027"
+    }
+  },
+  "createdAt": "2026-12-03T20:31:54.090Z",
+  "date": "2027-03-20",
+  "dateStatus": "confirmed",
+  "distances": [
+    "Backyard Ultra Last Person Standing"
+  ],
+  "endDate": null,
+  "featured": false,
+  "fees": [],
+  "links": [],
+  "location": {
+    "city": "Sedona",
+    "country": "United States",
+    "countryCode": "US",
+    "region": "AZ"
+  },
+  "manual": false,
+  "name": "Sedona's Backyard Ultra",
+  "registrationUrl": "https://ultrasignup.com/register.aspx?did=70392",
+  "slug": "sedona-s-backyard-ultra-us",
+  "source": {
+    "fetchedAt": "2026-12-03T20:32:00.838Z",
+    "id": "ultrasignup",
+    "ref": "21445",
+    "url": "https://ultrasignup.com/register.aspx?did=70392"
+  },
+  "start": {
+    "lat": 34.8522,
+    "lon": -111.831,
+    "name": null,
+    "precision": "exact"
+  },
+  "tags": [
+    "road",
+    "ultrasignup"
+  ],
+  "type": "road",
+  "updatedAt": "2026-12-03T20:31:54.090Z",
+  "website": "https://www.sedonaaz.gov/your-government/departments-and-programs/parks-recreation/sports-and-fitness/outlast-sedona-backyard-ultra-run"
+}
