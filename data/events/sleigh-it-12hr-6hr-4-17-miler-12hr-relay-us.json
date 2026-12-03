@@ -15,6 +15,7 @@
   "distances": [
     "12 h",
     "12 Hour Relay",
+    "XC teams Relay",
     "6.7 km",
     "6 h"
   ],
@@ -33,7 +34,7 @@
   "registrationUrl": "https://ultrasignup.com/register.aspx?did=66310",
   "slug": "sleigh-it-12hr-6hr-4-17-miler-12hr-relay-us",
   "source": {
-    "fetchedAt": "2026-10-13T14:22:36.300Z",
+    "fetchedAt": "2026-12-03T15:53:00.694Z",
     "id": "ultrasignup",
     "ref": "19529",
     "url": "https://ultrasignup.com/register.aspx?did=66310"
@@ -49,6 +50,6 @@
     "ultrasignup"
   ],
   "type": "ultra",
-  "updatedAt": "2026-10-13T14:22:28.193Z",
+  "updatedAt": "2026-12-03T15:52:52.807Z",
   "website": "https://www.facebook.com/groups/219869929731537"
 }

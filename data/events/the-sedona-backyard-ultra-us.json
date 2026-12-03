@@ -13,7 +13,7 @@
   "date": "2027-03-20",
   "dateStatus": "confirmed",
   "distances": [
-    "ultra"
+    "Backyard Ultra Last Person Standing"
   ],
   "endDate": null,
   "featured": false,
@@ -27,25 +27,25 @@
   },
   "manual": false,
   "name": "The Sedona Backyard Ultra",
-  "registrationUrl": "https://ultrasignup.com/register.aspx?eid=21445",
+  "registrationUrl": "https://ultrasignup.com/register.aspx?did=70392",
   "slug": "the-sedona-backyard-ultra-us",
   "source": {
-    "fetchedAt": "2026-12-02T11:48:46.215Z",
-    "id": "runraceusa",
-    "ref": "the-sedona-backyard-ultra-az",
-    "url": "https://ultrasignup.com/register.aspx?eid=21445"
+    "fetchedAt": "2026-12-03T15:53:00.694Z",
+    "id": "ultrasignup",
+    "ref": "21445",
+    "url": "https://ultrasignup.com/register.aspx?did=70392"
   },
   "start": {
-    "lat": 34.85,
-    "lon": -111.83,
+    "lat": 34.8522,
+    "lon": -111.831,
     "name": null,
     "precision": "exact"
   },
   "tags": [
-    "runraceusa",
-    "ultra"
+    "road",
+    "ultrasignup"
   ],
-  "type": "ultra",
-  "updatedAt": "2026-12-02T11:48:38.381Z",
-  "website": "https://ultrasignup.com/register.aspx?eid=21445"
+  "type": "road",
+  "updatedAt": "2026-12-03T15:52:52.807Z",
+  "website": "https://www.sedonaaz.gov/your-government/departments-and-programs/parks-recreation/sports-and-fitness/outlast-sedona-backyard-ultra-run"
 }
