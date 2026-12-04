@@ -1,0 +1,51 @@
+{
+  "content": {
+    "en": {
+      "description": "Muddy Crudd's Ultra Trail Party is a ultramarathon. Location: Valley, United States. Date: Saturday, 8 May 2027. Distances: ultra. Entry fee: check with the organiser. The start location is marked on the map below.",
+      "summary": "Ultramarathon — Valley, United States, Saturday, 8 May 2027"
+    },
+    "pl": {
+      "description": "Muddy Crudd's Ultra Trail Party to ultramaraton. Lokalizacja: Valley, Stany Zjednoczone. Termin: sobota, 8 maja 2027. Dystanse: ultra. Opłata startowa: sprawdź na stronie organizatora. Miejsce startu zaznaczone na mapie poniżej.",
+      "summary": "Ultramaraton — Valley, Stany Zjednoczone, sobota, 8 maja 2027"
+    }
+  },
+  "createdAt": "2026-12-04T15:03:07.520Z",
+  "date": "2027-05-08",
+  "dateStatus": "confirmed",
+  "distances": [
+    "ultra"
+  ],
+  "endDate": null,
+  "featured": false,
+  "fees": [],
+  "links": [],
+  "location": {
+    "city": "Valley",
+    "country": "United States",
+    "countryCode": "US",
+    "region": "AL"
+  },
+  "manual": false,
+  "name": "Muddy Crudd's Ultra Trail Party",
+  "registrationUrl": "https://ultrasignup.com/register.aspx?eid=16053",
+  "slug": "muddy-crudd-s-ultra-trail-party-us",
+  "source": {
+    "fetchedAt": "2026-12-04T15:03:15.838Z",
+    "id": "runraceusa",
+    "ref": "muddy-crudd-s-ultra-trail-party-al",
+    "url": "https://ultrasignup.com/register.aspx?eid=16053"
+  },
+  "start": {
+    "lat": 32.85,
+    "lon": -85.16,
+    "name": null,
+    "precision": "exact"
+  },
+  "tags": [
+    "runraceusa",
+    "ultra"
+  ],
+  "type": "ultra",
+  "updatedAt": "2026-12-04T15:03:07.520Z",
+  "website": "https://ultrasignup.com/register.aspx?eid=16053"
+}

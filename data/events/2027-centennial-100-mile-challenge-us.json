@@ -1,0 +1,51 @@
+{
+  "content": {
+    "en": {
+      "description": "2027 Centennial 100 Mile Challenge is a road race. Location: Joliet, United States. Date: Friday, 1 January 2027. Distances: u100m. Entry fee: check with the organiser. The start location is marked on the map below.",
+      "summary": "Road race — Joliet, United States, Friday, 1 January 2027"
+    },
+    "pl": {
+      "description": "2027 Centennial 100 Mile Challenge to bieg uliczny. Lokalizacja: Joliet, Stany Zjednoczone. Termin: piątek, 1 stycznia 2027. Dystanse: u100m. Opłata startowa: sprawdź na stronie organizatora. Miejsce startu zaznaczone na mapie poniżej.",
+      "summary": "Bieg uliczny — Joliet, Stany Zjednoczone, piątek, 1 stycznia 2027"
+    }
+  },
+  "createdAt": "2026-12-04T15:03:07.520Z",
+  "date": "2027-01-01",
+  "dateStatus": "confirmed",
+  "distances": [
+    "u100m"
+  ],
+  "endDate": null,
+  "featured": false,
+  "fees": [],
+  "links": [],
+  "location": {
+    "city": "Joliet",
+    "country": "United States",
+    "countryCode": "US",
+    "region": "IL"
+  },
+  "manual": false,
+  "name": "2027 Centennial 100 Mile Challenge",
+  "registrationUrl": "http://www.active.com/joliet-il/running/distance-running-races/centennial-100-mile-challenge-2027",
+  "slug": "2027-centennial-100-mile-challenge-us",
+  "source": {
+    "fetchedAt": "2026-12-04T15:03:15.838Z",
+    "id": "runraceusa",
+    "ref": "2027-centennial-100-mile-challenge-il",
+    "url": "http://www.active.com/joliet-il/running/distance-running-races/centennial-100-mile-challenge-2027"
+  },
+  "start": {
+    "lat": 41.48,
+    "lon": -88.04,
+    "name": null,
+    "precision": "exact"
+  },
+  "tags": [
+    "road",
+    "runraceusa"
+  ],
+  "type": "road",
+  "updatedAt": "2026-12-04T15:03:07.520Z",
+  "website": "http://www.active.com/joliet-il/running/distance-running-races/centennial-100-mile-challenge-2027"
+}

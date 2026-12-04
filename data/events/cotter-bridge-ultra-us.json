@@ -1,0 +1,51 @@
+{
+  "content": {
+    "en": {
+      "description": "Cotter Bridge Ultra is a ultramarathon. Location: Cotter, United States. Date: Saturday, 12 June 2027. Distances: ultra. Entry fee: check with the organiser. The start location is marked on the map below.",
+      "summary": "Ultramarathon — Cotter, United States, Saturday, 12 June 2027"
+    },
+    "pl": {
+      "description": "Cotter Bridge Ultra to ultramaraton. Lokalizacja: Cotter, Stany Zjednoczone. Termin: sobota, 12 czerwca 2027. Dystanse: ultra. Opłata startowa: sprawdź na stronie organizatora. Miejsce startu zaznaczone na mapie poniżej.",
+      "summary": "Ultramaraton — Cotter, Stany Zjednoczone, sobota, 12 czerwca 2027"
+    }
+  },
+  "createdAt": "2026-12-04T15:03:07.520Z",
+  "date": "2027-06-12",
+  "dateStatus": "confirmed",
+  "distances": [
+    "ultra"
+  ],
+  "endDate": null,
+  "featured": false,
+  "fees": [],
+  "links": [],
+  "location": {
+    "city": "Cotter",
+    "country": "United States",
+    "countryCode": "US",
+    "region": "AR"
+  },
+  "manual": false,
+  "name": "Cotter Bridge Ultra",
+  "registrationUrl": "https://ultrasignup.com/register.aspx?eid=12455",
+  "slug": "cotter-bridge-ultra-us",
+  "source": {
+    "fetchedAt": "2026-12-04T15:03:15.838Z",
+    "id": "runraceusa",
+    "ref": "cotter-bridge-ultra-ar",
+    "url": "https://ultrasignup.com/register.aspx?eid=12455"
+  },
+  "start": {
+    "lat": 36.27,
+    "lon": -92.54,
+    "name": null,
+    "precision": "exact"
+  },
+  "tags": [
+    "runraceusa",
+    "ultra"
+  ],
+  "type": "ultra",
+  "updatedAt": "2026-12-04T15:03:07.520Z",
+  "website": "https://ultrasignup.com/register.aspx?eid=12455"
+}

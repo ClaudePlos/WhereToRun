@@ -1,0 +1,53 @@
+{
+  "content": {
+    "en": {
+      "description": "Trail Marathon is a trail race. Location: Pinckney, United States. Date: Saturday, 24 April 2027. Distances: 21.1 km, 42.2 km, ultra. Entry fee: check with the organiser. The start location is marked on the map below.",
+      "summary": "Trail race — Pinckney, United States, Saturday, 24 April 2027"
+    },
+    "pl": {
+      "description": "Trail Marathon to bieg trailowy. Lokalizacja: Pinckney, Stany Zjednoczone. Termin: sobota, 24 kwietnia 2027. Dystanse: 21.1 km, 42.2 km, ultra. Opłata startowa: sprawdź na stronie organizatora. Miejsce startu zaznaczone na mapie poniżej.",
+      "summary": "Bieg trailowy — Pinckney, Stany Zjednoczone, sobota, 24 kwietnia 2027"
+    }
+  },
+  "createdAt": "2026-12-04T15:03:07.520Z",
+  "date": "2027-04-24",
+  "dateStatus": "confirmed",
+  "distances": [
+    "21.1 km",
+    "42.2 km",
+    "ultra"
+  ],
+  "endDate": null,
+  "featured": false,
+  "fees": [],
+  "links": [],
+  "location": {
+    "city": "Pinckney",
+    "country": "United States",
+    "countryCode": "US",
+    "region": "MI"
+  },
+  "manual": false,
+  "name": "Trail Marathon",
+  "registrationUrl": "https://organizations.hakuapp.com/sites/organization_sites/955f0efe9ea3e5aefe65",
+  "slug": "trail-marathon-us",
+  "source": {
+    "fetchedAt": "2026-12-04T15:03:15.838Z",
+    "id": "runraceusa",
+    "ref": "trail-marathon-mi",
+    "url": "https://organizations.hakuapp.com/sites/organization_sites/955f0efe9ea3e5aefe65"
+  },
+  "start": {
+    "lat": 42.46,
+    "lon": -83.91,
+    "name": null,
+    "precision": "exact"
+  },
+  "tags": [
+    "runraceusa",
+    "trail"
+  ],
+  "type": "trail",
+  "updatedAt": "2026-12-04T15:03:07.520Z",
+  "website": "https://organizations.hakuapp.com/sites/organization_sites/955f0efe9ea3e5aefe65"
+}

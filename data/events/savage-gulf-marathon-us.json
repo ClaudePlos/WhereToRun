@@ -14,7 +14,8 @@
   "dateStatus": "confirmed",
   "distances": [
     "42.2 km",
-    "other"
+    "Ruck 25k",
+    "25 km"
   ],
   "endDate": null,
   "featured": false,
@@ -28,25 +29,25 @@
   },
   "manual": false,
   "name": "Savage Gulf Marathon",
-  "registrationUrl": "https://ultrasignup.com/register.aspx?eid=3155",
+  "registrationUrl": "https://ultrasignup.com/register.aspx?did=67123",
   "slug": "savage-gulf-marathon-us",
   "source": {
-    "fetchedAt": "2026-09-17T11:51:15.210Z",
-    "id": "runraceusa",
-    "ref": "savage-gulf-marathon-tn",
-    "url": "https://ultrasignup.com/register.aspx?eid=3155"
+    "fetchedAt": "2026-12-04T15:03:14.753Z",
+    "id": "ultrasignup",
+    "ref": "3155",
+    "url": "https://ultrasignup.com/register.aspx?did=67123"
   },
   "start": {
-    "lat": 35.45,
-    "lon": -85.66,
+    "lat": 35.4466,
+    "lon": -85.6562,
     "name": null,
     "precision": "exact"
   },
   "tags": [
     "road",
-    "runraceusa"
+    "ultrasignup"
   ],
   "type": "road",
-  "updatedAt": "2026-09-17T11:51:05.899Z",
-  "website": "https://ultrasignup.com/register.aspx?eid=3155"
+  "updatedAt": "2026-12-04T15:03:07.520Z",
+  "website": "http://www.facebook.com/savagegulfmarathon"
 }

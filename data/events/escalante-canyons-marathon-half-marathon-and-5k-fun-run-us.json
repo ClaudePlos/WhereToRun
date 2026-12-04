@@ -1,0 +1,53 @@
+{
+  "content": {
+    "en": {
+      "description": "Escalante Canyons Marathon, Half Marathon, and 5K Fun Run is a trail race. Location: Escalante, United States. Date: Saturday, 9 October 2027. Distances: 5 km, 21.1 km, 42.2 km. Entry fee: check with the organiser. The start location is marked on the map below.",
+      "summary": "Trail race — Escalante, United States, Saturday, 9 October 2027"
+    },
+    "pl": {
+      "description": "Escalante Canyons Marathon, Half Marathon, and 5K Fun Run to bieg trailowy. Lokalizacja: Escalante, Stany Zjednoczone. Termin: sobota, 9 października 2027. Dystanse: 5 km, 21.1 km, 42.2 km. Opłata startowa: sprawdź na stronie organizatora. Miejsce startu zaznaczone na mapie poniżej.",
+      "summary": "Bieg trailowy — Escalante, Stany Zjednoczone, sobota, 9 października 2027"
+    }
+  },
+  "createdAt": "2026-12-04T15:03:07.520Z",
+  "date": "2027-10-09",
+  "dateStatus": "confirmed",
+  "distances": [
+    "5 km",
+    "21.1 km",
+    "42.2 km"
+  ],
+  "endDate": null,
+  "featured": false,
+  "fees": [],
+  "links": [],
+  "location": {
+    "city": "Escalante",
+    "country": "United States",
+    "countryCode": "US",
+    "region": "UT"
+  },
+  "manual": false,
+  "name": "Escalante Canyons Marathon, Half Marathon, and 5K Fun Run",
+  "registrationUrl": "https://www.raceentry.com/escalante-canyons-marathon/race-information",
+  "slug": "escalante-canyons-marathon-half-marathon-and-5k-fun-run-us",
+  "source": {
+    "fetchedAt": "2026-12-04T15:03:15.838Z",
+    "id": "runraceusa",
+    "ref": "escalante-canyons-marathon-half-marathon-and-5k-fun-run-ut",
+    "url": "https://www.raceentry.com/escalante-canyons-marathon/race-information"
+  },
+  "start": {
+    "lat": 37.77,
+    "lon": -111.6,
+    "name": null,
+    "precision": "exact"
+  },
+  "tags": [
+    "runraceusa",
+    "trail"
+  ],
+  "type": "trail",
+  "updatedAt": "2026-12-04T15:03:07.520Z",
+  "website": "https://www.raceentry.com/escalante-canyons-marathon/race-information"
+}

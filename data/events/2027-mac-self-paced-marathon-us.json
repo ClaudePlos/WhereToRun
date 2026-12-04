@@ -1,0 +1,51 @@
+{
+  "content": {
+    "en": {
+      "description": "2027 MAC Self Paced Marathon is a road race. Location: Carson City, United States. Date: Monday, 4 January 2027. Distances: 42.2 km. Entry fee: check with the organiser. The start location is marked on the map below.",
+      "summary": "Road race — Carson City, United States, Monday, 4 January 2027"
+    },
+    "pl": {
+      "description": "2027 MAC Self Paced Marathon to bieg uliczny. Lokalizacja: Carson City, Stany Zjednoczone. Termin: poniedziałek, 4 stycznia 2027. Dystanse: 42.2 km. Opłata startowa: sprawdź na stronie organizatora. Miejsce startu zaznaczone na mapie poniżej.",
+      "summary": "Bieg uliczny — Carson City, Stany Zjednoczone, poniedziałek, 4 stycznia 2027"
+    }
+  },
+  "createdAt": "2026-12-04T15:03:07.520Z",
+  "date": "2027-01-04",
+  "dateStatus": "confirmed",
+  "distances": [
+    "42.2 km"
+  ],
+  "endDate": null,
+  "featured": false,
+  "fees": [],
+  "links": [],
+  "location": {
+    "city": "Carson City",
+    "country": "United States",
+    "countryCode": "US",
+    "region": "NV"
+  },
+  "manual": false,
+  "name": "2027 MAC Self Paced Marathon",
+  "registrationUrl": "http://www.active.com/carson-city-nv/running/distance-running-races/mac-self-paced-marathon-2027",
+  "slug": "2027-mac-self-paced-marathon-us",
+  "source": {
+    "fetchedAt": "2026-12-04T15:03:15.838Z",
+    "id": "runraceusa",
+    "ref": "2027-mac-self-paced-marathon-nv",
+    "url": "http://www.active.com/carson-city-nv/running/distance-running-races/mac-self-paced-marathon-2027"
+  },
+  "start": {
+    "lat": 39.17,
+    "lon": -119.76,
+    "name": null,
+    "precision": "exact"
+  },
+  "tags": [
+    "road",
+    "runraceusa"
+  ],
+  "type": "road",
+  "updatedAt": "2026-12-04T15:03:07.520Z",
+  "website": "http://www.active.com/carson-city-nv/running/distance-running-races/mac-self-paced-marathon-2027"
+}

@@ -1,0 +1,53 @@
+{
+  "content": {
+    "en": {
+      "description": "Utah Valley Marathon, Half Marathon & 10K is a road race. Location: Provo, United States. Date: Saturday, 5 June 2027. Distances: 10 km, 21.1 km, 42.2 km. Entry fee: check with the organiser. The start location is marked on the map below.",
+      "summary": "Road race — Provo, United States, Saturday, 5 June 2027"
+    },
+    "pl": {
+      "description": "Utah Valley Marathon, Half Marathon & 10K to bieg uliczny. Lokalizacja: Provo, Stany Zjednoczone. Termin: sobota, 5 czerwca 2027. Dystanse: 10 km, 21.1 km, 42.2 km. Opłata startowa: sprawdź na stronie organizatora. Miejsce startu zaznaczone na mapie poniżej.",
+      "summary": "Bieg uliczny — Provo, Stany Zjednoczone, sobota, 5 czerwca 2027"
+    }
+  },
+  "createdAt": "2026-12-04T15:03:07.520Z",
+  "date": "2027-06-05",
+  "dateStatus": "confirmed",
+  "distances": [
+    "10 km",
+    "21.1 km",
+    "42.2 km"
+  ],
+  "endDate": null,
+  "featured": false,
+  "fees": [],
+  "links": [],
+  "location": {
+    "city": "Provo",
+    "country": "United States",
+    "countryCode": "US",
+    "region": "UT"
+  },
+  "manual": false,
+  "name": "Utah Valley Marathon, Half Marathon & 10K",
+  "registrationUrl": "https://www.raceentry.com/utah-valley-marathon-and-half-marathon-10k/race-information",
+  "slug": "utah-valley-marathon-half-marathon-10k-us",
+  "source": {
+    "fetchedAt": "2026-12-04T15:03:15.838Z",
+    "id": "runraceusa",
+    "ref": "utah-valley-marathon-half-marathon-10k-ut",
+    "url": "https://www.raceentry.com/utah-valley-marathon-and-half-marathon-10k/race-information"
+  },
+  "start": {
+    "lat": 40.26,
+    "lon": -111.65,
+    "name": null,
+    "precision": "exact"
+  },
+  "tags": [
+    "road",
+    "runraceusa"
+  ],
+  "type": "road",
+  "updatedAt": "2026-12-04T15:03:07.520Z",
+  "website": "https://www.raceentry.com/utah-valley-marathon-and-half-marathon-10k/race-information"
+}

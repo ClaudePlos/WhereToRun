@@ -1,0 +1,52 @@
+{
+  "content": {
+    "en": {
+      "description": "Eau Claire Marathon & Half Marathon is a road race. Location: Eau Claire, United States. Date: Sunday, 2 May 2027. Distances: 21.1 km, 42.2 km. Entry fee: check with the organiser. The start location is marked on the map below.",
+      "summary": "Road race — Eau Claire, United States, Sunday, 2 May 2027"
+    },
+    "pl": {
+      "description": "Eau Claire Marathon & Half Marathon to bieg uliczny. Lokalizacja: Eau Claire, Stany Zjednoczone. Termin: niedziela, 2 maja 2027. Dystanse: 21.1 km, 42.2 km. Opłata startowa: sprawdź na stronie organizatora. Miejsce startu zaznaczone na mapie poniżej.",
+      "summary": "Bieg uliczny — Eau Claire, Stany Zjednoczone, niedziela, 2 maja 2027"
+    }
+  },
+  "createdAt": "2026-12-04T15:03:07.520Z",
+  "date": "2027-05-02",
+  "dateStatus": "confirmed",
+  "distances": [
+    "21.1 km",
+    "42.2 km"
+  ],
+  "endDate": null,
+  "featured": false,
+  "fees": [],
+  "links": [],
+  "location": {
+    "city": "Eau Claire",
+    "country": "United States",
+    "countryCode": "US",
+    "region": "WI"
+  },
+  "manual": false,
+  "name": "Eau Claire Marathon & Half Marathon",
+  "registrationUrl": "https://www.eauclairemarathon.com/full-marathon",
+  "slug": "eau-claire-marathon-half-marathon-us",
+  "source": {
+    "fetchedAt": "2026-12-04T15:03:15.838Z",
+    "id": "runraceusa",
+    "ref": "eau-claire-marathon-half-marathon-wi",
+    "url": "https://www.eauclairemarathon.com/full-marathon"
+  },
+  "start": {
+    "lat": 44.83,
+    "lon": -91.52,
+    "name": null,
+    "precision": "exact"
+  },
+  "tags": [
+    "road",
+    "runraceusa"
+  ],
+  "type": "road",
+  "updatedAt": "2026-12-04T15:03:07.520Z",
+  "website": "https://www.eauclairemarathon.com/full-marathon"
+}

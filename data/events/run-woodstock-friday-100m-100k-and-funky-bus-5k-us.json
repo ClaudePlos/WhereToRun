@@ -1,0 +1,52 @@
+{
+  "content": {
+    "en": {
+      "description": "Run Woodstock (Friday: 100M/100K and Funky Bus 5K) is a road race. Location: Gregory, United States. Date: Friday, 10 September 2027. Distances: 5 km, ultra. Entry fee: check with the organiser. The start location is marked on the map below.",
+      "summary": "Road race — Gregory, United States, Friday, 10 September 2027"
+    },
+    "pl": {
+      "description": "Run Woodstock (Friday: 100M/100K and Funky Bus 5K) to bieg uliczny. Lokalizacja: Gregory, Stany Zjednoczone. Termin: piątek, 10 września 2027. Dystanse: 5 km, ultra. Opłata startowa: sprawdź na stronie organizatora. Miejsce startu zaznaczone na mapie poniżej.",
+      "summary": "Bieg uliczny — Gregory, Stany Zjednoczone, piątek, 10 września 2027"
+    }
+  },
+  "createdAt": "2026-12-04T15:03:07.520Z",
+  "date": "2027-09-10",
+  "dateStatus": "confirmed",
+  "distances": [
+    "5 km",
+    "ultra"
+  ],
+  "endDate": null,
+  "featured": false,
+  "fees": [],
+  "links": [],
+  "location": {
+    "city": "Gregory",
+    "country": "United States",
+    "countryCode": "US",
+    "region": "MI"
+  },
+  "manual": false,
+  "name": "Run Woodstock (Friday: 100M/100K and Funky Bus 5K)",
+  "registrationUrl": "https://organizations.hakuapp.com/sites/organization_sites/01c6382213929c29eec0",
+  "slug": "run-woodstock-friday-100m-100k-and-funky-bus-5k-us",
+  "source": {
+    "fetchedAt": "2026-12-04T15:03:15.838Z",
+    "id": "runraceusa",
+    "ref": "run-woodstock-friday-100m-100k-and-funky-bus-5k-mi",
+    "url": "https://organizations.hakuapp.com/sites/organization_sites/01c6382213929c29eec0"
+  },
+  "start": {
+    "lat": 42.5,
+    "lon": -84.08,
+    "name": null,
+    "precision": "exact"
+  },
+  "tags": [
+    "road",
+    "runraceusa"
+  ],
+  "type": "road",
+  "updatedAt": "2026-12-04T15:03:07.520Z",
+  "website": "https://organizations.hakuapp.com/sites/organization_sites/01c6382213929c29eec0"
+}

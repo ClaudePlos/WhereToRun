@@ -1,0 +1,52 @@
+{
+  "content": {
+    "en": {
+      "description": "Sharptail Marathon and Half is a road race. Location: littleton, United States. Date: Saturday, 22 May 2027. Distances: 42.2 km, 21.1 km. Entry fee: check with the organiser. The start location is marked on the map below.",
+      "summary": "Road race — littleton, United States, Saturday, 22 May 2027"
+    },
+    "pl": {
+      "description": "Sharptail Marathon and Half to bieg uliczny. Lokalizacja: littleton, Stany Zjednoczone. Termin: sobota, 22 maja 2027. Dystanse: 42.2 km, 21.1 km. Opłata startowa: sprawdź na stronie organizatora. Miejsce startu zaznaczone na mapie poniżej.",
+      "summary": "Bieg uliczny — littleton, Stany Zjednoczone, sobota, 22 maja 2027"
+    }
+  },
+  "createdAt": "2026-12-04T15:03:07.520Z",
+  "date": "2027-05-22",
+  "dateStatus": "confirmed",
+  "distances": [
+    "42.2 km",
+    "21.1 km"
+  ],
+  "endDate": null,
+  "featured": false,
+  "fees": [],
+  "links": [],
+  "location": {
+    "city": "littleton",
+    "country": "United States",
+    "countryCode": "US",
+    "region": "CO"
+  },
+  "manual": false,
+  "name": "Sharptail Marathon and Half",
+  "registrationUrl": "https://ultrasignup.com/register.aspx?eid=21472",
+  "slug": "sharptail-marathon-and-half-us",
+  "source": {
+    "fetchedAt": "2026-12-04T15:03:15.838Z",
+    "id": "runraceusa",
+    "ref": "sharptail-marathon-and-half-co",
+    "url": "https://ultrasignup.com/register.aspx?eid=21472"
+  },
+  "start": {
+    "lat": 39.45,
+    "lon": -105.05,
+    "name": null,
+    "precision": "exact"
+  },
+  "tags": [
+    "road",
+    "runraceusa"
+  ],
+  "type": "road",
+  "updatedAt": "2026-12-04T15:03:07.520Z",
+  "website": "https://ultrasignup.com/register.aspx?eid=21472"
+}

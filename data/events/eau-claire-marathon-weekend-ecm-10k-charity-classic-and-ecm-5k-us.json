@@ -1,0 +1,52 @@
+{
+  "content": {
+    "en": {
+      "description": "Eau Claire Marathon Weekend: ECM 10K Charity Classic and ECM 5K is a road race. Location: Eau Claire, United States. Date: Saturday, 1 May 2027. Distances: 5 km, 10 km. Entry fee: check with the organiser. The start location is marked on the map below.",
+      "summary": "Road race — Eau Claire, United States, Saturday, 1 May 2027"
+    },
+    "pl": {
+      "description": "Eau Claire Marathon Weekend: ECM 10K Charity Classic and ECM 5K to bieg uliczny. Lokalizacja: Eau Claire, Stany Zjednoczone. Termin: sobota, 1 maja 2027. Dystanse: 5 km, 10 km. Opłata startowa: sprawdź na stronie organizatora. Miejsce startu zaznaczone na mapie poniżej.",
+      "summary": "Bieg uliczny — Eau Claire, Stany Zjednoczone, sobota, 1 maja 2027"
+    }
+  },
+  "createdAt": "2026-12-04T15:03:07.520Z",
+  "date": "2027-05-01",
+  "dateStatus": "confirmed",
+  "distances": [
+    "5 km",
+    "10 km"
+  ],
+  "endDate": null,
+  "featured": false,
+  "fees": [],
+  "links": [],
+  "location": {
+    "city": "Eau Claire",
+    "country": "United States",
+    "countryCode": "US",
+    "region": "WI"
+  },
+  "manual": false,
+  "name": "Eau Claire Marathon Weekend: ECM 10K Charity Classic and ECM 5K",
+  "registrationUrl": "https://www.eauclairemarathon.com/events-1/eau-claire-marathon-weekend-1",
+  "slug": "eau-claire-marathon-weekend-ecm-10k-charity-classic-and-ecm-5k-us",
+  "source": {
+    "fetchedAt": "2026-12-04T15:03:15.838Z",
+    "id": "runraceusa",
+    "ref": "eau-claire-marathon-weekend-ecm-10k-charity-classic-and-ecm-5k-wi",
+    "url": "https://www.eauclairemarathon.com/events-1/eau-claire-marathon-weekend-1"
+  },
+  "start": {
+    "lat": 44.83,
+    "lon": -91.52,
+    "name": null,
+    "precision": "exact"
+  },
+  "tags": [
+    "road",
+    "runraceusa"
+  ],
+  "type": "road",
+  "updatedAt": "2026-12-04T15:03:07.520Z",
+  "website": "https://www.eauclairemarathon.com/events-1/eau-claire-marathon-weekend-1"
+}

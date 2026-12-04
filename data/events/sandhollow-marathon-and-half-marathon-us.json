@@ -1,0 +1,53 @@
+{
+  "content": {
+    "en": {
+      "description": "Sandhollow Marathon and Half Marathon is a road race. Location: Hurricane, United States. Date: Saturday, 13 March 2027. Distances: 5 km, 21.1 km, 42.2 km. Entry fee: check with the organiser. The start location is marked on the map below.",
+      "summary": "Road race — Hurricane, United States, Saturday, 13 March 2027"
+    },
+    "pl": {
+      "description": "Sandhollow Marathon and Half Marathon to bieg uliczny. Lokalizacja: Hurricane, Stany Zjednoczone. Termin: sobota, 13 marca 2027. Dystanse: 5 km, 21.1 km, 42.2 km. Opłata startowa: sprawdź na stronie organizatora. Miejsce startu zaznaczone na mapie poniżej.",
+      "summary": "Bieg uliczny — Hurricane, Stany Zjednoczone, sobota, 13 marca 2027"
+    }
+  },
+  "createdAt": "2026-12-04T15:03:07.520Z",
+  "date": "2027-03-13",
+  "dateStatus": "confirmed",
+  "distances": [
+    "5 km",
+    "21.1 km",
+    "42.2 km"
+  ],
+  "endDate": null,
+  "featured": false,
+  "fees": [],
+  "links": [],
+  "location": {
+    "city": "Hurricane",
+    "country": "United States",
+    "countryCode": "US",
+    "region": "UT"
+  },
+  "manual": false,
+  "name": "Sandhollow Marathon and Half Marathon",
+  "registrationUrl": "https://www.raceentry.com/sandhollow-marathon-and-half-marathon/race-information",
+  "slug": "sandhollow-marathon-and-half-marathon-us",
+  "source": {
+    "fetchedAt": "2026-12-04T15:03:15.838Z",
+    "id": "runraceusa",
+    "ref": "sandhollow-marathon-and-half-marathon-ut",
+    "url": "https://www.raceentry.com/sandhollow-marathon-and-half-marathon/race-information"
+  },
+  "start": {
+    "lat": 37.15,
+    "lon": -113.37,
+    "name": null,
+    "precision": "exact"
+  },
+  "tags": [
+    "road",
+    "runraceusa"
+  ],
+  "type": "road",
+  "updatedAt": "2026-12-04T15:03:07.520Z",
+  "website": "https://www.raceentry.com/sandhollow-marathon-and-half-marathon/race-information"
+}

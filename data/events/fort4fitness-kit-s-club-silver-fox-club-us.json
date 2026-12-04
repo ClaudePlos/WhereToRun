@@ -1,0 +1,51 @@
+{
+  "content": {
+    "en": {
+      "description": "Fort4Fitness Kit's Club & Silver Fox Club is a road race. Location: Fort Wayne, United States. Date: Friday, 1 January 2027. Distances: 42.2 km. Entry fee: check with the organiser. The start location is marked on the map below.",
+      "summary": "Road race — Fort Wayne, United States, Friday, 1 January 2027"
+    },
+    "pl": {
+      "description": "Fort4Fitness Kit's Club & Silver Fox Club to bieg uliczny. Lokalizacja: Fort Wayne, Stany Zjednoczone. Termin: piątek, 1 stycznia 2027. Dystanse: 42.2 km. Opłata startowa: sprawdź na stronie organizatora. Miejsce startu zaznaczone na mapie poniżej.",
+      "summary": "Bieg uliczny — Fort Wayne, Stany Zjednoczone, piątek, 1 stycznia 2027"
+    }
+  },
+  "createdAt": "2026-12-04T15:03:07.520Z",
+  "date": "2027-01-01",
+  "dateStatus": "confirmed",
+  "distances": [
+    "42.2 km"
+  ],
+  "endDate": null,
+  "featured": false,
+  "fees": [],
+  "links": [],
+  "location": {
+    "city": "Fort Wayne",
+    "country": "United States",
+    "countryCode": "US",
+    "region": "IN"
+  },
+  "manual": false,
+  "name": "Fort4Fitness Kit's Club & Silver Fox Club",
+  "registrationUrl": "https://runsignup.com/Race/IN/FortWayne/Kitsilversignup?aflt_token=mBX3jPRzwidCz6YqBWNr5yajv4IQmFEf",
+  "slug": "fort4fitness-kit-s-club-silver-fox-club-us",
+  "source": {
+    "fetchedAt": "2026-12-04T15:03:15.838Z",
+    "id": "runraceusa",
+    "ref": "fort4fitness-kit-s-club-silver-fox-club-in",
+    "url": "https://runsignup.com/Race/IN/FortWayne/Kitsilversignup?aflt_token=mBX3jPRzwidCz6YqBWNr5yajv4IQmFEf"
+  },
+  "start": {
+    "lat": 41.07,
+    "lon": -85.15,
+    "name": null,
+    "precision": "exact"
+  },
+  "tags": [
+    "road",
+    "runraceusa"
+  ],
+  "type": "road",
+  "updatedAt": "2026-12-04T15:03:07.520Z",
+  "website": "https://runsignup.com/Race/IN/FortWayne/Kitsilversignup?aflt_token=mBX3jPRzwidCz6YqBWNr5yajv4IQmFEf"
+}
