@@ -10,9 +10,10 @@
     }
   },
   "createdAt": "2026-09-11T22:33:20.292Z",
-  "date": "2026-11-21",
+  "date": "2027-03-27",
   "dateStatus": "confirmed",
   "distances": [
+    "80.5 km",
     "50 km",
     "42.2 km",
     "30 km",
@@ -32,13 +33,13 @@
   },
   "manual": false,
   "name": "Griffith Park Trail Marathon",
-  "registrationUrl": "https://ultrasignup.com/register.aspx?did=67404",
+  "registrationUrl": "https://ultrasignup.com/register.aspx?did=70427",
   "slug": "griffith-park-trail-marathon-us",
   "source": {
-    "fetchedAt": "2026-09-25T23:17:31.948Z",
+    "fetchedAt": "2026-12-04T21:29:27.539Z",
     "id": "ultrasignup",
     "ref": "3676",
-    "url": "https://ultrasignup.com/register.aspx?did=67404"
+    "url": "https://ultrasignup.com/register.aspx?did=70427"
   },
   "start": {
     "lat": 34.1202,
@@ -51,6 +52,6 @@
     "ultrasignup"
   ],
   "type": "ultra",
-  "updatedAt": "2026-09-25T23:17:23.268Z",
-  "website": "https://www.khraces.com/series/griffith-park-trail-marathon"
+  "updatedAt": "2026-12-04T21:29:20.695Z",
+  "website": "https://khraces.com/series/griffith-park-trail-runs/"
 }
