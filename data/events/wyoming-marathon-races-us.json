@@ -1,0 +1,54 @@
+{
+  "content": {
+    "en": {
+      "description": "Wyoming Marathon Races is a road race. Location: Laramie, United States. Date: Sunday, 30 May 2027. Distances: 5 km, 21.1 km, 42.2 km, ultra. Entry fee: check with the organiser. The map below shows the host town; check the organiser for the exact start line.",
+      "summary": "Road race — Laramie, United States, Sunday, 30 May 2027"
+    },
+    "pl": {
+      "description": "Wyoming Marathon Races to bieg uliczny. Lokalizacja: Laramie, Stany Zjednoczone. Termin: niedziela, 30 maja 2027. Dystanse: 5 km, 21.1 km, 42.2 km, ultra. Opłata startowa: sprawdź na stronie organizatora. Mapa poniżej pokazuje miejscowość — dokładnego miejsca startu szukaj u organizatora.",
+      "summary": "Bieg uliczny — Laramie, Stany Zjednoczone, niedziela, 30 maja 2027"
+    }
+  },
+  "createdAt": "2026-12-05T15:46:03.055Z",
+  "date": "2027-05-30",
+  "dateStatus": "confirmed",
+  "distances": [
+    "5 km",
+    "21.1 km",
+    "42.2 km",
+    "ultra"
+  ],
+  "endDate": null,
+  "featured": false,
+  "fees": [],
+  "links": [],
+  "location": {
+    "city": "Laramie",
+    "country": "United States",
+    "countryCode": "US",
+    "region": "WY"
+  },
+  "manual": false,
+  "name": "Wyoming Marathon Races",
+  "registrationUrl": "https://www.raceentry.com/wyoming-marathon-races/race-information",
+  "slug": "wyoming-marathon-races-us",
+  "source": {
+    "fetchedAt": "2026-12-05T15:46:11.028Z",
+    "id": "runraceusa",
+    "ref": "wyoming-marathon-races-wy",
+    "url": "https://www.raceentry.com/wyoming-marathon-races/race-information"
+  },
+  "start": {
+    "lat": 41.3114,
+    "lon": -105.5911,
+    "name": null,
+    "precision": "city"
+  },
+  "tags": [
+    "road",
+    "runraceusa"
+  ],
+  "type": "road",
+  "updatedAt": "2026-12-05T15:46:03.055Z",
+  "website": "https://www.raceentry.com/wyoming-marathon-races/race-information"
+}

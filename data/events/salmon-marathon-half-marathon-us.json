@@ -1,0 +1,52 @@
+{
+  "content": {
+    "en": {
+      "description": "Salmon Marathon & Half Marathon is a road race. Location: Salmon, United States. Date: Saturday, 4 September 2027. Distances: 21.1 km, 42.2 km. Entry fee: check with the organiser. The start location is marked on the map below.",
+      "summary": "Road race — Salmon, United States, Saturday, 4 September 2027"
+    },
+    "pl": {
+      "description": "Salmon Marathon & Half Marathon to bieg uliczny. Lokalizacja: Salmon, Stany Zjednoczone. Termin: sobota, 4 września 2027. Dystanse: 21.1 km, 42.2 km. Opłata startowa: sprawdź na stronie organizatora. Miejsce startu zaznaczone na mapie poniżej.",
+      "summary": "Bieg uliczny — Salmon, Stany Zjednoczone, sobota, 4 września 2027"
+    }
+  },
+  "createdAt": "2026-12-05T15:46:03.055Z",
+  "date": "2027-09-04",
+  "dateStatus": "confirmed",
+  "distances": [
+    "21.1 km",
+    "42.2 km"
+  ],
+  "endDate": null,
+  "featured": false,
+  "fees": [],
+  "links": [],
+  "location": {
+    "city": "Salmon",
+    "country": "United States",
+    "countryCode": "US",
+    "region": "ID"
+  },
+  "manual": false,
+  "name": "Salmon Marathon & Half Marathon",
+  "registrationUrl": "https://www.raceentry.com/salmon-marathon-and-half-marathon/race-information",
+  "slug": "salmon-marathon-half-marathon-us",
+  "source": {
+    "fetchedAt": "2026-12-05T15:46:11.028Z",
+    "id": "runraceusa",
+    "ref": "salmon-marathon-half-marathon-id",
+    "url": "https://www.raceentry.com/salmon-marathon-and-half-marathon/race-information"
+  },
+  "start": {
+    "lat": 45.16,
+    "lon": -113.88,
+    "name": null,
+    "precision": "exact"
+  },
+  "tags": [
+    "road",
+    "runraceusa"
+  ],
+  "type": "road",
+  "updatedAt": "2026-12-05T15:46:03.055Z",
+  "website": "https://www.raceentry.com/salmon-marathon-and-half-marathon/race-information"
+}

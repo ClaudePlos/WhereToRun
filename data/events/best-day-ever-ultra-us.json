@@ -13,9 +13,12 @@
   "date": "2027-03-27",
   "dateStatus": "confirmed",
   "distances": [
-    "u100k",
-    "u50k",
-    "other"
+    "100 km",
+    "50 km",
+    "16 Mile 2 Person Relay",
+    "16 Mile 4 Person Relay",
+    "25 km",
+    "6.4 km"
   ],
   "endDate": null,
   "featured": false,
@@ -29,25 +32,25 @@
   },
   "manual": false,
   "name": "Best Day Ever Ultra",
-  "registrationUrl": "https://ultrasignup.com/register.aspx?eid=19110",
+  "registrationUrl": "https://ultrasignup.com/register.aspx?did=70320",
   "slug": "best-day-ever-ultra-us",
   "source": {
-    "fetchedAt": "2026-11-27T16:49:25.542Z",
-    "id": "runraceusa",
-    "ref": "best-day-ever-ultra-ok",
-    "url": "https://ultrasignup.com/register.aspx?eid=19110"
+    "fetchedAt": "2026-12-05T15:46:10.147Z",
+    "id": "ultrasignup",
+    "ref": "19110",
+    "url": "https://ultrasignup.com/register.aspx?did=70320"
   },
   "start": {
-    "lat": 34.45,
-    "lon": -97.2,
+    "lat": 34.4494,
+    "lon": -97.2003,
     "name": null,
     "precision": "exact"
   },
   "tags": [
-    "runraceusa",
-    "ultra"
+    "ultra",
+    "ultrasignup"
   ],
   "type": "ultra",
-  "updatedAt": "2026-11-27T16:49:17.357Z",
-  "website": "https://ultrasignup.com/register.aspx?eid=19110"
+  "updatedAt": "2026-12-05T15:46:03.055Z",
+  "website": "https://www.bestdayeverultra.com/"
 }

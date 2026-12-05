@@ -1,0 +1,52 @@
+{
+  "content": {
+    "en": {
+      "description": "Wasatch 1/2 Marathon and 10K is a road race. Location: Midway, United States. Date: Saturday, 2 October 2027. Distances: 10 km, 21.1 km. Entry fee: check with the organiser. The start location is marked on the map below.",
+      "summary": "Road race — Midway, United States, Saturday, 2 October 2027"
+    },
+    "pl": {
+      "description": "Wasatch 1/2 Marathon and 10K to bieg uliczny. Lokalizacja: Midway, Stany Zjednoczone. Termin: sobota, 2 października 2027. Dystanse: 10 km, 21.1 km. Opłata startowa: sprawdź na stronie organizatora. Miejsce startu zaznaczone na mapie poniżej.",
+      "summary": "Bieg uliczny — Midway, Stany Zjednoczone, sobota, 2 października 2027"
+    }
+  },
+  "createdAt": "2026-12-05T15:46:03.055Z",
+  "date": "2027-10-02",
+  "dateStatus": "confirmed",
+  "distances": [
+    "10 km",
+    "21.1 km"
+  ],
+  "endDate": null,
+  "featured": false,
+  "fees": [],
+  "links": [],
+  "location": {
+    "city": "Midway",
+    "country": "United States",
+    "countryCode": "US",
+    "region": "UT"
+  },
+  "manual": false,
+  "name": "Wasatch 1/2 Marathon and 10K",
+  "registrationUrl": "https://triutah.raceentry.com/wasatch-12-marathon-and-10k/race-information",
+  "slug": "wasatch-1-2-marathon-and-10k-us",
+  "source": {
+    "fetchedAt": "2026-12-05T15:46:11.028Z",
+    "id": "runraceusa",
+    "ref": "wasatch-1-2-marathon-and-10k-ut",
+    "url": "https://triutah.raceentry.com/wasatch-12-marathon-and-10k/race-information"
+  },
+  "start": {
+    "lat": 40.51,
+    "lon": -111.48,
+    "name": null,
+    "precision": "exact"
+  },
+  "tags": [
+    "road",
+    "runraceusa"
+  ],
+  "type": "road",
+  "updatedAt": "2026-12-05T15:46:03.055Z",
+  "website": "https://triutah.raceentry.com/wasatch-12-marathon-and-10k/race-information"
+}

@@ -1,0 +1,51 @@
+{
+  "content": {
+    "en": {
+      "description": "Lonesome Pine 24 is a ultramarathon. Location: Long Grove, United States. Date: Saturday, 27 March 2027. Distances: 24 h. Entry fee: check with the organiser. The start location is marked on the map below.",
+      "summary": "Ultramarathon — Long Grove, United States, Saturday, 27 March 2027"
+    },
+    "pl": {
+      "description": "Lonesome Pine 24 to ultramaraton. Lokalizacja: Long Grove, Stany Zjednoczone. Termin: sobota, 27 marca 2027. Dystanse: 24 h. Opłata startowa: sprawdź na stronie organizatora. Miejsce startu zaznaczone na mapie poniżej.",
+      "summary": "Ultramaraton — Long Grove, Stany Zjednoczone, sobota, 27 marca 2027"
+    }
+  },
+  "createdAt": "2026-12-05T15:46:03.055Z",
+  "date": "2027-03-27",
+  "dateStatus": "confirmed",
+  "distances": [
+    "24 h"
+  ],
+  "endDate": null,
+  "featured": false,
+  "fees": [],
+  "links": [],
+  "location": {
+    "city": "Long Grove",
+    "country": "United States",
+    "countryCode": "US",
+    "region": "IA"
+  },
+  "manual": false,
+  "name": "Lonesome Pine 24",
+  "registrationUrl": "https://ultrasignup.com/register.aspx?did=68903",
+  "slug": "lonesome-pine-24-us",
+  "source": {
+    "fetchedAt": "2026-12-05T15:46:10.147Z",
+    "id": "ultrasignup",
+    "ref": "21053",
+    "url": "https://ultrasignup.com/register.aspx?did=68903"
+  },
+  "start": {
+    "lat": 41.7038,
+    "lon": -90.5287,
+    "name": null,
+    "precision": "exact"
+  },
+  "tags": [
+    "ultra",
+    "ultrasignup"
+  ],
+  "type": "ultra",
+  "updatedAt": "2026-12-05T15:46:03.055Z",
+  "website": "https://suntrailrunning.com/"
+}

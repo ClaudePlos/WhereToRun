@@ -13,8 +13,8 @@
   "date": "2027-03-27",
   "dateStatus": "confirmed",
   "distances": [
-    "u50k",
-    "other"
+    "50 km",
+    "25 km"
   ],
   "endDate": null,
   "featured": false,
@@ -28,25 +28,25 @@
   },
   "manual": false,
   "name": "Fort Yargo Ultra",
-  "registrationUrl": "https://ultrasignup.com/register.aspx?eid=11060",
+  "registrationUrl": "https://ultrasignup.com/register.aspx?did=68816",
   "slug": "fort-yargo-ultra-us",
   "source": {
-    "fetchedAt": "2026-12-02T11:48:46.215Z",
-    "id": "runraceusa",
-    "ref": "fort-yargo-ultra-ga",
-    "url": "https://ultrasignup.com/register.aspx?eid=11060"
+    "fetchedAt": "2026-12-05T15:46:10.147Z",
+    "id": "ultrasignup",
+    "ref": "11060",
+    "url": "https://ultrasignup.com/register.aspx?did=68816"
   },
   "start": {
-    "lat": 33.97,
-    "lon": -83.73,
+    "lat": 33.9684,
+    "lon": -83.7303,
     "name": null,
     "precision": "exact"
   },
   "tags": [
-    "runraceusa",
-    "ultra"
+    "ultra",
+    "ultrasignup"
   ],
   "type": "ultra",
-  "updatedAt": "2026-12-02T11:48:38.381Z",
-  "website": "https://ultrasignup.com/register.aspx?eid=11060"
+  "updatedAt": "2026-12-05T15:46:03.055Z",
+  "website": "https://www.warriorraces.com/fortyargoultra"
 }

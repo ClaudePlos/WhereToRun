@@ -1,0 +1,53 @@
+{
+  "content": {
+    "en": {
+      "description": "Big Al’s 200 is a ultramarathon. Location: Franklin, United States. Date: Tuesday, 30 March 2027. Distances: 321.9 km, 160.9 km, 80.5 km. Entry fee: check with the organiser. The start location is marked on the map below.",
+      "summary": "Ultramarathon — Franklin, United States, Tuesday, 30 March 2027"
+    },
+    "pl": {
+      "description": "Big Al’s 200 to ultramaraton. Lokalizacja: Franklin, Stany Zjednoczone. Termin: wtorek, 30 marca 2027. Dystanse: 321.9 km, 160.9 km, 80.5 km. Opłata startowa: sprawdź na stronie organizatora. Miejsce startu zaznaczone na mapie poniżej.",
+      "summary": "Ultramaraton — Franklin, Stany Zjednoczone, wtorek, 30 marca 2027"
+    }
+  },
+  "createdAt": "2026-12-05T15:46:03.055Z",
+  "date": "2027-03-30",
+  "dateStatus": "confirmed",
+  "distances": [
+    "321.9 km",
+    "160.9 km",
+    "80.5 km"
+  ],
+  "endDate": null,
+  "featured": false,
+  "fees": [],
+  "links": [],
+  "location": {
+    "city": "Franklin",
+    "country": "United States",
+    "countryCode": "US",
+    "region": "TN"
+  },
+  "manual": false,
+  "name": "Big Al’s 200",
+  "registrationUrl": "https://ultrasignup.com/register.aspx?did=70287",
+  "slug": "big-al-s-200-us",
+  "source": {
+    "fetchedAt": "2026-12-05T15:46:10.147Z",
+    "id": "ultrasignup",
+    "ref": "15623",
+    "url": "https://ultrasignup.com/register.aspx?did=70287"
+  },
+  "start": {
+    "lat": 35.9932,
+    "lon": -87.0281,
+    "name": null,
+    "precision": "exact"
+  },
+  "tags": [
+    "ultra",
+    "ultrasignup"
+  ],
+  "type": "ultra",
+  "updatedAt": "2026-12-05T15:46:03.055Z",
+  "website": "http://www.bmfjevents.com"
+}

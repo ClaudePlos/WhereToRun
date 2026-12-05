@@ -10,14 +10,14 @@
     }
   },
   "createdAt": "2026-09-03T22:37:31.083Z",
-  "date": "2026-10-09",
+  "date": "2027-04-02",
   "dateStatus": "confirmed",
   "distances": [
     "Group Runs Only",
     "Tent Camping",
     "RV Site (Electric Hookup)"
   ],
-  "endDate": "2026-10-11",
+  "endDate": "2027-04-04",
   "featured": false,
   "fees": [],
   "links": [],
@@ -29,13 +29,13 @@
   },
   "manual": false,
   "name": "Cloudland Canyon Campout",
-  "registrationUrl": "https://ultrasignup.com/register.aspx?did=68150",
+  "registrationUrl": "https://ultrasignup.com/register.aspx?did=69901",
   "slug": "cloudland-canyon-campout-us",
   "source": {
-    "fetchedAt": "2026-09-03T22:37:39.052Z",
+    "fetchedAt": "2026-12-05T15:46:10.147Z",
     "id": "ultrasignup",
     "ref": "20841",
-    "url": "https://ultrasignup.com/register.aspx?did=68150"
+    "url": "https://ultrasignup.com/register.aspx?did=69901"
   },
   "start": {
     "lat": 34.8938,
@@ -48,6 +48,6 @@
     "ultrasignup"
   ],
   "type": "trail",
-  "updatedAt": "2026-09-03T22:37:31.083Z",
+  "updatedAt": "2026-12-05T15:46:03.055Z",
   "website": "https://www.wanderingrunner.com"
 }

@@ -1,0 +1,52 @@
+{
+  "content": {
+    "en": {
+      "description": "Black Bear Ultra and Half is a ultramarathon. Location: Littleton, United States. Date: Saturday, 13 November 2027. Distances: u50k, 21.1 km. Entry fee: check with the organiser. The start location is marked on the map below.",
+      "summary": "Ultramarathon — Littleton, United States, Saturday, 13 November 2027"
+    },
+    "pl": {
+      "description": "Black Bear Ultra and Half to ultramaraton. Lokalizacja: Littleton, Stany Zjednoczone. Termin: sobota, 13 listopada 2027. Dystanse: u50k, 21.1 km. Opłata startowa: sprawdź na stronie organizatora. Miejsce startu zaznaczone na mapie poniżej.",
+      "summary": "Ultramaraton — Littleton, Stany Zjednoczone, sobota, 13 listopada 2027"
+    }
+  },
+  "createdAt": "2026-12-05T15:46:03.055Z",
+  "date": "2027-11-13",
+  "dateStatus": "confirmed",
+  "distances": [
+    "u50k",
+    "21.1 km"
+  ],
+  "endDate": null,
+  "featured": false,
+  "fees": [],
+  "links": [],
+  "location": {
+    "city": "Littleton",
+    "country": "United States",
+    "countryCode": "US",
+    "region": "CO"
+  },
+  "manual": false,
+  "name": "Black Bear Ultra and Half",
+  "registrationUrl": "https://ultrasignup.com/register.aspx?eid=21477",
+  "slug": "black-bear-ultra-and-half-us",
+  "source": {
+    "fetchedAt": "2026-12-05T15:46:11.028Z",
+    "id": "runraceusa",
+    "ref": "black-bear-ultra-and-half-co",
+    "url": "https://ultrasignup.com/register.aspx?eid=21477"
+  },
+  "start": {
+    "lat": 39.55,
+    "lon": -105.1,
+    "name": null,
+    "precision": "exact"
+  },
+  "tags": [
+    "runraceusa",
+    "ultra"
+  ],
+  "type": "ultra",
+  "updatedAt": "2026-12-05T15:46:03.055Z",
+  "website": "https://ultrasignup.com/register.aspx?eid=21477"
+}

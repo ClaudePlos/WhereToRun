@@ -10,7 +10,7 @@
     }
   },
   "createdAt": "2026-09-05T22:03:13.980Z",
-  "date": "2026-09-06",
+  "date": "2027-09-05",
   "dateStatus": "confirmed",
   "distances": [
     "42.2 km",
@@ -32,7 +32,7 @@
   "registrationUrl": "https://runsignup.com/Race/WI/Minocqua/NoFrillsMarathon?aflt_token=mBX3jPRzwidCz6YqBWNr5yajv4IQmFEf",
   "slug": "minocqua-no-frills-marathon-us",
   "source": {
-    "fetchedAt": "2026-09-05T22:03:20.719Z",
+    "fetchedAt": "2026-12-05T15:46:11.028Z",
     "id": "runraceusa",
     "ref": "minocqua-no-frills-marathon-wi",
     "url": "https://runsignup.com/Race/WI/Minocqua/NoFrillsMarathon?aflt_token=mBX3jPRzwidCz6YqBWNr5yajv4IQmFEf"
@@ -48,6 +48,6 @@
     "runraceusa"
   ],
   "type": "road",
-  "updatedAt": "2026-09-05T22:03:13.980Z",
+  "updatedAt": "2026-12-05T15:46:03.055Z",
   "website": "https://runsignup.com/Race/WI/Minocqua/NoFrillsMarathon?aflt_token=mBX3jPRzwidCz6YqBWNr5yajv4IQmFEf"
 }

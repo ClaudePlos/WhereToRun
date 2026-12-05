@@ -1,0 +1,52 @@
+{
+  "content": {
+    "en": {
+      "description": "Bears Ears Marathon and Half is a road race. Location: Blanding, United States. Date: Saturday, 6 November 2027. Distances: 21.1 km, 42.2 km. Entry fee: check with the organiser. The start location is marked on the map below.",
+      "summary": "Road race — Blanding, United States, Saturday, 6 November 2027"
+    },
+    "pl": {
+      "description": "Bears Ears Marathon and Half to bieg uliczny. Lokalizacja: Blanding, Stany Zjednoczone. Termin: sobota, 6 listopada 2027. Dystanse: 21.1 km, 42.2 km. Opłata startowa: sprawdź na stronie organizatora. Miejsce startu zaznaczone na mapie poniżej.",
+      "summary": "Bieg uliczny — Blanding, Stany Zjednoczone, sobota, 6 listopada 2027"
+    }
+  },
+  "createdAt": "2026-12-05T15:46:03.055Z",
+  "date": "2027-11-06",
+  "dateStatus": "confirmed",
+  "distances": [
+    "21.1 km",
+    "42.2 km"
+  ],
+  "endDate": null,
+  "featured": false,
+  "fees": [],
+  "links": [],
+  "location": {
+    "city": "Blanding",
+    "country": "United States",
+    "countryCode": "US",
+    "region": "UT"
+  },
+  "manual": false,
+  "name": "Bears Ears Marathon and Half",
+  "registrationUrl": "https://brooksee.raceentry.com/bears-ears-marathon-and-half/race-information",
+  "slug": "bears-ears-marathon-and-half-us",
+  "source": {
+    "fetchedAt": "2026-12-05T15:46:11.028Z",
+    "id": "runraceusa",
+    "ref": "bears-ears-marathon-and-half-ut",
+    "url": "https://brooksee.raceentry.com/bears-ears-marathon-and-half/race-information"
+  },
+  "start": {
+    "lat": 37.59,
+    "lon": -109.49,
+    "name": null,
+    "precision": "exact"
+  },
+  "tags": [
+    "road",
+    "runraceusa"
+  ],
+  "type": "road",
+  "updatedAt": "2026-12-05T15:46:03.055Z",
+  "website": "https://brooksee.raceentry.com/bears-ears-marathon-and-half/race-information"
+}

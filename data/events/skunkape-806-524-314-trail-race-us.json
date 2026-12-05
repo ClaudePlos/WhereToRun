@@ -1,0 +1,54 @@
+{
+  "content": {
+    "en": {
+      "description": "SkunkApe 806/524/314 Trail Race is a ultramarathon. Location: Dixon, United States. Date: Saturday, 27 March 2027. Distances: 806 h, 806Relay, 524 h, 314 h. Entry fee: check with the organiser. The start location is marked on the map below.",
+      "summary": "Ultramarathon — Dixon, United States, Saturday, 27 March 2027"
+    },
+    "pl": {
+      "description": "SkunkApe 806/524/314 Trail Race to ultramaraton. Lokalizacja: Dixon, Stany Zjednoczone. Termin: sobota, 27 marca 2027. Dystanse: 806 h, 806Relay, 524 h, 314 h. Opłata startowa: sprawdź na stronie organizatora. Miejsce startu zaznaczone na mapie poniżej.",
+      "summary": "Ultramaraton — Dixon, Stany Zjednoczone, sobota, 27 marca 2027"
+    }
+  },
+  "createdAt": "2026-12-05T15:46:03.055Z",
+  "date": "2027-03-27",
+  "dateStatus": "confirmed",
+  "distances": [
+    "806 h",
+    "806Relay",
+    "524 h",
+    "314 h"
+  ],
+  "endDate": null,
+  "featured": false,
+  "fees": [],
+  "links": [],
+  "location": {
+    "city": "Dixon",
+    "country": "United States",
+    "countryCode": "US",
+    "region": "IL"
+  },
+  "manual": false,
+  "name": "SkunkApe 806/524/314 Trail Race",
+  "registrationUrl": "https://ultrasignup.com/register.aspx?did=66178",
+  "slug": "skunkape-806-524-314-trail-race-us",
+  "source": {
+    "fetchedAt": "2026-12-05T15:46:10.147Z",
+    "id": "ultrasignup",
+    "ref": "8640",
+    "url": "https://ultrasignup.com/register.aspx?did=66178"
+  },
+  "start": {
+    "lat": 41.8945,
+    "lon": -89.4859,
+    "name": null,
+    "precision": "exact"
+  },
+  "tags": [
+    "ultra",
+    "ultrasignup"
+  ],
+  "type": "ultra",
+  "updatedAt": "2026-12-05T15:46:03.055Z",
+  "website": "https://www.facebook.com/meadowsmonster/"
+}

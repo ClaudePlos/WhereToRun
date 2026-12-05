@@ -13,6 +13,7 @@
   "date": "2027-04-03",
   "dateStatus": "confirmed",
   "distances": [
+    "u100k",
     "u100m",
     "u50m",
     "u50k"
@@ -32,7 +33,7 @@
   "registrationUrl": "https://ultrasignup.com/register.aspx?eid=21387",
   "slug": "tampa-bay-ultra-fest-us",
   "source": {
-    "fetchedAt": "2026-11-28T15:40:38.987Z",
+    "fetchedAt": "2026-12-05T15:46:11.028Z",
     "id": "runraceusa",
     "ref": "tampa-bay-ultra-fest-fl",
     "url": "https://ultrasignup.com/register.aspx?eid=21387"
@@ -48,6 +49,6 @@
     "ultra"
   ],
   "type": "ultra",
-  "updatedAt": "2026-11-28T15:40:30.630Z",
+  "updatedAt": "2026-12-05T15:46:03.055Z",
   "website": "https://ultrasignup.com/register.aspx?eid=21387"
 }

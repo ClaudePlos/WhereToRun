@@ -1,0 +1,49 @@
+{
+  "content": {
+    "en": {
+      "description": "First Ever First Annual World's Shortest St. Patrick's Zero K Sponsored by Michelob Ultra is a ultramarathon. Location: Hot Springs, United States. Date: Wednesday, 17 March 2027. Entry fee: check with the organiser. The start location is marked on the map below.",
+      "summary": "Ultramarathon — Hot Springs, United States, Wednesday, 17 March 2027"
+    },
+    "pl": {
+      "description": "First Ever First Annual World's Shortest St. Patrick's Zero K Sponsored by Michelob Ultra to ultramaraton. Lokalizacja: Hot Springs, Stany Zjednoczone. Termin: środa, 17 marca 2027. Opłata startowa: sprawdź na stronie organizatora. Miejsce startu zaznaczone na mapie poniżej.",
+      "summary": "Ultramaraton — Hot Springs, Stany Zjednoczone, środa, 17 marca 2027"
+    }
+  },
+  "createdAt": "2026-12-05T15:46:03.055Z",
+  "date": "2027-03-17",
+  "dateStatus": "confirmed",
+  "distances": [],
+  "endDate": null,
+  "featured": false,
+  "fees": [],
+  "links": [],
+  "location": {
+    "city": "Hot Springs",
+    "country": "United States",
+    "countryCode": "US",
+    "region": "AR"
+  },
+  "manual": false,
+  "name": "First Ever First Annual World's Shortest St. Patrick's Zero K Sponsored by Michelob Ultra",
+  "registrationUrl": "https://runsignup.com/Race/AR/HotSprings/StPatricksDayZeroK?aflt_token=mBX3jPRzwidCz6YqBWNr5yajv4IQmFEf",
+  "slug": "first-ever-first-annual-world-s-shortest-st-patrick-s-zero-k-sponsored-by-michel",
+  "source": {
+    "fetchedAt": "2026-12-05T15:46:11.028Z",
+    "id": "runraceusa",
+    "ref": "first-ever-first-annual-world-s-shortest-st-patrick-s-zero-k",
+    "url": "https://runsignup.com/Race/AR/HotSprings/StPatricksDayZeroK?aflt_token=mBX3jPRzwidCz6YqBWNr5yajv4IQmFEf"
+  },
+  "start": {
+    "lat": 34.53,
+    "lon": -92.96,
+    "name": null,
+    "precision": "exact"
+  },
+  "tags": [
+    "runraceusa",
+    "ultra"
+  ],
+  "type": "ultra",
+  "updatedAt": "2026-12-05T15:46:03.055Z",
+  "website": "https://runsignup.com/Race/AR/HotSprings/StPatricksDayZeroK?aflt_token=mBX3jPRzwidCz6YqBWNr5yajv4IQmFEf"
+}

@@ -1,0 +1,51 @@
+{
+  "content": {
+    "en": {
+      "description": "Yubaneer is a ultramarathon. Location: Nevada City, United States. Date: 1 April 2027 – 30 April 2027. Distances: 80.5 km. Entry fee: check with the organiser. The start location is marked on the map below.",
+      "summary": "Ultramarathon — Nevada City, United States, 1 April 2027 – 30 April 2027"
+    },
+    "pl": {
+      "description": "Yubaneer to ultramaraton. Lokalizacja: Nevada City, Stany Zjednoczone. Termin: 1 kwietnia 2027 – 30 kwietnia 2027. Dystanse: 80.5 km. Opłata startowa: sprawdź na stronie organizatora. Miejsce startu zaznaczone na mapie poniżej.",
+      "summary": "Ultramaraton — Nevada City, Stany Zjednoczone, 1 kwietnia 2027 – 30 kwietnia 2027"
+    }
+  },
+  "createdAt": "2026-12-05T15:46:03.055Z",
+  "date": "2027-04-01",
+  "dateStatus": "confirmed",
+  "distances": [
+    "80.5 km"
+  ],
+  "endDate": "2027-04-30",
+  "featured": false,
+  "fees": [],
+  "links": [],
+  "location": {
+    "city": "Nevada City",
+    "country": "United States",
+    "countryCode": "US",
+    "region": "CA"
+  },
+  "manual": false,
+  "name": "Yubaneer",
+  "registrationUrl": "https://ultrasignup.com/register.aspx?did=68032",
+  "slug": "yubaneer-us",
+  "source": {
+    "fetchedAt": "2026-12-05T15:46:10.147Z",
+    "id": "ultrasignup",
+    "ref": "18722",
+    "url": "https://ultrasignup.com/register.aspx?did=68032"
+  },
+  "start": {
+    "lat": 39.2695,
+    "lon": -121.018,
+    "name": null,
+    "precision": "exact"
+  },
+  "tags": [
+    "ultra",
+    "ultrasignup"
+  ],
+  "type": "ultra",
+  "updatedAt": "2026-12-05T15:46:03.055Z",
+  "website": "https://skybreakerracing.com/events"
+}

@@ -10,7 +10,7 @@
     }
   },
   "createdAt": "2026-09-01T22:35:48.497Z",
-  "date": "2026-09-12",
+  "date": "2027-03-05",
   "dateStatus": "confirmed",
   "distances": [
     "85.3 km",
@@ -28,13 +28,13 @@
   },
   "manual": false,
   "name": "PDX 50-50",
-  "registrationUrl": "https://ultrasignup.com/register.aspx?did=67321",
+  "registrationUrl": "https://ultrasignup.com/register.aspx?did=70500",
   "slug": "pdx-50-50-us",
   "source": {
-    "fetchedAt": "2026-09-01T22:35:55.959Z",
+    "fetchedAt": "2026-12-05T15:46:10.147Z",
     "id": "ultrasignup",
     "ref": "16022",
-    "url": "https://ultrasignup.com/register.aspx?did=67321"
+    "url": "https://ultrasignup.com/register.aspx?did=70500"
   },
   "start": {
     "lat": 45.4986,
@@ -47,6 +47,6 @@
     "ultrasignup"
   ],
   "type": "ultra",
-  "updatedAt": "2026-09-01T22:35:48.497Z",
+  "updatedAt": "2026-12-05T15:46:03.055Z",
   "website": "https://sites.google.com/view/runpacifica/home"
 }

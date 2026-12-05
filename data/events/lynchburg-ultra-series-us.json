@@ -10,7 +10,7 @@
     }
   },
   "createdAt": "2026-09-10T17:00:18.063Z",
-  "date": "2026-11-01",
+  "date": "2027-02-13",
   "dateStatus": "confirmed",
   "distances": [
     "ultra"
@@ -30,7 +30,7 @@
   "registrationUrl": "https://ultrasignup.com/register.aspx?eid=15947",
   "slug": "lynchburg-ultra-series-us",
   "source": {
-    "fetchedAt": "2026-09-10T17:00:29.573Z",
+    "fetchedAt": "2026-12-05T15:46:11.028Z",
     "id": "runraceusa",
     "ref": "lynchburg-ultra-series-va",
     "url": "https://ultrasignup.com/register.aspx?eid=15947"
@@ -46,6 +46,6 @@
     "ultra"
   ],
   "type": "ultra",
-  "updatedAt": "2026-09-10T17:00:18.063Z",
+  "updatedAt": "2026-12-05T15:46:03.055Z",
   "website": "https://ultrasignup.com/register.aspx?eid=15947"
 }

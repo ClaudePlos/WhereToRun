@@ -1,0 +1,53 @@
+{
+  "content": {
+    "en": {
+      "description": "Great Shasta Rail Trail is a ultramarathon. Location: McCloud, United States. Date: Saturday, 27 March 2027. Distances: 50 km, 30 km, 10 km. Entry fee: check with the organiser. The start location is marked on the map below.",
+      "summary": "Ultramarathon — McCloud, United States, Saturday, 27 March 2027"
+    },
+    "pl": {
+      "description": "Great Shasta Rail Trail to ultramaraton. Lokalizacja: McCloud, Stany Zjednoczone. Termin: sobota, 27 marca 2027. Dystanse: 50 km, 30 km, 10 km. Opłata startowa: sprawdź na stronie organizatora. Miejsce startu zaznaczone na mapie poniżej.",
+      "summary": "Ultramaraton — McCloud, Stany Zjednoczone, sobota, 27 marca 2027"
+    }
+  },
+  "createdAt": "2026-12-05T15:46:03.055Z",
+  "date": "2027-03-27",
+  "dateStatus": "confirmed",
+  "distances": [
+    "50 km",
+    "30 km",
+    "10 km"
+  ],
+  "endDate": null,
+  "featured": false,
+  "fees": [],
+  "links": [],
+  "location": {
+    "city": "McCloud",
+    "country": "United States",
+    "countryCode": "US",
+    "region": "CA"
+  },
+  "manual": false,
+  "name": "Great Shasta Rail Trail",
+  "registrationUrl": "https://ultrasignup.com/register.aspx?did=68568",
+  "slug": "great-shasta-rail-trail-us",
+  "source": {
+    "fetchedAt": "2026-12-05T15:46:10.147Z",
+    "id": "ultrasignup",
+    "ref": "15635",
+    "url": "https://ultrasignup.com/register.aspx?did=68568"
+  },
+  "start": {
+    "lat": 40.8956,
+    "lon": -121.649,
+    "name": null,
+    "precision": "exact"
+  },
+  "tags": [
+    "ultra",
+    "ultrasignup"
+  ],
+  "type": "ultra",
+  "updatedAt": "2026-12-05T15:46:03.055Z",
+  "website": "https://jeniferrishel.wixsite.com/intermountain-endura"
+}

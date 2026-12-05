@@ -1,0 +1,53 @@
+{
+  "content": {
+    "en": {
+      "description": "Trails To the Sky 50k/30k/10k is a trail race. Location: Glen Gardner, United States. Date: Saturday, 15 May 2027. Distances: u50k, other, 10 km. Entry fee: check with the organiser. The start location is marked on the map below.",
+      "summary": "Trail race — Glen Gardner, United States, Saturday, 15 May 2027"
+    },
+    "pl": {
+      "description": "Trails To the Sky 50k/30k/10k to bieg trailowy. Lokalizacja: Glen Gardner, Stany Zjednoczone. Termin: sobota, 15 maja 2027. Dystanse: u50k, other, 10 km. Opłata startowa: sprawdź na stronie organizatora. Miejsce startu zaznaczone na mapie poniżej.",
+      "summary": "Bieg trailowy — Glen Gardner, Stany Zjednoczone, sobota, 15 maja 2027"
+    }
+  },
+  "createdAt": "2026-12-05T15:46:03.055Z",
+  "date": "2027-05-15",
+  "dateStatus": "confirmed",
+  "distances": [
+    "u50k",
+    "other",
+    "10 km"
+  ],
+  "endDate": null,
+  "featured": false,
+  "fees": [],
+  "links": [],
+  "location": {
+    "city": "Glen Gardner",
+    "country": "United States",
+    "countryCode": "US",
+    "region": "NJ"
+  },
+  "manual": false,
+  "name": "Trails To the Sky 50k/30k/10k",
+  "registrationUrl": "https://ultrasignup.com/register.aspx?eid=18372",
+  "slug": "trails-to-the-sky-50k-30k-10k-us",
+  "source": {
+    "fetchedAt": "2026-12-05T15:46:11.028Z",
+    "id": "runraceusa",
+    "ref": "trails-to-the-sky-50k-30k-10k-nj",
+    "url": "https://ultrasignup.com/register.aspx?eid=18372"
+  },
+  "start": {
+    "lat": 40.7,
+    "lon": -74.89,
+    "name": null,
+    "precision": "exact"
+  },
+  "tags": [
+    "runraceusa",
+    "trail"
+  ],
+  "type": "trail",
+  "updatedAt": "2026-12-05T15:46:03.055Z",
+  "website": "https://ultrasignup.com/register.aspx?eid=18372"
+}

@@ -1,0 +1,51 @@
+{
+  "content": {
+    "en": {
+      "description": "10th Mountain Backyard Ultra is a ultramarathon. Location: Leadville, United States. Date: Saturday, 31 July 2027. Distances: ultra. Entry fee: check with the organiser. The start location is marked on the map below.",
+      "summary": "Ultramarathon — Leadville, United States, Saturday, 31 July 2027"
+    },
+    "pl": {
+      "description": "10th Mountain Backyard Ultra to ultramaraton. Lokalizacja: Leadville, Stany Zjednoczone. Termin: sobota, 31 lipca 2027. Dystanse: ultra. Opłata startowa: sprawdź na stronie organizatora. Miejsce startu zaznaczone na mapie poniżej.",
+      "summary": "Ultramaraton — Leadville, Stany Zjednoczone, sobota, 31 lipca 2027"
+    }
+  },
+  "createdAt": "2026-12-05T15:46:03.055Z",
+  "date": "2027-07-31",
+  "dateStatus": "confirmed",
+  "distances": [
+    "ultra"
+  ],
+  "endDate": null,
+  "featured": false,
+  "fees": [],
+  "links": [],
+  "location": {
+    "city": "Leadville",
+    "country": "United States",
+    "countryCode": "US",
+    "region": "CO"
+  },
+  "manual": false,
+  "name": "10th Mountain Backyard Ultra",
+  "registrationUrl": "https://ultrasignup.com/register.aspx?eid=21478",
+  "slug": "10th-mountain-backyard-ultra-us",
+  "source": {
+    "fetchedAt": "2026-12-05T15:46:11.028Z",
+    "id": "runraceusa",
+    "ref": "10th-mountain-backyard-ultra-co",
+    "url": "https://ultrasignup.com/register.aspx?eid=21478"
+  },
+  "start": {
+    "lat": 39.42,
+    "lon": -106.32,
+    "name": null,
+    "precision": "exact"
+  },
+  "tags": [
+    "runraceusa",
+    "ultra"
+  ],
+  "type": "ultra",
+  "updatedAt": "2026-12-05T15:46:03.055Z",
+  "website": "https://ultrasignup.com/register.aspx?eid=21478"
+}

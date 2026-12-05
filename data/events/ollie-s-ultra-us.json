@@ -10,7 +10,7 @@
     }
   },
   "createdAt": "2026-09-12T16:19:18.598Z",
-  "date": "2026-12-04",
+  "date": "2026-12-05",
   "dateStatus": "confirmed",
   "distances": [
     "ultra"
@@ -30,7 +30,7 @@
   "registrationUrl": "https://ultrasignup.com/register.aspx?eid=15720",
   "slug": "ollie-s-ultra-us",
   "source": {
-    "fetchedAt": "2026-09-12T16:19:26.564Z",
+    "fetchedAt": "2026-12-05T15:46:11.028Z",
     "id": "runraceusa",
     "ref": "ollie-s-ultra-ks",
     "url": "https://ultrasignup.com/register.aspx?eid=15720"
@@ -46,6 +46,6 @@
     "ultra"
   ],
   "type": "ultra",
-  "updatedAt": "2026-09-12T16:19:18.598Z",
+  "updatedAt": "2026-12-05T15:46:03.055Z",
   "website": "https://ultrasignup.com/register.aspx?eid=15720"
 }

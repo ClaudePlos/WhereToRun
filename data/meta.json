@@ -1,7 +1,7 @@
 {
-  "added": 0,
+  "added": 19,
   "dryRun": false,
-  "eventCount": 3216,
+  "eventCount": 3235,
   "geocoding": {
     "capped": 0,
     "errors": 0,
@@ -9,7 +9,7 @@
     "lookups": 0,
     "misses": 0
   },
-  "lastRun": "2026-12-05T02:24:43.317Z",
+  "lastRun": "2026-12-05T15:46:03.055Z",
   "skipped": 7,
   "sources": {
     "ai-discovery": {
@@ -26,7 +26,7 @@
     },
     "runraceusa": {
       "error": null,
-      "fetched": 1309
+      "fetched": 1325
     },
     "runsignup": {
       "error": null,
@@ -34,13 +34,13 @@
     },
     "ultrasignup": {
       "error": null,
-      "fetched": 316
+      "fetched": 317
     },
     "wikidata": {
-      "error": "Wikidata SPARQL returned 502 Bad Gateway",
+      "error": "Wikidata SPARQL returned 504 Gateway Timeout",
       "fetched": 0
     }
   },
-  "unchanged": 1572,
-  "updated": 61
+  "unchanged": 1555,
+  "updated": 76
 }

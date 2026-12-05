@@ -1,0 +1,54 @@
+{
+  "content": {
+    "en": {
+      "description": "Vernal Equinox 48-24-12-8 Hour Run is a ultramarathon. Location: Batavia, United States. Date: 2 April 2027 – 4 April 2027. Distances: 48 h. Entry fee: check with the organiser. The start location is marked on the map below.",
+      "summary": "Ultramarathon — Batavia, United States, 2 April 2027 – 4 April 2027"
+    },
+    "pl": {
+      "description": "Vernal Equinox 48-24-12-8 Hour Run to ultramaraton. Lokalizacja: Batavia, Stany Zjednoczone. Termin: 2 kwietnia 2027 – 4 kwietnia 2027. Dystanse: 48 h. Opłata startowa: sprawdź na stronie organizatora. Miejsce startu zaznaczone na mapie poniżej.",
+      "summary": "Ultramaraton — Batavia, Stany Zjednoczone, 2 kwietnia 2027 – 4 kwietnia 2027"
+    }
+  },
+  "createdAt": "2026-12-05T15:46:03.055Z",
+  "date": "2027-04-03",
+  "dateStatus": "confirmed",
+  "distances": [
+    "24 h",
+    "12hrs Day",
+    "Ruckers 12 Hr",
+    "8 h"
+  ],
+  "endDate": "2027-04-04",
+  "featured": false,
+  "fees": [],
+  "links": [],
+  "location": {
+    "city": "Batavia",
+    "country": "United States",
+    "countryCode": "US",
+    "region": "OH"
+  },
+  "manual": false,
+  "name": "Vernal Equinox 48-24-12-8 Hour Run",
+  "registrationUrl": "https://ultrasignup.com/register.aspx?did=66295",
+  "slug": "vernal-equinox-48-24-12-8-hour-run-us",
+  "source": {
+    "fetchedAt": "2026-12-05T15:46:10.147Z",
+    "id": "ultrasignup",
+    "ref": "12134",
+    "url": "https://ultrasignup.com/register.aspx?did=66295"
+  },
+  "start": {
+    "lat": 39.1625,
+    "lon": -84.1498,
+    "name": null,
+    "precision": "exact"
+  },
+  "tags": [
+    "ultra",
+    "ultrasignup"
+  ],
+  "type": "ultra",
+  "updatedAt": "2026-12-05T15:46:03.055Z",
+  "website": "https://www.facebook.com/empowerultras/"
+}

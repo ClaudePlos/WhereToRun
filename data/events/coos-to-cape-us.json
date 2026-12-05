@@ -13,6 +13,7 @@
   "date": "2027-02-20",
   "dateStatus": "confirmed",
   "distances": [
+    "25 km",
     "50 km"
   ],
   "endDate": null,
@@ -30,7 +31,7 @@
   "registrationUrl": "https://ultrasignup.com/register.aspx?did=69932",
   "slug": "coos-to-cape-us",
   "source": {
-    "fetchedAt": "2026-11-11T14:33:15.119Z",
+    "fetchedAt": "2026-12-05T15:46:10.147Z",
     "id": "ultrasignup",
     "ref": "19682",
     "url": "https://ultrasignup.com/register.aspx?did=69932"
@@ -46,6 +47,6 @@
     "ultrasignup"
   ],
   "type": "ultra",
-  "updatedAt": "2026-11-11T14:33:06.132Z",
+  "updatedAt": "2026-12-05T15:46:03.055Z",
   "website": "https://sites.google.com/view/runpacifica/coos-to-coast"
 }

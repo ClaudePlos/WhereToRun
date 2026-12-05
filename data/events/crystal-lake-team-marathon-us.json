@@ -1,0 +1,51 @@
+{
+  "content": {
+    "en": {
+      "description": "Crystal Lake Team Marathon is a road race. Location: Beulah, United States. Date: Saturday, 14 August 2027. Distances: 42.2 km. Entry fee: check with the organiser. The start location is marked on the map below.",
+      "summary": "Road race — Beulah, United States, Saturday, 14 August 2027"
+    },
+    "pl": {
+      "description": "Crystal Lake Team Marathon to bieg uliczny. Lokalizacja: Beulah, Stany Zjednoczone. Termin: sobota, 14 sierpnia 2027. Dystanse: 42.2 km. Opłata startowa: sprawdź na stronie organizatora. Miejsce startu zaznaczone na mapie poniżej.",
+      "summary": "Bieg uliczny — Beulah, Stany Zjednoczone, sobota, 14 sierpnia 2027"
+    }
+  },
+  "createdAt": "2026-12-05T15:46:03.055Z",
+  "date": "2027-08-14",
+  "dateStatus": "confirmed",
+  "distances": [
+    "42.2 km"
+  ],
+  "endDate": null,
+  "featured": false,
+  "fees": [],
+  "links": [],
+  "location": {
+    "city": "Beulah",
+    "country": "United States",
+    "countryCode": "US",
+    "region": "MI"
+  },
+  "manual": false,
+  "name": "Crystal Lake Team Marathon",
+  "registrationUrl": "https://runsignup.com/Race/MI/Beulah/CrystalLakeTeamMarathon?aflt_token=mBX3jPRzwidCz6YqBWNr5yajv4IQmFEf",
+  "slug": "crystal-lake-team-marathon-us",
+  "source": {
+    "fetchedAt": "2026-12-05T15:46:11.028Z",
+    "id": "runraceusa",
+    "ref": "crystal-lake-team-marathon-mi",
+    "url": "https://runsignup.com/Race/MI/Beulah/CrystalLakeTeamMarathon?aflt_token=mBX3jPRzwidCz6YqBWNr5yajv4IQmFEf"
+  },
+  "start": {
+    "lat": 44.63,
+    "lon": -86,
+    "name": null,
+    "precision": "exact"
+  },
+  "tags": [
+    "road",
+    "runraceusa"
+  ],
+  "type": "road",
+  "updatedAt": "2026-12-05T15:46:03.055Z",
+  "website": "https://runsignup.com/Race/MI/Beulah/CrystalLakeTeamMarathon?aflt_token=mBX3jPRzwidCz6YqBWNr5yajv4IQmFEf"
+}

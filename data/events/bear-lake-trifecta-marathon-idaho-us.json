@@ -1,0 +1,52 @@
+{
+  "content": {
+    "en": {
+      "description": "Bear Lake Trifecta Marathon - Idaho is a road race. Location: Saint Charles, United States. Date: Friday, 4 June 2027. Distances: 21.1 km, 42.2 km. Entry fee: check with the organiser. The start location is marked on the map below.",
+      "summary": "Road race — Saint Charles, United States, Friday, 4 June 2027"
+    },
+    "pl": {
+      "description": "Bear Lake Trifecta Marathon - Idaho to bieg uliczny. Lokalizacja: Saint Charles, Stany Zjednoczone. Termin: piątek, 4 czerwca 2027. Dystanse: 21.1 km, 42.2 km. Opłata startowa: sprawdź na stronie organizatora. Miejsce startu zaznaczone na mapie poniżej.",
+      "summary": "Bieg uliczny — Saint Charles, Stany Zjednoczone, piątek, 4 czerwca 2027"
+    }
+  },
+  "createdAt": "2026-12-05T15:46:03.055Z",
+  "date": "2027-06-04",
+  "dateStatus": "confirmed",
+  "distances": [
+    "21.1 km",
+    "42.2 km"
+  ],
+  "endDate": null,
+  "featured": false,
+  "fees": [],
+  "links": [],
+  "location": {
+    "city": "Saint Charles",
+    "country": "United States",
+    "countryCode": "US",
+    "region": "ID"
+  },
+  "manual": false,
+  "name": "Bear Lake Trifecta Marathon - Idaho",
+  "registrationUrl": "https://triutah.raceentry.com/bear-lake-trifecta-marathon-idaho/race-information",
+  "slug": "bear-lake-trifecta-marathon-idaho-us",
+  "source": {
+    "fetchedAt": "2026-12-05T15:46:11.028Z",
+    "id": "runraceusa",
+    "ref": "bear-lake-trifecta-marathon-idaho-id",
+    "url": "https://triutah.raceentry.com/bear-lake-trifecta-marathon-idaho/race-information"
+  },
+  "start": {
+    "lat": 42.11,
+    "lon": -111.39,
+    "name": null,
+    "precision": "exact"
+  },
+  "tags": [
+    "road",
+    "runraceusa"
+  ],
+  "type": "road",
+  "updatedAt": "2026-12-05T15:46:03.055Z",
+  "website": "https://triutah.raceentry.com/bear-lake-trifecta-marathon-idaho/race-information"
+}
