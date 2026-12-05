@@ -13,9 +13,9 @@
   "date": "2027-04-03",
   "dateStatus": "confirmed",
   "distances": [
-    "u50k",
-    "other",
-    "10 km"
+    "50 km",
+    "25 km",
+    "9.7 km"
   ],
   "endDate": null,
   "featured": false,
@@ -29,25 +29,25 @@
   },
   "manual": false,
   "name": "Oak Mountain 50K",
-  "registrationUrl": "https://ultrasignup.com/register.aspx?eid=31",
+  "registrationUrl": "https://ultrasignup.com/register.aspx?did=66260",
   "slug": "oak-mountain-50k-us",
   "source": {
-    "fetchedAt": "2026-09-17T11:51:15.210Z",
-    "id": "runraceusa",
-    "ref": "oak-mountain-50k-al",
-    "url": "https://ultrasignup.com/register.aspx?eid=31"
+    "fetchedAt": "2026-12-05T21:17:26.526Z",
+    "id": "ultrasignup",
+    "ref": "31",
+    "url": "https://ultrasignup.com/register.aspx?did=66260"
   },
   "start": {
-    "lat": 33.32,
-    "lon": -86.75,
+    "lat": 33.3219,
+    "lon": -86.7515,
     "name": null,
     "precision": "exact"
   },
   "tags": [
-    "runraceusa",
-    "trail"
+    "ultra",
+    "ultrasignup"
   ],
-  "type": "trail",
-  "updatedAt": "2026-09-17T11:51:05.899Z",
-  "website": "https://ultrasignup.com/register.aspx?eid=31"
+  "type": "ultra",
+  "updatedAt": "2026-12-05T21:17:19.987Z",
+  "website": "https://www.pinhotitrailseries.com/oak-mountain"
 }

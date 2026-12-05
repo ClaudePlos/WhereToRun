@@ -13,7 +13,7 @@
   "date": "2027-04-03",
   "dateStatus": "confirmed",
   "distances": [
-    "other",
+    "36M Challenge",
     "42.2 km"
   ],
   "endDate": null,
@@ -28,25 +28,25 @@
   },
   "manual": false,
   "name": "Mt Mitchell Challenge and Black Mountain Marathon",
-  "registrationUrl": "https://ultrasignup.com/register.aspx?eid=123",
+  "registrationUrl": "https://ultrasignup.com/register.aspx?did=66187",
   "slug": "mt-mitchell-challenge-and-black-mountain-marathon-us",
   "source": {
-    "fetchedAt": "2026-09-17T11:51:15.210Z",
-    "id": "runraceusa",
-    "ref": "mt-mitchell-challenge-and-black-mountain-marathon-nc",
-    "url": "https://ultrasignup.com/register.aspx?eid=123"
+    "fetchedAt": "2026-12-05T21:17:26.526Z",
+    "id": "ultrasignup",
+    "ref": "123",
+    "url": "https://ultrasignup.com/register.aspx?did=66187"
   },
   "start": {
-    "lat": 35.62,
-    "lon": -82.32,
+    "lat": 35.6158,
+    "lon": -82.3203,
     "name": null,
     "precision": "exact"
   },
   "tags": [
-    "runraceusa",
-    "trail"
+    "trail",
+    "ultrasignup"
   ],
   "type": "trail",
-  "updatedAt": "2026-09-17T11:51:05.899Z",
-  "website": "https://ultrasignup.com/register.aspx?eid=123"
+  "updatedAt": "2026-12-05T21:17:19.987Z",
+  "website": "https://blackmountainmarathon.com"
 }
