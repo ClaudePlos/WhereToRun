@@ -1,0 +1,52 @@
+{
+  "content": {
+    "en": {
+      "description": "Maine Coast Marathon & 5K is a road race. Location: Wells, United States. Date: Sunday, 2 May 2027. Distances: 42.2 km, 5 km. Entry fee: check with the organiser. The start location is marked on the map below.",
+      "summary": "Road race — Wells, United States, Sunday, 2 May 2027"
+    },
+    "pl": {
+      "description": "Maine Coast Marathon & 5K to bieg uliczny. Lokalizacja: Wells, Stany Zjednoczone. Termin: niedziela, 2 maja 2027. Dystanse: 42.2 km, 5 km. Opłata startowa: sprawdź na stronie organizatora. Miejsce startu zaznaczone na mapie poniżej.",
+      "summary": "Bieg uliczny — Wells, Stany Zjednoczone, niedziela, 2 maja 2027"
+    }
+  },
+  "createdAt": "2026-12-06T15:47:54.372Z",
+  "date": "2027-05-02",
+  "dateStatus": "confirmed",
+  "distances": [
+    "42.2 km",
+    "5 km"
+  ],
+  "endDate": null,
+  "featured": false,
+  "fees": [],
+  "links": [],
+  "location": {
+    "city": "Wells",
+    "country": "United States",
+    "countryCode": "US",
+    "region": "ME"
+  },
+  "manual": false,
+  "name": "Maine Coast Marathon & 5K",
+  "registrationUrl": "https://www.mainecoastmarathon.com/",
+  "slug": "maine-coast-marathon-5k-us",
+  "source": {
+    "fetchedAt": "2026-12-06T15:48:03.500Z",
+    "id": "runraceusa",
+    "ref": "maine-coast-marathon-5k-me",
+    "url": "https://www.mainecoastmarathon.com/"
+  },
+  "start": {
+    "lat": 43.31,
+    "lon": -70.6,
+    "name": null,
+    "precision": "exact"
+  },
+  "tags": [
+    "road",
+    "runraceusa"
+  ],
+  "type": "road",
+  "updatedAt": "2026-12-06T15:47:54.372Z",
+  "website": "https://www.mainecoastmarathon.com/"
+}

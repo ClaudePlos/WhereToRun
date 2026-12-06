@@ -1,0 +1,52 @@
+{
+  "content": {
+    "en": {
+      "description": "Soggy Bottoms Back Yard Ultra is a ultramarathon. Location: Lincolnton, United States. Date: Saturday, 10 April 2027. Distances: u50k, 21.1 km. Entry fee: check with the organiser. The start location is marked on the map below.",
+      "summary": "Ultramarathon — Lincolnton, United States, Saturday, 10 April 2027"
+    },
+    "pl": {
+      "description": "Soggy Bottoms Back Yard Ultra to ultramaraton. Lokalizacja: Lincolnton, Stany Zjednoczone. Termin: sobota, 10 kwietnia 2027. Dystanse: u50k, 21.1 km. Opłata startowa: sprawdź na stronie organizatora. Miejsce startu zaznaczone na mapie poniżej.",
+      "summary": "Ultramaraton — Lincolnton, Stany Zjednoczone, sobota, 10 kwietnia 2027"
+    }
+  },
+  "createdAt": "2026-12-06T15:47:54.372Z",
+  "date": "2027-04-10",
+  "dateStatus": "confirmed",
+  "distances": [
+    "u50k",
+    "21.1 km"
+  ],
+  "endDate": null,
+  "featured": false,
+  "fees": [],
+  "links": [],
+  "location": {
+    "city": "Lincolnton",
+    "country": "United States",
+    "countryCode": "US",
+    "region": "NC"
+  },
+  "manual": false,
+  "name": "Soggy Bottoms Back Yard Ultra",
+  "registrationUrl": "https://runsignup.com/Race/NC/Lincolnton/SoggyBottomsBackYardUltra?aflt_token=mBX3jPRzwidCz6YqBWNr5yajv4IQmFEf",
+  "slug": "soggy-bottoms-back-yard-ultra-us",
+  "source": {
+    "fetchedAt": "2026-12-06T15:48:03.500Z",
+    "id": "runraceusa",
+    "ref": "soggy-bottoms-back-yard-ultra-nc",
+    "url": "https://runsignup.com/Race/NC/Lincolnton/SoggyBottomsBackYardUltra?aflt_token=mBX3jPRzwidCz6YqBWNr5yajv4IQmFEf"
+  },
+  "start": {
+    "lat": 35.49,
+    "lon": -81.18,
+    "name": null,
+    "precision": "exact"
+  },
+  "tags": [
+    "runraceusa",
+    "ultra"
+  ],
+  "type": "ultra",
+  "updatedAt": "2026-12-06T15:47:54.372Z",
+  "website": "https://runsignup.com/Race/NC/Lincolnton/SoggyBottomsBackYardUltra?aflt_token=mBX3jPRzwidCz6YqBWNr5yajv4IQmFEf"
+}

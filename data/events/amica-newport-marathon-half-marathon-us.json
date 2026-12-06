@@ -1,0 +1,52 @@
+{
+  "content": {
+    "en": {
+      "description": "Amica Newport Marathon & Half Marathon is a road race. Location: Newport, United States. Date: Sunday, 10 October 2027. Distances: 42.2 km, 21.1 km. Entry fee: check with the organiser. The start location is marked on the map below.",
+      "summary": "Road race — Newport, United States, Sunday, 10 October 2027"
+    },
+    "pl": {
+      "description": "Amica Newport Marathon & Half Marathon to bieg uliczny. Lokalizacja: Newport, Stany Zjednoczone. Termin: niedziela, 10 października 2027. Dystanse: 42.2 km, 21.1 km. Opłata startowa: sprawdź na stronie organizatora. Miejsce startu zaznaczone na mapie poniżej.",
+      "summary": "Bieg uliczny — Newport, Stany Zjednoczone, niedziela, 10 października 2027"
+    }
+  },
+  "createdAt": "2026-12-06T15:47:54.372Z",
+  "date": "2027-10-10",
+  "dateStatus": "confirmed",
+  "distances": [
+    "42.2 km",
+    "21.1 km"
+  ],
+  "endDate": null,
+  "featured": false,
+  "fees": [],
+  "links": [],
+  "location": {
+    "city": "Newport",
+    "country": "United States",
+    "countryCode": "US",
+    "region": "RI"
+  },
+  "manual": false,
+  "name": "Amica Newport Marathon & Half Marathon",
+  "registrationUrl": "http://www.newportmarathon.com",
+  "slug": "amica-newport-marathon-half-marathon-us",
+  "source": {
+    "fetchedAt": "2026-12-06T15:48:03.500Z",
+    "id": "runraceusa",
+    "ref": "amica-newport-marathon-half-marathon-ri",
+    "url": "http://www.newportmarathon.com"
+  },
+  "start": {
+    "lat": 41.49,
+    "lon": -71.33,
+    "name": null,
+    "precision": "exact"
+  },
+  "tags": [
+    "road",
+    "runraceusa"
+  ],
+  "type": "road",
+  "updatedAt": "2026-12-06T15:47:54.372Z",
+  "website": "http://www.newportmarathon.com"
+}

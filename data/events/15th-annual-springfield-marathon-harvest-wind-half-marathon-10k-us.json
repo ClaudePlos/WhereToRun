@@ -1,0 +1,53 @@
+{
+  "content": {
+    "en": {
+      "description": "15th Annual Springfield Marathon & Harvest Wind Half Marathon & 10K is a road race. Location: New Berlin, United States. Date: Saturday, 6 November 2027. Distances: 42.2 km, 21.1 km, 10 km. Entry fee: check with the organiser. The start location is marked on the map below.",
+      "summary": "Road race — New Berlin, United States, Saturday, 6 November 2027"
+    },
+    "pl": {
+      "description": "15th Annual Springfield Marathon & Harvest Wind Half Marathon & 10K to bieg uliczny. Lokalizacja: New Berlin, Stany Zjednoczone. Termin: sobota, 6 listopada 2027. Dystanse: 42.2 km, 21.1 km, 10 km. Opłata startowa: sprawdź na stronie organizatora. Miejsce startu zaznaczone na mapie poniżej.",
+      "summary": "Bieg uliczny — New Berlin, Stany Zjednoczone, sobota, 6 listopada 2027"
+    }
+  },
+  "createdAt": "2026-12-06T15:47:54.372Z",
+  "date": "2027-11-06",
+  "dateStatus": "confirmed",
+  "distances": [
+    "42.2 km",
+    "21.1 km",
+    "10 km"
+  ],
+  "endDate": null,
+  "featured": false,
+  "fees": [],
+  "links": [],
+  "location": {
+    "city": "New Berlin",
+    "country": "United States",
+    "countryCode": "US",
+    "region": "IL"
+  },
+  "manual": false,
+  "name": "15th Annual Springfield Marathon & Harvest Wind Half Marathon & 10K",
+  "registrationUrl": "https://runsignup.com/Race/IL/NewBerlin/SpringfieldMarathon?aflt_token=mBX3jPRzwidCz6YqBWNr5yajv4IQmFEf",
+  "slug": "15th-annual-springfield-marathon-harvest-wind-half-marathon-10k-us",
+  "source": {
+    "fetchedAt": "2026-12-06T15:48:03.500Z",
+    "id": "runraceusa",
+    "ref": "15th-annual-springfield-marathon-harvest-wind-half-marathon-10k-il",
+    "url": "https://runsignup.com/Race/IL/NewBerlin/SpringfieldMarathon?aflt_token=mBX3jPRzwidCz6YqBWNr5yajv4IQmFEf"
+  },
+  "start": {
+    "lat": 39.77,
+    "lon": -89.86,
+    "name": null,
+    "precision": "exact"
+  },
+  "tags": [
+    "road",
+    "runraceusa"
+  ],
+  "type": "road",
+  "updatedAt": "2026-12-06T15:47:54.372Z",
+  "website": "https://runsignup.com/Race/IL/NewBerlin/SpringfieldMarathon?aflt_token=mBX3jPRzwidCz6YqBWNr5yajv4IQmFEf"
+}

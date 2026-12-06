@@ -1,0 +1,56 @@
+{
+  "content": {
+    "en": {
+      "description": "Shoreline Shenanigans Challenge is a road race. Location: Provo, United States. Date: Saturday, 3 April 2027. Distances: 5 km, 10 km, 21.1 km, 42.2 km, u50k, u50m. Entry fee: check with the organiser. The start location is marked on the map below.",
+      "summary": "Road race — Provo, United States, Saturday, 3 April 2027"
+    },
+    "pl": {
+      "description": "Shoreline Shenanigans Challenge to bieg uliczny. Lokalizacja: Provo, Stany Zjednoczone. Termin: sobota, 3 kwietnia 2027. Dystanse: 5 km, 10 km, 21.1 km, 42.2 km, u50k, u50m. Opłata startowa: sprawdź na stronie organizatora. Miejsce startu zaznaczone na mapie poniżej.",
+      "summary": "Bieg uliczny — Provo, Stany Zjednoczone, sobota, 3 kwietnia 2027"
+    }
+  },
+  "createdAt": "2026-12-06T15:47:54.372Z",
+  "date": "2027-04-03",
+  "dateStatus": "confirmed",
+  "distances": [
+    "5 km",
+    "10 km",
+    "21.1 km",
+    "42.2 km",
+    "u50k",
+    "u50m"
+  ],
+  "endDate": null,
+  "featured": false,
+  "fees": [],
+  "links": [],
+  "location": {
+    "city": "Provo",
+    "country": "United States",
+    "countryCode": "US",
+    "region": "UT"
+  },
+  "manual": false,
+  "name": "Shoreline Shenanigans Challenge",
+  "registrationUrl": "https://runsignup.com/Race/UT/Provo/ShorelineShenanigansChallenge?aflt_token=mBX3jPRzwidCz6YqBWNr5yajv4IQmFEf",
+  "slug": "shoreline-shenanigans-challenge-us",
+  "source": {
+    "fetchedAt": "2026-12-06T15:48:03.500Z",
+    "id": "runraceusa",
+    "ref": "shoreline-shenanigans-challenge-ut",
+    "url": "https://runsignup.com/Race/UT/Provo/ShorelineShenanigansChallenge?aflt_token=mBX3jPRzwidCz6YqBWNr5yajv4IQmFEf"
+  },
+  "start": {
+    "lat": 40.23,
+    "lon": -111.68,
+    "name": null,
+    "precision": "exact"
+  },
+  "tags": [
+    "road",
+    "runraceusa"
+  ],
+  "type": "road",
+  "updatedAt": "2026-12-06T15:47:54.372Z",
+  "website": "https://runsignup.com/Race/UT/Provo/ShorelineShenanigansChallenge?aflt_token=mBX3jPRzwidCz6YqBWNr5yajv4IQmFEf"
+}

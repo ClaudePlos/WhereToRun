@@ -1,0 +1,52 @@
+{
+  "content": {
+    "en": {
+      "description": "Santa Rosa Marathon 5K & 10K is a road race. Location: Santa Rosa, United States. Date: Saturday, 21 August 2027. Distances: 5 km, 10 km. Entry fee: check with the organiser. The map below shows the host town; check the organiser for the exact start line.",
+      "summary": "Road race — Santa Rosa, United States, Saturday, 21 August 2027"
+    },
+    "pl": {
+      "description": "Santa Rosa Marathon 5K & 10K to bieg uliczny. Lokalizacja: Santa Rosa, Stany Zjednoczone. Termin: sobota, 21 sierpnia 2027. Dystanse: 5 km, 10 km. Opłata startowa: sprawdź na stronie organizatora. Mapa poniżej pokazuje miejscowość — dokładnego miejsca startu szukaj u organizatora.",
+      "summary": "Bieg uliczny — Santa Rosa, Stany Zjednoczone, sobota, 21 sierpnia 2027"
+    }
+  },
+  "createdAt": "2026-12-06T15:47:54.372Z",
+  "date": "2027-08-21",
+  "dateStatus": "confirmed",
+  "distances": [
+    "5 km",
+    "10 km"
+  ],
+  "endDate": null,
+  "featured": false,
+  "fees": [],
+  "links": [],
+  "location": {
+    "city": "Santa Rosa",
+    "country": "United States",
+    "countryCode": "US",
+    "region": "CA"
+  },
+  "manual": false,
+  "name": "Santa Rosa Marathon 5K & 10K",
+  "registrationUrl": "https://santarosamarathon.com/race-details/",
+  "slug": "santa-rosa-marathon-5k-10k-us",
+  "source": {
+    "fetchedAt": "2026-12-06T15:48:03.500Z",
+    "id": "runraceusa",
+    "ref": "santa-rosa-marathon-5k-10k-ca",
+    "url": "https://santarosamarathon.com/race-details/"
+  },
+  "start": {
+    "lat": 38.4399,
+    "lon": -122.7096,
+    "name": null,
+    "precision": "city"
+  },
+  "tags": [
+    "road",
+    "runraceusa"
+  ],
+  "type": "road",
+  "updatedAt": "2026-12-06T15:47:54.372Z",
+  "website": "https://santarosamarathon.com/race-details/"
+}

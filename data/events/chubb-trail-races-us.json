@@ -1,0 +1,54 @@
+{
+  "content": {
+    "en": {
+      "description": "Chubb Trail Races is a ultramarathon. Location: St Louis, United States. Date: Saturday, 3 April 2027. Distances: 50 km, 25 km, 25K RUCK, 12.9 km. Entry fee: check with the organiser. The start location is marked on the map below.",
+      "summary": "Ultramarathon — St Louis, United States, Saturday, 3 April 2027"
+    },
+    "pl": {
+      "description": "Chubb Trail Races to ultramaraton. Lokalizacja: St Louis, Stany Zjednoczone. Termin: sobota, 3 kwietnia 2027. Dystanse: 50 km, 25 km, 25K RUCK, 12.9 km. Opłata startowa: sprawdź na stronie organizatora. Miejsce startu zaznaczone na mapie poniżej.",
+      "summary": "Ultramaraton — St Louis, Stany Zjednoczone, sobota, 3 kwietnia 2027"
+    }
+  },
+  "createdAt": "2026-12-06T15:47:54.372Z",
+  "date": "2027-04-03",
+  "dateStatus": "confirmed",
+  "distances": [
+    "50 km",
+    "25 km",
+    "25K RUCK",
+    "12.9 km"
+  ],
+  "endDate": null,
+  "featured": false,
+  "fees": [],
+  "links": [],
+  "location": {
+    "city": "St Louis",
+    "country": "United States",
+    "countryCode": "US",
+    "region": "MO"
+  },
+  "manual": false,
+  "name": "Chubb Trail Races",
+  "registrationUrl": "https://ultrasignup.com/register.aspx?did=67327",
+  "slug": "chubb-trail-races-us",
+  "source": {
+    "fetchedAt": "2026-12-06T15:48:02.625Z",
+    "id": "ultrasignup",
+    "ref": "171",
+    "url": "https://ultrasignup.com/register.aspx?did=67327"
+  },
+  "start": {
+    "lat": 38.5201,
+    "lon": -90.5815,
+    "name": null,
+    "precision": "exact"
+  },
+  "tags": [
+    "ultra",
+    "ultrasignup"
+  ],
+  "type": "ultra",
+  "updatedAt": "2026-12-06T15:47:54.372Z",
+  "website": "http://www.stlouisultrarunnersgroup.com/"
+}

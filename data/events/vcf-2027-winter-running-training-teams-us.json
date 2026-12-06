@@ -10,7 +10,7 @@
     }
   },
   "createdAt": "2026-09-12T22:15:14.303Z",
-  "date": "2026-12-05",
+  "date": "2027-01-02",
   "dateStatus": "confirmed",
   "distances": [
     "42.2 km",
@@ -31,7 +31,7 @@
   "registrationUrl": "https://runsignup.com/Race/VA/Richmond/VCFWinterRunningTrainingTeam?aflt_token=mBX3jPRzwidCz6YqBWNr5yajv4IQmFEf",
   "slug": "vcf-2027-winter-running-training-teams-us",
   "source": {
-    "fetchedAt": "2026-09-12T22:15:20.576Z",
+    "fetchedAt": "2026-12-06T15:48:03.500Z",
     "id": "runraceusa",
     "ref": "vcf-2027-winter-running-training-teams-va",
     "url": "https://runsignup.com/Race/VA/Richmond/VCFWinterRunningTrainingTeam?aflt_token=mBX3jPRzwidCz6YqBWNr5yajv4IQmFEf"
@@ -47,6 +47,6 @@
     "runraceusa"
   ],
   "type": "road",
-  "updatedAt": "2026-09-12T22:15:14.303Z",
+  "updatedAt": "2026-12-06T15:47:54.372Z",
   "website": "https://runsignup.com/Race/VA/Richmond/VCFWinterRunningTrainingTeam?aflt_token=mBX3jPRzwidCz6YqBWNr5yajv4IQmFEf"
 }

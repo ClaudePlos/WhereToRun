@@ -10,7 +10,7 @@
     }
   },
   "createdAt": "2026-09-12T22:15:14.303Z",
-  "date": "2026-12-05",
+  "date": "2027-01-23",
   "dateStatus": "confirmed",
   "distances": [
     "42.2 km",
@@ -33,7 +33,7 @@
   "registrationUrl": "https://runsignup.com/Race/MI/Kalamazoo/RunCamp?aflt_token=mBX3jPRzwidCz6YqBWNr5yajv4IQmFEf",
   "slug": "run-kalamazoo-run-camp-us",
   "source": {
-    "fetchedAt": "2026-09-12T22:15:20.576Z",
+    "fetchedAt": "2026-12-06T15:48:03.500Z",
     "id": "runraceusa",
     "ref": "run-kalamazoo-run-camp-mi",
     "url": "https://runsignup.com/Race/MI/Kalamazoo/RunCamp?aflt_token=mBX3jPRzwidCz6YqBWNr5yajv4IQmFEf"
@@ -49,6 +49,6 @@
     "runraceusa"
   ],
   "type": "road",
-  "updatedAt": "2026-09-12T22:15:14.303Z",
+  "updatedAt": "2026-12-06T15:47:54.372Z",
   "website": "https://runsignup.com/Race/MI/Kalamazoo/RunCamp?aflt_token=mBX3jPRzwidCz6YqBWNr5yajv4IQmFEf"
 }

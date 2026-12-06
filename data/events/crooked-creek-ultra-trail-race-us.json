@@ -10,7 +10,7 @@
     }
   },
   "createdAt": "2026-09-12T16:19:18.598Z",
-  "date": "2026-12-05",
+  "date": "2026-12-06",
   "dateStatus": "confirmed",
   "distances": [
     "u100m",
@@ -34,7 +34,7 @@
   "registrationUrl": "https://runsignup.com/Race/KY/Shepherdsville/CrookedCreekUltraTrailRace?aflt_token=mBX3jPRzwidCz6YqBWNr5yajv4IQmFEf",
   "slug": "crooked-creek-ultra-trail-race-us",
   "source": {
-    "fetchedAt": "2026-09-12T16:19:26.564Z",
+    "fetchedAt": "2026-12-06T15:48:03.500Z",
     "id": "runraceusa",
     "ref": "crooked-creek-ultra-trail-race-ky",
     "url": "https://runsignup.com/Race/KY/Shepherdsville/CrookedCreekUltraTrailRace?aflt_token=mBX3jPRzwidCz6YqBWNr5yajv4IQmFEf"
@@ -50,6 +50,6 @@
     "ultra"
   ],
   "type": "ultra",
-  "updatedAt": "2026-09-12T16:19:18.598Z",
+  "updatedAt": "2026-12-06T15:47:54.372Z",
   "website": "https://runsignup.com/Race/KY/Shepherdsville/CrookedCreekUltraTrailRace?aflt_token=mBX3jPRzwidCz6YqBWNr5yajv4IQmFEf"
 }

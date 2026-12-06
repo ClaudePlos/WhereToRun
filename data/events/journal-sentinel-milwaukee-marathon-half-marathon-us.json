@@ -1,0 +1,52 @@
+{
+  "content": {
+    "en": {
+      "description": "Journal Sentinel Milwaukee Marathon & Half Marathon is a road race. Location: Milwaukee, United States. Date: Saturday, 10 April 2027. Distances: 42.2 km, 21.1 km. Entry fee: check with the organiser. The start location is marked on the map below.",
+      "summary": "Road race — Milwaukee, United States, Saturday, 10 April 2027"
+    },
+    "pl": {
+      "description": "Journal Sentinel Milwaukee Marathon & Half Marathon to bieg uliczny. Lokalizacja: Milwaukee, Stany Zjednoczone. Termin: sobota, 10 kwietnia 2027. Dystanse: 42.2 km, 21.1 km. Opłata startowa: sprawdź na stronie organizatora. Miejsce startu zaznaczone na mapie poniżej.",
+      "summary": "Bieg uliczny — Milwaukee, Stany Zjednoczone, sobota, 10 kwietnia 2027"
+    }
+  },
+  "createdAt": "2026-12-06T15:47:54.372Z",
+  "date": "2027-04-10",
+  "dateStatus": "confirmed",
+  "distances": [
+    "42.2 km",
+    "21.1 km"
+  ],
+  "endDate": null,
+  "featured": false,
+  "fees": [],
+  "links": [],
+  "location": {
+    "city": "Milwaukee",
+    "country": "United States",
+    "countryCode": "US",
+    "region": "WI"
+  },
+  "manual": false,
+  "name": "Journal Sentinel Milwaukee Marathon & Half Marathon",
+  "registrationUrl": "https://milwaukeemarathon.com/",
+  "slug": "journal-sentinel-milwaukee-marathon-half-marathon-us",
+  "source": {
+    "fetchedAt": "2026-12-06T15:48:03.500Z",
+    "id": "runraceusa",
+    "ref": "journal-sentinel-milwaukee-marathon-half-marathon-wi",
+    "url": "https://milwaukeemarathon.com/"
+  },
+  "start": {
+    "lat": 43.05,
+    "lon": -87.9,
+    "name": null,
+    "precision": "exact"
+  },
+  "tags": [
+    "road",
+    "runraceusa"
+  ],
+  "type": "road",
+  "updatedAt": "2026-12-06T15:47:54.372Z",
+  "website": "https://milwaukeemarathon.com/"
+}

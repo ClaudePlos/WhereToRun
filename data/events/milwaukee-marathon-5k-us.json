@@ -1,0 +1,51 @@
+{
+  "content": {
+    "en": {
+      "description": "Milwaukee Marathon 5K is a road race. Location: Milwaukee, United States. Date: Sunday, 11 April 2027. Distances: 5 km. Entry fee: check with the organiser. The start location is marked on the map below.",
+      "summary": "Road race — Milwaukee, United States, Sunday, 11 April 2027"
+    },
+    "pl": {
+      "description": "Milwaukee Marathon 5K to bieg uliczny. Lokalizacja: Milwaukee, Stany Zjednoczone. Termin: niedziela, 11 kwietnia 2027. Dystanse: 5 km. Opłata startowa: sprawdź na stronie organizatora. Miejsce startu zaznaczone na mapie poniżej.",
+      "summary": "Bieg uliczny — Milwaukee, Stany Zjednoczone, niedziela, 11 kwietnia 2027"
+    }
+  },
+  "createdAt": "2026-12-06T15:47:54.372Z",
+  "date": "2027-04-11",
+  "dateStatus": "confirmed",
+  "distances": [
+    "5 km"
+  ],
+  "endDate": null,
+  "featured": false,
+  "fees": [],
+  "links": [],
+  "location": {
+    "city": "Milwaukee",
+    "country": "United States",
+    "countryCode": "US",
+    "region": "WI"
+  },
+  "manual": false,
+  "name": "Milwaukee Marathon 5K",
+  "registrationUrl": "https://milwaukeemarathon.com/5k/",
+  "slug": "milwaukee-marathon-5k-us",
+  "source": {
+    "fetchedAt": "2026-12-06T15:48:03.500Z",
+    "id": "runraceusa",
+    "ref": "milwaukee-marathon-5k-wi",
+    "url": "https://milwaukeemarathon.com/5k/"
+  },
+  "start": {
+    "lat": 43.05,
+    "lon": -87.96,
+    "name": null,
+    "precision": "exact"
+  },
+  "tags": [
+    "road",
+    "runraceusa"
+  ],
+  "type": "road",
+  "updatedAt": "2026-12-06T15:47:54.372Z",
+  "website": "https://milwaukeemarathon.com/5k/"
+}

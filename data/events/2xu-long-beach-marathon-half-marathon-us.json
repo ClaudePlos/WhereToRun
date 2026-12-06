@@ -1,0 +1,52 @@
+{
+  "content": {
+    "en": {
+      "description": "2XU Long Beach Marathon & Half Marathon is a road race. Location: Long Beach, United States. Date: Sunday, 3 October 2027. Distances: 42.2 km, 21.1 km. Entry fee: check with the organiser. The map below shows the host town; check the organiser for the exact start line.",
+      "summary": "Road race — Long Beach, United States, Sunday, 3 October 2027"
+    },
+    "pl": {
+      "description": "2XU Long Beach Marathon & Half Marathon to bieg uliczny. Lokalizacja: Long Beach, Stany Zjednoczone. Termin: niedziela, 3 października 2027. Dystanse: 42.2 km, 21.1 km. Opłata startowa: sprawdź na stronie organizatora. Mapa poniżej pokazuje miejscowość — dokładnego miejsca startu szukaj u organizatora.",
+      "summary": "Bieg uliczny — Long Beach, Stany Zjednoczone, niedziela, 3 października 2027"
+    }
+  },
+  "createdAt": "2026-12-06T15:47:54.372Z",
+  "date": "2027-10-03",
+  "dateStatus": "confirmed",
+  "distances": [
+    "42.2 km",
+    "21.1 km"
+  ],
+  "endDate": null,
+  "featured": false,
+  "fees": [],
+  "links": [],
+  "location": {
+    "city": "Long Beach",
+    "country": "United States",
+    "countryCode": "US",
+    "region": "CA"
+  },
+  "manual": false,
+  "name": "2XU Long Beach Marathon & Half Marathon",
+  "registrationUrl": "https://www.runlongbeach.com/",
+  "slug": "2xu-long-beach-marathon-half-marathon-us",
+  "source": {
+    "fetchedAt": "2026-12-06T15:48:03.500Z",
+    "id": "runraceusa",
+    "ref": "2xu-long-beach-marathon-half-marathon-ca",
+    "url": "https://www.runlongbeach.com/"
+  },
+  "start": {
+    "lat": 33.782,
+    "lon": -118.1835,
+    "name": null,
+    "precision": "city"
+  },
+  "tags": [
+    "road",
+    "runraceusa"
+  ],
+  "type": "road",
+  "updatedAt": "2026-12-06T15:47:54.372Z",
+  "website": "https://www.runlongbeach.com/"
+}
