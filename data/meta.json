@@ -9,7 +9,7 @@
     "lookups": 0,
     "misses": 0
   },
-  "lastRun": "2026-12-06T21:17:16.430Z",
+  "lastRun": "2026-12-07T01:51:12.078Z",
   "skipped": 7,
   "sources": {
     "ai-discovery": {
@@ -26,7 +26,7 @@
     },
     "runraceusa": {
       "error": null,
-      "fetched": 1310
+      "fetched": 1292
     },
     "runsignup": {
       "error": null,
@@ -37,10 +37,10 @@
       "fetched": 320
     },
     "wikidata": {
-      "error": "Wikidata SPARQL returned 504 Gateway Timeout",
+      "error": "Wikidata SPARQL returned 502 Bad Gateway",
       "fetched": 0
     }
   },
-  "unchanged": 1577,
+  "unchanged": 1559,
   "updated": 61
 }
