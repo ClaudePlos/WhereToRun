@@ -1,0 +1,53 @@
+{
+  "content": {
+    "en": {
+      "description": "LaCrosse Marathon and Half Marathon \"In Training\" Classes is a road race. Location: La Crosse, United States. Date: Monday, 8 February 2027. Distances: 5 km, 21.1 km, 42.2 km. Entry fee: check with the organiser. The map below shows the host town; check the organiser for the exact start line.",
+      "summary": "Road race — La Crosse, United States, Monday, 8 February 2027"
+    },
+    "pl": {
+      "description": "LaCrosse Marathon and Half Marathon \"In Training\" Classes to bieg uliczny. Lokalizacja: La Crosse, Stany Zjednoczone. Termin: poniedziałek, 8 lutego 2027. Dystanse: 5 km, 21.1 km, 42.2 km. Opłata startowa: sprawdź na stronie organizatora. Mapa poniżej pokazuje miejscowość — dokładnego miejsca startu szukaj u organizatora.",
+      "summary": "Bieg uliczny — La Crosse, Stany Zjednoczone, poniedziałek, 8 lutego 2027"
+    }
+  },
+  "createdAt": "2026-12-07T19:54:30.078Z",
+  "date": "2027-02-08",
+  "dateStatus": "confirmed",
+  "distances": [
+    "5 km",
+    "21.1 km",
+    "42.2 km"
+  ],
+  "endDate": null,
+  "featured": false,
+  "fees": [],
+  "links": [],
+  "location": {
+    "city": "La Crosse",
+    "country": "United States",
+    "countryCode": "US",
+    "region": "WI"
+  },
+  "manual": false,
+  "name": "LaCrosse Marathon and Half Marathon \"In Training\" Classes",
+  "registrationUrl": "https://raceroster.com/events/2027/167514/lacrosse-marathon-and-half-marathon-in-training-classes",
+  "slug": "lacrosse-marathon-and-half-marathon-in-training-classes-us",
+  "source": {
+    "fetchedAt": "2026-12-07T19:54:38.947Z",
+    "id": "runraceusa",
+    "ref": "lacrosse-marathon-and-half-marathon-in-training-classes-wi",
+    "url": "https://raceroster.com/events/2027/167514/lacrosse-marathon-and-half-marathon-in-training-classes"
+  },
+  "start": {
+    "lat": 43.8487,
+    "lon": -91.2484,
+    "name": null,
+    "precision": "city"
+  },
+  "tags": [
+    "road",
+    "runraceusa"
+  ],
+  "type": "road",
+  "updatedAt": "2026-12-07T19:54:30.078Z",
+  "website": "https://raceroster.com/events/2027/167514/lacrosse-marathon-and-half-marathon-in-training-classes"
+}

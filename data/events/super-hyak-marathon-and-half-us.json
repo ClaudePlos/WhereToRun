@@ -21,24 +21,24 @@
   "fees": [],
   "links": [],
   "location": {
-    "city": "North Bend",
+    "city": "Snoqualmie Pass",
     "country": "United States",
     "countryCode": "US",
     "region": "WA"
   },
   "manual": false,
   "name": "Super Hyak Marathon and Half",
-  "registrationUrl": "https://runsignup.com/Race/WA/NorthBend/SuperMarathonHalfMarathon?aflt_token=mBX3jPRzwidCz6YqBWNr5yajv4IQmFEf",
+  "registrationUrl": "https://runsignup.com/Race/WA/SnoqualmiePass/SuperMarathonHalfMarathon?aflt_token=mBX3jPRzwidCz6YqBWNr5yajv4IQmFEf",
   "slug": "super-hyak-marathon-and-half-us",
   "source": {
-    "fetchedAt": "2026-09-24T11:56:49.985Z",
+    "fetchedAt": "2026-12-07T19:54:38.947Z",
     "id": "runraceusa",
     "ref": "super-hyak-marathon-and-half-wa",
-    "url": "https://runsignup.com/Race/WA/NorthBend/SuperMarathonHalfMarathon?aflt_token=mBX3jPRzwidCz6YqBWNr5yajv4IQmFEf"
+    "url": "https://runsignup.com/Race/WA/SnoqualmiePass/SuperMarathonHalfMarathon?aflt_token=mBX3jPRzwidCz6YqBWNr5yajv4IQmFEf"
   },
   "start": {
-    "lat": 47.48,
-    "lon": -121.76,
+    "lat": 47.45,
+    "lon": -121.43,
     "name": null,
     "precision": "exact"
   },
@@ -47,6 +47,6 @@
     "runraceusa"
   ],
   "type": "road",
-  "updatedAt": "2026-09-24T11:56:40.673Z",
-  "website": "https://runsignup.com/Race/WA/NorthBend/SuperMarathonHalfMarathon?aflt_token=mBX3jPRzwidCz6YqBWNr5yajv4IQmFEf"
+  "updatedAt": "2026-12-07T19:54:30.078Z",
+  "website": "https://runsignup.com/Race/WA/SnoqualmiePass/SuperMarathonHalfMarathon?aflt_token=mBX3jPRzwidCz6YqBWNr5yajv4IQmFEf"
 }

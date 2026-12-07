@@ -1,0 +1,51 @@
+{
+  "content": {
+    "en": {
+      "description": "Giro di Fremont is a ultramarathon. Location: Fremont, United States. Date: Saturday, 30 January 2027. Distances: 60 km. Entry fee: check with the organiser. The start location is marked on the map below.",
+      "summary": "Ultramarathon — Fremont, United States, Saturday, 30 January 2027"
+    },
+    "pl": {
+      "description": "Giro di Fremont to ultramaraton. Lokalizacja: Fremont, Stany Zjednoczone. Termin: sobota, 30 stycznia 2027. Dystanse: 60 km. Opłata startowa: sprawdź na stronie organizatora. Miejsce startu zaznaczone na mapie poniżej.",
+      "summary": "Ultramaraton — Fremont, Stany Zjednoczone, sobota, 30 stycznia 2027"
+    }
+  },
+  "createdAt": "2026-12-07T19:54:30.078Z",
+  "date": "2027-01-30",
+  "dateStatus": "confirmed",
+  "distances": [
+    "60 km"
+  ],
+  "endDate": null,
+  "featured": false,
+  "fees": [],
+  "links": [],
+  "location": {
+    "city": "Fremont",
+    "country": "United States",
+    "countryCode": "US",
+    "region": "CA"
+  },
+  "manual": false,
+  "name": "Giro di Fremont",
+  "registrationUrl": "https://ultrasignup.com/register.aspx?did=70519",
+  "slug": "giro-di-fremont-us",
+  "source": {
+    "fetchedAt": "2026-12-07T19:54:37.798Z",
+    "id": "ultrasignup",
+    "ref": "16051",
+    "url": "https://ultrasignup.com/register.aspx?did=70519"
+  },
+  "start": {
+    "lat": 37.5035,
+    "lon": -121.912,
+    "name": null,
+    "precision": "exact"
+  },
+  "tags": [
+    "ultra",
+    "ultrasignup"
+  ],
+  "type": "ultra",
+  "updatedAt": "2026-12-07T19:54:30.078Z",
+  "website": "http://www.trailrunners.net/homes/ffa/index.htm"
+}

@@ -1,0 +1,51 @@
+{
+  "content": {
+    "en": {
+      "description": "Big Chief 50K is a road race. Location: Tahoe City, United States. Date: Saturday, 26 June 2027. Distances: ultra. Entry fee: check with the organiser. The start location is marked on the map below.",
+      "summary": "Road race — Tahoe City, United States, Saturday, 26 June 2027"
+    },
+    "pl": {
+      "description": "Big Chief 50K to bieg uliczny. Lokalizacja: Tahoe City, Stany Zjednoczone. Termin: sobota, 26 czerwca 2027. Dystanse: ultra. Opłata startowa: sprawdź na stronie organizatora. Miejsce startu zaznaczone na mapie poniżej.",
+      "summary": "Bieg uliczny — Tahoe City, Stany Zjednoczone, sobota, 26 czerwca 2027"
+    }
+  },
+  "createdAt": "2026-12-07T19:54:30.078Z",
+  "date": "2027-06-26",
+  "dateStatus": "confirmed",
+  "distances": [
+    "ultra"
+  ],
+  "endDate": null,
+  "featured": false,
+  "fees": [],
+  "links": [],
+  "location": {
+    "city": "Tahoe City",
+    "country": "United States",
+    "countryCode": "US",
+    "region": "CA"
+  },
+  "manual": false,
+  "name": "Big Chief 50K",
+  "registrationUrl": "https://bigblueadventure.com/event/big-chief-50k/",
+  "slug": "big-chief-50k-us",
+  "source": {
+    "fetchedAt": "2026-12-07T19:54:38.947Z",
+    "id": "runraceusa",
+    "ref": "big-chief-50k-ca",
+    "url": "https://bigblueadventure.com/event/big-chief-50k/"
+  },
+  "start": {
+    "lat": 39.18,
+    "lon": -120.14,
+    "name": null,
+    "precision": "exact"
+  },
+  "tags": [
+    "road",
+    "runraceusa"
+  ],
+  "type": "road",
+  "updatedAt": "2026-12-07T19:54:30.078Z",
+  "website": "https://bigblueadventure.com/event/big-chief-50k/"
+}

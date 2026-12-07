@@ -1,0 +1,54 @@
+{
+  "content": {
+    "en": {
+      "description": "Dances with Dirt Devil's Lake is a road race. Location: Baraboo, United States. Date: Saturday, 10 July 2027. Distances: 10 km, 21.1 km, 42.2 km, ultra. Entry fee: check with the organiser. The map below shows the host town; check the organiser for the exact start line.",
+      "summary": "Road race — Baraboo, United States, Saturday, 10 July 2027"
+    },
+    "pl": {
+      "description": "Dances with Dirt Devil's Lake to bieg uliczny. Lokalizacja: Baraboo, Stany Zjednoczone. Termin: sobota, 10 lipca 2027. Dystanse: 10 km, 21.1 km, 42.2 km, ultra. Opłata startowa: sprawdź na stronie organizatora. Mapa poniżej pokazuje miejscowość — dokładnego miejsca startu szukaj u organizatora.",
+      "summary": "Bieg uliczny — Baraboo, Stany Zjednoczone, sobota, 10 lipca 2027"
+    }
+  },
+  "createdAt": "2026-12-07T19:54:30.078Z",
+  "date": "2027-07-10",
+  "dateStatus": "confirmed",
+  "distances": [
+    "10 km",
+    "21.1 km",
+    "42.2 km",
+    "ultra"
+  ],
+  "endDate": null,
+  "featured": false,
+  "fees": [],
+  "links": [],
+  "location": {
+    "city": "Baraboo",
+    "country": "United States",
+    "countryCode": "US",
+    "region": "WI"
+  },
+  "manual": false,
+  "name": "Dances with Dirt Devil's Lake",
+  "registrationUrl": "https://organizations.hakuapp.com/sites/organization_sites/f9ac5d06ed4f61c1f9fa",
+  "slug": "dances-with-dirt-devil-s-lake-us",
+  "source": {
+    "fetchedAt": "2026-12-07T19:54:38.947Z",
+    "id": "runraceusa",
+    "ref": "dances-with-dirt-devil-s-lake-wi",
+    "url": "https://organizations.hakuapp.com/sites/organization_sites/f9ac5d06ed4f61c1f9fa"
+  },
+  "start": {
+    "lat": 43.4825,
+    "lon": -89.7462,
+    "name": null,
+    "precision": "city"
+  },
+  "tags": [
+    "road",
+    "runraceusa"
+  ],
+  "type": "road",
+  "updatedAt": "2026-12-07T19:54:30.078Z",
+  "website": "https://organizations.hakuapp.com/sites/organization_sites/f9ac5d06ed4f61c1f9fa"
+}

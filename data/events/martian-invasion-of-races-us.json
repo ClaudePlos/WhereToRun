@@ -1,0 +1,54 @@
+{
+  "content": {
+    "en": {
+      "description": "Martian Invasion of Races is a road race. Location: Dearborn, United States. Date: Saturday, 10 April 2027. Distances: 42.2 km, 21.1 km, 10 km, 5 km. Entry fee: check with the organiser. The start location is marked on the map below.",
+      "summary": "Road race — Dearborn, United States, Saturday, 10 April 2027"
+    },
+    "pl": {
+      "description": "Martian Invasion of Races to bieg uliczny. Lokalizacja: Dearborn, Stany Zjednoczone. Termin: sobota, 10 kwietnia 2027. Dystanse: 42.2 km, 21.1 km, 10 km, 5 km. Opłata startowa: sprawdź na stronie organizatora. Miejsce startu zaznaczone na mapie poniżej.",
+      "summary": "Bieg uliczny — Dearborn, Stany Zjednoczone, sobota, 10 kwietnia 2027"
+    }
+  },
+  "createdAt": "2026-12-07T19:54:30.078Z",
+  "date": "2027-04-10",
+  "dateStatus": "confirmed",
+  "distances": [
+    "42.2 km",
+    "21.1 km",
+    "10 km",
+    "5 km"
+  ],
+  "endDate": null,
+  "featured": false,
+  "fees": [],
+  "links": [],
+  "location": {
+    "city": "Dearborn",
+    "country": "United States",
+    "countryCode": "US",
+    "region": "MI"
+  },
+  "manual": false,
+  "name": "Martian Invasion of Races",
+  "registrationUrl": "https://organizations.hakuapp.com/sites/organization_sites/02064131cc1a02c6a223",
+  "slug": "martian-invasion-of-races-us",
+  "source": {
+    "fetchedAt": "2026-12-07T19:54:38.947Z",
+    "id": "runraceusa",
+    "ref": "martian-invasion-of-races-mi",
+    "url": "https://organizations.hakuapp.com/sites/organization_sites/02064131cc1a02c6a223"
+  },
+  "start": {
+    "lat": 42.29,
+    "lon": -83.25,
+    "name": null,
+    "precision": "exact"
+  },
+  "tags": [
+    "road",
+    "runraceusa"
+  ],
+  "type": "road",
+  "updatedAt": "2026-12-07T19:54:30.078Z",
+  "website": "https://organizations.hakuapp.com/sites/organization_sites/02064131cc1a02c6a223"
+}

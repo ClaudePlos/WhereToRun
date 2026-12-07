@@ -10,17 +10,13 @@
     }
   },
   "createdAt": "2026-09-16T22:54:39.061Z",
-  "date": "2027-03-20",
+  "date": "2027-03-19",
   "dateStatus": "confirmed",
   "distances": [
-    "24 Hour Hiker",
-    "24 h",
-    "24 Hour Relay",
-    "16.1 km",
-    "10 Mile Night",
-    "10 Mile Hiker",
-    "12 Hour Hiker",
-    "12 h"
+    "48 h",
+    "48 Hours 6 Person Relay",
+    "48 Hour Hiker",
+    "12 Hour Day Friday"
   ],
   "endDate": "2027-03-21",
   "featured": false,
@@ -37,7 +33,7 @@
   "registrationUrl": "https://ultrasignup.com/register.aspx?did=66808",
   "slug": "dogwood-ultra-marathons-us",
   "source": {
-    "fetchedAt": "2026-12-07T01:51:18.981Z",
+    "fetchedAt": "2026-12-07T19:54:37.798Z",
     "id": "ultrasignup",
     "ref": "5698",
     "url": "https://ultrasignup.com/register.aspx?did=66808"
@@ -53,6 +49,6 @@
     "ultrasignup"
   ],
   "type": "ultra",
-  "updatedAt": "2026-12-07T01:51:12.078Z",
+  "updatedAt": "2026-12-07T19:54:30.078Z",
   "website": "http://virginiaadventures.com"
 }
