@@ -1,0 +1,52 @@
+{
+  "content": {
+    "en": {
+      "description": "Official Phoenix Marathon Shakeout Run is a road race. Location: Phoenix, United States. Date: Friday, 11 December 2026. Distances: other, 42.2 km. Entry fee: check with the organiser. The map below shows the host town; check the organiser for the exact start line.",
+      "summary": "Road race — Phoenix, United States, Friday, 11 December 2026"
+    },
+    "pl": {
+      "description": "Official Phoenix Marathon Shakeout Run to bieg uliczny. Lokalizacja: Phoenix, Stany Zjednoczone. Termin: piątek, 11 grudnia 2026. Dystanse: other, 42.2 km. Opłata startowa: sprawdź na stronie organizatora. Mapa poniżej pokazuje miejscowość — dokładnego miejsca startu szukaj u organizatora.",
+      "summary": "Bieg uliczny — Phoenix, Stany Zjednoczone, piątek, 11 grudnia 2026"
+    }
+  },
+  "createdAt": "2026-12-08T06:44:21.479Z",
+  "date": "2026-12-11",
+  "dateStatus": "confirmed",
+  "distances": [
+    "other",
+    "42.2 km"
+  ],
+  "endDate": null,
+  "featured": false,
+  "fees": [],
+  "links": [],
+  "location": {
+    "city": "Phoenix",
+    "country": "United States",
+    "countryCode": "US",
+    "region": "AZ"
+  },
+  "manual": false,
+  "name": "Official Phoenix Marathon Shakeout Run",
+  "registrationUrl": "https://raceroster.com/events/2026/167623/official-phoenix-marathon-shakeout-run",
+  "slug": "official-phoenix-marathon-shakeout-run-us",
+  "source": {
+    "fetchedAt": "2026-12-08T06:44:29.554Z",
+    "id": "runraceusa",
+    "ref": "official-phoenix-marathon-shakeout-run-az",
+    "url": "https://raceroster.com/events/2026/167623/official-phoenix-marathon-shakeout-run"
+  },
+  "start": {
+    "lat": 33.4484,
+    "lon": -112.074,
+    "name": null,
+    "precision": "city"
+  },
+  "tags": [
+    "road",
+    "runraceusa"
+  ],
+  "type": "road",
+  "updatedAt": "2026-12-08T06:44:21.479Z",
+  "website": "https://raceroster.com/events/2026/167623/official-phoenix-marathon-shakeout-run"
+}

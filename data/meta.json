@@ -1,7 +1,7 @@
 {
-  "added": 0,
+  "added": 19,
   "dryRun": false,
-  "eventCount": 3255,
+  "eventCount": 3274,
   "geocoding": {
     "capped": 0,
     "errors": 0,
@@ -9,7 +9,7 @@
     "lookups": 0,
     "misses": 0
   },
-  "lastRun": "2026-12-08T02:59:11.419Z",
+  "lastRun": "2026-12-08T06:44:21.479Z",
   "skipped": 8,
   "sources": {
     "ai-discovery": {
@@ -26,7 +26,7 @@
     },
     "runraceusa": {
       "error": null,
-      "fetched": 1299
+      "fetched": 1322
     },
     "runsignup": {
       "error": null,
@@ -41,6 +41,6 @@
       "fetched": 0
     }
   },
-  "unchanged": 1565,
-  "updated": 61
+  "unchanged": 1564,
+  "updated": 66
 }

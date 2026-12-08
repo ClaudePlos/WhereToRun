@@ -1,0 +1,55 @@
+{
+  "content": {
+    "en": {
+      "description": "Lions Run is a road race. Location: Carson City, United States. Date: Saturday, 9 October 2027. Distances: 1.6 km, 5 km, 10 km, 21.1 km, 42.2 km. Entry fee: check with the organiser. The start location is marked on the map below.",
+      "summary": "Road race — Carson City, United States, Saturday, 9 October 2027"
+    },
+    "pl": {
+      "description": "Lions Run to bieg uliczny. Lokalizacja: Carson City, Stany Zjednoczone. Termin: sobota, 9 października 2027. Dystanse: 1.6 km, 5 km, 10 km, 21.1 km, 42.2 km. Opłata startowa: sprawdź na stronie organizatora. Miejsce startu zaznaczone na mapie poniżej.",
+      "summary": "Bieg uliczny — Carson City, Stany Zjednoczone, sobota, 9 października 2027"
+    }
+  },
+  "createdAt": "2026-12-08T06:44:21.479Z",
+  "date": "2027-10-09",
+  "dateStatus": "confirmed",
+  "distances": [
+    "1.6 km",
+    "5 km",
+    "10 km",
+    "21.1 km",
+    "42.2 km"
+  ],
+  "endDate": null,
+  "featured": false,
+  "fees": [],
+  "links": [],
+  "location": {
+    "city": "Carson City",
+    "country": "United States",
+    "countryCode": "US",
+    "region": "NV"
+  },
+  "manual": false,
+  "name": "Lions Run",
+  "registrationUrl": "https://runsignup.com/Race/NV/CarsonCity/LionsRun?aflt_token=mBX3jPRzwidCz6YqBWNr5yajv4IQmFEf",
+  "slug": "lions-run-us",
+  "source": {
+    "fetchedAt": "2026-12-08T06:44:29.554Z",
+    "id": "runraceusa",
+    "ref": "lions-run-nv",
+    "url": "https://runsignup.com/Race/NV/CarsonCity/LionsRun?aflt_token=mBX3jPRzwidCz6YqBWNr5yajv4IQmFEf"
+  },
+  "start": {
+    "lat": 39.2,
+    "lon": -119.75,
+    "name": null,
+    "precision": "exact"
+  },
+  "tags": [
+    "road",
+    "runraceusa"
+  ],
+  "type": "road",
+  "updatedAt": "2026-12-08T06:44:21.479Z",
+  "website": "https://runsignup.com/Race/NV/CarsonCity/LionsRun?aflt_token=mBX3jPRzwidCz6YqBWNr5yajv4IQmFEf"
+}

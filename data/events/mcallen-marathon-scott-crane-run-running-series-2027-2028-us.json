@@ -1,0 +1,51 @@
+{
+  "content": {
+    "en": {
+      "description": "McAllen Marathon Scott Crane Run & Running Series 2027 -2028 is a road race. Location: McAllen, United States. Date: Tuesday, 8 December 2026. Distances: 42.2 km. Entry fee: check with the organiser. The start location is marked on the map below.",
+      "summary": "Road race — McAllen, United States, Tuesday, 8 December 2026"
+    },
+    "pl": {
+      "description": "McAllen Marathon Scott Crane Run & Running Series 2027 -2028 to bieg uliczny. Lokalizacja: McAllen, Stany Zjednoczone. Termin: wtorek, 8 grudnia 2026. Dystanse: 42.2 km. Opłata startowa: sprawdź na stronie organizatora. Miejsce startu zaznaczone na mapie poniżej.",
+      "summary": "Bieg uliczny — McAllen, Stany Zjednoczone, wtorek, 8 grudnia 2026"
+    }
+  },
+  "createdAt": "2026-12-08T06:44:21.479Z",
+  "date": "2026-12-08",
+  "dateStatus": "confirmed",
+  "distances": [
+    "42.2 km"
+  ],
+  "endDate": null,
+  "featured": false,
+  "fees": [],
+  "links": [],
+  "location": {
+    "city": "McAllen",
+    "country": "United States",
+    "countryCode": "US",
+    "region": "TX"
+  },
+  "manual": false,
+  "name": "McAllen Marathon Scott Crane Run & Running Series 2027 -2028",
+  "registrationUrl": "http://www.active.com/mcallen-tx/running/distance-running-races/mcallen-marathon-scott-crane-run-and-running-series-2027-2028-2026",
+  "slug": "mcallen-marathon-scott-crane-run-running-series-2027-2028-us",
+  "source": {
+    "fetchedAt": "2026-12-08T06:44:29.554Z",
+    "id": "runraceusa",
+    "ref": "mcallen-marathon-scott-crane-run-running-series-2027-2028-tx",
+    "url": "http://www.active.com/mcallen-tx/running/distance-running-races/mcallen-marathon-scott-crane-run-and-running-series-2027-2028-2026"
+  },
+  "start": {
+    "lat": 26.25,
+    "lon": -98.23,
+    "name": null,
+    "precision": "exact"
+  },
+  "tags": [
+    "road",
+    "runraceusa"
+  ],
+  "type": "road",
+  "updatedAt": "2026-12-08T06:44:21.479Z",
+  "website": "http://www.active.com/mcallen-tx/running/distance-running-races/mcallen-marathon-scott-crane-run-and-running-series-2027-2028-2026"
+}

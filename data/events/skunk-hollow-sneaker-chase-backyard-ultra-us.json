@@ -1,0 +1,52 @@
+{
+  "content": {
+    "en": {
+      "description": "Skunk Hollow Sneaker Chase & Backyard Ultra is a ultramarathon. Location: Casper, United States. Date: Saturday, 17 July 2027. Distances: ultra, other. Entry fee: check with the organiser. The start location is marked on the map below.",
+      "summary": "Ultramarathon — Casper, United States, Saturday, 17 July 2027"
+    },
+    "pl": {
+      "description": "Skunk Hollow Sneaker Chase & Backyard Ultra to ultramaraton. Lokalizacja: Casper, Stany Zjednoczone. Termin: sobota, 17 lipca 2027. Dystanse: ultra, other. Opłata startowa: sprawdź na stronie organizatora. Miejsce startu zaznaczone na mapie poniżej.",
+      "summary": "Ultramaraton — Casper, Stany Zjednoczone, sobota, 17 lipca 2027"
+    }
+  },
+  "createdAt": "2026-12-08T06:44:21.479Z",
+  "date": "2027-07-17",
+  "dateStatus": "confirmed",
+  "distances": [
+    "ultra",
+    "other"
+  ],
+  "endDate": null,
+  "featured": false,
+  "fees": [],
+  "links": [],
+  "location": {
+    "city": "Casper",
+    "country": "United States",
+    "countryCode": "US",
+    "region": "WY"
+  },
+  "manual": false,
+  "name": "Skunk Hollow Sneaker Chase & Backyard Ultra",
+  "registrationUrl": "https://ultrasignup.com/register.aspx?eid=3790",
+  "slug": "skunk-hollow-sneaker-chase-backyard-ultra-us",
+  "source": {
+    "fetchedAt": "2026-12-08T06:44:29.554Z",
+    "id": "runraceusa",
+    "ref": "skunk-hollow-sneaker-chase-backyard-ultra-wy",
+    "url": "https://ultrasignup.com/register.aspx?eid=3790"
+  },
+  "start": {
+    "lat": 42.74,
+    "lon": -106.32,
+    "name": null,
+    "precision": "exact"
+  },
+  "tags": [
+    "runraceusa",
+    "ultra"
+  ],
+  "type": "ultra",
+  "updatedAt": "2026-12-08T06:44:21.479Z",
+  "website": "https://ultrasignup.com/register.aspx?eid=3790"
+}

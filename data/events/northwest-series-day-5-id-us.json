@@ -1,0 +1,55 @@
+{
+  "content": {
+    "en": {
+      "description": "Northwest Series - Day 5 (ID) is a road race. Location: Lewiston, United States. Date: Wednesday, 22 September 2027. Distances: 5 km, 10 km, 21.1 km, 42.2 km, ultra. Entry fee: check with the organiser. The map below shows the host town; check the organiser for the exact start line.",
+      "summary": "Road race — Lewiston, United States, Wednesday, 22 September 2027"
+    },
+    "pl": {
+      "description": "Northwest Series - Day 5 (ID) to bieg uliczny. Lokalizacja: Lewiston, Stany Zjednoczone. Termin: środa, 22 września 2027. Dystanse: 5 km, 10 km, 21.1 km, 42.2 km, ultra. Opłata startowa: sprawdź na stronie organizatora. Mapa poniżej pokazuje miejscowość — dokładnego miejsca startu szukaj u organizatora.",
+      "summary": "Bieg uliczny — Lewiston, Stany Zjednoczone, środa, 22 września 2027"
+    }
+  },
+  "createdAt": "2026-12-08T06:44:21.479Z",
+  "date": "2027-09-22",
+  "dateStatus": "confirmed",
+  "distances": [
+    "5 km",
+    "10 km",
+    "21.1 km",
+    "42.2 km",
+    "ultra"
+  ],
+  "endDate": null,
+  "featured": false,
+  "fees": [],
+  "links": [],
+  "location": {
+    "city": "Lewiston",
+    "country": "United States",
+    "countryCode": "US",
+    "region": "ID"
+  },
+  "manual": false,
+  "name": "Northwest Series - Day 5 (ID)",
+  "registrationUrl": "https://mainlymarathons.com/series-3/northwest/",
+  "slug": "northwest-series-day-5-id-us",
+  "source": {
+    "fetchedAt": "2026-12-08T06:44:29.554Z",
+    "id": "runraceusa",
+    "ref": "northwest-series-day-5-id-id",
+    "url": "https://mainlymarathons.com/series-3/northwest/"
+  },
+  "start": {
+    "lat": 46.3646,
+    "lon": -116.8609,
+    "name": null,
+    "precision": "city"
+  },
+  "tags": [
+    "road",
+    "runraceusa"
+  ],
+  "type": "road",
+  "updatedAt": "2026-12-08T06:44:21.479Z",
+  "website": "https://mainlymarathons.com/series-3/northwest/"
+}

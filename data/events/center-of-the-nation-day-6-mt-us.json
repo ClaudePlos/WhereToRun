@@ -1,0 +1,55 @@
+{
+  "content": {
+    "en": {
+      "description": "Center of the Nation - Day 6 (MT) is a road race. Location: Baker, United States. Date: Saturday, 2 October 2027. Distances: 5 km, 10 km, 21.1 km, 42.2 km, ultra. Entry fee: check with the organiser. The map below shows the host town; check the organiser for the exact start line.",
+      "summary": "Road race — Baker, United States, Saturday, 2 October 2027"
+    },
+    "pl": {
+      "description": "Center of the Nation - Day 6 (MT) to bieg uliczny. Lokalizacja: Baker, Stany Zjednoczone. Termin: sobota, 2 października 2027. Dystanse: 5 km, 10 km, 21.1 km, 42.2 km, ultra. Opłata startowa: sprawdź na stronie organizatora. Mapa poniżej pokazuje miejscowość — dokładnego miejsca startu szukaj u organizatora.",
+      "summary": "Bieg uliczny — Baker, Stany Zjednoczone, sobota, 2 października 2027"
+    }
+  },
+  "createdAt": "2026-12-08T06:44:21.479Z",
+  "date": "2027-10-02",
+  "dateStatus": "confirmed",
+  "distances": [
+    "5 km",
+    "10 km",
+    "21.1 km",
+    "42.2 km",
+    "ultra"
+  ],
+  "endDate": null,
+  "featured": false,
+  "fees": [],
+  "links": [],
+  "location": {
+    "city": "Baker",
+    "country": "United States",
+    "countryCode": "US",
+    "region": "MT"
+  },
+  "manual": false,
+  "name": "Center of the Nation - Day 6 (MT)",
+  "registrationUrl": "https://mainlymarathons.com/series-3/center-of-the-nation/",
+  "slug": "center-of-the-nation-day-6-mt-us",
+  "source": {
+    "fetchedAt": "2026-12-08T06:44:29.554Z",
+    "id": "runraceusa",
+    "ref": "center-of-the-nation-day-6-mt-mt",
+    "url": "https://mainlymarathons.com/series-3/center-of-the-nation/"
+  },
+  "start": {
+    "lat": 46.3552,
+    "lon": -104.2667,
+    "name": null,
+    "precision": "city"
+  },
+  "tags": [
+    "road",
+    "runraceusa"
+  ],
+  "type": "road",
+  "updatedAt": "2026-12-08T06:44:21.479Z",
+  "website": "https://mainlymarathons.com/series-3/center-of-the-nation/"
+}

@@ -1,0 +1,54 @@
+{
+  "content": {
+    "en": {
+      "description": "Forked Up Trail Series 5k/10k/Half-Marathon/Marathon is a trail race. Location: Eden, United States. Date: Wednesday, 9 June 2027. Distances: 21.1 km, 5 km, 10 km, 42.2 km. Entry fee: check with the organiser. The start location is marked on the map below.",
+      "summary": "Trail race — Eden, United States, Wednesday, 9 June 2027"
+    },
+    "pl": {
+      "description": "Forked Up Trail Series 5k/10k/Half-Marathon/Marathon to bieg trailowy. Lokalizacja: Eden, Stany Zjednoczone. Termin: środa, 9 czerwca 2027. Dystanse: 21.1 km, 5 km, 10 km, 42.2 km. Opłata startowa: sprawdź na stronie organizatora. Miejsce startu zaznaczone na mapie poniżej.",
+      "summary": "Bieg trailowy — Eden, Stany Zjednoczone, środa, 9 czerwca 2027"
+    }
+  },
+  "createdAt": "2026-12-08T06:44:21.479Z",
+  "date": "2027-06-09",
+  "dateStatus": "confirmed",
+  "distances": [
+    "21.1 km",
+    "5 km",
+    "10 km",
+    "42.2 km"
+  ],
+  "endDate": null,
+  "featured": false,
+  "fees": [],
+  "links": [],
+  "location": {
+    "city": "Eden",
+    "country": "United States",
+    "countryCode": "US",
+    "region": "UT"
+  },
+  "manual": false,
+  "name": "Forked Up Trail Series 5k/10k/Half-Marathon/Marathon",
+  "registrationUrl": "https://runsignup.com/Race/UT/Eden/ForkedUpTrailSeries5k10kHalfMarathon?aflt_token=mBX3jPRzwidCz6YqBWNr5yajv4IQmFEf",
+  "slug": "forked-up-trail-series-5k-10k-half-marathon-marathon-us",
+  "source": {
+    "fetchedAt": "2026-12-08T06:44:29.554Z",
+    "id": "runraceusa",
+    "ref": "forked-up-trail-series-5k-10k-half-marathon-marathon-ut",
+    "url": "https://runsignup.com/Race/UT/Eden/ForkedUpTrailSeries5k10kHalfMarathon?aflt_token=mBX3jPRzwidCz6YqBWNr5yajv4IQmFEf"
+  },
+  "start": {
+    "lat": 41.33,
+    "lon": -111.86,
+    "name": null,
+    "precision": "exact"
+  },
+  "tags": [
+    "runraceusa",
+    "trail"
+  ],
+  "type": "trail",
+  "updatedAt": "2026-12-08T06:44:21.479Z",
+  "website": "https://runsignup.com/Race/UT/Eden/ForkedUpTrailSeries5k10kHalfMarathon?aflt_token=mBX3jPRzwidCz6YqBWNr5yajv4IQmFEf"
+}

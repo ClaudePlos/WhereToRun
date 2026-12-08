@@ -1,0 +1,52 @@
+{
+  "content": {
+    "en": {
+      "description": "Sunflower Marathon, Half Marathon & Relay is a road race. Location: Mazama, United States. Date: Saturday, 24 April 2027. Distances: 42.2 km, 21.1 km. Entry fee: check with the organiser. The map below shows the host town; check the organiser for the exact start line.",
+      "summary": "Road race — Mazama, United States, Saturday, 24 April 2027"
+    },
+    "pl": {
+      "description": "Sunflower Marathon, Half Marathon & Relay to bieg uliczny. Lokalizacja: Mazama, Stany Zjednoczone. Termin: sobota, 24 kwietnia 2027. Dystanse: 42.2 km, 21.1 km. Opłata startowa: sprawdź na stronie organizatora. Mapa poniżej pokazuje miejscowość — dokładnego miejsca startu szukaj u organizatora.",
+      "summary": "Bieg uliczny — Mazama, Stany Zjednoczone, sobota, 24 kwietnia 2027"
+    }
+  },
+  "createdAt": "2026-12-08T06:44:21.479Z",
+  "date": "2027-04-24",
+  "dateStatus": "confirmed",
+  "distances": [
+    "42.2 km",
+    "21.1 km"
+  ],
+  "endDate": null,
+  "featured": false,
+  "fees": [],
+  "links": [],
+  "location": {
+    "city": "Mazama",
+    "country": "United States",
+    "countryCode": "US",
+    "region": "WA"
+  },
+  "manual": false,
+  "name": "Sunflower Marathon, Half Marathon & Relay",
+  "registrationUrl": "https://www.methowtrails.org/events/sunflower",
+  "slug": "sunflower-marathon-half-marathon-relay-us",
+  "source": {
+    "fetchedAt": "2026-12-08T06:44:29.554Z",
+    "id": "runraceusa",
+    "ref": "sunflower-marathon-half-marathon-relay-wa",
+    "url": "https://www.methowtrails.org/events/sunflower"
+  },
+  "start": {
+    "lat": 48.5977,
+    "lon": -120.388,
+    "name": null,
+    "precision": "city"
+  },
+  "tags": [
+    "road",
+    "runraceusa"
+  ],
+  "type": "road",
+  "updatedAt": "2026-12-08T06:44:21.479Z",
+  "website": "https://www.methowtrails.org/events/sunflower"
+}

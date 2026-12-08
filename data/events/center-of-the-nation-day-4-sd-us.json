@@ -1,0 +1,55 @@
+{
+  "content": {
+    "en": {
+      "description": "Center of the Nation - Day 4 (SD) is a road race. Location: Belle Fourche, United States. Date: Thursday, 30 September 2027. Distances: 5 km, 10 km, 21.1 km, 42.2 km, ultra. Entry fee: check with the organiser. The map below shows the host town; check the organiser for the exact start line.",
+      "summary": "Road race — Belle Fourche, United States, Thursday, 30 September 2027"
+    },
+    "pl": {
+      "description": "Center of the Nation - Day 4 (SD) to bieg uliczny. Lokalizacja: Belle Fourche, Stany Zjednoczone. Termin: czwartek, 30 września 2027. Dystanse: 5 km, 10 km, 21.1 km, 42.2 km, ultra. Opłata startowa: sprawdź na stronie organizatora. Mapa poniżej pokazuje miejscowość — dokładnego miejsca startu szukaj u organizatora.",
+      "summary": "Bieg uliczny — Belle Fourche, Stany Zjednoczone, czwartek, 30 września 2027"
+    }
+  },
+  "createdAt": "2026-12-08T06:44:21.479Z",
+  "date": "2027-09-30",
+  "dateStatus": "confirmed",
+  "distances": [
+    "5 km",
+    "10 km",
+    "21.1 km",
+    "42.2 km",
+    "ultra"
+  ],
+  "endDate": null,
+  "featured": false,
+  "fees": [],
+  "links": [],
+  "location": {
+    "city": "Belle Fourche",
+    "country": "United States",
+    "countryCode": "US",
+    "region": "SD"
+  },
+  "manual": false,
+  "name": "Center of the Nation - Day 4 (SD)",
+  "registrationUrl": "https://mainlymarathons.com/series-3/center-of-the-nation/",
+  "slug": "center-of-the-nation-day-4-sd-us",
+  "source": {
+    "fetchedAt": "2026-12-08T06:44:29.554Z",
+    "id": "runraceusa",
+    "ref": "center-of-the-nation-day-4-sd-sd",
+    "url": "https://mainlymarathons.com/series-3/center-of-the-nation/"
+  },
+  "start": {
+    "lat": 44.6723,
+    "lon": -103.8396,
+    "name": null,
+    "precision": "city"
+  },
+  "tags": [
+    "road",
+    "runraceusa"
+  ],
+  "type": "road",
+  "updatedAt": "2026-12-08T06:44:21.479Z",
+  "website": "https://mainlymarathons.com/series-3/center-of-the-nation/"
+}

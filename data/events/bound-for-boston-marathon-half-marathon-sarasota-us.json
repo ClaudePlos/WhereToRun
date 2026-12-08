@@ -10,7 +10,7 @@
     }
   },
   "createdAt": "2026-09-12T22:15:14.303Z",
-  "date": "2026-12-06",
+  "date": "2027-12-05",
   "dateStatus": "confirmed",
   "distances": [
     "42.2 km",
@@ -31,7 +31,7 @@
   "registrationUrl": "https://runsignup.com/Race/FL/Sarasota/BostonBoundMarathonHalfMarathonSarasota?aflt_token=mBX3jPRzwidCz6YqBWNr5yajv4IQmFEf",
   "slug": "bound-for-boston-marathon-half-marathon-sarasota-us",
   "source": {
-    "fetchedAt": "2026-09-12T22:15:20.576Z",
+    "fetchedAt": "2026-12-08T06:44:29.554Z",
     "id": "runraceusa",
     "ref": "bound-for-boston-marathon-half-marathon-sarasota-fl",
     "url": "https://runsignup.com/Race/FL/Sarasota/BostonBoundMarathonHalfMarathonSarasota?aflt_token=mBX3jPRzwidCz6YqBWNr5yajv4IQmFEf"
@@ -47,6 +47,6 @@
     "runraceusa"
   ],
   "type": "road",
-  "updatedAt": "2026-09-12T22:15:14.303Z",
+  "updatedAt": "2026-12-08T06:44:21.479Z",
   "website": "https://runsignup.com/Race/FL/Sarasota/BostonBoundMarathonHalfMarathonSarasota?aflt_token=mBX3jPRzwidCz6YqBWNr5yajv4IQmFEf"
 }

@@ -1,0 +1,55 @@
+{
+  "content": {
+    "en": {
+      "description": "Center of the Nation - Day 3 (NE) is a road race. Location: Chadron, United States. Date: Wednesday, 29 September 2027. Distances: 5 km, 10 km, 21.1 km, 42.2 km, ultra. Entry fee: check with the organiser. The map below shows the host town; check the organiser for the exact start line.",
+      "summary": "Road race — Chadron, United States, Wednesday, 29 September 2027"
+    },
+    "pl": {
+      "description": "Center of the Nation - Day 3 (NE) to bieg uliczny. Lokalizacja: Chadron, Stany Zjednoczone. Termin: środa, 29 września 2027. Dystanse: 5 km, 10 km, 21.1 km, 42.2 km, ultra. Opłata startowa: sprawdź na stronie organizatora. Mapa poniżej pokazuje miejscowość — dokładnego miejsca startu szukaj u organizatora.",
+      "summary": "Bieg uliczny — Chadron, Stany Zjednoczone, środa, 29 września 2027"
+    }
+  },
+  "createdAt": "2026-12-08T06:44:21.479Z",
+  "date": "2027-09-29",
+  "dateStatus": "confirmed",
+  "distances": [
+    "5 km",
+    "10 km",
+    "21.1 km",
+    "42.2 km",
+    "ultra"
+  ],
+  "endDate": null,
+  "featured": false,
+  "fees": [],
+  "links": [],
+  "location": {
+    "city": "Chadron",
+    "country": "United States",
+    "countryCode": "US",
+    "region": "NE"
+  },
+  "manual": false,
+  "name": "Center of the Nation - Day 3 (NE)",
+  "registrationUrl": "https://mainlymarathons.com/series-3/center-of-the-nation/",
+  "slug": "center-of-the-nation-day-3-ne-us",
+  "source": {
+    "fetchedAt": "2026-12-08T06:44:29.554Z",
+    "id": "runraceusa",
+    "ref": "center-of-the-nation-day-3-ne-ne",
+    "url": "https://mainlymarathons.com/series-3/center-of-the-nation/"
+  },
+  "start": {
+    "lat": 42.8193,
+    "lon": -102.9953,
+    "name": null,
+    "precision": "city"
+  },
+  "tags": [
+    "road",
+    "runraceusa"
+  ],
+  "type": "road",
+  "updatedAt": "2026-12-08T06:44:21.479Z",
+  "website": "https://mainlymarathons.com/series-3/center-of-the-nation/"
+}

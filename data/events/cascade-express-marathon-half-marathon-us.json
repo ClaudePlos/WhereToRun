@@ -10,7 +10,7 @@
     }
   },
   "createdAt": "2026-09-05T22:03:13.980Z",
-  "date": "2026-09-12",
+  "date": "2027-09-11",
   "dateStatus": "confirmed",
   "distances": [
     "42.2 km",
@@ -21,24 +21,24 @@
   "fees": [],
   "links": [],
   "location": {
-    "city": "North Bend",
+    "city": "Snoqualmie Pass",
     "country": "United States",
     "countryCode": "US",
     "region": "WA"
   },
   "manual": false,
   "name": "Cascade Express Marathon & Half Marathon",
-  "registrationUrl": "https://runsignup.com/Race/WA/NorthBend/CascadeExpressMarathonHalfMarathon?aflt_token=mBX3jPRzwidCz6YqBWNr5yajv4IQmFEf",
+  "registrationUrl": "https://runsignup.com/Race/WA/SnoqualmiePass/CascadeExpressMarathonHalfMarathon?aflt_token=mBX3jPRzwidCz6YqBWNr5yajv4IQmFEf",
   "slug": "cascade-express-marathon-half-marathon-us",
   "source": {
-    "fetchedAt": "2026-09-05T22:03:20.719Z",
+    "fetchedAt": "2026-12-08T06:44:29.554Z",
     "id": "runraceusa",
     "ref": "cascade-express-marathon-half-marathon-wa",
-    "url": "https://runsignup.com/Race/WA/NorthBend/CascadeExpressMarathonHalfMarathon?aflt_token=mBX3jPRzwidCz6YqBWNr5yajv4IQmFEf"
+    "url": "https://runsignup.com/Race/WA/SnoqualmiePass/CascadeExpressMarathonHalfMarathon?aflt_token=mBX3jPRzwidCz6YqBWNr5yajv4IQmFEf"
   },
   "start": {
-    "lat": 47.48,
-    "lon": -121.76,
+    "lat": 47.45,
+    "lon": -121.43,
     "name": null,
     "precision": "exact"
   },
@@ -47,6 +47,6 @@
     "runraceusa"
   ],
   "type": "road",
-  "updatedAt": "2026-09-05T22:03:13.980Z",
-  "website": "https://runsignup.com/Race/WA/NorthBend/CascadeExpressMarathonHalfMarathon?aflt_token=mBX3jPRzwidCz6YqBWNr5yajv4IQmFEf"
+  "updatedAt": "2026-12-08T06:44:21.479Z",
+  "website": "https://runsignup.com/Race/WA/SnoqualmiePass/CascadeExpressMarathonHalfMarathon?aflt_token=mBX3jPRzwidCz6YqBWNr5yajv4IQmFEf"
 }

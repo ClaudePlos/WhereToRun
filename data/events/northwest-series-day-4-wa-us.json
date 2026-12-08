@@ -1,0 +1,55 @@
+{
+  "content": {
+    "en": {
+      "description": "Northwest Series - Day 4 (WA) is a road race. Location: Clarkston, United States. Date: Tuesday, 21 September 2027. Distances: 5 km, 10 km, 21.1 km, 42.2 km, ultra. Entry fee: check with the organiser. The map below shows the host town; check the organiser for the exact start line.",
+      "summary": "Road race — Clarkston, United States, Tuesday, 21 September 2027"
+    },
+    "pl": {
+      "description": "Northwest Series - Day 4 (WA) to bieg uliczny. Lokalizacja: Clarkston, Stany Zjednoczone. Termin: wtorek, 21 września 2027. Dystanse: 5 km, 10 km, 21.1 km, 42.2 km, ultra. Opłata startowa: sprawdź na stronie organizatora. Mapa poniżej pokazuje miejscowość — dokładnego miejsca startu szukaj u organizatora.",
+      "summary": "Bieg uliczny — Clarkston, Stany Zjednoczone, wtorek, 21 września 2027"
+    }
+  },
+  "createdAt": "2026-12-08T06:44:21.479Z",
+  "date": "2027-09-21",
+  "dateStatus": "confirmed",
+  "distances": [
+    "5 km",
+    "10 km",
+    "21.1 km",
+    "42.2 km",
+    "ultra"
+  ],
+  "endDate": null,
+  "featured": false,
+  "fees": [],
+  "links": [],
+  "location": {
+    "city": "Clarkston",
+    "country": "United States",
+    "countryCode": "US",
+    "region": "WA"
+  },
+  "manual": false,
+  "name": "Northwest Series - Day 4 (WA)",
+  "registrationUrl": "https://mainlymarathons.com/series-3/northwest/",
+  "slug": "northwest-series-day-4-wa-us",
+  "source": {
+    "fetchedAt": "2026-12-08T06:44:29.554Z",
+    "id": "runraceusa",
+    "ref": "northwest-series-day-4-wa-wa",
+    "url": "https://mainlymarathons.com/series-3/northwest/"
+  },
+  "start": {
+    "lat": 46.3946,
+    "lon": -117.0645,
+    "name": null,
+    "precision": "city"
+  },
+  "tags": [
+    "road",
+    "runraceusa"
+  ],
+  "type": "road",
+  "updatedAt": "2026-12-08T06:44:21.479Z",
+  "website": "https://mainlymarathons.com/series-3/northwest/"
+}
