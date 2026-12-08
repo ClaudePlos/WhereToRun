@@ -1,5 +1,5 @@
 {
-  "added": 19,
+  "added": 0,
   "dryRun": false,
   "eventCount": 3274,
   "geocoding": {
@@ -9,7 +9,7 @@
     "lookups": 0,
     "misses": 0
   },
-  "lastRun": "2026-12-08T06:44:21.479Z",
+  "lastRun": "2026-12-08T18:46:08.341Z",
   "skipped": 8,
   "sources": {
     "ai-discovery": {
@@ -37,10 +37,10 @@
       "fetched": 320
     },
     "wikidata": {
-      "error": "Wikidata SPARQL returned 504 Gateway Timeout",
+      "error": "Wikidata SPARQL returned 500 Internal Server Error",
       "fetched": 0
     }
   },
-  "unchanged": 1564,
-  "updated": 66
+  "unchanged": 1587,
+  "updated": 62
 }

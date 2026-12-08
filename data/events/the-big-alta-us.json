@@ -10,10 +10,10 @@
     }
   },
   "createdAt": "2026-11-21T14:46:54.956Z",
-  "date": "2027-03-20",
+  "date": "2027-03-19",
   "dateStatus": "confirmed",
   "distances": [
-    "100 km"
+    "50 km"
   ],
   "endDate": "2027-03-21",
   "featured": false,
@@ -30,7 +30,7 @@
   "registrationUrl": "https://ultrasignup.com/register.aspx?did=66528",
   "slug": "the-big-alta-us",
   "source": {
-    "fetchedAt": "2026-12-08T06:44:28.855Z",
+    "fetchedAt": "2026-12-08T18:46:13.044Z",
     "id": "ultrasignup",
     "ref": "16815",
     "url": "https://ultrasignup.com/register.aspx?did=66528"
@@ -46,6 +46,6 @@
     "ultrasignup"
   ],
   "type": "ultra",
-  "updatedAt": "2026-12-08T06:44:21.479Z",
+  "updatedAt": "2026-12-08T18:46:08.341Z",
   "website": "https://www.daybreakracing.com/big-alta"
 }
