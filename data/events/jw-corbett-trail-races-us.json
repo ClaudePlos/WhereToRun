@@ -1,0 +1,53 @@
+{
+  "content": {
+    "en": {
+      "description": "JW Corbett Trail Races is a ultramarathon. Location: Loxahatchee, United States. Date: Saturday, 3 April 2027. Distances: 80.5 km, 50 km, 29 km. Entry fee: check with the organiser. The start location is marked on the map below.",
+      "summary": "Ultramarathon — Loxahatchee, United States, Saturday, 3 April 2027"
+    },
+    "pl": {
+      "description": "JW Corbett Trail Races to ultramaraton. Lokalizacja: Loxahatchee, Stany Zjednoczone. Termin: sobota, 3 kwietnia 2027. Dystanse: 80.5 km, 50 km, 29 km. Opłata startowa: sprawdź na stronie organizatora. Miejsce startu zaznaczone na mapie poniżej.",
+      "summary": "Ultramaraton — Loxahatchee, Stany Zjednoczone, sobota, 3 kwietnia 2027"
+    }
+  },
+  "createdAt": "2026-12-09T21:20:58.159Z",
+  "date": "2027-04-03",
+  "dateStatus": "confirmed",
+  "distances": [
+    "80.5 km",
+    "50 km",
+    "29 km"
+  ],
+  "endDate": null,
+  "featured": false,
+  "fees": [],
+  "links": [],
+  "location": {
+    "city": "Loxahatchee",
+    "country": "United States",
+    "countryCode": "US",
+    "region": "FL"
+  },
+  "manual": false,
+  "name": "JW Corbett Trail Races",
+  "registrationUrl": "https://ultrasignup.com/register.aspx?did=68584",
+  "slug": "jw-corbett-trail-races-us",
+  "source": {
+    "fetchedAt": "2026-12-09T21:21:05.581Z",
+    "id": "ultrasignup",
+    "ref": "3226",
+    "url": "https://ultrasignup.com/register.aspx?did=68584"
+  },
+  "start": {
+    "lat": 26.8565,
+    "lon": -80.3014,
+    "name": null,
+    "precision": "exact"
+  },
+  "tags": [
+    "ultra",
+    "ultrasignup"
+  ],
+  "type": "ultra",
+  "updatedAt": "2026-12-09T21:20:58.159Z",
+  "website": "https://www.facebook.com/RunJWCorbett/?ref=bookmarks"
+}

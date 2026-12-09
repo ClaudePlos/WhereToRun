@@ -1,0 +1,51 @@
+{
+  "content": {
+    "en": {
+      "description": "Martin Marietta City of Oaks Marathon is a road race. Location: Raleigh, United States. Date: Sunday, 7 November 2027. Distances: 42.2 km. Entry fee: check with the organiser. The map below shows the host town; check the organiser for the exact start line.",
+      "summary": "Road race — Raleigh, United States, Sunday, 7 November 2027"
+    },
+    "pl": {
+      "description": "Martin Marietta City of Oaks Marathon to bieg uliczny. Lokalizacja: Raleigh, Stany Zjednoczone. Termin: niedziela, 7 listopada 2027. Dystanse: 42.2 km. Opłata startowa: sprawdź na stronie organizatora. Mapa poniżej pokazuje miejscowość — dokładnego miejsca startu szukaj u organizatora.",
+      "summary": "Bieg uliczny — Raleigh, Stany Zjednoczone, niedziela, 7 listopada 2027"
+    }
+  },
+  "createdAt": "2026-12-09T21:20:58.159Z",
+  "date": "2027-11-07",
+  "dateStatus": "confirmed",
+  "distances": [
+    "42.2 km"
+  ],
+  "endDate": null,
+  "featured": false,
+  "fees": [],
+  "links": [],
+  "location": {
+    "city": "Raleigh",
+    "country": "United States",
+    "countryCode": "US",
+    "region": "NC"
+  },
+  "manual": false,
+  "name": "Martin Marietta City of Oaks Marathon",
+  "registrationUrl": "https://www.cityofoaksmarathon.com/",
+  "slug": "martin-marietta-city-of-oaks-marathon-us",
+  "source": {
+    "fetchedAt": "2026-12-09T21:21:06.691Z",
+    "id": "runraceusa",
+    "ref": "martin-marietta-city-of-oaks-marathon-nc",
+    "url": "https://www.cityofoaksmarathon.com/"
+  },
+  "start": {
+    "lat": 35.7977,
+    "lon": -78.6253,
+    "name": null,
+    "precision": "city"
+  },
+  "tags": [
+    "road",
+    "runraceusa"
+  ],
+  "type": "road",
+  "updatedAt": "2026-12-09T21:20:58.159Z",
+  "website": "https://www.cityofoaksmarathon.com/"
+}

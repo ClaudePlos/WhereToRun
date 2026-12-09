@@ -10,7 +10,7 @@
     }
   },
   "createdAt": "2026-09-12T22:15:14.303Z",
-  "date": "2026-12-05",
+  "date": "2027-12-04",
   "dateStatus": "confirmed",
   "distances": [
     "42.2 km"
@@ -30,7 +30,7 @@
   "registrationUrl": "https://runsignup.com/Race/AR/LittleRock/3BridgesMarathon?aflt_token=mBX3jPRzwidCz6YqBWNr5yajv4IQmFEf",
   "slug": "jacob-wells-3-bridges-marathon-us",
   "source": {
-    "fetchedAt": "2026-09-12T22:15:20.576Z",
+    "fetchedAt": "2026-12-09T21:21:06.691Z",
     "id": "runraceusa",
     "ref": "jacob-wells-3-bridges-marathon-ar",
     "url": "https://runsignup.com/Race/AR/LittleRock/3BridgesMarathon?aflt_token=mBX3jPRzwidCz6YqBWNr5yajv4IQmFEf"
@@ -46,6 +46,6 @@
     "trail"
   ],
   "type": "trail",
-  "updatedAt": "2026-09-12T22:15:14.303Z",
+  "updatedAt": "2026-12-09T21:20:58.159Z",
   "website": "https://runsignup.com/Race/AR/LittleRock/3BridgesMarathon?aflt_token=mBX3jPRzwidCz6YqBWNr5yajv4IQmFEf"
 }

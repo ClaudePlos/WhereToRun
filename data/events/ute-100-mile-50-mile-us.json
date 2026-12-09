@@ -1,0 +1,53 @@
+{
+  "content": {
+    "en": {
+      "description": "Ute 100 Mile & 50 Mile is a road race. Location: La Sal Mountains, United States. Date: Saturday, 7 August 2027. Distances: u100m, u50m, u50k. Entry fee: check with the organiser. The start location is marked on the map below.",
+      "summary": "Road race — La Sal Mountains, United States, Saturday, 7 August 2027"
+    },
+    "pl": {
+      "description": "Ute 100 Mile & 50 Mile to bieg uliczny. Lokalizacja: La Sal Mountains, Stany Zjednoczone. Termin: sobota, 7 sierpnia 2027. Dystanse: u100m, u50m, u50k. Opłata startowa: sprawdź na stronie organizatora. Miejsce startu zaznaczone na mapie poniżej.",
+      "summary": "Bieg uliczny — La Sal Mountains, Stany Zjednoczone, sobota, 7 sierpnia 2027"
+    }
+  },
+  "createdAt": "2026-12-09T21:20:58.159Z",
+  "date": "2027-08-07",
+  "dateStatus": "confirmed",
+  "distances": [
+    "u100m",
+    "u50m",
+    "u50k"
+  ],
+  "endDate": null,
+  "featured": false,
+  "fees": [],
+  "links": [],
+  "location": {
+    "city": "La Sal Mountains",
+    "country": "United States",
+    "countryCode": "US",
+    "region": "UT"
+  },
+  "manual": false,
+  "name": "Ute 100 Mile & 50 Mile",
+  "registrationUrl": "https://ultrasignup.com/register.aspx?eid=8100",
+  "slug": "ute-100-mile-50-mile-us",
+  "source": {
+    "fetchedAt": "2026-12-09T21:21:06.691Z",
+    "id": "runraceusa",
+    "ref": "ute-100-mile-50-mile-ut",
+    "url": "https://ultrasignup.com/register.aspx?eid=8100"
+  },
+  "start": {
+    "lat": 38.58,
+    "lon": -109.29,
+    "name": null,
+    "precision": "exact"
+  },
+  "tags": [
+    "road",
+    "runraceusa"
+  ],
+  "type": "road",
+  "updatedAt": "2026-12-09T21:20:58.159Z",
+  "website": "https://ultrasignup.com/register.aspx?eid=8100"
+}

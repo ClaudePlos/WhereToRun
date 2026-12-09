@@ -13,12 +13,13 @@
   "date": "2027-04-03",
   "dateStatus": "confirmed",
   "distances": [
-    "u100m",
-    "u100k",
-    "u50m",
-    "u50k",
+    "160.9 km",
+    "100 km",
+    "80.5 km",
+    "50 km",
     "42.2 km",
-    "21.1 km"
+    "1",
+    "2 Marathon"
   ],
   "endDate": null,
   "featured": false,
@@ -32,25 +33,25 @@
   },
   "manual": false,
   "name": "Prairie Spirit Trail",
-  "registrationUrl": "https://ultrasignup.com/register.aspx?eid=3439",
+  "registrationUrl": "https://ultrasignup.com/register.aspx?did=69376",
   "slug": "prairie-spirit-trail-us",
   "source": {
-    "fetchedAt": "2026-10-16T11:35:39.705Z",
-    "id": "runraceusa",
-    "ref": "prairie-spirit-trail-ks",
-    "url": "https://ultrasignup.com/register.aspx?eid=3439"
+    "fetchedAt": "2026-12-09T21:21:05.581Z",
+    "id": "ultrasignup",
+    "ref": "3439",
+    "url": "https://ultrasignup.com/register.aspx?did=69376"
   },
   "start": {
-    "lat": 38.59,
-    "lon": -95.27,
+    "lat": 38.588,
+    "lon": -95.2718,
     "name": null,
     "precision": "exact"
   },
   "tags": [
-    "runraceusa",
-    "trail"
+    "ultra",
+    "ultrasignup"
   ],
-  "type": "trail",
-  "updatedAt": "2026-10-16T11:35:30.531Z",
-  "website": "https://ultrasignup.com/register.aspx?eid=3439"
+  "type": "ultra",
+  "updatedAt": "2026-12-09T21:20:58.159Z",
+  "website": "http://www.outlaw100.com"
 }

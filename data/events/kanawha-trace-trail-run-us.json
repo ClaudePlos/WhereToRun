@@ -1,0 +1,53 @@
+{
+  "content": {
+    "en": {
+      "description": "Kanawha Trace Trail Run is a ultramarathon. Location: Ona, United States. Date: Saturday, 3 April 2027. Distances: 50 km, 25 km, 10 km. Entry fee: check with the organiser. The start location is marked on the map below.",
+      "summary": "Ultramarathon — Ona, United States, Saturday, 3 April 2027"
+    },
+    "pl": {
+      "description": "Kanawha Trace Trail Run to ultramaraton. Lokalizacja: Ona, Stany Zjednoczone. Termin: sobota, 3 kwietnia 2027. Dystanse: 50 km, 25 km, 10 km. Opłata startowa: sprawdź na stronie organizatora. Miejsce startu zaznaczone na mapie poniżej.",
+      "summary": "Ultramaraton — Ona, Stany Zjednoczone, sobota, 3 kwietnia 2027"
+    }
+  },
+  "createdAt": "2026-12-09T21:20:58.159Z",
+  "date": "2027-04-03",
+  "dateStatus": "confirmed",
+  "distances": [
+    "50 km",
+    "25 km",
+    "10 km"
+  ],
+  "endDate": null,
+  "featured": false,
+  "fees": [],
+  "links": [],
+  "location": {
+    "city": "Ona",
+    "country": "United States",
+    "countryCode": "US",
+    "region": "WV"
+  },
+  "manual": false,
+  "name": "Kanawha Trace Trail Run",
+  "registrationUrl": "https://ultrasignup.com/register.aspx?did=70051",
+  "slug": "kanawha-trace-trail-run-us",
+  "source": {
+    "fetchedAt": "2026-12-09T21:21:05.581Z",
+    "id": "ultrasignup",
+    "ref": "3065",
+    "url": "https://ultrasignup.com/register.aspx?did=70051"
+  },
+  "start": {
+    "lat": 38.4356,
+    "lon": -82.2363,
+    "name": null,
+    "precision": "exact"
+  },
+  "tags": [
+    "ultra",
+    "ultrasignup"
+  ],
+  "type": "ultra",
+  "updatedAt": "2026-12-09T21:20:58.159Z",
+  "website": "https://wvmtr.org/races/kanawha-trace/"
+}

@@ -1,0 +1,51 @@
+{
+  "content": {
+    "en": {
+      "description": "Spike Camp is a ultramarathon. Location: Eugene, United States. Date: Saturday, 23 January 2027. Distances: 12 h. Entry fee: check with the organiser. The start location is marked on the map below.",
+      "summary": "Ultramarathon — Eugene, United States, Saturday, 23 January 2027"
+    },
+    "pl": {
+      "description": "Spike Camp to ultramaraton. Lokalizacja: Eugene, Stany Zjednoczone. Termin: sobota, 23 stycznia 2027. Dystanse: 12 h. Opłata startowa: sprawdź na stronie organizatora. Miejsce startu zaznaczone na mapie poniżej.",
+      "summary": "Ultramaraton — Eugene, Stany Zjednoczone, sobota, 23 stycznia 2027"
+    }
+  },
+  "createdAt": "2026-12-09T21:20:58.159Z",
+  "date": "2027-01-23",
+  "dateStatus": "confirmed",
+  "distances": [
+    "12 h"
+  ],
+  "endDate": null,
+  "featured": false,
+  "fees": [],
+  "links": [],
+  "location": {
+    "city": "Eugene",
+    "country": "United States",
+    "countryCode": "US",
+    "region": "OR"
+  },
+  "manual": false,
+  "name": "Spike Camp",
+  "registrationUrl": "https://ultrasignup.com/register.aspx?did=70574",
+  "slug": "spike-camp-us",
+  "source": {
+    "fetchedAt": "2026-12-09T21:21:05.581Z",
+    "id": "ultrasignup",
+    "ref": "18237",
+    "url": "https://ultrasignup.com/register.aspx?did=70574"
+  },
+  "start": {
+    "lat": 44.0076,
+    "lon": -122.981,
+    "name": null,
+    "precision": "exact"
+  },
+  "tags": [
+    "ultra",
+    "ultrasignup"
+  ],
+  "type": "ultra",
+  "updatedAt": "2026-12-09T21:20:58.159Z",
+  "website": "https://recoverystrong.com/pages/spike-camp"
+}

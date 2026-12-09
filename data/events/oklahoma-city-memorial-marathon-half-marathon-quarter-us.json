@@ -1,0 +1,52 @@
+{
+  "content": {
+    "en": {
+      "description": "Oklahoma City Memorial Marathon, Half Marathon & Quarter is a road race. Location: Oklahoma City, United States. Date: Sunday, 25 April 2027. Distances: 42.2 km, 21.1 km. Entry fee: check with the organiser. The map below shows the host town; check the organiser for the exact start line.",
+      "summary": "Road race — Oklahoma City, United States, Sunday, 25 April 2027"
+    },
+    "pl": {
+      "description": "Oklahoma City Memorial Marathon, Half Marathon & Quarter to bieg uliczny. Lokalizacja: Oklahoma City, Stany Zjednoczone. Termin: niedziela, 25 kwietnia 2027. Dystanse: 42.2 km, 21.1 km. Opłata startowa: sprawdź na stronie organizatora. Mapa poniżej pokazuje miejscowość — dokładnego miejsca startu szukaj u organizatora.",
+      "summary": "Bieg uliczny — Oklahoma City, Stany Zjednoczone, niedziela, 25 kwietnia 2027"
+    }
+  },
+  "createdAt": "2026-12-09T21:20:58.159Z",
+  "date": "2027-04-25",
+  "dateStatus": "confirmed",
+  "distances": [
+    "42.2 km",
+    "21.1 km"
+  ],
+  "endDate": null,
+  "featured": false,
+  "fees": [],
+  "links": [],
+  "location": {
+    "city": "Oklahoma City",
+    "country": "United States",
+    "countryCode": "US",
+    "region": "OK"
+  },
+  "manual": false,
+  "name": "Oklahoma City Memorial Marathon, Half Marathon & Quarter",
+  "registrationUrl": "https://okcmarathon.com/",
+  "slug": "oklahoma-city-memorial-marathon-half-marathon-quarter-us",
+  "source": {
+    "fetchedAt": "2026-12-09T21:21:06.691Z",
+    "id": "runraceusa",
+    "ref": "oklahoma-city-memorial-marathon-half-marathon-quarter-ok",
+    "url": "https://okcmarathon.com/"
+  },
+  "start": {
+    "lat": 35.5042,
+    "lon": -97.4806,
+    "name": null,
+    "precision": "city"
+  },
+  "tags": [
+    "road",
+    "runraceusa"
+  ],
+  "type": "road",
+  "updatedAt": "2026-12-09T21:20:58.159Z",
+  "website": "https://okcmarathon.com/"
+}

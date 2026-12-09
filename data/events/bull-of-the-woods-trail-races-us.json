@@ -10,7 +10,7 @@
     }
   },
   "createdAt": "2026-09-05T16:05:51.348Z",
-  "date": "2026-09-05",
+  "date": "2027-09-04",
   "dateStatus": "confirmed",
   "distances": [
     "42.2 km",
@@ -32,7 +32,7 @@
   "registrationUrl": "https://runsignup.com/Race/NM/TaosSkiValley/BullOfTheWoodsTrailRaces?aflt_token=mBX3jPRzwidCz6YqBWNr5yajv4IQmFEf",
   "slug": "bull-of-the-woods-trail-races-us",
   "source": {
-    "fetchedAt": "2026-09-05T16:05:58.822Z",
+    "fetchedAt": "2026-12-09T21:21:06.691Z",
     "id": "runraceusa",
     "ref": "bull-of-the-woods-trail-races-nm",
     "url": "https://runsignup.com/Race/NM/TaosSkiValley/BullOfTheWoodsTrailRaces?aflt_token=mBX3jPRzwidCz6YqBWNr5yajv4IQmFEf"
@@ -48,6 +48,6 @@
     "trail"
   ],
   "type": "trail",
-  "updatedAt": "2026-09-05T16:05:51.348Z",
+  "updatedAt": "2026-12-09T21:20:58.159Z",
   "website": "https://runsignup.com/Race/NM/TaosSkiValley/BullOfTheWoodsTrailRaces?aflt_token=mBX3jPRzwidCz6YqBWNr5yajv4IQmFEf"
 }

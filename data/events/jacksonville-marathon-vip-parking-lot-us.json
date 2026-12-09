@@ -1,0 +1,51 @@
+{
+  "content": {
+    "en": {
+      "description": "Jacksonville Marathon - VIP Parking Lot is a road race. Location: Jacksonville, United States. Date: Saturday, 12 December 2026. Distances: 42.2 km. Entry fee: check with the organiser. The map below shows the host town; check the organiser for the exact start line.",
+      "summary": "Road race — Jacksonville, United States, Saturday, 12 December 2026"
+    },
+    "pl": {
+      "description": "Jacksonville Marathon - VIP Parking Lot to bieg uliczny. Lokalizacja: Jacksonville, Stany Zjednoczone. Termin: sobota, 12 grudnia 2026. Dystanse: 42.2 km. Opłata startowa: sprawdź na stronie organizatora. Mapa poniżej pokazuje miejscowość — dokładnego miejsca startu szukaj u organizatora.",
+      "summary": "Bieg uliczny — Jacksonville, Stany Zjednoczone, sobota, 12 grudnia 2026"
+    }
+  },
+  "createdAt": "2026-12-09T21:20:58.159Z",
+  "date": "2026-12-12",
+  "dateStatus": "confirmed",
+  "distances": [
+    "42.2 km"
+  ],
+  "endDate": null,
+  "featured": false,
+  "fees": [],
+  "links": [],
+  "location": {
+    "city": "Jacksonville",
+    "country": "United States",
+    "countryCode": "US",
+    "region": "FL"
+  },
+  "manual": false,
+  "name": "Jacksonville Marathon - VIP Parking Lot",
+  "registrationUrl": "https://raceroster.com/events/2026/167696/jacksonville-marathon-vip-parking-lot",
+  "slug": "jacksonville-marathon-vip-parking-lot-us",
+  "source": {
+    "fetchedAt": "2026-12-09T21:21:06.691Z",
+    "id": "runraceusa",
+    "ref": "jacksonville-marathon-vip-parking-lot-fl",
+    "url": "https://raceroster.com/events/2026/167696/jacksonville-marathon-vip-parking-lot"
+  },
+  "start": {
+    "lat": 30.3449,
+    "lon": -81.6831,
+    "name": null,
+    "precision": "city"
+  },
+  "tags": [
+    "road",
+    "runraceusa"
+  ],
+  "type": "road",
+  "updatedAt": "2026-12-09T21:20:58.159Z",
+  "website": "https://raceroster.com/events/2026/167696/jacksonville-marathon-vip-parking-lot"
+}

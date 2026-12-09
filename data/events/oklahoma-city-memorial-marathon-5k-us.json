@@ -1,0 +1,51 @@
+{
+  "content": {
+    "en": {
+      "description": "Oklahoma City Memorial Marathon 5K is a road race. Location: Oklahoma City, United States. Date: Saturday, 24 April 2027. Distances: 5 km. Entry fee: check with the organiser. The map below shows the host town; check the organiser for the exact start line.",
+      "summary": "Road race — Oklahoma City, United States, Saturday, 24 April 2027"
+    },
+    "pl": {
+      "description": "Oklahoma City Memorial Marathon 5K to bieg uliczny. Lokalizacja: Oklahoma City, Stany Zjednoczone. Termin: sobota, 24 kwietnia 2027. Dystanse: 5 km. Opłata startowa: sprawdź na stronie organizatora. Mapa poniżej pokazuje miejscowość — dokładnego miejsca startu szukaj u organizatora.",
+      "summary": "Bieg uliczny — Oklahoma City, Stany Zjednoczone, sobota, 24 kwietnia 2027"
+    }
+  },
+  "createdAt": "2026-12-09T21:20:58.159Z",
+  "date": "2027-04-24",
+  "dateStatus": "confirmed",
+  "distances": [
+    "5 km"
+  ],
+  "endDate": null,
+  "featured": false,
+  "fees": [],
+  "links": [],
+  "location": {
+    "city": "Oklahoma City",
+    "country": "United States",
+    "countryCode": "US",
+    "region": "OK"
+  },
+  "manual": false,
+  "name": "Oklahoma City Memorial Marathon 5K",
+  "registrationUrl": "https://okcmarathon.com/races/5k/",
+  "slug": "oklahoma-city-memorial-marathon-5k-us",
+  "source": {
+    "fetchedAt": "2026-12-09T21:21:06.691Z",
+    "id": "runraceusa",
+    "ref": "oklahoma-city-memorial-marathon-5k-ok",
+    "url": "https://okcmarathon.com/races/5k/"
+  },
+  "start": {
+    "lat": 35.5042,
+    "lon": -97.4806,
+    "name": null,
+    "precision": "city"
+  },
+  "tags": [
+    "road",
+    "runraceusa"
+  ],
+  "type": "road",
+  "updatedAt": "2026-12-09T21:20:58.159Z",
+  "website": "https://okcmarathon.com/races/5k/"
+}
