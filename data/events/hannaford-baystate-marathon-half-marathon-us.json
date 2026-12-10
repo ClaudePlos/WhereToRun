@@ -1,0 +1,52 @@
+{
+  "content": {
+    "en": {
+      "description": "Hannaford Baystate Marathon & Half Marathon is a road race. Location: Lowell, United States. Date: Sunday, 17 October 2027. Distances: 42.2 km, 21.1 km. Entry fee: check with the organiser. The start location is marked on the map below.",
+      "summary": "Road race — Lowell, United States, Sunday, 17 October 2027"
+    },
+    "pl": {
+      "description": "Hannaford Baystate Marathon & Half Marathon to bieg uliczny. Lokalizacja: Lowell, Stany Zjednoczone. Termin: niedziela, 17 października 2027. Dystanse: 42.2 km, 21.1 km. Opłata startowa: sprawdź na stronie organizatora. Miejsce startu zaznaczone na mapie poniżej.",
+      "summary": "Bieg uliczny — Lowell, Stany Zjednoczone, niedziela, 17 października 2027"
+    }
+  },
+  "createdAt": "2026-12-10T08:48:47.350Z",
+  "date": "2027-10-17",
+  "dateStatus": "confirmed",
+  "distances": [
+    "42.2 km",
+    "21.1 km"
+  ],
+  "endDate": null,
+  "featured": false,
+  "fees": [],
+  "links": [],
+  "location": {
+    "city": "Lowell",
+    "country": "United States",
+    "countryCode": "US",
+    "region": "MA"
+  },
+  "manual": false,
+  "name": "Hannaford Baystate Marathon & Half Marathon",
+  "registrationUrl": "https://www.baystatemarathon.com/",
+  "slug": "hannaford-baystate-marathon-half-marathon-us",
+  "source": {
+    "fetchedAt": "2026-12-10T08:48:53.339Z",
+    "id": "runraceusa",
+    "ref": "hannaford-baystate-marathon-half-marathon-ma",
+    "url": "https://www.baystatemarathon.com/"
+  },
+  "start": {
+    "lat": 42.6334,
+    "lon": -71.3162,
+    "name": null,
+    "precision": "exact"
+  },
+  "tags": [
+    "road",
+    "runraceusa"
+  ],
+  "type": "road",
+  "updatedAt": "2026-12-10T08:48:47.350Z",
+  "website": "https://www.baystatemarathon.com/"
+}

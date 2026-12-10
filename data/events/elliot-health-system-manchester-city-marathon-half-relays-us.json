@@ -1,0 +1,52 @@
+{
+  "content": {
+    "en": {
+      "description": "Elliot Health System Manchester City Marathon, Half & Relays is a road race. Location: Manchester, United States. Date: Sunday, 7 November 2027. Distances: 42.2 km, 21.1 km. Entry fee: check with the organiser. The start location is marked on the map below.",
+      "summary": "Road race — Manchester, United States, Sunday, 7 November 2027"
+    },
+    "pl": {
+      "description": "Elliot Health System Manchester City Marathon, Half & Relays to bieg uliczny. Lokalizacja: Manchester, Stany Zjednoczone. Termin: niedziela, 7 listopada 2027. Dystanse: 42.2 km, 21.1 km. Opłata startowa: sprawdź na stronie organizatora. Miejsce startu zaznaczone na mapie poniżej.",
+      "summary": "Bieg uliczny — Manchester, Stany Zjednoczone, niedziela, 7 listopada 2027"
+    }
+  },
+  "createdAt": "2026-12-10T08:48:47.350Z",
+  "date": "2027-11-07",
+  "dateStatus": "confirmed",
+  "distances": [
+    "42.2 km",
+    "21.1 km"
+  ],
+  "endDate": null,
+  "featured": false,
+  "fees": [],
+  "links": [],
+  "location": {
+    "city": "Manchester",
+    "country": "United States",
+    "countryCode": "US",
+    "region": "NH"
+  },
+  "manual": false,
+  "name": "Elliot Health System Manchester City Marathon, Half & Relays",
+  "registrationUrl": "https://millenniumrunning.com/marathon",
+  "slug": "elliot-health-system-manchester-city-marathon-half-relays-us",
+  "source": {
+    "fetchedAt": "2026-12-10T08:48:53.339Z",
+    "id": "runraceusa",
+    "ref": "elliot-health-system-manchester-city-marathon-half-relays-nh",
+    "url": "https://millenniumrunning.com/marathon"
+  },
+  "start": {
+    "lat": 42.9956,
+    "lon": -71.4548,
+    "name": null,
+    "precision": "exact"
+  },
+  "tags": [
+    "road",
+    "runraceusa"
+  ],
+  "type": "road",
+  "updatedAt": "2026-12-10T08:48:47.350Z",
+  "website": "https://millenniumrunning.com/marathon"
+}

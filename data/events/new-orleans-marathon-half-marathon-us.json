@@ -1,0 +1,53 @@
+{
+  "content": {
+    "en": {
+      "description": "New Orleans Marathon & Half Marathon is a road race. Location: New Orleans, United States. Date: Saturday, 13 November 2027. Distances: 42.2 km, 21.1 km, 5 km. Entry fee: check with the organiser. The start location is marked on the map below.",
+      "summary": "Road race — New Orleans, United States, Saturday, 13 November 2027"
+    },
+    "pl": {
+      "description": "New Orleans Marathon & Half Marathon to bieg uliczny. Lokalizacja: New Orleans, Stany Zjednoczone. Termin: sobota, 13 listopada 2027. Dystanse: 42.2 km, 21.1 km, 5 km. Opłata startowa: sprawdź na stronie organizatora. Miejsce startu zaznaczone na mapie poniżej.",
+      "summary": "Bieg uliczny — New Orleans, Stany Zjednoczone, sobota, 13 listopada 2027"
+    }
+  },
+  "createdAt": "2026-12-10T08:48:47.350Z",
+  "date": "2027-11-13",
+  "dateStatus": "confirmed",
+  "distances": [
+    "42.2 km",
+    "21.1 km",
+    "5 km"
+  ],
+  "endDate": null,
+  "featured": false,
+  "fees": [],
+  "links": [],
+  "location": {
+    "city": "New Orleans",
+    "country": "United States",
+    "countryCode": "US",
+    "region": "LA"
+  },
+  "manual": false,
+  "name": "New Orleans Marathon & Half Marathon",
+  "registrationUrl": "https://runsignup.com/Race/runNewOrleans/Page/NewOrleansMarathonSchedule",
+  "slug": "new-orleans-marathon-half-marathon-us",
+  "source": {
+    "fetchedAt": "2026-12-10T08:48:53.339Z",
+    "id": "runraceusa",
+    "ref": "new-orleans-marathon-half-marathon-la",
+    "url": "https://runsignup.com/Race/runNewOrleans/Page/NewOrleansMarathonSchedule"
+  },
+  "start": {
+    "lat": 29.951,
+    "lon": -90.072,
+    "name": null,
+    "precision": "exact"
+  },
+  "tags": [
+    "road",
+    "runraceusa"
+  ],
+  "type": "road",
+  "updatedAt": "2026-12-10T08:48:47.350Z",
+  "website": "https://runsignup.com/Race/runNewOrleans/Page/NewOrleansMarathonSchedule"
+}

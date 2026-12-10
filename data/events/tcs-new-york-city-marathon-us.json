@@ -1,0 +1,51 @@
+{
+  "content": {
+    "en": {
+      "description": "TCS New York City Marathon is a road race. Location: New York, United States. Date: Sunday, 7 November 2027. Distances: 42.2 km. Entry fee: check with the organiser. The start location is marked on the map below.",
+      "summary": "Road race — New York, United States, Sunday, 7 November 2027"
+    },
+    "pl": {
+      "description": "TCS New York City Marathon to bieg uliczny. Lokalizacja: New York, Stany Zjednoczone. Termin: niedziela, 7 listopada 2027. Dystanse: 42.2 km. Opłata startowa: sprawdź na stronie organizatora. Miejsce startu zaznaczone na mapie poniżej.",
+      "summary": "Bieg uliczny — New York, Stany Zjednoczone, niedziela, 7 listopada 2027"
+    }
+  },
+  "createdAt": "2026-12-10T08:48:47.350Z",
+  "date": "2027-11-07",
+  "dateStatus": "confirmed",
+  "distances": [
+    "42.2 km"
+  ],
+  "endDate": null,
+  "featured": false,
+  "fees": [],
+  "links": [],
+  "location": {
+    "city": "New York",
+    "country": "United States",
+    "countryCode": "US",
+    "region": "NY"
+  },
+  "manual": false,
+  "name": "TCS New York City Marathon",
+  "registrationUrl": "https://www.nyrr.org/tcsnycmarathon",
+  "slug": "tcs-new-york-city-marathon-us",
+  "source": {
+    "fetchedAt": "2026-12-10T08:48:53.339Z",
+    "id": "runraceusa",
+    "ref": "tcs-new-york-city-marathon-ny",
+    "url": "https://www.nyrr.org/tcsnycmarathon"
+  },
+  "start": {
+    "lat": 40.7812,
+    "lon": -73.9665,
+    "name": null,
+    "precision": "exact"
+  },
+  "tags": [
+    "road",
+    "runraceusa"
+  ],
+  "type": "road",
+  "updatedAt": "2026-12-10T08:48:47.350Z",
+  "website": "https://www.nyrr.org/tcsnycmarathon"
+}

@@ -1,0 +1,52 @@
+{
+  "content": {
+    "en": {
+      "description": "Los Lobos Challenge is a ultramarathon. Location: Kansas City, United States. Date: Saturday, 13 February 2027. Distances: 6 h, 3 h. Entry fee: check with the organiser. The start location is marked on the map below.",
+      "summary": "Ultramarathon — Kansas City, United States, Saturday, 13 February 2027"
+    },
+    "pl": {
+      "description": "Los Lobos Challenge to ultramaraton. Lokalizacja: Kansas City, Stany Zjednoczone. Termin: sobota, 13 lutego 2027. Dystanse: 6 h, 3 h. Opłata startowa: sprawdź na stronie organizatora. Miejsce startu zaznaczone na mapie poniżej.",
+      "summary": "Ultramaraton — Kansas City, Stany Zjednoczone, sobota, 13 lutego 2027"
+    }
+  },
+  "createdAt": "2026-12-10T08:48:47.350Z",
+  "date": "2027-02-13",
+  "dateStatus": "confirmed",
+  "distances": [
+    "6 h",
+    "3 h"
+  ],
+  "endDate": null,
+  "featured": false,
+  "fees": [],
+  "links": [],
+  "location": {
+    "city": "Kansas City",
+    "country": "United States",
+    "countryCode": "US",
+    "region": "KS"
+  },
+  "manual": false,
+  "name": "Los Lobos Challenge",
+  "registrationUrl": "https://ultrasignup.com/register.aspx?did=70571",
+  "slug": "los-lobos-challenge-us",
+  "source": {
+    "fetchedAt": "2026-12-10T08:48:52.660Z",
+    "id": "ultrasignup",
+    "ref": "15739",
+    "url": "https://ultrasignup.com/register.aspx?did=70571"
+  },
+  "start": {
+    "lat": 39.1703,
+    "lon": -94.7861,
+    "name": null,
+    "precision": "exact"
+  },
+  "tags": [
+    "ultra",
+    "ultrasignup"
+  ],
+  "type": "ultra",
+  "updatedAt": "2026-12-10T08:48:47.350Z",
+  "website": "https://www.wycowolfpack.com/lobos/"
+}
