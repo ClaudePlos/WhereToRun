@@ -13,6 +13,7 @@
   "date": "2027-01-23",
   "dateStatus": "confirmed",
   "distances": [
+    "Pacers 100K",
     "100 km",
     "50 km",
     "30 km",
@@ -33,7 +34,7 @@
   "registrationUrl": "https://ultrasignup.com/register.aspx?did=66312",
   "slug": "franklin-mountains-trailfest-us",
   "source": {
-    "fetchedAt": "2026-10-22T23:20:50.531Z",
+    "fetchedAt": "2026-12-10T23:06:03.119Z",
     "id": "ultrasignup",
     "ref": "4912",
     "url": "https://ultrasignup.com/register.aspx?did=66312"
@@ -49,6 +50,6 @@
     "ultrasignup"
   ],
   "type": "ultra",
-  "updatedAt": "2026-10-22T23:20:40.711Z",
+  "updatedAt": "2026-12-10T23:05:56.162Z",
   "website": "https://wanderlust.run/"
 }

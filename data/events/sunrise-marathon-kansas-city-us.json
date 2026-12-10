@@ -33,14 +33,14 @@
   "registrationUrl": "https://runsignup.com/Race/MO/KansasCity/SunriseMarathonKANSASCITY0724?aflt_token=mBX3jPRzwidCz6YqBWNr5yajv4IQmFEf",
   "slug": "sunrise-marathon-kansas-city-us",
   "source": {
-    "fetchedAt": "2026-11-19T15:53:11.633Z",
+    "fetchedAt": "2026-12-10T23:06:03.774Z",
     "id": "runraceusa",
     "ref": "sunrise-marathon-kansas-city-mo",
     "url": "https://runsignup.com/Race/MO/KansasCity/SunriseMarathonKANSASCITY0724?aflt_token=mBX3jPRzwidCz6YqBWNr5yajv4IQmFEf"
   },
   "start": {
-    "lat": 39.06,
-    "lon": -94.59,
+    "lat": 39.04,
+    "lon": -94.57,
     "name": null,
     "precision": "exact"
   },
@@ -49,6 +49,6 @@
     "runraceusa"
   ],
   "type": "road",
-  "updatedAt": "2026-11-19T15:53:02.879Z",
+  "updatedAt": "2026-12-10T23:05:56.162Z",
   "website": "https://runsignup.com/Race/MO/KansasCity/SunriseMarathonKANSASCITY0724?aflt_token=mBX3jPRzwidCz6YqBWNr5yajv4IQmFEf"
 }

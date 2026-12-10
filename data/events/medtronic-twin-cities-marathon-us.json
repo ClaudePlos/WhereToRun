@@ -10,7 +10,7 @@
     }
   },
   "createdAt": "2026-09-20T16:48:23.963Z",
-  "date": "2026-10-04",
+  "date": "2027-10-17",
   "dateStatus": "confirmed",
   "distances": [
     "42.2 km"
@@ -27,25 +27,25 @@
   },
   "manual": false,
   "name": "Medtronic Twin Cities Marathon",
-  "registrationUrl": "https://raceroster.com/events/2026/108147/2026-medtronic-twin-cities-marathon-weekend",
+  "registrationUrl": "https://www.tcmevents.org/alleventsandraces/medtronictwincitiesmarathonweekend/medtronictwincitiesmarathon",
   "slug": "medtronic-twin-cities-marathon-us",
   "source": {
-    "fetchedAt": "2026-09-20T16:48:33.989Z",
+    "fetchedAt": "2026-12-10T23:06:03.774Z",
     "id": "runraceusa",
     "ref": "medtronic-twin-cities-marathon-mn",
-    "url": "https://raceroster.com/events/2026/108147/2026-medtronic-twin-cities-marathon-weekend"
+    "url": "https://www.tcmevents.org/alleventsandraces/medtronictwincitiesmarathonweekend/medtronictwincitiesmarathon"
   },
   "start": {
-    "lat": 44.97441,
-    "lon": -93.26328,
+    "lat": 44.9762,
+    "lon": -93.2759,
     "name": null,
-    "precision": "exact"
+    "precision": "city"
   },
   "tags": [
     "road",
     "runraceusa"
   ],
   "type": "road",
-  "updatedAt": "2026-09-20T16:48:23.963Z",
-  "website": "https://raceroster.com/events/2026/108147/2026-medtronic-twin-cities-marathon-weekend"
+  "updatedAt": "2026-12-10T23:05:56.162Z",
+  "website": "https://www.tcmevents.org/alleventsandraces/medtronictwincitiesmarathonweekend/medtronictwincitiesmarathon"
 }

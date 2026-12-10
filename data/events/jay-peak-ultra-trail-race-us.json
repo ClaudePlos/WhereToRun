@@ -1,0 +1,53 @@
+{
+  "content": {
+    "en": {
+      "description": "Jay Peak Ultra Trail Race is a ultramarathon. Location: Jay, United States. Date: Saturday, 4 September 2027. Distances: u50k, other, 5 km. Entry fee: check with the organiser. The start location is marked on the map below.",
+      "summary": "Ultramarathon — Jay, United States, Saturday, 4 September 2027"
+    },
+    "pl": {
+      "description": "Jay Peak Ultra Trail Race to ultramaraton. Lokalizacja: Jay, Stany Zjednoczone. Termin: sobota, 4 września 2027. Dystanse: u50k, other, 5 km. Opłata startowa: sprawdź na stronie organizatora. Miejsce startu zaznaczone na mapie poniżej.",
+      "summary": "Ultramaraton — Jay, Stany Zjednoczone, sobota, 4 września 2027"
+    }
+  },
+  "createdAt": "2026-12-10T23:05:56.162Z",
+  "date": "2027-09-04",
+  "dateStatus": "confirmed",
+  "distances": [
+    "u50k",
+    "other",
+    "5 km"
+  ],
+  "endDate": null,
+  "featured": false,
+  "fees": [],
+  "links": [],
+  "location": {
+    "city": "Jay",
+    "country": "United States",
+    "countryCode": "US",
+    "region": "VT"
+  },
+  "manual": false,
+  "name": "Jay Peak Ultra Trail Race",
+  "registrationUrl": "https://ultrasignup.com/register.aspx?eid=4151",
+  "slug": "jay-peak-ultra-trail-race-us",
+  "source": {
+    "fetchedAt": "2026-12-10T23:06:03.774Z",
+    "id": "runraceusa",
+    "ref": "jay-peak-ultra-trail-race-vt",
+    "url": "https://ultrasignup.com/register.aspx?eid=4151"
+  },
+  "start": {
+    "lat": 44.94,
+    "lon": -72.5,
+    "name": null,
+    "precision": "exact"
+  },
+  "tags": [
+    "runraceusa",
+    "ultra"
+  ],
+  "type": "ultra",
+  "updatedAt": "2026-12-10T23:05:56.162Z",
+  "website": "https://ultrasignup.com/register.aspx?eid=4151"
+}

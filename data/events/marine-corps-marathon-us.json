@@ -30,7 +30,7 @@
   "registrationUrl": "https://www.marinemarathon.com/events/marine-corps-marathon",
   "slug": "marine-corps-marathon-us",
   "source": {
-    "fetchedAt": "2026-12-09T21:21:06.691Z",
+    "fetchedAt": "2026-12-10T23:06:03.774Z",
     "id": "runraceusa",
     "ref": "marine-corps-marathon-va",
     "url": "https://www.marinemarathon.com/events/marine-corps-marathon"
@@ -39,13 +39,13 @@
     "lat": 38.87966,
     "lon": -77.06012,
     "name": null,
-    "precision": "city"
+    "precision": "exact"
   },
   "tags": [
     "road",
     "runraceusa"
   ],
   "type": "road",
-  "updatedAt": "2026-12-09T21:20:58.159Z",
+  "updatedAt": "2026-12-10T23:05:56.162Z",
   "website": "https://www.marinemarathon.com/events/marine-corps-marathon"
 }

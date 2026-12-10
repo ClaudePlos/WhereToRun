@@ -1,0 +1,49 @@
+{
+  "content": {
+    "en": {
+      "description": "Maine Summer Adventure Race: 24-Hour is a road race. Location: Greenwood, United States. Date: Saturday, 10 July 2027. Entry fee: check with the organiser. The start location is marked on the map below.",
+      "summary": "Road race — Greenwood, United States, Saturday, 10 July 2027"
+    },
+    "pl": {
+      "description": "Maine Summer Adventure Race: 24-Hour to bieg uliczny. Lokalizacja: Greenwood, Stany Zjednoczone. Termin: sobota, 10 lipca 2027. Opłata startowa: sprawdź na stronie organizatora. Miejsce startu zaznaczone na mapie poniżej.",
+      "summary": "Bieg uliczny — Greenwood, Stany Zjednoczone, sobota, 10 lipca 2027"
+    }
+  },
+  "createdAt": "2026-12-10T23:05:56.162Z",
+  "date": "2027-07-10",
+  "dateStatus": "confirmed",
+  "distances": [],
+  "endDate": null,
+  "featured": false,
+  "fees": [],
+  "links": [],
+  "location": {
+    "city": "Greenwood",
+    "country": "United States",
+    "countryCode": "US",
+    "region": "ME"
+  },
+  "manual": false,
+  "name": "Maine Summer Adventure Race: 24-Hour",
+  "registrationUrl": "https://runsignup.com/Race/ME/Greenwood/MaineSummerAdventureRace24Hour?aflt_token=mBX3jPRzwidCz6YqBWNr5yajv4IQmFEf",
+  "slug": "maine-summer-adventure-race-24-hour-us",
+  "source": {
+    "fetchedAt": "2026-12-10T23:06:03.774Z",
+    "id": "runraceusa",
+    "ref": "maine-summer-adventure-race-24-hour-me",
+    "url": "https://runsignup.com/Race/ME/Greenwood/MaineSummerAdventureRace24Hour?aflt_token=mBX3jPRzwidCz6YqBWNr5yajv4IQmFEf"
+  },
+  "start": {
+    "lat": 44.32,
+    "lon": -70.65,
+    "name": null,
+    "precision": "exact"
+  },
+  "tags": [
+    "road",
+    "runraceusa"
+  ],
+  "type": "road",
+  "updatedAt": "2026-12-10T23:05:56.162Z",
+  "website": "https://runsignup.com/Race/ME/Greenwood/MaineSummerAdventureRace24Hour?aflt_token=mBX3jPRzwidCz6YqBWNr5yajv4IQmFEf"
+}

@@ -1,0 +1,54 @@
+{
+  "content": {
+    "en": {
+      "description": "Lake Tahoe Marathon Weekend is a road race. Location: South Lake Tahoe, United States. Date: Friday, 15 October 2027. Distances: 42.2 km, 21.1 km, 10 km, 5 km. Entry fee: check with the organiser. The start location is marked on the map below.",
+      "summary": "Road race — South Lake Tahoe, United States, Friday, 15 October 2027"
+    },
+    "pl": {
+      "description": "Lake Tahoe Marathon Weekend to bieg uliczny. Lokalizacja: South Lake Tahoe, Stany Zjednoczone. Termin: piątek, 15 października 2027. Dystanse: 42.2 km, 21.1 km, 10 km, 5 km. Opłata startowa: sprawdź na stronie organizatora. Miejsce startu zaznaczone na mapie poniżej.",
+      "summary": "Bieg uliczny — South Lake Tahoe, Stany Zjednoczone, piątek, 15 października 2027"
+    }
+  },
+  "createdAt": "2026-12-10T23:05:56.162Z",
+  "date": "2027-10-15",
+  "dateStatus": "confirmed",
+  "distances": [
+    "42.2 km",
+    "21.1 km",
+    "10 km",
+    "5 km"
+  ],
+  "endDate": null,
+  "featured": false,
+  "fees": [],
+  "links": [],
+  "location": {
+    "city": "South Lake Tahoe",
+    "country": "United States",
+    "countryCode": "US",
+    "region": "CA"
+  },
+  "manual": false,
+  "name": "Lake Tahoe Marathon Weekend",
+  "registrationUrl": "https://www.laketahoemarathon.com/",
+  "slug": "lake-tahoe-marathon-weekend-us",
+  "source": {
+    "fetchedAt": "2026-12-10T23:06:03.774Z",
+    "id": "runraceusa",
+    "ref": "lake-tahoe-marathon-weekend-ca",
+    "url": "https://www.laketahoemarathon.com/"
+  },
+  "start": {
+    "lat": 38.9039,
+    "lon": -119.995,
+    "name": null,
+    "precision": "exact"
+  },
+  "tags": [
+    "road",
+    "runraceusa"
+  ],
+  "type": "road",
+  "updatedAt": "2026-12-10T23:05:56.162Z",
+  "website": "https://www.laketahoemarathon.com/"
+}

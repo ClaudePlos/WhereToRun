@@ -10,7 +10,7 @@
     }
   },
   "createdAt": "2026-09-10T11:30:18.139Z",
-  "date": "2026-10-31",
+  "date": "2027-10-30",
   "dateStatus": "confirmed",
   "distances": [
     "5 km",
@@ -34,7 +34,7 @@
   "registrationUrl": "https://runsignup.com/Race/CA/SanJose/ZombieRunnerHalloween?aflt_token=mBX3jPRzwidCz6YqBWNr5yajv4IQmFEf",
   "slug": "zombierunner-halloween-us",
   "source": {
-    "fetchedAt": "2026-09-10T11:30:28.486Z",
+    "fetchedAt": "2026-12-10T23:06:03.774Z",
     "id": "runraceusa",
     "ref": "zombierunner-halloween-ca",
     "url": "https://runsignup.com/Race/CA/SanJose/ZombieRunnerHalloween?aflt_token=mBX3jPRzwidCz6YqBWNr5yajv4IQmFEf"
@@ -50,6 +50,6 @@
     "runraceusa"
   ],
   "type": "road",
-  "updatedAt": "2026-09-10T11:30:18.139Z",
+  "updatedAt": "2026-12-10T23:05:56.162Z",
   "website": "https://runsignup.com/Race/CA/SanJose/ZombieRunnerHalloween?aflt_token=mBX3jPRzwidCz6YqBWNr5yajv4IQmFEf"
 }

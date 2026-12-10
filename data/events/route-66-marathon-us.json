@@ -10,7 +10,7 @@
     }
   },
   "createdAt": "2026-09-20T22:25:00.188Z",
-  "date": "2026-11-22",
+  "date": "2027-11-21",
   "dateStatus": "confirmed",
   "distances": [
     "42.2 km"
@@ -27,25 +27,25 @@
   },
   "manual": false,
   "name": "Route 66 Marathon",
-  "registrationUrl": "https://register.hakuapp.com/?event=bae9edcdb2382c537f0f&campaign=6936073d87aeafdcbeac",
+  "registrationUrl": "https://events.hakuapp.com/route-66-marathon",
   "slug": "route-66-marathon-us",
   "source": {
-    "fetchedAt": "2026-09-20T22:25:10.111Z",
+    "fetchedAt": "2026-12-10T23:06:03.774Z",
     "id": "runraceusa",
     "ref": "route-66-marathon-ok",
-    "url": "https://register.hakuapp.com/?event=bae9edcdb2382c537f0f&campaign=6936073d87aeafdcbeac"
+    "url": "https://events.hakuapp.com/route-66-marathon"
   },
   "start": {
-    "lat": 36.14721,
-    "lon": -95.98781,
+    "lat": 36.1407,
+    "lon": -95.9902,
     "name": null,
-    "precision": "exact"
+    "precision": "city"
   },
   "tags": [
     "road",
     "runraceusa"
   ],
   "type": "road",
-  "updatedAt": "2026-09-20T22:25:00.188Z",
-  "website": "https://register.hakuapp.com/?event=bae9edcdb2382c537f0f&campaign=6936073d87aeafdcbeac"
+  "updatedAt": "2026-12-10T23:05:56.162Z",
+  "website": "https://events.hakuapp.com/route-66-marathon"
 }

@@ -1,0 +1,51 @@
+{
+  "content": {
+    "en": {
+      "description": "Wasatch Front 100 Mile Endurance Run is a road race. Location: Kaysville, United States. Date: Friday, 10 September 2027. Distances: u100m. Entry fee: check with the organiser. The start location is marked on the map below.",
+      "summary": "Road race — Kaysville, United States, Friday, 10 September 2027"
+    },
+    "pl": {
+      "description": "Wasatch Front 100 Mile Endurance Run to bieg uliczny. Lokalizacja: Kaysville, Stany Zjednoczone. Termin: piątek, 10 września 2027. Dystanse: u100m. Opłata startowa: sprawdź na stronie organizatora. Miejsce startu zaznaczone na mapie poniżej.",
+      "summary": "Bieg uliczny — Kaysville, Stany Zjednoczone, piątek, 10 września 2027"
+    }
+  },
+  "createdAt": "2026-12-10T23:05:56.162Z",
+  "date": "2027-09-10",
+  "dateStatus": "confirmed",
+  "distances": [
+    "u100m"
+  ],
+  "endDate": null,
+  "featured": false,
+  "fees": [],
+  "links": [],
+  "location": {
+    "city": "Kaysville",
+    "country": "United States",
+    "countryCode": "US",
+    "region": "UT"
+  },
+  "manual": false,
+  "name": "Wasatch Front 100 Mile Endurance Run",
+  "registrationUrl": "https://wasatch100.com/important-race-dates/",
+  "slug": "wasatch-front-100-mile-endurance-run-us",
+  "source": {
+    "fetchedAt": "2026-12-10T23:06:03.774Z",
+    "id": "runraceusa",
+    "ref": "wasatch-front-100-mile-endurance-run-ut",
+    "url": "https://wasatch100.com/important-race-dates/"
+  },
+  "start": {
+    "lat": 41.05,
+    "lon": -111.9,
+    "name": null,
+    "precision": "exact"
+  },
+  "tags": [
+    "road",
+    "runraceusa"
+  ],
+  "type": "road",
+  "updatedAt": "2026-12-10T23:05:56.162Z",
+  "website": "https://wasatch100.com/important-race-dates/"
+}

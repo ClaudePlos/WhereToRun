@@ -10,7 +10,7 @@
     }
   },
   "createdAt": "2026-09-20T16:48:23.963Z",
-  "date": "2026-10-03",
+  "date": "2027-10-02",
   "dateStatus": "confirmed",
   "distances": [
     "42.2 km"
@@ -27,25 +27,25 @@
   },
   "manual": false,
   "name": "St. George Marathon",
-  "registrationUrl": "https://events.hakuapp.com/events/47fc1f7fac107df69384/registration_options",
+  "registrationUrl": "https://www.sgcityutah.gov/activity/special_events/st._george_marathon/index.php",
   "slug": "st-george-marathon-us",
   "source": {
-    "fetchedAt": "2026-09-20T16:48:33.989Z",
+    "fetchedAt": "2026-12-10T23:06:03.774Z",
     "id": "runraceusa",
     "ref": "st-george-marathon-ut",
-    "url": "https://events.hakuapp.com/events/47fc1f7fac107df69384/registration_options"
+    "url": "https://www.sgcityutah.gov/activity/special_events/st._george_marathon/index.php"
   },
   "start": {
-    "lat": 37.4208,
-    "lon": -113.63129,
+    "lat": 37.1041,
+    "lon": -113.5841,
     "name": null,
-    "precision": "exact"
+    "precision": "city"
   },
   "tags": [
     "road",
     "runraceusa"
   ],
   "type": "road",
-  "updatedAt": "2026-09-20T16:48:23.963Z",
-  "website": "https://events.hakuapp.com/events/47fc1f7fac107df69384/registration_options"
+  "updatedAt": "2026-12-10T23:05:56.162Z",
+  "website": "https://www.sgcityutah.gov/activity/special_events/st._george_marathon/index.php"
 }

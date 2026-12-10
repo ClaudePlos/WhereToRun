@@ -1,0 +1,52 @@
+{
+  "content": {
+    "en": {
+      "description": "Oak Mountain Marathon is a trail race. Location: Pelham, United States. Date: Sunday, 14 March 2027. Distances: 21.1 km, 42.2 km. Entry fee: check with the organiser. The start location is marked on the map below.",
+      "summary": "Trail race — Pelham, United States, Sunday, 14 March 2027"
+    },
+    "pl": {
+      "description": "Oak Mountain Marathon to bieg trailowy. Lokalizacja: Pelham, Stany Zjednoczone. Termin: niedziela, 14 marca 2027. Dystanse: 21.1 km, 42.2 km. Opłata startowa: sprawdź na stronie organizatora. Miejsce startu zaznaczone na mapie poniżej.",
+      "summary": "Bieg trailowy — Pelham, Stany Zjednoczone, niedziela, 14 marca 2027"
+    }
+  },
+  "createdAt": "2026-12-10T23:05:56.162Z",
+  "date": "2027-03-14",
+  "dateStatus": "confirmed",
+  "distances": [
+    "21.1 km",
+    "42.2 km"
+  ],
+  "endDate": null,
+  "featured": false,
+  "fees": [],
+  "links": [],
+  "location": {
+    "city": "Pelham",
+    "country": "United States",
+    "countryCode": "US",
+    "region": "AL"
+  },
+  "manual": false,
+  "name": "Oak Mountain Marathon",
+  "registrationUrl": "https://ultrasignup.com/register.aspx?eid=21497",
+  "slug": "oak-mountain-marathon-us",
+  "source": {
+    "fetchedAt": "2026-12-10T23:06:03.774Z",
+    "id": "runraceusa",
+    "ref": "oak-mountain-marathon-al",
+    "url": "https://ultrasignup.com/register.aspx?eid=21497"
+  },
+  "start": {
+    "lat": 33.34,
+    "lon": -86.73,
+    "name": null,
+    "precision": "exact"
+  },
+  "tags": [
+    "runraceusa",
+    "trail"
+  ],
+  "type": "trail",
+  "updatedAt": "2026-12-10T23:05:56.162Z",
+  "website": "https://ultrasignup.com/register.aspx?eid=21497"
+}

@@ -10,7 +10,7 @@
     }
   },
   "createdAt": "2026-09-08T22:38:34.998Z",
-  "date": "2026-10-16",
+  "date": "2027-10-15",
   "dateStatus": "confirmed",
   "distances": [
     "42.2 km"
@@ -30,22 +30,22 @@
   "registrationUrl": "https://laketahoemarathon.com/",
   "slug": "lakeside-marathon-us",
   "source": {
-    "fetchedAt": "2026-09-08T22:38:45.323Z",
+    "fetchedAt": "2026-12-10T23:06:03.774Z",
     "id": "runraceusa",
     "ref": "lakeside-marathon-ca",
     "url": "https://laketahoemarathon.com/"
   },
   "start": {
-    "lat": 38.92,
-    "lon": -119.99,
+    "lat": 38.9039,
+    "lon": -119.995,
     "name": null,
-    "precision": "exact"
+    "precision": "city"
   },
   "tags": [
     "road",
     "runraceusa"
   ],
   "type": "road",
-  "updatedAt": "2026-09-08T22:38:34.998Z",
+  "updatedAt": "2026-12-10T23:05:56.162Z",
   "website": "https://laketahoemarathon.com/"
 }

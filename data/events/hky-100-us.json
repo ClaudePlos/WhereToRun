@@ -1,0 +1,54 @@
+{
+  "content": {
+    "en": {
+      "description": "HKY 100+ is a road race. Location: Hickory, United States. Date: Saturday, 16 October 2027. Distances: u100m, u50m, 42.2 km, other. Entry fee: check with the organiser. The start location is marked on the map below.",
+      "summary": "Road race — Hickory, United States, Saturday, 16 October 2027"
+    },
+    "pl": {
+      "description": "HKY 100+ to bieg uliczny. Lokalizacja: Hickory, Stany Zjednoczone. Termin: sobota, 16 października 2027. Dystanse: u100m, u50m, 42.2 km, other. Opłata startowa: sprawdź na stronie organizatora. Miejsce startu zaznaczone na mapie poniżej.",
+      "summary": "Bieg uliczny — Hickory, Stany Zjednoczone, sobota, 16 października 2027"
+    }
+  },
+  "createdAt": "2026-12-10T23:05:56.162Z",
+  "date": "2027-10-16",
+  "dateStatus": "confirmed",
+  "distances": [
+    "u100m",
+    "u50m",
+    "42.2 km",
+    "other"
+  ],
+  "endDate": null,
+  "featured": false,
+  "fees": [],
+  "links": [],
+  "location": {
+    "city": "Hickory",
+    "country": "United States",
+    "countryCode": "US",
+    "region": "NC"
+  },
+  "manual": false,
+  "name": "HKY 100+",
+  "registrationUrl": "https://runsignup.com/Race/NC/Hickory/HKY100?aflt_token=mBX3jPRzwidCz6YqBWNr5yajv4IQmFEf",
+  "slug": "hky-100-us",
+  "source": {
+    "fetchedAt": "2026-12-10T23:06:03.774Z",
+    "id": "runraceusa",
+    "ref": "hky-100-nc",
+    "url": "https://runsignup.com/Race/NC/Hickory/HKY100?aflt_token=mBX3jPRzwidCz6YqBWNr5yajv4IQmFEf"
+  },
+  "start": {
+    "lat": 35.76,
+    "lon": -81.33,
+    "name": null,
+    "precision": "exact"
+  },
+  "tags": [
+    "road",
+    "runraceusa"
+  ],
+  "type": "road",
+  "updatedAt": "2026-12-10T23:05:56.162Z",
+  "website": "https://runsignup.com/Race/NC/Hickory/HKY100?aflt_token=mBX3jPRzwidCz6YqBWNr5yajv4IQmFEf"
+}

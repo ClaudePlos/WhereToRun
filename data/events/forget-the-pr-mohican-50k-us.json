@@ -1,0 +1,52 @@
+{
+  "content": {
+    "en": {
+      "description": "Forget the PR Mohican 50k is a road race. Location: Loudonville, United States. Date: Saturday, 17 April 2027. Distances: u50k, other. Entry fee: check with the organiser. The start location is marked on the map below.",
+      "summary": "Road race — Loudonville, United States, Saturday, 17 April 2027"
+    },
+    "pl": {
+      "description": "Forget the PR Mohican 50k to bieg uliczny. Lokalizacja: Loudonville, Stany Zjednoczone. Termin: sobota, 17 kwietnia 2027. Dystanse: u50k, other. Opłata startowa: sprawdź na stronie organizatora. Miejsce startu zaznaczone na mapie poniżej.",
+      "summary": "Bieg uliczny — Loudonville, Stany Zjednoczone, sobota, 17 kwietnia 2027"
+    }
+  },
+  "createdAt": "2026-12-10T23:05:56.162Z",
+  "date": "2027-04-17",
+  "dateStatus": "confirmed",
+  "distances": [
+    "u50k",
+    "other"
+  ],
+  "endDate": null,
+  "featured": false,
+  "fees": [],
+  "links": [],
+  "location": {
+    "city": "Loudonville",
+    "country": "United States",
+    "countryCode": "US",
+    "region": "OH"
+  },
+  "manual": false,
+  "name": "Forget the PR Mohican 50k",
+  "registrationUrl": "https://ultrasignup.com/register.aspx?eid=1646",
+  "slug": "forget-the-pr-mohican-50k-us",
+  "source": {
+    "fetchedAt": "2026-12-10T23:06:03.774Z",
+    "id": "runraceusa",
+    "ref": "forget-the-pr-mohican-50k-oh",
+    "url": "https://ultrasignup.com/register.aspx?eid=1646"
+  },
+  "start": {
+    "lat": 40.62,
+    "lon": -82.25,
+    "name": null,
+    "precision": "exact"
+  },
+  "tags": [
+    "road",
+    "runraceusa"
+  ],
+  "type": "road",
+  "updatedAt": "2026-12-10T23:05:56.162Z",
+  "website": "https://ultrasignup.com/register.aspx?eid=1646"
+}

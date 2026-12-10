@@ -1,0 +1,52 @@
+{
+  "content": {
+    "en": {
+      "description": "River District Marathon is a road race. Location: Waterville, United States. Date: Sunday, 5 September 2027. Distances: 42.2 km, 21.1 km. Entry fee: check with the organiser. The start location is marked on the map below.",
+      "summary": "Road race — Waterville, United States, Sunday, 5 September 2027"
+    },
+    "pl": {
+      "description": "River District Marathon to bieg uliczny. Lokalizacja: Waterville, Stany Zjednoczone. Termin: niedziela, 5 września 2027. Dystanse: 42.2 km, 21.1 km. Opłata startowa: sprawdź na stronie organizatora. Miejsce startu zaznaczone na mapie poniżej.",
+      "summary": "Bieg uliczny — Waterville, Stany Zjednoczone, niedziela, 5 września 2027"
+    }
+  },
+  "createdAt": "2026-12-10T23:05:56.162Z",
+  "date": "2027-09-05",
+  "dateStatus": "confirmed",
+  "distances": [
+    "42.2 km",
+    "21.1 km"
+  ],
+  "endDate": null,
+  "featured": false,
+  "fees": [],
+  "links": [],
+  "location": {
+    "city": "Waterville",
+    "country": "United States",
+    "countryCode": "US",
+    "region": "ME"
+  },
+  "manual": false,
+  "name": "River District Marathon",
+  "registrationUrl": "https://runsignup.com/Race/ME/Waterville/RiverDistrictMarathon?aflt_token=mBX3jPRzwidCz6YqBWNr5yajv4IQmFEf",
+  "slug": "river-district-marathon-us",
+  "source": {
+    "fetchedAt": "2026-12-10T23:06:03.774Z",
+    "id": "runraceusa",
+    "ref": "river-district-marathon-me",
+    "url": "https://runsignup.com/Race/ME/Waterville/RiverDistrictMarathon?aflt_token=mBX3jPRzwidCz6YqBWNr5yajv4IQmFEf"
+  },
+  "start": {
+    "lat": 44.55,
+    "lon": -69.62,
+    "name": null,
+    "precision": "exact"
+  },
+  "tags": [
+    "road",
+    "runraceusa"
+  ],
+  "type": "road",
+  "updatedAt": "2026-12-10T23:05:56.162Z",
+  "website": "https://runsignup.com/Race/ME/Waterville/RiverDistrictMarathon?aflt_token=mBX3jPRzwidCz6YqBWNr5yajv4IQmFEf"
+}

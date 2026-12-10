@@ -10,7 +10,7 @@
     }
   },
   "createdAt": "2026-09-20T22:25:00.188Z",
-  "date": "2026-12-05",
+  "date": "2027-12-04",
   "dateStatus": "confirmed",
   "distances": [
     "42.2 km"
@@ -27,25 +27,25 @@
   },
   "manual": false,
   "name": "St. Jude Memphis Marathon",
-  "registrationUrl": "https://services.stjude.org/frx-registration/164588/participation",
+  "registrationUrl": "https://www.stjude.org/get-involved/fitness-fundraisers/memphis-marathon.html",
   "slug": "st-jude-memphis-marathon-us",
   "source": {
-    "fetchedAt": "2026-09-20T22:25:10.111Z",
+    "fetchedAt": "2026-12-10T23:06:03.774Z",
     "id": "runraceusa",
     "ref": "st-jude-memphis-marathon-tn",
-    "url": "https://services.stjude.org/frx-registration/164588/participation"
+    "url": "https://www.stjude.org/get-involved/fitness-fundraisers/memphis-marathon.html"
   },
   "start": {
-    "lat": 35.13952,
-    "lon": -90.05181,
+    "lat": 35.2017,
+    "lon": -89.9715,
     "name": null,
-    "precision": "exact"
+    "precision": "city"
   },
   "tags": [
     "road",
     "runraceusa"
   ],
   "type": "road",
-  "updatedAt": "2026-09-20T22:25:00.188Z",
-  "website": "https://services.stjude.org/frx-registration/164588/participation"
+  "updatedAt": "2026-12-10T23:05:56.162Z",
+  "website": "https://www.stjude.org/get-involved/fitness-fundraisers/memphis-marathon.html"
 }

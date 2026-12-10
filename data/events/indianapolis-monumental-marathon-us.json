@@ -10,7 +10,7 @@
     }
   },
   "createdAt": "2026-09-20T16:48:23.963Z",
-  "date": "2026-11-07",
+  "date": "2027-11-06",
   "dateStatus": "confirmed",
   "distances": [
     "42.2 km"
@@ -27,25 +27,25 @@
   },
   "manual": false,
   "name": "Indianapolis Monumental Marathon",
-  "registrationUrl": "https://register.hakuapp.com/?event=202a379403ba7f27cb23",
+  "registrationUrl": "https://monumentalmarathon.com/",
   "slug": "indianapolis-monumental-marathon-us",
   "source": {
-    "fetchedAt": "2026-09-20T16:48:33.989Z",
+    "fetchedAt": "2026-12-10T23:06:03.774Z",
     "id": "runraceusa",
     "ref": "indianapolis-monumental-marathon-in",
-    "url": "https://register.hakuapp.com/?event=202a379403ba7f27cb23"
+    "url": "https://monumentalmarathon.com/"
   },
   "start": {
-    "lat": 39.76427,
-    "lon": -86.16702,
+    "lat": 39.7795,
+    "lon": -86.1328,
     "name": null,
-    "precision": "exact"
+    "precision": "city"
   },
   "tags": [
     "road",
     "runraceusa"
   ],
   "type": "road",
-  "updatedAt": "2026-09-20T16:48:23.963Z",
-  "website": "https://register.hakuapp.com/?event=202a379403ba7f27cb23"
+  "updatedAt": "2026-12-10T23:05:56.162Z",
+  "website": "https://monumentalmarathon.com/"
 }

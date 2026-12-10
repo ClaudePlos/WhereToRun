@@ -1,0 +1,51 @@
+{
+  "content": {
+    "en": {
+      "description": "Eugene Marathon is a road race. Location: Eugene, United States. Date: Sunday, 25 April 2027. Distances: 42.2 km. Entry fee: check with the organiser. The start location is marked on the map below.",
+      "summary": "Road race — Eugene, United States, Sunday, 25 April 2027"
+    },
+    "pl": {
+      "description": "Eugene Marathon to bieg uliczny. Lokalizacja: Eugene, Stany Zjednoczone. Termin: niedziela, 25 kwietnia 2027. Dystanse: 42.2 km. Opłata startowa: sprawdź na stronie organizatora. Miejsce startu zaznaczone na mapie poniżej.",
+      "summary": "Bieg uliczny — Eugene, Stany Zjednoczone, niedziela, 25 kwietnia 2027"
+    }
+  },
+  "createdAt": "2026-12-10T23:05:56.162Z",
+  "date": "2027-04-25",
+  "dateStatus": "confirmed",
+  "distances": [
+    "42.2 km"
+  ],
+  "endDate": null,
+  "featured": false,
+  "fees": [],
+  "links": [],
+  "location": {
+    "city": "Eugene",
+    "country": "United States",
+    "countryCode": "US",
+    "region": "OR"
+  },
+  "manual": false,
+  "name": "Eugene Marathon",
+  "registrationUrl": "https://www.eugenemarathon.com/marathon",
+  "slug": "eugene-marathon-us",
+  "source": {
+    "fetchedAt": "2026-12-10T23:06:03.774Z",
+    "id": "runraceusa",
+    "ref": "eugene-marathon-or",
+    "url": "https://www.eugenemarathon.com/marathon"
+  },
+  "start": {
+    "lat": 44.0521,
+    "lon": -123.0868,
+    "name": null,
+    "precision": "exact"
+  },
+  "tags": [
+    "road",
+    "runraceusa"
+  ],
+  "type": "road",
+  "updatedAt": "2026-12-10T23:05:56.162Z",
+  "website": "https://www.eugenemarathon.com/marathon"
+}

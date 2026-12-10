@@ -1,0 +1,53 @@
+{
+  "content": {
+    "en": {
+      "description": "Crown of the Crest is a road race. Location: Fremont, United States. Date: Saturday, 22 May 2027. Distances: u100m, 42.2 km, 21.1 km. Entry fee: check with the organiser. The start location is marked on the map below.",
+      "summary": "Road race — Fremont, United States, Saturday, 22 May 2027"
+    },
+    "pl": {
+      "description": "Crown of the Crest to bieg uliczny. Lokalizacja: Fremont, Stany Zjednoczone. Termin: sobota, 22 maja 2027. Dystanse: u100m, 42.2 km, 21.1 km. Opłata startowa: sprawdź na stronie organizatora. Miejsce startu zaznaczone na mapie poniżej.",
+      "summary": "Bieg uliczny — Fremont, Stany Zjednoczone, sobota, 22 maja 2027"
+    }
+  },
+  "createdAt": "2026-12-10T23:05:56.162Z",
+  "date": "2027-05-22",
+  "dateStatus": "confirmed",
+  "distances": [
+    "u100m",
+    "42.2 km",
+    "21.1 km"
+  ],
+  "endDate": null,
+  "featured": false,
+  "fees": [],
+  "links": [],
+  "location": {
+    "city": "Fremont",
+    "country": "United States",
+    "countryCode": "US",
+    "region": "NE"
+  },
+  "manual": false,
+  "name": "Crown of the Crest",
+  "registrationUrl": "https://ultrasignup.com/register.aspx?eid=12373",
+  "slug": "crown-of-the-crest-us",
+  "source": {
+    "fetchedAt": "2026-12-10T23:06:03.774Z",
+    "id": "runraceusa",
+    "ref": "crown-of-the-crest-ne",
+    "url": "https://ultrasignup.com/register.aspx?eid=12373"
+  },
+  "start": {
+    "lat": 41.42,
+    "lon": -96.54,
+    "name": null,
+    "precision": "exact"
+  },
+  "tags": [
+    "road",
+    "runraceusa"
+  ],
+  "type": "road",
+  "updatedAt": "2026-12-10T23:05:56.162Z",
+  "website": "https://ultrasignup.com/register.aspx?eid=12373"
+}

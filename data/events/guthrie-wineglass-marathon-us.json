@@ -1,0 +1,51 @@
+{
+  "content": {
+    "en": {
+      "description": "Guthrie Wineglass Marathon is a road race. Location: Corning, United States. Date: Sunday, 3 October 2027. Distances: 42.2 km. Entry fee: check with the organiser. The map below shows the host town; check the organiser for the exact start line.",
+      "summary": "Road race — Corning, United States, Sunday, 3 October 2027"
+    },
+    "pl": {
+      "description": "Guthrie Wineglass Marathon to bieg uliczny. Lokalizacja: Corning, Stany Zjednoczone. Termin: niedziela, 3 października 2027. Dystanse: 42.2 km. Opłata startowa: sprawdź na stronie organizatora. Mapa poniżej pokazuje miejscowość — dokładnego miejsca startu szukaj u organizatora.",
+      "summary": "Bieg uliczny — Corning, Stany Zjednoczone, niedziela, 3 października 2027"
+    }
+  },
+  "createdAt": "2026-12-10T23:05:56.162Z",
+  "date": "2027-10-03",
+  "dateStatus": "confirmed",
+  "distances": [
+    "42.2 km"
+  ],
+  "endDate": null,
+  "featured": false,
+  "fees": [],
+  "links": [],
+  "location": {
+    "city": "Corning",
+    "country": "United States",
+    "countryCode": "US",
+    "region": "NY"
+  },
+  "manual": false,
+  "name": "Guthrie Wineglass Marathon",
+  "registrationUrl": "https://www.wineglassmarathon.com/",
+  "slug": "guthrie-wineglass-marathon-us",
+  "source": {
+    "fetchedAt": "2026-12-10T23:06:03.774Z",
+    "id": "runraceusa",
+    "ref": "guthrie-wineglass-marathon-ny",
+    "url": "https://www.wineglassmarathon.com/"
+  },
+  "start": {
+    "lat": 42.1383,
+    "lon": -77.0475,
+    "name": null,
+    "precision": "city"
+  },
+  "tags": [
+    "road",
+    "runraceusa"
+  ],
+  "type": "road",
+  "updatedAt": "2026-12-10T23:05:56.162Z",
+  "website": "https://www.wineglassmarathon.com/"
+}

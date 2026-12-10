@@ -27,13 +27,13 @@
   },
   "manual": false,
   "name": "Long Island Marathon Weekend 10K",
-  "registrationUrl": "https://runsignup.com/Race/LongIslandMarathon/Page/EVENTINFO",
+  "registrationUrl": "https://runsignup.com/Race/LongIslandMarathon/Page/EVENTINFO?aflt_token=mBX3jPRzwidCz6YqBWNr5yajv4IQmFEf",
   "slug": "long-island-marathon-weekend-10k-us",
   "source": {
-    "fetchedAt": "2026-12-10T04:09:14.177Z",
+    "fetchedAt": "2026-12-10T23:06:03.774Z",
     "id": "runraceusa",
     "ref": "long-island-marathon-weekend-10k-ny",
-    "url": "https://runsignup.com/Race/LongIslandMarathon/Page/EVENTINFO"
+    "url": "https://runsignup.com/Race/LongIslandMarathon/Page/EVENTINFO?aflt_token=mBX3jPRzwidCz6YqBWNr5yajv4IQmFEf"
   },
   "start": {
     "lat": 40.714,
@@ -46,6 +46,6 @@
     "runraceusa"
   ],
   "type": "road",
-  "updatedAt": "2026-12-10T04:09:07.097Z",
-  "website": "https://runsignup.com/Race/LongIslandMarathon/Page/EVENTINFO"
+  "updatedAt": "2026-12-10T23:05:56.162Z",
+  "website": "https://runsignup.com/Race/LongIslandMarathon/Page/EVENTINFO?aflt_token=mBX3jPRzwidCz6YqBWNr5yajv4IQmFEf"
 }

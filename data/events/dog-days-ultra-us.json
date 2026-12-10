@@ -1,0 +1,51 @@
+{
+  "content": {
+    "en": {
+      "description": "Dog Days ULTRA is a ultramarathon. Location: Missoula, United States. Date: Saturday, 21 August 2027. Distances: ultra. Entry fee: check with the organiser. The start location is marked on the map below.",
+      "summary": "Ultramarathon — Missoula, United States, Saturday, 21 August 2027"
+    },
+    "pl": {
+      "description": "Dog Days ULTRA to ultramaraton. Lokalizacja: Missoula, Stany Zjednoczone. Termin: sobota, 21 sierpnia 2027. Dystanse: ultra. Opłata startowa: sprawdź na stronie organizatora. Miejsce startu zaznaczone na mapie poniżej.",
+      "summary": "Ultramaraton — Missoula, Stany Zjednoczone, sobota, 21 sierpnia 2027"
+    }
+  },
+  "createdAt": "2026-12-10T23:05:56.162Z",
+  "date": "2027-08-21",
+  "dateStatus": "confirmed",
+  "distances": [
+    "ultra"
+  ],
+  "endDate": null,
+  "featured": false,
+  "fees": [],
+  "links": [],
+  "location": {
+    "city": "Missoula",
+    "country": "United States",
+    "countryCode": "US",
+    "region": "MT"
+  },
+  "manual": false,
+  "name": "Dog Days ULTRA",
+  "registrationUrl": "https://runsignup.com/Race/MT/Missoula/DogDaysULTRA?aflt_token=mBX3jPRzwidCz6YqBWNr5yajv4IQmFEf",
+  "slug": "dog-days-ultra-us",
+  "source": {
+    "fetchedAt": "2026-12-10T23:06:03.774Z",
+    "id": "runraceusa",
+    "ref": "dog-days-ultra-mt",
+    "url": "https://runsignup.com/Race/MT/Missoula/DogDaysULTRA?aflt_token=mBX3jPRzwidCz6YqBWNr5yajv4IQmFEf"
+  },
+  "start": {
+    "lat": 46.86,
+    "lon": -114.03,
+    "name": null,
+    "precision": "exact"
+  },
+  "tags": [
+    "runraceusa",
+    "ultra"
+  ],
+  "type": "ultra",
+  "updatedAt": "2026-12-10T23:05:56.162Z",
+  "website": "https://runsignup.com/Race/MT/Missoula/DogDaysULTRA?aflt_token=mBX3jPRzwidCz6YqBWNr5yajv4IQmFEf"
+}

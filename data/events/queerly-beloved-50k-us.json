@@ -1,0 +1,51 @@
+{
+  "content": {
+    "en": {
+      "description": "Queerly Beloved 50K is a road race. Location: Palatine, United States. Date: Saturday, 5 June 2027. Distances: u50k. Entry fee: check with the organiser. The start location is marked on the map below.",
+      "summary": "Road race — Palatine, United States, Saturday, 5 June 2027"
+    },
+    "pl": {
+      "description": "Queerly Beloved 50K to bieg uliczny. Lokalizacja: Palatine, Stany Zjednoczone. Termin: sobota, 5 czerwca 2027. Dystanse: u50k. Opłata startowa: sprawdź na stronie organizatora. Miejsce startu zaznaczone na mapie poniżej.",
+      "summary": "Bieg uliczny — Palatine, Stany Zjednoczone, sobota, 5 czerwca 2027"
+    }
+  },
+  "createdAt": "2026-12-10T23:05:56.162Z",
+  "date": "2027-06-05",
+  "dateStatus": "confirmed",
+  "distances": [
+    "u50k"
+  ],
+  "endDate": null,
+  "featured": false,
+  "fees": [],
+  "links": [],
+  "location": {
+    "city": "Palatine",
+    "country": "United States",
+    "countryCode": "US",
+    "region": "IL"
+  },
+  "manual": false,
+  "name": "Queerly Beloved 50K",
+  "registrationUrl": "https://ultrasignup.com/register.aspx?eid=21495",
+  "slug": "queerly-beloved-50k-us",
+  "source": {
+    "fetchedAt": "2026-12-10T23:06:03.774Z",
+    "id": "runraceusa",
+    "ref": "queerly-beloved-50k-il",
+    "url": "https://ultrasignup.com/register.aspx?eid=21495"
+  },
+  "start": {
+    "lat": 42.14,
+    "lon": -88.06,
+    "name": null,
+    "precision": "exact"
+  },
+  "tags": [
+    "road",
+    "runraceusa"
+  ],
+  "type": "road",
+  "updatedAt": "2026-12-10T23:05:56.162Z",
+  "website": "https://ultrasignup.com/register.aspx?eid=21495"
+}

@@ -1,0 +1,51 @@
+{
+  "content": {
+    "en": {
+      "description": "Rocket City Classified 50K is a road race. Location: Madison, United States. Date: Saturday, 24 April 2027. Distances: u50k. Entry fee: check with the organiser. The start location is marked on the map below.",
+      "summary": "Road race — Madison, United States, Saturday, 24 April 2027"
+    },
+    "pl": {
+      "description": "Rocket City Classified 50K to bieg uliczny. Lokalizacja: Madison, Stany Zjednoczone. Termin: sobota, 24 kwietnia 2027. Dystanse: u50k. Opłata startowa: sprawdź na stronie organizatora. Miejsce startu zaznaczone na mapie poniżej.",
+      "summary": "Bieg uliczny — Madison, Stany Zjednoczone, sobota, 24 kwietnia 2027"
+    }
+  },
+  "createdAt": "2026-12-10T23:05:56.162Z",
+  "date": "2027-04-24",
+  "dateStatus": "confirmed",
+  "distances": [
+    "u50k"
+  ],
+  "endDate": null,
+  "featured": false,
+  "fees": [],
+  "links": [],
+  "location": {
+    "city": "Madison",
+    "country": "United States",
+    "countryCode": "US",
+    "region": "AL"
+  },
+  "manual": false,
+  "name": "Rocket City Classified 50K",
+  "registrationUrl": "https://ultrasignup.com/register.aspx?eid=21494",
+  "slug": "rocket-city-classified-50k-us",
+  "source": {
+    "fetchedAt": "2026-12-10T23:06:03.774Z",
+    "id": "runraceusa",
+    "ref": "rocket-city-classified-50k-al",
+    "url": "https://ultrasignup.com/register.aspx?eid=21494"
+  },
+  "start": {
+    "lat": 34.7,
+    "lon": -86.74,
+    "name": null,
+    "precision": "exact"
+  },
+  "tags": [
+    "road",
+    "runraceusa"
+  ],
+  "type": "road",
+  "updatedAt": "2026-12-10T23:05:56.162Z",
+  "website": "https://ultrasignup.com/register.aspx?eid=21494"
+}

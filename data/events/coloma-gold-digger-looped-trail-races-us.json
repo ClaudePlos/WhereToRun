@@ -1,0 +1,55 @@
+{
+  "content": {
+    "en": {
+      "description": "Coloma Gold Digger Looped Trail Races is a ultramarathon. Location: Coloma, United States. Date: Saturday, 6 February 2027. Distances: 9 h, 9 HOUR RELAY, 6 HOUR RELAY, 6 h, 3 h. Entry fee: check with the organiser. The start location is marked on the map below.",
+      "summary": "Ultramarathon — Coloma, United States, Saturday, 6 February 2027"
+    },
+    "pl": {
+      "description": "Coloma Gold Digger Looped Trail Races to ultramaraton. Lokalizacja: Coloma, Stany Zjednoczone. Termin: sobota, 6 lutego 2027. Dystanse: 9 h, 9 HOUR RELAY, 6 HOUR RELAY, 6 h, 3 h. Opłata startowa: sprawdź na stronie organizatora. Miejsce startu zaznaczone na mapie poniżej.",
+      "summary": "Ultramaraton — Coloma, Stany Zjednoczone, sobota, 6 lutego 2027"
+    }
+  },
+  "createdAt": "2026-12-10T23:05:56.162Z",
+  "date": "2027-02-06",
+  "dateStatus": "confirmed",
+  "distances": [
+    "9 h",
+    "9 HOUR RELAY",
+    "6 HOUR RELAY",
+    "6 h",
+    "3 h"
+  ],
+  "endDate": null,
+  "featured": false,
+  "fees": [],
+  "links": [],
+  "location": {
+    "city": "Coloma",
+    "country": "United States",
+    "countryCode": "US",
+    "region": "CA"
+  },
+  "manual": false,
+  "name": "Coloma Gold Digger Looped Trail Races",
+  "registrationUrl": "https://ultrasignup.com/register.aspx?did=70618",
+  "slug": "coloma-gold-digger-looped-trail-races-us",
+  "source": {
+    "fetchedAt": "2026-12-10T23:06:03.119Z",
+    "id": "ultrasignup",
+    "ref": "21508",
+    "url": "https://ultrasignup.com/register.aspx?did=70618"
+  },
+  "start": {
+    "lat": 38.8,
+    "lon": -120.892,
+    "name": null,
+    "precision": "exact"
+  },
+  "tags": [
+    "ultra",
+    "ultrasignup"
+  ],
+  "type": "ultra",
+  "updatedAt": "2026-12-10T23:05:56.162Z",
+  "website": "https://tctruns.com/coloma-gold-digger-looped-trail-races-3-hour-6-hour-9-hour-timed-loop-course-on-"
+}

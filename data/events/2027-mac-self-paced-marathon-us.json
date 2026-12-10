@@ -27,13 +27,13 @@
   },
   "manual": false,
   "name": "2027 MAC Self Paced Marathon",
-  "registrationUrl": "http://www.active.com/carson-city-nv/running/distance-running-races/mac-self-paced-marathon-2027",
+  "registrationUrl": "http://www.active.com/carson-city-nv/running/distance-running-classes/mac-self-paced-marathon-2027",
   "slug": "2027-mac-self-paced-marathon-us",
   "source": {
-    "fetchedAt": "2026-12-04T15:03:15.838Z",
+    "fetchedAt": "2026-12-10T23:06:03.774Z",
     "id": "runraceusa",
     "ref": "2027-mac-self-paced-marathon-nv",
-    "url": "http://www.active.com/carson-city-nv/running/distance-running-races/mac-self-paced-marathon-2027"
+    "url": "http://www.active.com/carson-city-nv/running/distance-running-classes/mac-self-paced-marathon-2027"
   },
   "start": {
     "lat": 39.17,
@@ -46,6 +46,6 @@
     "runraceusa"
   ],
   "type": "road",
-  "updatedAt": "2026-12-04T15:03:07.520Z",
-  "website": "http://www.active.com/carson-city-nv/running/distance-running-races/mac-self-paced-marathon-2027"
+  "updatedAt": "2026-12-10T23:05:56.162Z",
+  "website": "http://www.active.com/carson-city-nv/running/distance-running-classes/mac-self-paced-marathon-2027"
 }
