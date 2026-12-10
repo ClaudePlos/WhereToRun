@@ -10,13 +10,14 @@
     }
   },
   "createdAt": "2026-10-31T12:45:55.848Z",
-  "date": "2027-02-20",
+  "date": "2027-02-19",
   "dateStatus": "confirmed",
   "distances": [
-    "160.9 km",
-    "100 km",
-    "80.5 km",
-    "24 h"
+    "100 Mile Short Course",
+    "100 Mile USATF",
+    "48 h",
+    "12 h",
+    "6 h"
   ],
   "endDate": "2027-02-21",
   "featured": false,
@@ -33,7 +34,7 @@
   "registrationUrl": "https://ultrasignup.com/register.aspx?did=66314",
   "slug": "jackpot-ultras-us",
   "source": {
-    "fetchedAt": "2026-12-09T21:21:05.581Z",
+    "fetchedAt": "2026-12-10T04:09:13.514Z",
     "id": "ultrasignup",
     "ref": "4009",
     "url": "https://ultrasignup.com/register.aspx?did=66314"
@@ -49,6 +50,6 @@
     "ultrasignup"
   ],
   "type": "ultra",
-  "updatedAt": "2026-12-09T21:20:58.159Z",
+  "updatedAt": "2026-12-10T04:09:07.097Z",
   "website": "https://www.aravaiparunning.com/jackpot/"
 }

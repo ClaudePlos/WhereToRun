@@ -1,0 +1,52 @@
+{
+  "content": {
+    "en": {
+      "description": "Umstead 100 Mile Endurance Run is a road race. Location: Raleigh, United States. Date: Saturday, 3 April 2027. Distances: u100m, u50m. Entry fee: check with the organiser. The start location is marked on the map below.",
+      "summary": "Road race — Raleigh, United States, Saturday, 3 April 2027"
+    },
+    "pl": {
+      "description": "Umstead 100 Mile Endurance Run to bieg uliczny. Lokalizacja: Raleigh, Stany Zjednoczone. Termin: sobota, 3 kwietnia 2027. Dystanse: u100m, u50m. Opłata startowa: sprawdź na stronie organizatora. Miejsce startu zaznaczone na mapie poniżej.",
+      "summary": "Bieg uliczny — Raleigh, Stany Zjednoczone, sobota, 3 kwietnia 2027"
+    }
+  },
+  "createdAt": "2026-12-10T04:09:07.097Z",
+  "date": "2027-04-03",
+  "dateStatus": "confirmed",
+  "distances": [
+    "u100m",
+    "u50m"
+  ],
+  "endDate": null,
+  "featured": false,
+  "fees": [],
+  "links": [],
+  "location": {
+    "city": "Raleigh",
+    "country": "United States",
+    "countryCode": "US",
+    "region": "NC"
+  },
+  "manual": false,
+  "name": "Umstead 100 Mile Endurance Run",
+  "registrationUrl": "https://www.umstead100.org/",
+  "slug": "umstead-100-mile-endurance-run-us",
+  "source": {
+    "fetchedAt": "2026-12-10T04:09:14.177Z",
+    "id": "runraceusa",
+    "ref": "umstead-100-mile-endurance-run-nc",
+    "url": "https://www.umstead100.org/"
+  },
+  "start": {
+    "lat": 35.873,
+    "lon": -78.757,
+    "name": null,
+    "precision": "exact"
+  },
+  "tags": [
+    "road",
+    "runraceusa"
+  ],
+  "type": "road",
+  "updatedAt": "2026-12-10T04:09:07.097Z",
+  "website": "https://www.umstead100.org/"
+}

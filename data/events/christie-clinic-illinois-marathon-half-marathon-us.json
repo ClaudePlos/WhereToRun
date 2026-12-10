@@ -1,0 +1,52 @@
+{
+  "content": {
+    "en": {
+      "description": "Christie Clinic Illinois Marathon & Half Marathon is a road race. Location: Champaign, United States. Date: Saturday, 24 April 2027. Distances: 42.2 km, 21.1 km. Entry fee: check with the organiser. The start location is marked on the map below.",
+      "summary": "Road race — Champaign, United States, Saturday, 24 April 2027"
+    },
+    "pl": {
+      "description": "Christie Clinic Illinois Marathon & Half Marathon to bieg uliczny. Lokalizacja: Champaign, Stany Zjednoczone. Termin: sobota, 24 kwietnia 2027. Dystanse: 42.2 km, 21.1 km. Opłata startowa: sprawdź na stronie organizatora. Miejsce startu zaznaczone na mapie poniżej.",
+      "summary": "Bieg uliczny — Champaign, Stany Zjednoczone, sobota, 24 kwietnia 2027"
+    }
+  },
+  "createdAt": "2026-12-10T04:09:07.097Z",
+  "date": "2027-04-24",
+  "dateStatus": "confirmed",
+  "distances": [
+    "42.2 km",
+    "21.1 km"
+  ],
+  "endDate": null,
+  "featured": false,
+  "fees": [],
+  "links": [],
+  "location": {
+    "city": "Champaign",
+    "country": "United States",
+    "countryCode": "US",
+    "region": "IL"
+  },
+  "manual": false,
+  "name": "Christie Clinic Illinois Marathon & Half Marathon",
+  "registrationUrl": "https://illinoismarathon.com/races/marathon",
+  "slug": "christie-clinic-illinois-marathon-half-marathon-us",
+  "source": {
+    "fetchedAt": "2026-12-10T04:09:14.177Z",
+    "id": "runraceusa",
+    "ref": "christie-clinic-illinois-marathon-half-marathon-il",
+    "url": "https://illinoismarathon.com/races/marathon"
+  },
+  "start": {
+    "lat": 40.1164,
+    "lon": -88.2434,
+    "name": null,
+    "precision": "exact"
+  },
+  "tags": [
+    "road",
+    "runraceusa"
+  ],
+  "type": "road",
+  "updatedAt": "2026-12-10T04:09:07.097Z",
+  "website": "https://illinoismarathon.com/races/marathon"
+}

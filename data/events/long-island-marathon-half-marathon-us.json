@@ -1,0 +1,52 @@
+{
+  "content": {
+    "en": {
+      "description": "Long Island Marathon & Half Marathon is a road race. Location: East Meadow, United States. Date: Sunday, 2 May 2027. Distances: 42.2 km, 21.1 km. Entry fee: check with the organiser. The start location is marked on the map below.",
+      "summary": "Road race — East Meadow, United States, Sunday, 2 May 2027"
+    },
+    "pl": {
+      "description": "Long Island Marathon & Half Marathon to bieg uliczny. Lokalizacja: East Meadow, Stany Zjednoczone. Termin: niedziela, 2 maja 2027. Dystanse: 42.2 km, 21.1 km. Opłata startowa: sprawdź na stronie organizatora. Miejsce startu zaznaczone na mapie poniżej.",
+      "summary": "Bieg uliczny — East Meadow, Stany Zjednoczone, niedziela, 2 maja 2027"
+    }
+  },
+  "createdAt": "2026-12-10T04:09:07.097Z",
+  "date": "2027-05-02",
+  "dateStatus": "confirmed",
+  "distances": [
+    "42.2 km",
+    "21.1 km"
+  ],
+  "endDate": null,
+  "featured": false,
+  "fees": [],
+  "links": [],
+  "location": {
+    "city": "East Meadow",
+    "country": "United States",
+    "countryCode": "US",
+    "region": "NY"
+  },
+  "manual": false,
+  "name": "Long Island Marathon & Half Marathon",
+  "registrationUrl": "https://runsignup.com/Race/LongIslandMarathon/Page/EVENTINFO",
+  "slug": "long-island-marathon-half-marathon-us",
+  "source": {
+    "fetchedAt": "2026-12-10T04:09:14.177Z",
+    "id": "runraceusa",
+    "ref": "long-island-marathon-half-marathon-ny",
+    "url": "https://runsignup.com/Race/LongIslandMarathon/Page/EVENTINFO"
+  },
+  "start": {
+    "lat": 40.714,
+    "lon": -73.559,
+    "name": null,
+    "precision": "exact"
+  },
+  "tags": [
+    "road",
+    "runraceusa"
+  ],
+  "type": "road",
+  "updatedAt": "2026-12-10T04:09:07.097Z",
+  "website": "https://runsignup.com/Race/LongIslandMarathon/Page/EVENTINFO"
+}

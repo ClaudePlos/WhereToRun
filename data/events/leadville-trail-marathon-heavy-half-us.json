@@ -1,0 +1,52 @@
+{
+  "content": {
+    "en": {
+      "description": "Leadville Trail Marathon & Heavy Half is a trail race. Location: Leadville, United States. Date: Saturday, 26 June 2027. Distances: 42.2 km, 21.1 km. Entry fee: check with the organiser. The start location is marked on the map below.",
+      "summary": "Trail race — Leadville, United States, Saturday, 26 June 2027"
+    },
+    "pl": {
+      "description": "Leadville Trail Marathon & Heavy Half to bieg trailowy. Lokalizacja: Leadville, Stany Zjednoczone. Termin: sobota, 26 czerwca 2027. Dystanse: 42.2 km, 21.1 km. Opłata startowa: sprawdź na stronie organizatora. Miejsce startu zaznaczone na mapie poniżej.",
+      "summary": "Bieg trailowy — Leadville, Stany Zjednoczone, sobota, 26 czerwca 2027"
+    }
+  },
+  "createdAt": "2026-12-10T04:09:07.097Z",
+  "date": "2027-06-26",
+  "dateStatus": "confirmed",
+  "distances": [
+    "42.2 km",
+    "21.1 km"
+  ],
+  "endDate": null,
+  "featured": false,
+  "fees": [],
+  "links": [],
+  "location": {
+    "city": "Leadville",
+    "country": "United States",
+    "countryCode": "US",
+    "region": "CO"
+  },
+  "manual": false,
+  "name": "Leadville Trail Marathon & Heavy Half",
+  "registrationUrl": "https://www.leadvilleraceseries.com/?p=730",
+  "slug": "leadville-trail-marathon-heavy-half-us",
+  "source": {
+    "fetchedAt": "2026-12-10T04:09:14.177Z",
+    "id": "runraceusa",
+    "ref": "leadville-trail-marathon-heavy-half-co",
+    "url": "https://www.leadvilleraceseries.com/?p=730"
+  },
+  "start": {
+    "lat": 39.25,
+    "lon": -106.29,
+    "name": null,
+    "precision": "exact"
+  },
+  "tags": [
+    "runraceusa",
+    "trail"
+  ],
+  "type": "trail",
+  "updatedAt": "2026-12-10T04:09:07.097Z",
+  "website": "https://www.leadvilleraceseries.com/?p=730"
+}

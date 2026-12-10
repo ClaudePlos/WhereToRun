@@ -1,0 +1,51 @@
+{
+  "content": {
+    "en": {
+      "description": "Milwaukee Lakefront Marathon 5K is a road race. Location: Milwaukee, United States. Date: Saturday, 2 October 2027. Distances: 5 km. Entry fee: check with the organiser. The start location is marked on the map below.",
+      "summary": "Road race — Milwaukee, United States, Saturday, 2 October 2027"
+    },
+    "pl": {
+      "description": "Milwaukee Lakefront Marathon 5K to bieg uliczny. Lokalizacja: Milwaukee, Stany Zjednoczone. Termin: sobota, 2 października 2027. Dystanse: 5 km. Opłata startowa: sprawdź na stronie organizatora. Miejsce startu zaznaczone na mapie poniżej.",
+      "summary": "Bieg uliczny — Milwaukee, Stany Zjednoczone, sobota, 2 października 2027"
+    }
+  },
+  "createdAt": "2026-12-10T04:09:07.097Z",
+  "date": "2027-10-02",
+  "dateStatus": "confirmed",
+  "distances": [
+    "5 km"
+  ],
+  "endDate": null,
+  "featured": false,
+  "fees": [],
+  "links": [],
+  "location": {
+    "city": "Milwaukee",
+    "country": "United States",
+    "countryCode": "US",
+    "region": "WI"
+  },
+  "manual": false,
+  "name": "Milwaukee Lakefront Marathon 5K",
+  "registrationUrl": "https://milwaukeelakefrontmarathon.org/",
+  "slug": "milwaukee-lakefront-marathon-5k-us",
+  "source": {
+    "fetchedAt": "2026-12-10T04:09:14.177Z",
+    "id": "runraceusa",
+    "ref": "milwaukee-lakefront-marathon-5k-wi",
+    "url": "https://milwaukeelakefrontmarathon.org/"
+  },
+  "start": {
+    "lat": 43.0389,
+    "lon": -87.9065,
+    "name": null,
+    "precision": "exact"
+  },
+  "tags": [
+    "road",
+    "runraceusa"
+  ],
+  "type": "road",
+  "updatedAt": "2026-12-10T04:09:07.097Z",
+  "website": "https://milwaukeelakefrontmarathon.org/"
+}

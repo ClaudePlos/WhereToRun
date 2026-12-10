@@ -1,0 +1,53 @@
+{
+  "content": {
+    "en": {
+      "description": "Napa Valley Marathon is a road race. Location: Calistoga, United States. Date: Sunday, 7 March 2027. Distances: 42.2 km, 21.1 km, 5 km. Entry fee: check with the organiser. The start location is marked on the map below.",
+      "summary": "Road race — Calistoga, United States, Sunday, 7 March 2027"
+    },
+    "pl": {
+      "description": "Napa Valley Marathon to bieg uliczny. Lokalizacja: Calistoga, Stany Zjednoczone. Termin: niedziela, 7 marca 2027. Dystanse: 42.2 km, 21.1 km, 5 km. Opłata startowa: sprawdź na stronie organizatora. Miejsce startu zaznaczone na mapie poniżej.",
+      "summary": "Bieg uliczny — Calistoga, Stany Zjednoczone, niedziela, 7 marca 2027"
+    }
+  },
+  "createdAt": "2026-12-10T04:09:07.097Z",
+  "date": "2027-03-07",
+  "dateStatus": "confirmed",
+  "distances": [
+    "42.2 km",
+    "21.1 km",
+    "5 km"
+  ],
+  "endDate": null,
+  "featured": false,
+  "fees": [],
+  "links": [],
+  "location": {
+    "city": "Calistoga",
+    "country": "United States",
+    "countryCode": "US",
+    "region": "CA"
+  },
+  "manual": false,
+  "name": "Napa Valley Marathon",
+  "registrationUrl": "https://www.napavalleymarathon.org/",
+  "slug": "napa-valley-marathon-us",
+  "source": {
+    "fetchedAt": "2026-12-10T04:09:14.177Z",
+    "id": "runraceusa",
+    "ref": "napa-valley-marathon-ca",
+    "url": "https://www.napavalleymarathon.org/"
+  },
+  "start": {
+    "lat": 38.579,
+    "lon": -122.58,
+    "name": null,
+    "precision": "exact"
+  },
+  "tags": [
+    "road",
+    "runraceusa"
+  ],
+  "type": "road",
+  "updatedAt": "2026-12-10T04:09:07.097Z",
+  "website": "https://www.napavalleymarathon.org/"
+}

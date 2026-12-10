@@ -1,0 +1,51 @@
+{
+  "content": {
+    "en": {
+      "description": "Every Woman's Marathon is a road race. Location: New Orleans, United States. Date: Sunday, 28 February 2027. Distances: 42.2 km. Entry fee: check with the organiser. The start location is marked on the map below.",
+      "summary": "Road race — New Orleans, United States, Sunday, 28 February 2027"
+    },
+    "pl": {
+      "description": "Every Woman's Marathon to bieg uliczny. Lokalizacja: New Orleans, Stany Zjednoczone. Termin: niedziela, 28 lutego 2027. Dystanse: 42.2 km. Opłata startowa: sprawdź na stronie organizatora. Miejsce startu zaznaczone na mapie poniżej.",
+      "summary": "Bieg uliczny — New Orleans, Stany Zjednoczone, niedziela, 28 lutego 2027"
+    }
+  },
+  "createdAt": "2026-12-10T04:09:07.097Z",
+  "date": "2027-02-28",
+  "dateStatus": "confirmed",
+  "distances": [
+    "42.2 km"
+  ],
+  "endDate": null,
+  "featured": false,
+  "fees": [],
+  "links": [],
+  "location": {
+    "city": "New Orleans",
+    "country": "United States",
+    "countryCode": "US",
+    "region": "LA"
+  },
+  "manual": false,
+  "name": "Every Woman's Marathon",
+  "registrationUrl": "https://www.everywomansmarathon.com/",
+  "slug": "every-woman-s-marathon-us",
+  "source": {
+    "fetchedAt": "2026-12-10T04:09:14.177Z",
+    "id": "runraceusa",
+    "ref": "every-woman-s-marathon-la",
+    "url": "https://www.everywomansmarathon.com/"
+  },
+  "start": {
+    "lat": 29.951,
+    "lon": -90.072,
+    "name": null,
+    "precision": "exact"
+  },
+  "tags": [
+    "road",
+    "runraceusa"
+  ],
+  "type": "road",
+  "updatedAt": "2026-12-10T04:09:07.097Z",
+  "website": "https://www.everywomansmarathon.com/"
+}

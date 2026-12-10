@@ -1,0 +1,53 @@
+{
+  "content": {
+    "en": {
+      "description": "Wisconsin Marathon, Half Marathon & 5K is a road race. Location: Kenosha, United States. Date: Saturday, 24 April 2027. Distances: 42.2 km, 21.1 km, 5 km. Entry fee: check with the organiser. The start location is marked on the map below.",
+      "summary": "Road race — Kenosha, United States, Saturday, 24 April 2027"
+    },
+    "pl": {
+      "description": "Wisconsin Marathon, Half Marathon & 5K to bieg uliczny. Lokalizacja: Kenosha, Stany Zjednoczone. Termin: sobota, 24 kwietnia 2027. Dystanse: 42.2 km, 21.1 km, 5 km. Opłata startowa: sprawdź na stronie organizatora. Miejsce startu zaznaczone na mapie poniżej.",
+      "summary": "Bieg uliczny — Kenosha, Stany Zjednoczone, sobota, 24 kwietnia 2027"
+    }
+  },
+  "createdAt": "2026-12-10T04:09:07.097Z",
+  "date": "2027-04-24",
+  "dateStatus": "confirmed",
+  "distances": [
+    "42.2 km",
+    "21.1 km",
+    "5 km"
+  ],
+  "endDate": null,
+  "featured": false,
+  "fees": [],
+  "links": [],
+  "location": {
+    "city": "Kenosha",
+    "country": "United States",
+    "countryCode": "US",
+    "region": "WI"
+  },
+  "manual": false,
+  "name": "Wisconsin Marathon, Half Marathon & 5K",
+  "registrationUrl": "http://www.wisconsinmarathon.com/",
+  "slug": "wisconsin-marathon-half-marathon-5k-us",
+  "source": {
+    "fetchedAt": "2026-12-10T04:09:14.177Z",
+    "id": "runraceusa",
+    "ref": "wisconsin-marathon-half-marathon-5k-wi",
+    "url": "http://www.wisconsinmarathon.com/"
+  },
+  "start": {
+    "lat": 42.5847,
+    "lon": -87.8212,
+    "name": null,
+    "precision": "exact"
+  },
+  "tags": [
+    "road",
+    "runraceusa"
+  ],
+  "type": "road",
+  "updatedAt": "2026-12-10T04:09:07.097Z",
+  "website": "http://www.wisconsinmarathon.com/"
+}

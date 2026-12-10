@@ -1,0 +1,51 @@
+{
+  "content": {
+    "en": {
+      "description": "Mount Marathon Race is a road race. Location: Seward, United States. Date: Sunday, 4 July 2027. Distances: other. Entry fee: check with the organiser. The start location is marked on the map below.",
+      "summary": "Road race — Seward, United States, Sunday, 4 July 2027"
+    },
+    "pl": {
+      "description": "Mount Marathon Race to bieg uliczny. Lokalizacja: Seward, Stany Zjednoczone. Termin: niedziela, 4 lipca 2027. Dystanse: other. Opłata startowa: sprawdź na stronie organizatora. Miejsce startu zaznaczone na mapie poniżej.",
+      "summary": "Bieg uliczny — Seward, Stany Zjednoczone, niedziela, 4 lipca 2027"
+    }
+  },
+  "createdAt": "2026-12-10T04:09:07.097Z",
+  "date": "2027-07-04",
+  "dateStatus": "confirmed",
+  "distances": [
+    "other"
+  ],
+  "endDate": null,
+  "featured": false,
+  "fees": [],
+  "links": [],
+  "location": {
+    "city": "Seward",
+    "country": "United States",
+    "countryCode": "US",
+    "region": "AK"
+  },
+  "manual": false,
+  "name": "Mount Marathon Race",
+  "registrationUrl": "https://www.mountmarathon.com/",
+  "slug": "mount-marathon-race-us",
+  "source": {
+    "fetchedAt": "2026-12-10T04:09:14.177Z",
+    "id": "runraceusa",
+    "ref": "mount-marathon-race-ak",
+    "url": "https://www.mountmarathon.com/"
+  },
+  "start": {
+    "lat": 60.104,
+    "lon": -149.442,
+    "name": null,
+    "precision": "exact"
+  },
+  "tags": [
+    "road",
+    "runraceusa"
+  ],
+  "type": "road",
+  "updatedAt": "2026-12-10T04:09:07.097Z",
+  "website": "https://www.mountmarathon.com/"
+}

@@ -1,0 +1,54 @@
+{
+  "content": {
+    "en": {
+      "description": "Ogden Marathon is a road race. Location: Ogden, United States. Date: Saturday, 15 May 2027. Distances: 42.2 km, 21.1 km, 5 km, other. Entry fee: check with the organiser. The start location is marked on the map below.",
+      "summary": "Road race — Ogden, United States, Saturday, 15 May 2027"
+    },
+    "pl": {
+      "description": "Ogden Marathon to bieg uliczny. Lokalizacja: Ogden, Stany Zjednoczone. Termin: sobota, 15 maja 2027. Dystanse: 42.2 km, 21.1 km, 5 km, other. Opłata startowa: sprawdź na stronie organizatora. Miejsce startu zaznaczone na mapie poniżej.",
+      "summary": "Bieg uliczny — Ogden, Stany Zjednoczone, sobota, 15 maja 2027"
+    }
+  },
+  "createdAt": "2026-12-10T04:09:07.097Z",
+  "date": "2027-05-15",
+  "dateStatus": "confirmed",
+  "distances": [
+    "42.2 km",
+    "21.1 km",
+    "5 km",
+    "other"
+  ],
+  "endDate": null,
+  "featured": false,
+  "fees": [],
+  "links": [],
+  "location": {
+    "city": "Ogden",
+    "country": "United States",
+    "countryCode": "US",
+    "region": "UT"
+  },
+  "manual": false,
+  "name": "Ogden Marathon",
+  "registrationUrl": "https://www.ogdenmarathon.com/p/about/race-info",
+  "slug": "ogden-marathon-us",
+  "source": {
+    "fetchedAt": "2026-12-10T04:09:14.177Z",
+    "id": "runraceusa",
+    "ref": "ogden-marathon-ut",
+    "url": "https://www.ogdenmarathon.com/p/about/race-info"
+  },
+  "start": {
+    "lat": 41.223,
+    "lon": -111.974,
+    "name": null,
+    "precision": "exact"
+  },
+  "tags": [
+    "road",
+    "runraceusa"
+  ],
+  "type": "road",
+  "updatedAt": "2026-12-10T04:09:07.097Z",
+  "website": "https://www.ogdenmarathon.com/p/about/race-info"
+}

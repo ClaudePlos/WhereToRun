@@ -1,0 +1,52 @@
+{
+  "content": {
+    "en": {
+      "description": "REVEL Big Cottonwood is a road race. Location: Salt Lake City, United States. Date: Saturday, 11 September 2027. Distances: 42.2 km, 21.1 km. Entry fee: check with the organiser. The start location is marked on the map below.",
+      "summary": "Road race — Salt Lake City, United States, Saturday, 11 September 2027"
+    },
+    "pl": {
+      "description": "REVEL Big Cottonwood to bieg uliczny. Lokalizacja: Salt Lake City, Stany Zjednoczone. Termin: sobota, 11 września 2027. Dystanse: 42.2 km, 21.1 km. Opłata startowa: sprawdź na stronie organizatora. Miejsce startu zaznaczone na mapie poniżej.",
+      "summary": "Bieg uliczny — Salt Lake City, Stany Zjednoczone, sobota, 11 września 2027"
+    }
+  },
+  "createdAt": "2026-12-10T04:09:07.097Z",
+  "date": "2027-09-11",
+  "dateStatus": "confirmed",
+  "distances": [
+    "42.2 km",
+    "21.1 km"
+  ],
+  "endDate": null,
+  "featured": false,
+  "fees": [],
+  "links": [],
+  "location": {
+    "city": "Salt Lake City",
+    "country": "United States",
+    "countryCode": "US",
+    "region": "UT"
+  },
+  "manual": false,
+  "name": "REVEL Big Cottonwood",
+  "registrationUrl": "https://www.runrevel.com/register",
+  "slug": "revel-big-cottonwood-us",
+  "source": {
+    "fetchedAt": "2026-12-10T04:09:14.177Z",
+    "id": "runraceusa",
+    "ref": "revel-big-cottonwood-ut",
+    "url": "https://www.runrevel.com/register"
+  },
+  "start": {
+    "lat": 40.62,
+    "lon": -111.79,
+    "name": null,
+    "precision": "exact"
+  },
+  "tags": [
+    "road",
+    "runraceusa"
+  ],
+  "type": "road",
+  "updatedAt": "2026-12-10T04:09:07.097Z",
+  "website": "https://www.runrevel.com/register"
+}

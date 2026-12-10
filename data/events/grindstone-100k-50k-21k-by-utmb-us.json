@@ -1,0 +1,53 @@
+{
+  "content": {
+    "en": {
+      "description": "Grindstone 100K, 50K & 21K by UTMB is a road race. Location: Mount Solon, United States. Date: Saturday, 25 September 2027. Distances: u100k, u50k, 21.1 km. Entry fee: check with the organiser. The start location is marked on the map below.",
+      "summary": "Road race — Mount Solon, United States, Saturday, 25 September 2027"
+    },
+    "pl": {
+      "description": "Grindstone 100K, 50K & 21K by UTMB to bieg uliczny. Lokalizacja: Mount Solon, Stany Zjednoczone. Termin: sobota, 25 września 2027. Dystanse: u100k, u50k, 21.1 km. Opłata startowa: sprawdź na stronie organizatora. Miejsce startu zaznaczone na mapie poniżej.",
+      "summary": "Bieg uliczny — Mount Solon, Stany Zjednoczone, sobota, 25 września 2027"
+    }
+  },
+  "createdAt": "2026-12-10T04:09:07.097Z",
+  "date": "2027-09-25",
+  "dateStatus": "confirmed",
+  "distances": [
+    "u100k",
+    "u50k",
+    "21.1 km"
+  ],
+  "endDate": null,
+  "featured": false,
+  "fees": [],
+  "links": [],
+  "location": {
+    "city": "Mount Solon",
+    "country": "United States",
+    "countryCode": "US",
+    "region": "VA"
+  },
+  "manual": false,
+  "name": "Grindstone 100K, 50K & 21K by UTMB",
+  "registrationUrl": "https://grindstone.utmb.world/races/50K",
+  "slug": "grindstone-100k-50k-21k-by-utmb-us",
+  "source": {
+    "fetchedAt": "2026-12-10T04:09:14.177Z",
+    "id": "runraceusa",
+    "ref": "grindstone-100k-50k-21k-by-utmb-va",
+    "url": "https://grindstone.utmb.world/races/50K"
+  },
+  "start": {
+    "lat": 38.339,
+    "lon": -79.081,
+    "name": null,
+    "precision": "exact"
+  },
+  "tags": [
+    "road",
+    "runraceusa"
+  ],
+  "type": "road",
+  "updatedAt": "2026-12-10T04:09:07.097Z",
+  "website": "https://grindstone.utmb.world/races/50K"
+}

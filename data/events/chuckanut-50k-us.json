@@ -1,0 +1,51 @@
+{
+  "content": {
+    "en": {
+      "description": "Chuckanut 50K is a road race. Location: Bellingham, United States. Date: Saturday, 20 March 2027. Distances: u50k. Entry fee: check with the organiser. The start location is marked on the map below.",
+      "summary": "Road race — Bellingham, United States, Saturday, 20 March 2027"
+    },
+    "pl": {
+      "description": "Chuckanut 50K to bieg uliczny. Lokalizacja: Bellingham, Stany Zjednoczone. Termin: sobota, 20 marca 2027. Dystanse: u50k. Opłata startowa: sprawdź na stronie organizatora. Miejsce startu zaznaczone na mapie poniżej.",
+      "summary": "Bieg uliczny — Bellingham, Stany Zjednoczone, sobota, 20 marca 2027"
+    }
+  },
+  "createdAt": "2026-12-10T04:09:07.097Z",
+  "date": "2027-03-20",
+  "dateStatus": "confirmed",
+  "distances": [
+    "u50k"
+  ],
+  "endDate": null,
+  "featured": false,
+  "fees": [],
+  "links": [],
+  "location": {
+    "city": "Bellingham",
+    "country": "United States",
+    "countryCode": "US",
+    "region": "WA"
+  },
+  "manual": false,
+  "name": "Chuckanut 50K",
+  "registrationUrl": "https://www.chuckanut50k.com/",
+  "slug": "chuckanut-50k-us",
+  "source": {
+    "fetchedAt": "2026-12-10T04:09:14.177Z",
+    "id": "runraceusa",
+    "ref": "chuckanut-50k-wa",
+    "url": "https://www.chuckanut50k.com/"
+  },
+  "start": {
+    "lat": 48.72,
+    "lon": -122.5,
+    "name": null,
+    "precision": "exact"
+  },
+  "tags": [
+    "road",
+    "runraceusa"
+  ],
+  "type": "road",
+  "updatedAt": "2026-12-10T04:09:07.097Z",
+  "website": "https://www.chuckanut50k.com/"
+}

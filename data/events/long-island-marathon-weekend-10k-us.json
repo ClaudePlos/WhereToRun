@@ -1,0 +1,51 @@
+{
+  "content": {
+    "en": {
+      "description": "Long Island Marathon Weekend 10K is a road race. Location: East Meadow, United States. Date: Saturday, 1 May 2027. Distances: 10 km. Entry fee: check with the organiser. The start location is marked on the map below.",
+      "summary": "Road race — East Meadow, United States, Saturday, 1 May 2027"
+    },
+    "pl": {
+      "description": "Long Island Marathon Weekend 10K to bieg uliczny. Lokalizacja: East Meadow, Stany Zjednoczone. Termin: sobota, 1 maja 2027. Dystanse: 10 km. Opłata startowa: sprawdź na stronie organizatora. Miejsce startu zaznaczone na mapie poniżej.",
+      "summary": "Bieg uliczny — East Meadow, Stany Zjednoczone, sobota, 1 maja 2027"
+    }
+  },
+  "createdAt": "2026-12-10T04:09:07.097Z",
+  "date": "2027-05-01",
+  "dateStatus": "confirmed",
+  "distances": [
+    "10 km"
+  ],
+  "endDate": null,
+  "featured": false,
+  "fees": [],
+  "links": [],
+  "location": {
+    "city": "East Meadow",
+    "country": "United States",
+    "countryCode": "US",
+    "region": "NY"
+  },
+  "manual": false,
+  "name": "Long Island Marathon Weekend 10K",
+  "registrationUrl": "https://runsignup.com/Race/LongIslandMarathon/Page/EVENTINFO",
+  "slug": "long-island-marathon-weekend-10k-us",
+  "source": {
+    "fetchedAt": "2026-12-10T04:09:14.177Z",
+    "id": "runraceusa",
+    "ref": "long-island-marathon-weekend-10k-ny",
+    "url": "https://runsignup.com/Race/LongIslandMarathon/Page/EVENTINFO"
+  },
+  "start": {
+    "lat": 40.714,
+    "lon": -73.559,
+    "name": null,
+    "precision": "exact"
+  },
+  "tags": [
+    "road",
+    "runraceusa"
+  ],
+  "type": "road",
+  "updatedAt": "2026-12-10T04:09:07.097Z",
+  "website": "https://runsignup.com/Race/LongIslandMarathon/Page/EVENTINFO"
+}

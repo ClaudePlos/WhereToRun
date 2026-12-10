@@ -1,0 +1,52 @@
+{
+  "content": {
+    "en": {
+      "description": "TC 10K & 5K (Twin Cities Marathon Weekend) is a road race. Location: St. Paul, United States. Date: Saturday, 16 October 2027. Distances: 10 km, 5 km. Entry fee: check with the organiser. The start location is marked on the map below.",
+      "summary": "Road race — St. Paul, United States, Saturday, 16 October 2027"
+    },
+    "pl": {
+      "description": "TC 10K & 5K (Twin Cities Marathon Weekend) to bieg uliczny. Lokalizacja: St. Paul, Stany Zjednoczone. Termin: sobota, 16 października 2027. Dystanse: 10 km, 5 km. Opłata startowa: sprawdź na stronie organizatora. Miejsce startu zaznaczone na mapie poniżej.",
+      "summary": "Bieg uliczny — St. Paul, Stany Zjednoczone, sobota, 16 października 2027"
+    }
+  },
+  "createdAt": "2026-12-10T04:09:07.097Z",
+  "date": "2027-10-16",
+  "dateStatus": "confirmed",
+  "distances": [
+    "10 km",
+    "5 km"
+  ],
+  "endDate": null,
+  "featured": false,
+  "fees": [],
+  "links": [],
+  "location": {
+    "city": "St. Paul",
+    "country": "United States",
+    "countryCode": "US",
+    "region": "MN"
+  },
+  "manual": false,
+  "name": "TC 10K & 5K (Twin Cities Marathon Weekend)",
+  "registrationUrl": "https://www.tcmevents.org/alleventsandraces/medtronictwincitiesmarathonweekend",
+  "slug": "tc-10k-5k-twin-cities-marathon-weekend-us",
+  "source": {
+    "fetchedAt": "2026-12-10T04:09:14.177Z",
+    "id": "runraceusa",
+    "ref": "tc-10k-5k-twin-cities-marathon-weekend-mn",
+    "url": "https://www.tcmevents.org/alleventsandraces/medtronictwincitiesmarathonweekend"
+  },
+  "start": {
+    "lat": 44.9537,
+    "lon": -93.09,
+    "name": null,
+    "precision": "exact"
+  },
+  "tags": [
+    "road",
+    "runraceusa"
+  ],
+  "type": "road",
+  "updatedAt": "2026-12-10T04:09:07.097Z",
+  "website": "https://www.tcmevents.org/alleventsandraces/medtronictwincitiesmarathonweekend"
+}

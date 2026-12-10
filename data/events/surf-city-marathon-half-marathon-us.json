@@ -1,0 +1,52 @@
+{
+  "content": {
+    "en": {
+      "description": "Surf City Marathon & Half Marathon is a road race. Location: Huntington Beach, United States. Date: Sunday, 7 February 2027. Distances: 42.2 km, 21.1 km. Entry fee: check with the organiser. The start location is marked on the map below.",
+      "summary": "Road race — Huntington Beach, United States, Sunday, 7 February 2027"
+    },
+    "pl": {
+      "description": "Surf City Marathon & Half Marathon to bieg uliczny. Lokalizacja: Huntington Beach, Stany Zjednoczone. Termin: niedziela, 7 lutego 2027. Dystanse: 42.2 km, 21.1 km. Opłata startowa: sprawdź na stronie organizatora. Miejsce startu zaznaczone na mapie poniżej.",
+      "summary": "Bieg uliczny — Huntington Beach, Stany Zjednoczone, niedziela, 7 lutego 2027"
+    }
+  },
+  "createdAt": "2026-12-10T04:09:07.097Z",
+  "date": "2027-02-07",
+  "dateStatus": "confirmed",
+  "distances": [
+    "42.2 km",
+    "21.1 km"
+  ],
+  "endDate": null,
+  "featured": false,
+  "fees": [],
+  "links": [],
+  "location": {
+    "city": "Huntington Beach",
+    "country": "United States",
+    "countryCode": "US",
+    "region": "CA"
+  },
+  "manual": false,
+  "name": "Surf City Marathon & Half Marathon",
+  "registrationUrl": "https://www.runsurfcity.com/",
+  "slug": "surf-city-marathon-half-marathon-us",
+  "source": {
+    "fetchedAt": "2026-12-10T04:09:14.177Z",
+    "id": "runraceusa",
+    "ref": "surf-city-marathon-half-marathon-ca",
+    "url": "https://www.runsurfcity.com/"
+  },
+  "start": {
+    "lat": 33.656,
+    "lon": -118,
+    "name": null,
+    "precision": "exact"
+  },
+  "tags": [
+    "road",
+    "runraceusa"
+  ],
+  "type": "road",
+  "updatedAt": "2026-12-10T04:09:07.097Z",
+  "website": "https://www.runsurfcity.com/"
+}

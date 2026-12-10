@@ -1,0 +1,52 @@
+{
+  "content": {
+    "en": {
+      "description": "Bataan Memorial Death March is a road race. Location: White Sands Missile Range, United States. Date: Saturday, 20 March 2027. Distances: 42.2 km, other. Entry fee: check with the organiser. The start location is marked on the map below.",
+      "summary": "Road race — White Sands Missile Range, United States, Saturday, 20 March 2027"
+    },
+    "pl": {
+      "description": "Bataan Memorial Death March to bieg uliczny. Lokalizacja: White Sands Missile Range, Stany Zjednoczone. Termin: sobota, 20 marca 2027. Dystanse: 42.2 km, other. Opłata startowa: sprawdź na stronie organizatora. Miejsce startu zaznaczone na mapie poniżej.",
+      "summary": "Bieg uliczny — White Sands Missile Range, Stany Zjednoczone, sobota, 20 marca 2027"
+    }
+  },
+  "createdAt": "2026-12-10T04:09:07.097Z",
+  "date": "2027-03-20",
+  "dateStatus": "confirmed",
+  "distances": [
+    "42.2 km",
+    "other"
+  ],
+  "endDate": null,
+  "featured": false,
+  "fees": [],
+  "links": [],
+  "location": {
+    "city": "White Sands Missile Range",
+    "country": "United States",
+    "countryCode": "US",
+    "region": "NM"
+  },
+  "manual": false,
+  "name": "Bataan Memorial Death March",
+  "registrationUrl": "https://bataanmarch.com/",
+  "slug": "bataan-memorial-death-march-us",
+  "source": {
+    "fetchedAt": "2026-12-10T04:09:14.177Z",
+    "id": "runraceusa",
+    "ref": "bataan-memorial-death-march-nm",
+    "url": "https://bataanmarch.com/"
+  },
+  "start": {
+    "lat": 32.383,
+    "lon": -106.48,
+    "name": null,
+    "precision": "exact"
+  },
+  "tags": [
+    "road",
+    "runraceusa"
+  ],
+  "type": "road",
+  "updatedAt": "2026-12-10T04:09:07.097Z",
+  "website": "https://bataanmarch.com/"
+}

@@ -1,0 +1,51 @@
+{
+  "content": {
+    "en": {
+      "description": "Grindstone 100 Mile by UTMB is a road race. Location: Mount Solon, United States. Date: Friday, 24 September 2027. Distances: u100m. Entry fee: check with the organiser. The start location is marked on the map below.",
+      "summary": "Road race — Mount Solon, United States, Friday, 24 September 2027"
+    },
+    "pl": {
+      "description": "Grindstone 100 Mile by UTMB to bieg uliczny. Lokalizacja: Mount Solon, Stany Zjednoczone. Termin: piątek, 24 września 2027. Dystanse: u100m. Opłata startowa: sprawdź na stronie organizatora. Miejsce startu zaznaczone na mapie poniżej.",
+      "summary": "Bieg uliczny — Mount Solon, Stany Zjednoczone, piątek, 24 września 2027"
+    }
+  },
+  "createdAt": "2026-12-10T04:09:07.097Z",
+  "date": "2027-09-24",
+  "dateStatus": "confirmed",
+  "distances": [
+    "u100m"
+  ],
+  "endDate": null,
+  "featured": false,
+  "fees": [],
+  "links": [],
+  "location": {
+    "city": "Mount Solon",
+    "country": "United States",
+    "countryCode": "US",
+    "region": "VA"
+  },
+  "manual": false,
+  "name": "Grindstone 100 Mile by UTMB",
+  "registrationUrl": "https://grindstone.utmb.world/",
+  "slug": "grindstone-100-mile-by-utmb-us",
+  "source": {
+    "fetchedAt": "2026-12-10T04:09:14.177Z",
+    "id": "runraceusa",
+    "ref": "grindstone-100-mile-by-utmb-va",
+    "url": "https://grindstone.utmb.world/"
+  },
+  "start": {
+    "lat": 38.339,
+    "lon": -79.081,
+    "name": null,
+    "precision": "exact"
+  },
+  "tags": [
+    "road",
+    "runraceusa"
+  ],
+  "type": "road",
+  "updatedAt": "2026-12-10T04:09:07.097Z",
+  "website": "https://grindstone.utmb.world/"
+}

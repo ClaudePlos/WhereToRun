@@ -1,0 +1,51 @@
+{
+  "content": {
+    "en": {
+      "description": "Double Double Double is a ultramarathon. Location: Placerville, United States. Date: Saturday, 9 January 2027. Distances: 50 km. Entry fee: check with the organiser. The start location is marked on the map below.",
+      "summary": "Ultramarathon — Placerville, United States, Saturday, 9 January 2027"
+    },
+    "pl": {
+      "description": "Double Double Double to ultramaraton. Lokalizacja: Placerville, Stany Zjednoczone. Termin: sobota, 9 stycznia 2027. Dystanse: 50 km. Opłata startowa: sprawdź na stronie organizatora. Miejsce startu zaznaczone na mapie poniżej.",
+      "summary": "Ultramaraton — Placerville, Stany Zjednoczone, sobota, 9 stycznia 2027"
+    }
+  },
+  "createdAt": "2026-12-10T04:09:07.097Z",
+  "date": "2027-01-09",
+  "dateStatus": "confirmed",
+  "distances": [
+    "50 km"
+  ],
+  "endDate": null,
+  "featured": false,
+  "fees": [],
+  "links": [],
+  "location": {
+    "city": "Placerville",
+    "country": "United States",
+    "countryCode": "US",
+    "region": "CA"
+  },
+  "manual": false,
+  "name": "Double Double Double",
+  "registrationUrl": "https://ultrasignup.com/register.aspx?did=70606",
+  "slug": "double-double-double-us",
+  "source": {
+    "fetchedAt": "2026-12-10T04:09:13.514Z",
+    "id": "ultrasignup",
+    "ref": "19780",
+    "url": "https://ultrasignup.com/register.aspx?did=70606"
+  },
+  "start": {
+    "lat": 38.7204,
+    "lon": -120.833,
+    "name": null,
+    "precision": "exact"
+  },
+  "tags": [
+    "ultra",
+    "ultrasignup"
+  ],
+  "type": "ultra",
+  "updatedAt": "2026-12-10T04:09:07.097Z",
+  "website": "https://www.doubledoubledouble.com"
+}

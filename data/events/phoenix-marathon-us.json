@@ -1,0 +1,53 @@
+{
+  "content": {
+    "en": {
+      "description": "Phoenix Marathon is a road race. Location: Phoenix, United States. Date: Saturday, 12 December 2026. Distances: 42.2 km, 21.1 km, other. Entry fee: check with the organiser. The start location is marked on the map below.",
+      "summary": "Road race — Phoenix, United States, Saturday, 12 December 2026"
+    },
+    "pl": {
+      "description": "Phoenix Marathon to bieg uliczny. Lokalizacja: Phoenix, Stany Zjednoczone. Termin: sobota, 12 grudnia 2026. Dystanse: 42.2 km, 21.1 km, other. Opłata startowa: sprawdź na stronie organizatora. Miejsce startu zaznaczone na mapie poniżej.",
+      "summary": "Bieg uliczny — Phoenix, Stany Zjednoczone, sobota, 12 grudnia 2026"
+    }
+  },
+  "createdAt": "2026-12-10T04:09:07.097Z",
+  "date": "2026-12-12",
+  "dateStatus": "confirmed",
+  "distances": [
+    "42.2 km",
+    "21.1 km",
+    "other"
+  ],
+  "endDate": null,
+  "featured": false,
+  "fees": [],
+  "links": [],
+  "location": {
+    "city": "Phoenix",
+    "country": "United States",
+    "countryCode": "US",
+    "region": "AZ"
+  },
+  "manual": false,
+  "name": "Phoenix Marathon",
+  "registrationUrl": "https://phxmarathon.com/",
+  "slug": "phoenix-marathon-us",
+  "source": {
+    "fetchedAt": "2026-12-10T04:09:14.177Z",
+    "id": "runraceusa",
+    "ref": "phoenix-marathon-az",
+    "url": "https://phxmarathon.com/"
+  },
+  "start": {
+    "lat": 33.498,
+    "lon": -112.07,
+    "name": null,
+    "precision": "exact"
+  },
+  "tags": [
+    "road",
+    "runraceusa"
+  ],
+  "type": "road",
+  "updatedAt": "2026-12-10T04:09:07.097Z",
+  "website": "https://phxmarathon.com/"
+}
