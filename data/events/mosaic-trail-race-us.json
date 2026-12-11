@@ -10,7 +10,7 @@
     }
   },
   "createdAt": "2026-09-12T22:15:14.303Z",
-  "date": "2026-12-05",
+  "date": "2027-12-04",
   "dateStatus": "confirmed",
   "distances": [
     "u50k",
@@ -35,7 +35,7 @@
   "registrationUrl": "https://runsignup.com/Race/TX/Burnet/MosaicTrailRun?aflt_token=mBX3jPRzwidCz6YqBWNr5yajv4IQmFEf",
   "slug": "mosaic-trail-race-us",
   "source": {
-    "fetchedAt": "2026-09-12T22:15:20.576Z",
+    "fetchedAt": "2026-12-11T06:36:13.670Z",
     "id": "runraceusa",
     "ref": "mosaic-trail-race-tx",
     "url": "https://runsignup.com/Race/TX/Burnet/MosaicTrailRun?aflt_token=mBX3jPRzwidCz6YqBWNr5yajv4IQmFEf"
@@ -51,6 +51,6 @@
     "trail"
   ],
   "type": "trail",
-  "updatedAt": "2026-09-12T22:15:14.303Z",
+  "updatedAt": "2026-12-11T06:36:06.356Z",
   "website": "https://runsignup.com/Race/TX/Burnet/MosaicTrailRun?aflt_token=mBX3jPRzwidCz6YqBWNr5yajv4IQmFEf"
 }

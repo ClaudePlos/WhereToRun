@@ -1,0 +1,53 @@
+{
+  "content": {
+    "en": {
+      "description": "Incline Vista is a ultramarathon. Location: Redmond, United States. Date: Saturday, 3 April 2027. Distances: 50 km, 32.2 km, 15 km. Entry fee: check with the organiser. The start location is marked on the map below.",
+      "summary": "Ultramarathon — Redmond, United States, Saturday, 3 April 2027"
+    },
+    "pl": {
+      "description": "Incline Vista to ultramaraton. Lokalizacja: Redmond, Stany Zjednoczone. Termin: sobota, 3 kwietnia 2027. Dystanse: 50 km, 32.2 km, 15 km. Opłata startowa: sprawdź na stronie organizatora. Miejsce startu zaznaczone na mapie poniżej.",
+      "summary": "Ultramaraton — Redmond, Stany Zjednoczone, sobota, 3 kwietnia 2027"
+    }
+  },
+  "createdAt": "2026-12-11T06:36:06.356Z",
+  "date": "2027-04-03",
+  "dateStatus": "confirmed",
+  "distances": [
+    "50 km",
+    "32.2 km",
+    "15 km"
+  ],
+  "endDate": null,
+  "featured": false,
+  "fees": [],
+  "links": [],
+  "location": {
+    "city": "Redmond",
+    "country": "United States",
+    "countryCode": "US",
+    "region": "OR"
+  },
+  "manual": false,
+  "name": "Incline Vista",
+  "registrationUrl": "https://ultrasignup.com/register.aspx?did=66663",
+  "slug": "incline-vista-us",
+  "source": {
+    "fetchedAt": "2026-12-11T06:36:13.126Z",
+    "id": "ultrasignup",
+    "ref": "17940",
+    "url": "https://ultrasignup.com/register.aspx?did=66663"
+  },
+  "start": {
+    "lat": 44.2872,
+    "lon": -121.313,
+    "name": null,
+    "precision": "exact"
+  },
+  "tags": [
+    "ultra",
+    "ultrasignup"
+  ],
+  "type": "ultra",
+  "updatedAt": "2026-12-11T06:36:06.356Z",
+  "website": "https://www.alpinerunning.co/incline-vista"
+}

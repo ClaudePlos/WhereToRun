@@ -1,0 +1,51 @@
+{
+  "content": {
+    "en": {
+      "description": "2027 California International Marathon is a road race. Location: Sacramento, United States. Date: Sunday, 5 December 2027. Distances: 42.2 km. Entry fee: check with the organiser. The map below shows the host town; check the organiser for the exact start line.",
+      "summary": "Road race — Sacramento, United States, Sunday, 5 December 2027"
+    },
+    "pl": {
+      "description": "2027 California International Marathon to bieg uliczny. Lokalizacja: Sacramento, Stany Zjednoczone. Termin: niedziela, 5 grudnia 2027. Dystanse: 42.2 km. Opłata startowa: sprawdź na stronie organizatora. Mapa poniżej pokazuje miejscowość — dokładnego miejsca startu szukaj u organizatora.",
+      "summary": "Bieg uliczny — Sacramento, Stany Zjednoczone, niedziela, 5 grudnia 2027"
+    }
+  },
+  "createdAt": "2026-12-11T06:36:06.356Z",
+  "date": "2027-12-05",
+  "dateStatus": "confirmed",
+  "distances": [
+    "42.2 km"
+  ],
+  "endDate": null,
+  "featured": false,
+  "fees": [],
+  "links": [],
+  "location": {
+    "city": "Sacramento",
+    "country": "United States",
+    "countryCode": "US",
+    "region": "CA"
+  },
+  "manual": false,
+  "name": "2027 California International Marathon",
+  "registrationUrl": "https://raceroster.com/events/2027/164690/2027-california-international-marathon",
+  "slug": "2027-california-international-marathon-us",
+  "source": {
+    "fetchedAt": "2026-12-11T06:36:13.670Z",
+    "id": "runraceusa",
+    "ref": "2027-california-international-marathon-ca",
+    "url": "https://raceroster.com/events/2027/164690/2027-california-international-marathon"
+  },
+  "start": {
+    "lat": 38.5816,
+    "lon": -121.4944,
+    "name": null,
+    "precision": "city"
+  },
+  "tags": [
+    "road",
+    "runraceusa"
+  ],
+  "type": "road",
+  "updatedAt": "2026-12-11T06:36:06.356Z",
+  "website": "https://raceroster.com/events/2027/164690/2027-california-international-marathon"
+}

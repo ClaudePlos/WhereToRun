@@ -1,0 +1,52 @@
+{
+  "content": {
+    "en": {
+      "description": "DICK'S Sporting Goods Pittsburgh Marathon Weekend Kickoff Training Run is a road race. Location: Pittsburgh, United States. Date: Saturday, 9 January 2027. Distances: 5 km, 42.2 km. Entry fee: check with the organiser. The map below shows the host town; check the organiser for the exact start line.",
+      "summary": "Road race — Pittsburgh, United States, Saturday, 9 January 2027"
+    },
+    "pl": {
+      "description": "DICK'S Sporting Goods Pittsburgh Marathon Weekend Kickoff Training Run to bieg uliczny. Lokalizacja: Pittsburgh, Stany Zjednoczone. Termin: sobota, 9 stycznia 2027. Dystanse: 5 km, 42.2 km. Opłata startowa: sprawdź na stronie organizatora. Mapa poniżej pokazuje miejscowość — dokładnego miejsca startu szukaj u organizatora.",
+      "summary": "Bieg uliczny — Pittsburgh, Stany Zjednoczone, sobota, 9 stycznia 2027"
+    }
+  },
+  "createdAt": "2026-12-11T06:36:06.356Z",
+  "date": "2027-01-09",
+  "dateStatus": "confirmed",
+  "distances": [
+    "5 km",
+    "42.2 km"
+  ],
+  "endDate": null,
+  "featured": false,
+  "fees": [],
+  "links": [],
+  "location": {
+    "city": "Pittsburgh",
+    "country": "United States",
+    "countryCode": "US",
+    "region": "PA"
+  },
+  "manual": false,
+  "name": "DICK'S Sporting Goods Pittsburgh Marathon Weekend Kickoff Training Run",
+  "registrationUrl": "https://raceroster.com/events/2027/167179/dicks-sporting-goods-pittsburgh-marathon-weekend-kickoff-training-run",
+  "slug": "dick-s-sporting-goods-pittsburgh-marathon-weekend-kickoff-training-run-us",
+  "source": {
+    "fetchedAt": "2026-12-11T06:36:13.670Z",
+    "id": "runraceusa",
+    "ref": "dick-s-sporting-goods-pittsburgh-marathon-weekend-kickoff-training",
+    "url": "https://raceroster.com/events/2027/167179/dicks-sporting-goods-pittsburgh-marathon-weekend-kickoff-training-run"
+  },
+  "start": {
+    "lat": 40.4344,
+    "lon": -80.0248,
+    "name": null,
+    "precision": "city"
+  },
+  "tags": [
+    "road",
+    "runraceusa"
+  ],
+  "type": "road",
+  "updatedAt": "2026-12-11T06:36:06.356Z",
+  "website": "https://raceroster.com/events/2027/167179/dicks-sporting-goods-pittsburgh-marathon-weekend-kickoff-training-run"
+}

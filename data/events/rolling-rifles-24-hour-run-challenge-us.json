@@ -1,0 +1,52 @@
+{
+  "content": {
+    "en": {
+      "description": "Rolling Rifles 24 Hour Run Challenge is a road race. Location: Camp Lejeune, United States. Date: Thursday, 25 February 2027. Distances: 42.2 km, 1.6 km. Entry fee: check with the organiser. The start location is marked on the map below.",
+      "summary": "Road race — Camp Lejeune, United States, Thursday, 25 February 2027"
+    },
+    "pl": {
+      "description": "Rolling Rifles 24 Hour Run Challenge to bieg uliczny. Lokalizacja: Camp Lejeune, Stany Zjednoczone. Termin: czwartek, 25 lutego 2027. Dystanse: 42.2 km, 1.6 km. Opłata startowa: sprawdź na stronie organizatora. Miejsce startu zaznaczone na mapie poniżej.",
+      "summary": "Bieg uliczny — Camp Lejeune, Stany Zjednoczone, czwartek, 25 lutego 2027"
+    }
+  },
+  "createdAt": "2026-12-11T06:36:06.356Z",
+  "date": "2027-02-25",
+  "dateStatus": "confirmed",
+  "distances": [
+    "42.2 km",
+    "1.6 km"
+  ],
+  "endDate": null,
+  "featured": false,
+  "fees": [],
+  "links": [],
+  "location": {
+    "city": "Camp Lejeune",
+    "country": "United States",
+    "countryCode": "US",
+    "region": "NC"
+  },
+  "manual": false,
+  "name": "Rolling Rifles 24 Hour Run Challenge",
+  "registrationUrl": "https://runsignup.com/Race/NC/CampLejeune/RollingRiflesHourRunChallenge?aflt_token=mBX3jPRzwidCz6YqBWNr5yajv4IQmFEf",
+  "slug": "rolling-rifles-24-hour-run-challenge-us",
+  "source": {
+    "fetchedAt": "2026-12-11T06:36:13.670Z",
+    "id": "runraceusa",
+    "ref": "rolling-rifles-24-hour-run-challenge-nc",
+    "url": "https://runsignup.com/Race/NC/CampLejeune/RollingRiflesHourRunChallenge?aflt_token=mBX3jPRzwidCz6YqBWNr5yajv4IQmFEf"
+  },
+  "start": {
+    "lat": 34.69,
+    "lon": -77.36,
+    "name": null,
+    "precision": "exact"
+  },
+  "tags": [
+    "road",
+    "runraceusa"
+  ],
+  "type": "road",
+  "updatedAt": "2026-12-11T06:36:06.356Z",
+  "website": "https://runsignup.com/Race/NC/CampLejeune/RollingRiflesHourRunChallenge?aflt_token=mBX3jPRzwidCz6YqBWNr5yajv4IQmFEf"
+}

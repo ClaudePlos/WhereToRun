@@ -17,7 +17,9 @@
     "u50m",
     "u50k",
     "42.2 km",
-    "21.1 km"
+    "21.1 km",
+    "10 km",
+    "5 km"
   ],
   "endDate": null,
   "featured": false,
@@ -34,7 +36,7 @@
   "registrationUrl": "https://runsignup.com/Race/TX/CedarCreek/LABORDAYTRAILCHALLENGE5K10KHalfMarathon?aflt_token=mBX3jPRzwidCz6YqBWNr5yajv4IQmFEf",
   "slug": "labor-day-trail-challenge-50-mile-50k-marathon-half-marathon-ruck-8-hour-last-ru",
   "source": {
-    "fetchedAt": "2026-09-22T17:38:50.376Z",
+    "fetchedAt": "2026-12-11T06:36:13.670Z",
     "id": "runraceusa",
     "ref": "labor-day-trail-challenge-50-mile-50k-marathon-half-marathon-ruck-8",
     "url": "https://runsignup.com/Race/TX/CedarCreek/LABORDAYTRAILCHALLENGE5K10KHalfMarathon?aflt_token=mBX3jPRzwidCz6YqBWNr5yajv4IQmFEf"
@@ -50,6 +52,6 @@
     "trail"
   ],
   "type": "trail",
-  "updatedAt": "2026-09-22T17:38:39.624Z",
+  "updatedAt": "2026-12-11T06:36:06.356Z",
   "website": "https://runsignup.com/Race/TX/CedarCreek/LABORDAYTRAILCHALLENGE5K10KHalfMarathon?aflt_token=mBX3jPRzwidCz6YqBWNr5yajv4IQmFEf"
 }

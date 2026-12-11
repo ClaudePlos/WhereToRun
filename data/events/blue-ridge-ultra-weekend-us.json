@@ -1,0 +1,53 @@
+{
+  "content": {
+    "en": {
+      "description": "Blue Ridge Ultra Weekend is a ultramarathon. Location: Blue Ridge, United States. Date: Saturday, 9 October 2027. Distances: u100k, u50k, other. Entry fee: check with the organiser. The start location is marked on the map below.",
+      "summary": "Ultramarathon — Blue Ridge, United States, Saturday, 9 October 2027"
+    },
+    "pl": {
+      "description": "Blue Ridge Ultra Weekend to ultramaraton. Lokalizacja: Blue Ridge, Stany Zjednoczone. Termin: sobota, 9 października 2027. Dystanse: u100k, u50k, other. Opłata startowa: sprawdź na stronie organizatora. Miejsce startu zaznaczone na mapie poniżej.",
+      "summary": "Ultramaraton — Blue Ridge, Stany Zjednoczone, sobota, 9 października 2027"
+    }
+  },
+  "createdAt": "2026-12-11T06:36:06.356Z",
+  "date": "2027-10-09",
+  "dateStatus": "confirmed",
+  "distances": [
+    "u100k",
+    "u50k",
+    "other"
+  ],
+  "endDate": null,
+  "featured": false,
+  "fees": [],
+  "links": [],
+  "location": {
+    "city": "Blue Ridge",
+    "country": "United States",
+    "countryCode": "US",
+    "region": "GA"
+  },
+  "manual": false,
+  "name": "Blue Ridge Ultra Weekend",
+  "registrationUrl": "https://ultrasignup.com/register.aspx?eid=10610",
+  "slug": "blue-ridge-ultra-weekend-us",
+  "source": {
+    "fetchedAt": "2026-12-11T06:36:13.670Z",
+    "id": "runraceusa",
+    "ref": "blue-ridge-ultra-weekend-ga",
+    "url": "https://ultrasignup.com/register.aspx?eid=10610"
+  },
+  "start": {
+    "lat": 34.78,
+    "lon": -84.26,
+    "name": null,
+    "precision": "exact"
+  },
+  "tags": [
+    "runraceusa",
+    "ultra"
+  ],
+  "type": "ultra",
+  "updatedAt": "2026-12-11T06:36:06.356Z",
+  "website": "https://ultrasignup.com/register.aspx?eid=10610"
+}

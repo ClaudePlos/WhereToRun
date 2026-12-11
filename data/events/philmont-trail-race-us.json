@@ -1,0 +1,53 @@
+{
+  "content": {
+    "en": {
+      "description": "Philmont Trail Race is a trail race. Location: Cimarron, United States. Date: Saturday, 7 August 2027. Distances: u50m, 42.2 km, other. Entry fee: check with the organiser. The start location is marked on the map below.",
+      "summary": "Trail race — Cimarron, United States, Saturday, 7 August 2027"
+    },
+    "pl": {
+      "description": "Philmont Trail Race to bieg trailowy. Lokalizacja: Cimarron, Stany Zjednoczone. Termin: sobota, 7 sierpnia 2027. Dystanse: u50m, 42.2 km, other. Opłata startowa: sprawdź na stronie organizatora. Miejsce startu zaznaczone na mapie poniżej.",
+      "summary": "Bieg trailowy — Cimarron, Stany Zjednoczone, sobota, 7 sierpnia 2027"
+    }
+  },
+  "createdAt": "2026-12-11T06:36:06.356Z",
+  "date": "2027-08-07",
+  "dateStatus": "confirmed",
+  "distances": [
+    "u50m",
+    "42.2 km",
+    "other"
+  ],
+  "endDate": null,
+  "featured": false,
+  "fees": [],
+  "links": [],
+  "location": {
+    "city": "Cimarron",
+    "country": "United States",
+    "countryCode": "US",
+    "region": "NM"
+  },
+  "manual": false,
+  "name": "Philmont Trail Race",
+  "registrationUrl": "https://runsignup.com/Race/NM/Cimarron/PhilmontTrailRace?aflt_token=mBX3jPRzwidCz6YqBWNr5yajv4IQmFEf",
+  "slug": "philmont-trail-race-us",
+  "source": {
+    "fetchedAt": "2026-12-11T06:36:13.670Z",
+    "id": "runraceusa",
+    "ref": "philmont-trail-race-nm",
+    "url": "https://runsignup.com/Race/NM/Cimarron/PhilmontTrailRace?aflt_token=mBX3jPRzwidCz6YqBWNr5yajv4IQmFEf"
+  },
+  "start": {
+    "lat": 36.46,
+    "lon": -105.07,
+    "name": null,
+    "precision": "exact"
+  },
+  "tags": [
+    "runraceusa",
+    "trail"
+  ],
+  "type": "trail",
+  "updatedAt": "2026-12-11T06:36:06.356Z",
+  "website": "https://runsignup.com/Race/NM/Cimarron/PhilmontTrailRace?aflt_token=mBX3jPRzwidCz6YqBWNr5yajv4IQmFEf"
+}

@@ -1,0 +1,51 @@
+{
+  "content": {
+    "en": {
+      "description": "Hellathon-Backyard Ultra is a ultramarathon. Location: Rising Fawn, United States. Date: Monday, 5 April 2027. Distances: other. Entry fee: check with the organiser. The start location is marked on the map below.",
+      "summary": "Ultramarathon — Rising Fawn, United States, Monday, 5 April 2027"
+    },
+    "pl": {
+      "description": "Hellathon-Backyard Ultra to ultramaraton. Lokalizacja: Rising Fawn, Stany Zjednoczone. Termin: poniedziałek, 5 kwietnia 2027. Dystanse: other. Opłata startowa: sprawdź na stronie organizatora. Miejsce startu zaznaczone na mapie poniżej.",
+      "summary": "Ultramaraton — Rising Fawn, Stany Zjednoczone, poniedziałek, 5 kwietnia 2027"
+    }
+  },
+  "createdAt": "2026-12-11T06:36:06.356Z",
+  "date": "2027-04-05",
+  "dateStatus": "confirmed",
+  "distances": [
+    "other"
+  ],
+  "endDate": null,
+  "featured": false,
+  "fees": [],
+  "links": [],
+  "location": {
+    "city": "Rising Fawn",
+    "country": "United States",
+    "countryCode": "US",
+    "region": "GA"
+  },
+  "manual": false,
+  "name": "Hellathon-Backyard Ultra",
+  "registrationUrl": "https://runsignup.com/Race/GA/RisingFawn/HellathonBackyardUltra?aflt_token=mBX3jPRzwidCz6YqBWNr5yajv4IQmFEf",
+  "slug": "hellathon-backyard-ultra-us",
+  "source": {
+    "fetchedAt": "2026-12-11T06:36:13.670Z",
+    "id": "runraceusa",
+    "ref": "hellathon-backyard-ultra-ga",
+    "url": "https://runsignup.com/Race/GA/RisingFawn/HellathonBackyardUltra?aflt_token=mBX3jPRzwidCz6YqBWNr5yajv4IQmFEf"
+  },
+  "start": {
+    "lat": 34.81,
+    "lon": -85.5,
+    "name": null,
+    "precision": "exact"
+  },
+  "tags": [
+    "runraceusa",
+    "ultra"
+  ],
+  "type": "ultra",
+  "updatedAt": "2026-12-11T06:36:06.356Z",
+  "website": "https://runsignup.com/Race/GA/RisingFawn/HellathonBackyardUltra?aflt_token=mBX3jPRzwidCz6YqBWNr5yajv4IQmFEf"
+}

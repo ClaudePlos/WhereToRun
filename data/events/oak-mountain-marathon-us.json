@@ -28,25 +28,25 @@
   },
   "manual": false,
   "name": "Oak Mountain Marathon",
-  "registrationUrl": "https://ultrasignup.com/register.aspx?eid=21497",
+  "registrationUrl": "https://ultrasignup.com/register.aspx?did=70573",
   "slug": "oak-mountain-marathon-us",
   "source": {
-    "fetchedAt": "2026-12-10T23:06:03.774Z",
-    "id": "runraceusa",
-    "ref": "oak-mountain-marathon-al",
-    "url": "https://ultrasignup.com/register.aspx?eid=21497"
+    "fetchedAt": "2026-12-11T06:36:13.126Z",
+    "id": "ultrasignup",
+    "ref": "21497",
+    "url": "https://ultrasignup.com/register.aspx?did=70573"
   },
   "start": {
-    "lat": 33.34,
-    "lon": -86.73,
+    "lat": 33.3361,
+    "lon": -86.7312,
     "name": null,
     "precision": "exact"
   },
   "tags": [
-    "runraceusa",
-    "trail"
+    "trail",
+    "ultrasignup"
   ],
   "type": "trail",
-  "updatedAt": "2026-12-10T23:05:56.162Z",
-  "website": "https://ultrasignup.com/register.aspx?eid=21497"
+  "updatedAt": "2026-12-11T06:36:06.356Z",
+  "website": "https://www.warriorraces.com/trail-runs"
 }

@@ -1,0 +1,55 @@
+{
+  "content": {
+    "en": {
+      "description": "Leatherwood Marathons is a ultramarathon. Location: Ferguson, United States. Date: Saturday, 3 April 2027. Distances: 160.9 km, 100 km, 80.5 km, 50 km, 25 km. Entry fee: check with the organiser. The start location is marked on the map below.",
+      "summary": "Ultramarathon — Ferguson, United States, Saturday, 3 April 2027"
+    },
+    "pl": {
+      "description": "Leatherwood Marathons to ultramaraton. Lokalizacja: Ferguson, Stany Zjednoczone. Termin: sobota, 3 kwietnia 2027. Dystanse: 160.9 km, 100 km, 80.5 km, 50 km, 25 km. Opłata startowa: sprawdź na stronie organizatora. Miejsce startu zaznaczone na mapie poniżej.",
+      "summary": "Ultramaraton — Ferguson, Stany Zjednoczone, sobota, 3 kwietnia 2027"
+    }
+  },
+  "createdAt": "2026-12-11T06:36:06.356Z",
+  "date": "2027-04-03",
+  "dateStatus": "confirmed",
+  "distances": [
+    "160.9 km",
+    "100 km",
+    "80.5 km",
+    "50 km",
+    "25 km"
+  ],
+  "endDate": null,
+  "featured": false,
+  "fees": [],
+  "links": [],
+  "location": {
+    "city": "Ferguson",
+    "country": "United States",
+    "countryCode": "US",
+    "region": "NC"
+  },
+  "manual": false,
+  "name": "Leatherwood Marathons",
+  "registrationUrl": "https://ultrasignup.com/register.aspx?did=66338",
+  "slug": "leatherwood-marathons-us",
+  "source": {
+    "fetchedAt": "2026-12-11T06:36:13.126Z",
+    "id": "ultrasignup",
+    "ref": "16374",
+    "url": "https://ultrasignup.com/register.aspx?did=66338"
+  },
+  "start": {
+    "lat": 36.1202,
+    "lon": -81.4737,
+    "name": null,
+    "precision": "exact"
+  },
+  "tags": [
+    "ultra",
+    "ultrasignup"
+  ],
+  "type": "ultra",
+  "updatedAt": "2026-12-11T06:36:06.356Z",
+  "website": "https://www.dirtywolfracing.com/"
+}

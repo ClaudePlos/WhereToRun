@@ -13,7 +13,7 @@
   "date": "2027-04-03",
   "dateStatus": "confirmed",
   "distances": [
-    "ultra"
+    "Last Person Standing"
   ],
   "endDate": null,
   "featured": false,
@@ -27,25 +27,25 @@
   },
   "manual": false,
   "name": "The Bullshit Backyard Ultra",
-  "registrationUrl": "https://ultrasignup.com/register.aspx?eid=14952",
+  "registrationUrl": "https://ultrasignup.com/register.aspx?did=67936",
   "slug": "the-bullshit-backyard-ultra-us",
   "source": {
-    "fetchedAt": "2026-09-17T11:51:15.210Z",
-    "id": "runraceusa",
-    "ref": "the-bullshit-backyard-ultra-pa",
-    "url": "https://ultrasignup.com/register.aspx?eid=14952"
+    "fetchedAt": "2026-12-11T06:36:13.126Z",
+    "id": "ultrasignup",
+    "ref": "14952",
+    "url": "https://ultrasignup.com/register.aspx?did=67936"
   },
   "start": {
-    "lat": 41.66,
-    "lon": -75.65,
+    "lat": 41.6579,
+    "lon": -75.6511,
     "name": null,
     "precision": "exact"
   },
   "tags": [
-    "runraceusa",
-    "ultra"
+    "road",
+    "ultrasignup"
   ],
-  "type": "ultra",
-  "updatedAt": "2026-09-17T11:51:05.899Z",
-  "website": "https://ultrasignup.com/register.aspx?eid=14952"
+  "type": "road",
+  "updatedAt": "2026-12-11T06:36:06.356Z",
+  "website": "https://thebullshitbackyardultra.com/"
 }

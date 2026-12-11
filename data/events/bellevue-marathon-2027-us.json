@@ -1,0 +1,55 @@
+{
+  "content": {
+    "en": {
+      "description": "Bellevue Marathon 2027 is a road race. Location: Bellevue, United States. Date: Saturday, 11 December 2027. Distances: 5 km, 21.1 km, 42.2 km, other, u50k. Entry fee: check with the organiser. The map below shows the host town; check the organiser for the exact start line.",
+      "summary": "Road race — Bellevue, United States, Saturday, 11 December 2027"
+    },
+    "pl": {
+      "description": "Bellevue Marathon 2027 to bieg uliczny. Lokalizacja: Bellevue, Stany Zjednoczone. Termin: sobota, 11 grudnia 2027. Dystanse: 5 km, 21.1 km, 42.2 km, other, u50k. Opłata startowa: sprawdź na stronie organizatora. Mapa poniżej pokazuje miejscowość — dokładnego miejsca startu szukaj u organizatora.",
+      "summary": "Bieg uliczny — Bellevue, Stany Zjednoczone, sobota, 11 grudnia 2027"
+    }
+  },
+  "createdAt": "2026-12-11T06:36:06.356Z",
+  "date": "2027-12-11",
+  "dateStatus": "confirmed",
+  "distances": [
+    "5 km",
+    "21.1 km",
+    "42.2 km",
+    "other",
+    "u50k"
+  ],
+  "endDate": null,
+  "featured": false,
+  "fees": [],
+  "links": [],
+  "location": {
+    "city": "Bellevue",
+    "country": "United States",
+    "countryCode": "US",
+    "region": "NE"
+  },
+  "manual": false,
+  "name": "Bellevue Marathon 2027",
+  "registrationUrl": "https://raceroster.com/events/2027/166254/bellevue-marathon-2027",
+  "slug": "bellevue-marathon-2027-us",
+  "source": {
+    "fetchedAt": "2026-12-11T06:36:13.670Z",
+    "id": "runraceusa",
+    "ref": "bellevue-marathon-2027-ne",
+    "url": "https://raceroster.com/events/2027/166254/bellevue-marathon-2027"
+  },
+  "start": {
+    "lat": 41.1497,
+    "lon": -95.9099,
+    "name": null,
+    "precision": "city"
+  },
+  "tags": [
+    "road",
+    "runraceusa"
+  ],
+  "type": "road",
+  "updatedAt": "2026-12-11T06:36:06.356Z",
+  "website": "https://raceroster.com/events/2027/166254/bellevue-marathon-2027"
+}

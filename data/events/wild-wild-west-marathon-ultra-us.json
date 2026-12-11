@@ -16,7 +16,9 @@
     "u50m",
     "u50k",
     "42.2 km",
-    "other"
+    "other",
+    "10 km",
+    "5 km"
   ],
   "endDate": null,
   "featured": false,
@@ -33,7 +35,7 @@
   "registrationUrl": "https://ultrasignup.com/register.aspx?eid=179",
   "slug": "wild-wild-west-marathon-ultra-us",
   "source": {
-    "fetchedAt": "2026-09-18T22:33:50.689Z",
+    "fetchedAt": "2026-12-11T06:36:13.670Z",
     "id": "runraceusa",
     "ref": "wild-wild-west-marathon-ultra-ca",
     "url": "https://ultrasignup.com/register.aspx?eid=179"
@@ -49,6 +51,6 @@
     "ultra"
   ],
   "type": "ultra",
-  "updatedAt": "2026-09-18T22:33:43.053Z",
+  "updatedAt": "2026-12-11T06:36:06.356Z",
   "website": "https://ultrasignup.com/register.aspx?eid=179"
 }

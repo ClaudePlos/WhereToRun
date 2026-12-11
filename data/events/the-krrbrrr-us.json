@@ -1,0 +1,51 @@
+{
+  "content": {
+    "en": {
+      "description": "The Krrbrrr is a ultramarathon. Location: Palmer, United States. Date: Saturday, 3 April 2027. Distances: 8 h. Entry fee: check with the organiser. The start location is marked on the map below.",
+      "summary": "Ultramarathon — Palmer, United States, Saturday, 3 April 2027"
+    },
+    "pl": {
+      "description": "The Krrbrrr to ultramaraton. Lokalizacja: Palmer, Stany Zjednoczone. Termin: sobota, 3 kwietnia 2027. Dystanse: 8 h. Opłata startowa: sprawdź na stronie organizatora. Miejsce startu zaznaczone na mapie poniżej.",
+      "summary": "Ultramaraton — Palmer, Stany Zjednoczone, sobota, 3 kwietnia 2027"
+    }
+  },
+  "createdAt": "2026-12-11T06:36:06.356Z",
+  "date": "2027-04-03",
+  "dateStatus": "confirmed",
+  "distances": [
+    "8 h"
+  ],
+  "endDate": null,
+  "featured": false,
+  "fees": [],
+  "links": [],
+  "location": {
+    "city": "Palmer",
+    "country": "United States",
+    "countryCode": "US",
+    "region": "AK"
+  },
+  "manual": false,
+  "name": "The Krrbrrr",
+  "registrationUrl": "https://ultrasignup.com/register.aspx?did=69680",
+  "slug": "the-krrbrrr-us",
+  "source": {
+    "fetchedAt": "2026-12-11T06:36:13.126Z",
+    "id": "ultrasignup",
+    "ref": "10156",
+    "url": "https://ultrasignup.com/register.aspx?did=69680"
+  },
+  "start": {
+    "lat": 61.5269,
+    "lon": -149.005,
+    "name": null,
+    "precision": "exact"
+  },
+  "tags": [
+    "ultra",
+    "ultrasignup"
+  ],
+  "type": "ultra",
+  "updatedAt": "2026-12-11T06:36:06.356Z",
+  "website": "https://www.blackwolfendurance.com/thekrrbrrr"
+}

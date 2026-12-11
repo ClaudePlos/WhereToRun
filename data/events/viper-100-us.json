@@ -10,11 +10,11 @@
     }
   },
   "createdAt": "2026-11-21T14:46:54.956Z",
-  "date": "2027-03-19",
+  "date": "2027-03-20",
   "dateStatus": "confirmed",
   "distances": [
-    "160.9 km",
-    "107 km"
+    "53 km",
+    "25 km"
   ],
   "endDate": "2027-03-20",
   "featured": false,
@@ -31,7 +31,7 @@
   "registrationUrl": "https://ultrasignup.com/register.aspx?did=66159",
   "slug": "viper-100-us",
   "source": {
-    "fetchedAt": "2026-12-10T23:06:03.119Z",
+    "fetchedAt": "2026-12-11T06:36:13.126Z",
     "id": "ultrasignup",
     "ref": "17569",
     "url": "https://ultrasignup.com/register.aspx?did=66159"
@@ -47,6 +47,6 @@
     "ultrasignup"
   ],
   "type": "ultra",
-  "updatedAt": "2026-12-10T23:05:56.162Z",
+  "updatedAt": "2026-12-11T06:36:06.356Z",
   "website": "http://www.mambatrailrunners.com"
 }

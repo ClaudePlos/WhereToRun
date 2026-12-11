@@ -1,0 +1,52 @@
+{
+  "content": {
+    "en": {
+      "description": "NK50k is a ultramarathon. Location: Greenbush, United States. Date: Saturday, 3 April 2027. Distances: 50 km, 25 km. Entry fee: check with the organiser. The start location is marked on the map below.",
+      "summary": "Ultramarathon — Greenbush, United States, Saturday, 3 April 2027"
+    },
+    "pl": {
+      "description": "NK50k to ultramaraton. Lokalizacja: Greenbush, Stany Zjednoczone. Termin: sobota, 3 kwietnia 2027. Dystanse: 50 km, 25 km. Opłata startowa: sprawdź na stronie organizatora. Miejsce startu zaznaczone na mapie poniżej.",
+      "summary": "Ultramaraton — Greenbush, Stany Zjednoczone, sobota, 3 kwietnia 2027"
+    }
+  },
+  "createdAt": "2026-12-11T06:36:06.356Z",
+  "date": "2027-04-03",
+  "dateStatus": "confirmed",
+  "distances": [
+    "50 km",
+    "25 km"
+  ],
+  "endDate": null,
+  "featured": false,
+  "fees": [],
+  "links": [],
+  "location": {
+    "city": "Greenbush",
+    "country": "United States",
+    "countryCode": "US",
+    "region": "WI"
+  },
+  "manual": false,
+  "name": "NK50k",
+  "registrationUrl": "https://ultrasignup.com/register.aspx?did=66615",
+  "slug": "nk50k-us",
+  "source": {
+    "fetchedAt": "2026-12-11T06:36:13.126Z",
+    "id": "ultrasignup",
+    "ref": "6289",
+    "url": "https://ultrasignup.com/register.aspx?did=66615"
+  },
+  "start": {
+    "lat": 43.7506,
+    "lon": -88.1035,
+    "name": null,
+    "precision": "exact"
+  },
+  "tags": [
+    "ultra",
+    "ultrasignup"
+  ],
+  "type": "ultra",
+  "updatedAt": "2026-12-11T06:36:06.356Z",
+  "website": "https://greenbushtrailrunners.blogspot.com/"
+}
