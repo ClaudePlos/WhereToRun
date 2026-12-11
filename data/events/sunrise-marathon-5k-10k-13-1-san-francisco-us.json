@@ -10,7 +10,7 @@
     }
   },
   "createdAt": "2026-09-13T16:58:09.062Z",
-  "date": "2027-01-16",
+  "date": "2027-03-20",
   "dateStatus": "confirmed",
   "distances": [
     "5 km",
@@ -23,20 +23,20 @@
   "fees": [],
   "links": [],
   "location": {
-    "city": "San Francisco",
+    "city": "San Mateo",
     "country": "United States",
     "countryCode": "US",
     "region": "CA"
   },
   "manual": false,
   "name": "Sunrise Marathon 5K/10K/13.1 SAN FRANCISCO",
-  "registrationUrl": "https://runsignup.com/Race/CA/SanFrancisco/SunriseMarathon5K10KSANFRANCISCO0116?aflt_token=mBX3jPRzwidCz6YqBWNr5yajv4IQmFEf",
+  "registrationUrl": "https://runsignup.com/Race/CA/SanMateo/SunriseMarathon5K10KSANFRANCISCO320?aflt_token=mBX3jPRzwidCz6YqBWNr5yajv4IQmFEf",
   "slug": "sunrise-marathon-5k-10k-13-1-san-francisco-us",
   "source": {
-    "fetchedAt": "2026-12-11T06:36:13.670Z",
+    "fetchedAt": "2026-12-11T10:12:16.043Z",
     "id": "runraceusa",
-    "ref": "sunrise-marathon-5k-10k-13-1-san-francisco-ca",
-    "url": "https://runsignup.com/Race/CA/SanFrancisco/SunriseMarathon5K10KSANFRANCISCO0116?aflt_token=mBX3jPRzwidCz6YqBWNr5yajv4IQmFEf"
+    "ref": "sunrise-marathon-5k-10k-13-1-san-francisco-san-mateo-ca",
+    "url": "https://runsignup.com/Race/CA/SanMateo/SunriseMarathon5K10KSANFRANCISCO320?aflt_token=mBX3jPRzwidCz6YqBWNr5yajv4IQmFEf"
   },
   "start": {
     "lat": 37.57,
@@ -49,6 +49,6 @@
     "runraceusa"
   ],
   "type": "road",
-  "updatedAt": "2026-12-11T06:36:06.356Z",
-  "website": "https://runsignup.com/Race/CA/SanFrancisco/SunriseMarathon5K10KSANFRANCISCO0116?aflt_token=mBX3jPRzwidCz6YqBWNr5yajv4IQmFEf"
+  "updatedAt": "2026-12-11T10:12:07.702Z",
+  "website": "https://runsignup.com/Race/CA/SanMateo/SunriseMarathon5K10KSANFRANCISCO320?aflt_token=mBX3jPRzwidCz6YqBWNr5yajv4IQmFEf"
 }
