@@ -9,7 +9,7 @@
     "lookups": 0,
     "misses": 0
   },
-  "lastRun": "2026-12-11T10:12:07.702Z",
+  "lastRun": "2026-12-11T23:43:42.933Z",
   "skipped": 8,
   "sources": {
     "ai-discovery": {
@@ -37,7 +37,7 @@
       "fetched": 324
     },
     "wikidata": {
-      "error": "Wikidata SPARQL returned 500 Internal Server Error",
+      "error": "Wikidata SPARQL returned 504 Gateway Timeout",
       "fetched": 0
     }
   },

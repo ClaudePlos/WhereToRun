@@ -10,14 +10,10 @@
     }
   },
   "createdAt": "2026-09-13T12:01:25.177Z",
-  "date": "2026-12-12",
+  "date": "2026-12-13",
   "dateStatus": "confirmed",
   "distances": [
-    "42.2 km",
-    "21.1 km",
-    "10 km",
-    "5 km",
-    "1.6 km"
+    "42.2 km"
   ],
   "endDate": null,
   "featured": false,
@@ -31,13 +27,13 @@
   },
   "manual": false,
   "name": "Rocket City Marathon",
-  "registrationUrl": "https://runsignup.com/Race/AL/Huntsville/RocketCity?aflt_token=mBX3jPRzwidCz6YqBWNr5yajv4IQmFEf",
+  "registrationUrl": "https://raceroster.com/events/2026/167388/rocket-city-marathon",
   "slug": "rocket-city-marathon-us",
   "source": {
-    "fetchedAt": "2026-12-11T10:12:16.043Z",
+    "fetchedAt": "2026-12-11T23:43:48.803Z",
     "id": "runraceusa",
     "ref": "rocket-city-marathon-al",
-    "url": "https://runsignup.com/Race/AL/Huntsville/RocketCity?aflt_token=mBX3jPRzwidCz6YqBWNr5yajv4IQmFEf"
+    "url": "https://raceroster.com/events/2026/167388/rocket-city-marathon"
   },
   "start": {
     "lat": 34.73,
@@ -50,6 +46,6 @@
     "runraceusa"
   ],
   "type": "road",
-  "updatedAt": "2026-12-11T10:12:07.702Z",
-  "website": "https://runsignup.com/Race/AL/Huntsville/RocketCity?aflt_token=mBX3jPRzwidCz6YqBWNr5yajv4IQmFEf"
+  "updatedAt": "2026-12-11T23:43:42.933Z",
+  "website": "https://raceroster.com/events/2026/167388/rocket-city-marathon"
 }
