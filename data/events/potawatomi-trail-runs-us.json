@@ -1,0 +1,51 @@
+{
+  "content": {
+    "en": {
+      "description": "Potawatomi Trail Runs is a ultramarathon. Location: Pekin, United States. Date: 8 April 2027 – 11 April 2027. Distances: 321.9 km. Entry fee: check with the organiser. The start location is marked on the map below.",
+      "summary": "Ultramarathon — Pekin, United States, 8 April 2027 – 11 April 2027"
+    },
+    "pl": {
+      "description": "Potawatomi Trail Runs to ultramaraton. Lokalizacja: Pekin, Stany Zjednoczone. Termin: 8 kwietnia 2027 – 11 kwietnia 2027. Dystanse: 321.9 km. Opłata startowa: sprawdź na stronie organizatora. Miejsce startu zaznaczone na mapie poniżej.",
+      "summary": "Ultramaraton — Pekin, Stany Zjednoczone, 8 kwietnia 2027 – 11 kwietnia 2027"
+    }
+  },
+  "createdAt": "2026-12-12T22:27:50.541Z",
+  "date": "2027-04-08",
+  "dateStatus": "confirmed",
+  "distances": [
+    "321.9 km"
+  ],
+  "endDate": "2027-04-11",
+  "featured": false,
+  "fees": [],
+  "links": [],
+  "location": {
+    "city": "Pekin",
+    "country": "United States",
+    "countryCode": "US",
+    "region": "IL"
+  },
+  "manual": false,
+  "name": "Potawatomi Trail Runs",
+  "registrationUrl": "https://ultrasignup.com/register.aspx?did=68234",
+  "slug": "potawatomi-trail-runs-us",
+  "source": {
+    "fetchedAt": "2026-12-12T22:27:58.571Z",
+    "id": "ultrasignup",
+    "ref": "2833",
+    "url": "https://ultrasignup.com/register.aspx?did=68234"
+  },
+  "start": {
+    "lat": 40.5917,
+    "lon": -89.6034,
+    "name": null,
+    "precision": "exact"
+  },
+  "tags": [
+    "ultra",
+    "ultrasignup"
+  ],
+  "type": "ultra",
+  "updatedAt": "2026-12-12T22:27:50.541Z",
+  "website": "https://www.facebook.com/groups/362079840509208/?ref=share_group_link"
+}
