@@ -10,10 +10,13 @@
     }
   },
   "createdAt": "2026-12-05T15:46:03.055Z",
-  "date": "2027-04-02",
+  "date": "2027-04-03",
   "dateStatus": "confirmed",
   "distances": [
-    "48 h"
+    "24 h",
+    "12hrs Day",
+    "Ruckers 12 Hr",
+    "8 h"
   ],
   "endDate": "2027-04-04",
   "featured": false,
@@ -30,7 +33,7 @@
   "registrationUrl": "https://ultrasignup.com/register.aspx?did=66295",
   "slug": "vernal-equinox-48-24-12-8-hour-run-us",
   "source": {
-    "fetchedAt": "2026-12-12T06:33:13.780Z",
+    "fetchedAt": "2026-12-12T10:30:40.558Z",
     "id": "ultrasignup",
     "ref": "12134",
     "url": "https://ultrasignup.com/register.aspx?did=66295"
@@ -46,6 +49,6 @@
     "ultrasignup"
   ],
   "type": "ultra",
-  "updatedAt": "2026-12-12T06:33:09.734Z",
+  "updatedAt": "2026-12-12T10:30:33.041Z",
   "website": "https://www.facebook.com/empowerultras/"
 }
