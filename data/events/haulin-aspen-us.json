@@ -15,7 +15,8 @@
   "distances": [
     "42.2 km",
     "21.1 km",
-    "10 km"
+    "10 km",
+    "5 km"
   ],
   "endDate": null,
   "featured": false,
@@ -32,7 +33,7 @@
   "registrationUrl": "https://runsignup.com/Race/OR/Bend/HaulinAspen?aflt_token=mBX3jPRzwidCz6YqBWNr5yajv4IQmFEf",
   "slug": "haulin-aspen-us",
   "source": {
-    "fetchedAt": "2026-10-07T13:35:55.769Z",
+    "fetchedAt": "2026-12-12T06:33:14.704Z",
     "id": "runraceusa",
     "ref": "haulin-aspen-or",
     "url": "https://runsignup.com/Race/OR/Bend/HaulinAspen?aflt_token=mBX3jPRzwidCz6YqBWNr5yajv4IQmFEf"
@@ -48,6 +49,6 @@
     "runraceusa"
   ],
   "type": "road",
-  "updatedAt": "2026-10-07T13:35:45.220Z",
+  "updatedAt": "2026-12-12T06:33:09.734Z",
   "website": "https://runsignup.com/Race/OR/Bend/HaulinAspen?aflt_token=mBX3jPRzwidCz6YqBWNr5yajv4IQmFEf"
 }

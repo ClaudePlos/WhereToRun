@@ -10,7 +10,7 @@
     }
   },
   "createdAt": "2026-09-09T11:33:01.537Z",
-  "date": "2026-10-17",
+  "date": "2027-10-16",
   "dateStatus": "confirmed",
   "distances": [
     "42.2 km",
@@ -35,7 +35,7 @@
   "registrationUrl": "https://runsignup.com/Race/OH/Columbus/NationwideChildrensHospitalColumbusMarathon12Marathon5K?aflt_token=mBX3jPRzwidCz6YqBWNr5yajv4IQmFEf",
   "slug": "nationwide-children-s-hospital-columbus-marathon-1-2-marathon-jesse-owens-5k-1-m",
   "source": {
-    "fetchedAt": "2026-09-09T11:33:09.746Z",
+    "fetchedAt": "2026-12-12T06:33:14.704Z",
     "id": "runraceusa",
     "ref": "nationwide-children-s-hospital-columbus-marathon-1-2-marathon-jesse",
     "url": "https://runsignup.com/Race/OH/Columbus/NationwideChildrensHospitalColumbusMarathon12Marathon5K?aflt_token=mBX3jPRzwidCz6YqBWNr5yajv4IQmFEf"
@@ -51,6 +51,6 @@
     "runraceusa"
   ],
   "type": "road",
-  "updatedAt": "2026-09-09T11:33:01.537Z",
+  "updatedAt": "2026-12-12T06:33:09.734Z",
   "website": "https://runsignup.com/Race/OH/Columbus/NationwideChildrensHospitalColumbusMarathon12Marathon5K?aflt_token=mBX3jPRzwidCz6YqBWNr5yajv4IQmFEf"
 }

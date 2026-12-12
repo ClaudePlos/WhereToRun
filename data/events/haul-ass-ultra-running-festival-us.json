@@ -1,0 +1,56 @@
+{
+  "content": {
+    "en": {
+      "description": "Haul Ass Ultra Running Festival is a ultramarathon. Location: Erie, United States. Date: Saturday, 5 June 2027. Distances: u100k, u50m, u50k, ultra, 10 km, 5 km. Entry fee: check with the organiser. The start location is marked on the map below.",
+      "summary": "Ultramarathon — Erie, United States, Saturday, 5 June 2027"
+    },
+    "pl": {
+      "description": "Haul Ass Ultra Running Festival to ultramaraton. Lokalizacja: Erie, Stany Zjednoczone. Termin: sobota, 5 czerwca 2027. Dystanse: u100k, u50m, u50k, ultra, 10 km, 5 km. Opłata startowa: sprawdź na stronie organizatora. Miejsce startu zaznaczone na mapie poniżej.",
+      "summary": "Ultramaraton — Erie, Stany Zjednoczone, sobota, 5 czerwca 2027"
+    }
+  },
+  "createdAt": "2026-12-12T06:33:09.734Z",
+  "date": "2027-06-05",
+  "dateStatus": "confirmed",
+  "distances": [
+    "u100k",
+    "u50m",
+    "u50k",
+    "ultra",
+    "10 km",
+    "5 km"
+  ],
+  "endDate": null,
+  "featured": false,
+  "fees": [],
+  "links": [],
+  "location": {
+    "city": "Erie",
+    "country": "United States",
+    "countryCode": "US",
+    "region": "CO"
+  },
+  "manual": false,
+  "name": "Haul Ass Ultra Running Festival",
+  "registrationUrl": "https://ultrasignup.com/register.aspx?eid=20153",
+  "slug": "haul-ass-ultra-running-festival-us",
+  "source": {
+    "fetchedAt": "2026-12-12T06:33:14.704Z",
+    "id": "runraceusa",
+    "ref": "haul-ass-ultra-running-festival-co",
+    "url": "https://ultrasignup.com/register.aspx?eid=20153"
+  },
+  "start": {
+    "lat": 40.05,
+    "lon": -105,
+    "name": null,
+    "precision": "exact"
+  },
+  "tags": [
+    "runraceusa",
+    "ultra"
+  ],
+  "type": "ultra",
+  "updatedAt": "2026-12-12T06:33:09.734Z",
+  "website": "https://ultrasignup.com/register.aspx?eid=20153"
+}

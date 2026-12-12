@@ -13,7 +13,7 @@
   "date": "2027-04-03",
   "dateStatus": "confirmed",
   "distances": [
-    "ultra"
+    "96 h"
   ],
   "endDate": null,
   "featured": false,
@@ -27,25 +27,25 @@
   },
   "manual": false,
   "name": "Popeye's Backyard Ultra",
-  "registrationUrl": "https://ultrasignup.com/register.aspx?eid=21144",
+  "registrationUrl": "https://ultrasignup.com/register.aspx?did=69230",
   "slug": "popeye-s-backyard-ultra-us",
   "source": {
-    "fetchedAt": "2026-10-06T13:25:38.991Z",
-    "id": "runraceusa",
-    "ref": "popeye-s-backyard-ultra-co",
-    "url": "https://ultrasignup.com/register.aspx?eid=21144"
+    "fetchedAt": "2026-12-12T06:33:13.780Z",
+    "id": "ultrasignup",
+    "ref": "21144",
+    "url": "https://ultrasignup.com/register.aspx?did=69230"
   },
   "start": {
-    "lat": 39.18,
-    "lon": -104.85,
+    "lat": 39.1809,
+    "lon": -104.853,
     "name": null,
     "precision": "exact"
   },
   "tags": [
-    "runraceusa",
-    "ultra"
+    "ultra",
+    "ultrasignup"
   ],
   "type": "ultra",
-  "updatedAt": "2026-10-06T13:25:30.898Z",
-  "website": "https://ultrasignup.com/register.aspx?eid=21144"
+  "updatedAt": "2026-12-12T06:33:09.734Z",
+  "website": "https://www.stoketrailracing.com/races#popeyes-backyard-ultra"
 }

@@ -1,0 +1,52 @@
+{
+  "content": {
+    "en": {
+      "description": "Sleeping Giant Trail Runs is a ultramarathon. Location: Hamden, United States. Date: Sunday, 4 April 2027. Distances: 50 km, 25 km. Entry fee: check with the organiser. The start location is marked on the map below.",
+      "summary": "Ultramarathon — Hamden, United States, Sunday, 4 April 2027"
+    },
+    "pl": {
+      "description": "Sleeping Giant Trail Runs to ultramaraton. Lokalizacja: Hamden, Stany Zjednoczone. Termin: niedziela, 4 kwietnia 2027. Dystanse: 50 km, 25 km. Opłata startowa: sprawdź na stronie organizatora. Miejsce startu zaznaczone na mapie poniżej.",
+      "summary": "Ultramaraton — Hamden, Stany Zjednoczone, niedziela, 4 kwietnia 2027"
+    }
+  },
+  "createdAt": "2026-12-12T06:33:09.734Z",
+  "date": "2027-04-04",
+  "dateStatus": "confirmed",
+  "distances": [
+    "50 km",
+    "25 km"
+  ],
+  "endDate": null,
+  "featured": false,
+  "fees": [],
+  "links": [],
+  "location": {
+    "city": "Hamden",
+    "country": "United States",
+    "countryCode": "US",
+    "region": "CT"
+  },
+  "manual": false,
+  "name": "Sleeping Giant Trail Runs",
+  "registrationUrl": "https://ultrasignup.com/register.aspx?did=66250",
+  "slug": "sleeping-giant-trail-runs-us",
+  "source": {
+    "fetchedAt": "2026-12-12T06:33:13.780Z",
+    "id": "ultrasignup",
+    "ref": "17878",
+    "url": "https://ultrasignup.com/register.aspx?did=66250"
+  },
+  "start": {
+    "lat": 41.421,
+    "lon": -72.8992,
+    "name": null,
+    "precision": "exact"
+  },
+  "tags": [
+    "ultra",
+    "ultrasignup"
+  ],
+  "type": "ultra",
+  "updatedAt": "2026-12-12T06:33:09.734Z",
+  "website": "https://www.steependurance.com/sleeping-giant-trail-runs.html"
+}

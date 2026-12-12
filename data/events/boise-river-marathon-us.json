@@ -1,0 +1,54 @@
+{
+  "content": {
+    "en": {
+      "description": "Boise River Marathon is a road race. Location: Boise, United States. Date: Sunday, 2 May 2027. Distances: 42.2 km, 21.1 km, 10 km, 5 km. Entry fee: check with the organiser. The map below shows the host town; check the organiser for the exact start line.",
+      "summary": "Road race — Boise, United States, Sunday, 2 May 2027"
+    },
+    "pl": {
+      "description": "Boise River Marathon to bieg uliczny. Lokalizacja: Boise, Stany Zjednoczone. Termin: niedziela, 2 maja 2027. Dystanse: 42.2 km, 21.1 km, 10 km, 5 km. Opłata startowa: sprawdź na stronie organizatora. Mapa poniżej pokazuje miejscowość — dokładnego miejsca startu szukaj u organizatora.",
+      "summary": "Bieg uliczny — Boise, Stany Zjednoczone, niedziela, 2 maja 2027"
+    }
+  },
+  "createdAt": "2026-12-12T06:33:09.734Z",
+  "date": "2027-05-02",
+  "dateStatus": "confirmed",
+  "distances": [
+    "42.2 km",
+    "21.1 km",
+    "10 km",
+    "5 km"
+  ],
+  "endDate": null,
+  "featured": false,
+  "fees": [],
+  "links": [],
+  "location": {
+    "city": "Boise",
+    "country": "United States",
+    "countryCode": "US",
+    "region": "ID"
+  },
+  "manual": false,
+  "name": "Boise River Marathon",
+  "registrationUrl": "https://boiserivermarathon.com/",
+  "slug": "boise-river-marathon-us",
+  "source": {
+    "fetchedAt": "2026-12-12T06:33:14.704Z",
+    "id": "runraceusa",
+    "ref": "boise-river-marathon-id",
+    "url": "https://boiserivermarathon.com/"
+  },
+  "start": {
+    "lat": 43.4599,
+    "lon": -116.244,
+    "name": null,
+    "precision": "city"
+  },
+  "tags": [
+    "road",
+    "runraceusa"
+  ],
+  "type": "road",
+  "updatedAt": "2026-12-12T06:33:09.734Z",
+  "website": "https://boiserivermarathon.com/"
+}

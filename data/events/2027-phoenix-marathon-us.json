@@ -1,0 +1,51 @@
+{
+  "content": {
+    "en": {
+      "description": "2027 Phoenix Marathon is a road race. Location: Steele Indian School Park, United States. Date: Friday, 10 December 2027. Distances: 42.2 km. Entry fee: check with the organiser. The start location is marked on the map below.",
+      "summary": "Road race — Steele Indian School Park, United States, Friday, 10 December 2027"
+    },
+    "pl": {
+      "description": "2027 Phoenix Marathon to bieg uliczny. Lokalizacja: Steele Indian School Park, Stany Zjednoczone. Termin: piątek, 10 grudnia 2027. Dystanse: 42.2 km. Opłata startowa: sprawdź na stronie organizatora. Miejsce startu zaznaczone na mapie poniżej.",
+      "summary": "Bieg uliczny — Steele Indian School Park, Stany Zjednoczone, piątek, 10 grudnia 2027"
+    }
+  },
+  "createdAt": "2026-12-12T06:33:09.734Z",
+  "date": "2027-12-10",
+  "dateStatus": "confirmed",
+  "distances": [
+    "42.2 km"
+  ],
+  "endDate": null,
+  "featured": false,
+  "fees": [],
+  "links": [],
+  "location": {
+    "city": "Steele Indian School Park",
+    "country": "United States",
+    "countryCode": "US",
+    "region": "AZ"
+  },
+  "manual": false,
+  "name": "2027 Phoenix Marathon",
+  "registrationUrl": "http://www.active.com/phoenix-az/running/distance-running-races/phoenix-marathon-2027",
+  "slug": "2027-phoenix-marathon-us",
+  "source": {
+    "fetchedAt": "2026-12-12T06:33:14.704Z",
+    "id": "runraceusa",
+    "ref": "2027-phoenix-marathon-az",
+    "url": "http://www.active.com/phoenix-az/running/distance-running-races/phoenix-marathon-2027"
+  },
+  "start": {
+    "lat": 33.51,
+    "lon": -112.07,
+    "name": null,
+    "precision": "exact"
+  },
+  "tags": [
+    "road",
+    "runraceusa"
+  ],
+  "type": "road",
+  "updatedAt": "2026-12-12T06:33:09.734Z",
+  "website": "http://www.active.com/phoenix-az/running/distance-running-races/phoenix-marathon-2027"
+}

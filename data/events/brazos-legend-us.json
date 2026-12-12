@@ -1,0 +1,56 @@
+{
+  "content": {
+    "en": {
+      "description": "Brazos Legend is a ultramarathon. Location: Waco, United States. Date: Saturday, 3 April 2027. Distances: 50M \"The Beast\", 50 km, 32.2 km, 16.1 km, 10M RUCK, 5 km. Entry fee: check with the organiser. The start location is marked on the map below.",
+      "summary": "Ultramarathon — Waco, United States, Saturday, 3 April 2027"
+    },
+    "pl": {
+      "description": "Brazos Legend to ultramaraton. Lokalizacja: Waco, Stany Zjednoczone. Termin: sobota, 3 kwietnia 2027. Dystanse: 50M \"The Beast\", 50 km, 32.2 km, 16.1 km, 10M RUCK, 5 km. Opłata startowa: sprawdź na stronie organizatora. Miejsce startu zaznaczone na mapie poniżej.",
+      "summary": "Ultramaraton — Waco, Stany Zjednoczone, sobota, 3 kwietnia 2027"
+    }
+  },
+  "createdAt": "2026-12-12T06:33:09.734Z",
+  "date": "2027-04-03",
+  "dateStatus": "confirmed",
+  "distances": [
+    "50M \"The Beast\"",
+    "50 km",
+    "32.2 km",
+    "16.1 km",
+    "10M RUCK",
+    "5 km"
+  ],
+  "endDate": null,
+  "featured": false,
+  "fees": [],
+  "links": [],
+  "location": {
+    "city": "Waco",
+    "country": "United States",
+    "countryCode": "US",
+    "region": "TX"
+  },
+  "manual": false,
+  "name": "Brazos Legend",
+  "registrationUrl": "https://ultrasignup.com/register.aspx?did=67439",
+  "slug": "brazos-legend-us",
+  "source": {
+    "fetchedAt": "2026-12-12T06:33:13.780Z",
+    "id": "ultrasignup",
+    "ref": "19803",
+    "url": "https://ultrasignup.com/register.aspx?did=67439"
+  },
+  "start": {
+    "lat": 31.5756,
+    "lon": -97.1479,
+    "name": null,
+    "precision": "exact"
+  },
+  "tags": [
+    "ultra",
+    "ultrasignup"
+  ],
+  "type": "ultra",
+  "updatedAt": "2026-12-12T06:33:09.734Z",
+  "website": "https://www.texasoutlawrunning.com/brazos"
+}

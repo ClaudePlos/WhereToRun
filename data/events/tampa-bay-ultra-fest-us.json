@@ -10,13 +10,10 @@
     }
   },
   "createdAt": "2026-11-19T15:53:02.879Z",
-  "date": "2027-04-03",
+  "date": "2027-04-04",
   "dateStatus": "confirmed",
   "distances": [
-    "u100k",
-    "u100m",
-    "u50m",
-    "u50k"
+    "St Pete 50K (Sun)"
   ],
   "endDate": null,
   "featured": false,
@@ -30,25 +27,25 @@
   },
   "manual": false,
   "name": "Tampa Bay Ultra Fest",
-  "registrationUrl": "https://ultrasignup.com/register.aspx?eid=21387",
+  "registrationUrl": "https://ultrasignup.com/register.aspx?did=70100",
   "slug": "tampa-bay-ultra-fest-us",
   "source": {
-    "fetchedAt": "2026-12-05T15:46:11.028Z",
-    "id": "runraceusa",
-    "ref": "tampa-bay-ultra-fest-fl",
-    "url": "https://ultrasignup.com/register.aspx?eid=21387"
+    "fetchedAt": "2026-12-12T06:33:13.780Z",
+    "id": "ultrasignup",
+    "ref": "21387",
+    "url": "https://ultrasignup.com/register.aspx?did=70100"
   },
   "start": {
-    "lat": 27.96,
-    "lon": -82.44,
+    "lat": 27.9609,
+    "lon": -82.4431,
     "name": null,
     "precision": "exact"
   },
   "tags": [
-    "runraceusa",
-    "ultra"
+    "road",
+    "ultrasignup"
   ],
-  "type": "ultra",
-  "updatedAt": "2026-12-05T15:46:03.055Z",
-  "website": "https://ultrasignup.com/register.aspx?eid=21387"
+  "type": "road",
+  "updatedAt": "2026-12-12T06:33:09.734Z",
+  "website": "http://www.floridarunningtours.com"
 }

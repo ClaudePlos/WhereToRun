@@ -1,0 +1,53 @@
+{
+  "content": {
+    "en": {
+      "description": "Santa Barbara Tough Enough is a road race. Location: Santa Barbara, United States. Date: Saturday, 3 April 2027. Distances: 118 Mile Relay, 59-mile solo, 2-5 person relay. Entry fee: check with the organiser. The start location is marked on the map below.",
+      "summary": "Road race — Santa Barbara, United States, Saturday, 3 April 2027"
+    },
+    "pl": {
+      "description": "Santa Barbara Tough Enough to bieg uliczny. Lokalizacja: Santa Barbara, Stany Zjednoczone. Termin: sobota, 3 kwietnia 2027. Dystanse: 118 Mile Relay, 59-mile solo, 2-5 person relay. Opłata startowa: sprawdź na stronie organizatora. Miejsce startu zaznaczone na mapie poniżej.",
+      "summary": "Bieg uliczny — Santa Barbara, Stany Zjednoczone, sobota, 3 kwietnia 2027"
+    }
+  },
+  "createdAt": "2026-12-12T06:33:09.734Z",
+  "date": "2027-04-03",
+  "dateStatus": "confirmed",
+  "distances": [
+    "118 Mile Relay",
+    "59-mile solo",
+    "2-5 person relay"
+  ],
+  "endDate": null,
+  "featured": false,
+  "fees": [],
+  "links": [],
+  "location": {
+    "city": "Santa Barbara",
+    "country": "United States",
+    "countryCode": "US",
+    "region": "CA"
+  },
+  "manual": false,
+  "name": "Santa Barbara Tough Enough",
+  "registrationUrl": "https://ultrasignup.com/register.aspx?did=69721",
+  "slug": "santa-barbara-tough-enough-us",
+  "source": {
+    "fetchedAt": "2026-12-12T06:33:13.780Z",
+    "id": "ultrasignup",
+    "ref": "19870",
+    "url": "https://ultrasignup.com/register.aspx?did=69721"
+  },
+  "start": {
+    "lat": 34.4341,
+    "lon": -119.571,
+    "name": null,
+    "precision": "exact"
+  },
+  "tags": [
+    "road",
+    "ultrasignup"
+  ],
+  "type": "road",
+  "updatedAt": "2026-12-12T06:33:09.734Z",
+  "website": "https://sb-toughenough.org"
+}

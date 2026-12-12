@@ -1,0 +1,54 @@
+{
+  "content": {
+    "en": {
+      "description": "Run with the Horses Marathon is a road race. Location: Green River, United States. Date: Saturday, 21 August 2027. Distances: 42.2 km, 21.1 km, 10 km, 5 km. Entry fee: check with the organiser. The start location is marked on the map below.",
+      "summary": "Road race — Green River, United States, Saturday, 21 August 2027"
+    },
+    "pl": {
+      "description": "Run with the Horses Marathon to bieg uliczny. Lokalizacja: Green River, Stany Zjednoczone. Termin: sobota, 21 sierpnia 2027. Dystanse: 42.2 km, 21.1 km, 10 km, 5 km. Opłata startowa: sprawdź na stronie organizatora. Miejsce startu zaznaczone na mapie poniżej.",
+      "summary": "Bieg uliczny — Green River, Stany Zjednoczone, sobota, 21 sierpnia 2027"
+    }
+  },
+  "createdAt": "2026-12-12T06:33:09.734Z",
+  "date": "2027-08-21",
+  "dateStatus": "confirmed",
+  "distances": [
+    "42.2 km",
+    "21.1 km",
+    "10 km",
+    "5 km"
+  ],
+  "endDate": null,
+  "featured": false,
+  "fees": [],
+  "links": [],
+  "location": {
+    "city": "Green River",
+    "country": "United States",
+    "countryCode": "US",
+    "region": "WY"
+  },
+  "manual": false,
+  "name": "Run with the Horses Marathon",
+  "registrationUrl": "https://runnercard.com/roadrace/public/raceGroup/977555",
+  "slug": "run-with-the-horses-marathon-us",
+  "source": {
+    "fetchedAt": "2026-12-12T06:33:14.704Z",
+    "id": "runraceusa",
+    "ref": "run-with-the-horses-marathon-wy",
+    "url": "https://runnercard.com/roadrace/public/raceGroup/977555"
+  },
+  "start": {
+    "lat": 41.52,
+    "lon": -109.47,
+    "name": null,
+    "precision": "exact"
+  },
+  "tags": [
+    "road",
+    "runraceusa"
+  ],
+  "type": "road",
+  "updatedAt": "2026-12-12T06:33:09.734Z",
+  "website": "https://runnercard.com/roadrace/public/raceGroup/977555"
+}

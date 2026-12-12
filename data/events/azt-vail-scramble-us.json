@@ -14,7 +14,8 @@
   "dateStatus": "confirmed",
   "distances": [
     "42.2 km",
-    "21.1 km",
+    "1",
+    "2 Marathon",
     "10 km"
   ],
   "endDate": null,
@@ -29,25 +30,25 @@
   },
   "manual": false,
   "name": "AZT Vail Scramble",
-  "registrationUrl": "https://ultrasignup.com/register.aspx?eid=5134",
+  "registrationUrl": "https://ultrasignup.com/register.aspx?did=66363",
   "slug": "azt-vail-scramble-us",
   "source": {
-    "fetchedAt": "2026-09-17T17:38:23.476Z",
-    "id": "runraceusa",
-    "ref": "azt-vail-scramble-az",
-    "url": "https://ultrasignup.com/register.aspx?eid=5134"
+    "fetchedAt": "2026-12-12T06:33:13.780Z",
+    "id": "ultrasignup",
+    "ref": "5134",
+    "url": "https://ultrasignup.com/register.aspx?did=66363"
   },
   "start": {
-    "lat": 32.01,
-    "lon": -110.65,
+    "lat": 32.0141,
+    "lon": -110.648,
     "name": null,
     "precision": "exact"
   },
   "tags": [
     "road",
-    "runraceusa"
+    "ultrasignup"
   ],
   "type": "road",
-  "updatedAt": "2026-09-17T17:38:14.220Z",
-  "website": "https://ultrasignup.com/register.aspx?eid=5134"
+  "updatedAt": "2026-12-12T06:33:09.734Z",
+  "website": "https://runazt.org/vail-scramble/"
 }

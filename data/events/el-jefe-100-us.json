@@ -1,0 +1,51 @@
+{
+  "content": {
+    "en": {
+      "description": "El Jefe 100 is a ultramarathon. Location: Superior, United States. Date: Saturday, 3 April 2027. Distances: 160.9 km. Entry fee: check with the organiser. The start location is marked on the map below.",
+      "summary": "Ultramarathon — Superior, United States, Saturday, 3 April 2027"
+    },
+    "pl": {
+      "description": "El Jefe 100 to ultramaraton. Lokalizacja: Superior, Stany Zjednoczone. Termin: sobota, 3 kwietnia 2027. Dystanse: 160.9 km. Opłata startowa: sprawdź na stronie organizatora. Miejsce startu zaznaczone na mapie poniżej.",
+      "summary": "Ultramaraton — Superior, Stany Zjednoczone, sobota, 3 kwietnia 2027"
+    }
+  },
+  "createdAt": "2026-12-12T06:33:09.734Z",
+  "date": "2027-04-03",
+  "dateStatus": "confirmed",
+  "distances": [
+    "160.9 km"
+  ],
+  "endDate": null,
+  "featured": false,
+  "fees": [],
+  "links": [],
+  "location": {
+    "city": "Superior",
+    "country": "United States",
+    "countryCode": "US",
+    "region": "AZ"
+  },
+  "manual": false,
+  "name": "El Jefe 100",
+  "registrationUrl": "https://ultrasignup.com/register.aspx?did=66373",
+  "slug": "el-jefe-100-us",
+  "source": {
+    "fetchedAt": "2026-12-12T06:33:13.780Z",
+    "id": "ultrasignup",
+    "ref": "20290",
+    "url": "https://ultrasignup.com/register.aspx?did=66373"
+  },
+  "start": {
+    "lat": 33.2939,
+    "lon": -111.096,
+    "name": null,
+    "precision": "exact"
+  },
+  "tags": [
+    "ultra",
+    "ultrasignup"
+  ],
+  "type": "ultra",
+  "updatedAt": "2026-12-12T06:33:09.734Z",
+  "website": "https://www.destinationtrailrun.com/el-jefe-100"
+}
