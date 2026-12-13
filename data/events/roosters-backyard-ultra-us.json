@@ -10,7 +10,7 @@
     }
   },
   "createdAt": "2026-09-11T17:02:01.760Z",
-  "date": "2026-11-14",
+  "date": "2027-03-13",
   "dateStatus": "confirmed",
   "distances": [
     "backyard"
@@ -27,13 +27,13 @@
   },
   "manual": false,
   "name": "Roosters Backyard Ultra",
-  "registrationUrl": "https://ultrasignup.com/register.aspx?did=66009",
+  "registrationUrl": "https://ultrasignup.com/register.aspx?did=70662",
   "slug": "roosters-backyard-ultra-us",
   "source": {
-    "fetchedAt": "2026-09-24T11:56:48.953Z",
+    "fetchedAt": "2026-12-13T21:55:48.013Z",
     "id": "ultrasignup",
     "ref": "18190",
-    "url": "https://ultrasignup.com/register.aspx?did=66009"
+    "url": "https://ultrasignup.com/register.aspx?did=70662"
   },
   "start": {
     "lat": 32.6655,
@@ -46,6 +46,6 @@
     "ultrasignup"
   ],
   "type": "road",
-  "updatedAt": "2026-09-24T11:56:40.673Z",
+  "updatedAt": "2026-12-13T21:55:41.902Z",
   "website": "https://backyardultra.com/races/.roosters-backyard-ultra/."
 }
