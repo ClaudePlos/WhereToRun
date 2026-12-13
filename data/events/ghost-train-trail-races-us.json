@@ -10,11 +10,9 @@
     }
   },
   "createdAt": "2026-09-08T22:38:34.998Z",
-  "date": "2026-10-17",
+  "date": "2027-10-16",
   "dateStatus": "confirmed",
   "distances": [
-    "other",
-    "u50k",
     "42.2 km"
   ],
   "endDate": null,
@@ -29,13 +27,13 @@
   },
   "manual": false,
   "name": "Ghost Train Trail Races",
-  "registrationUrl": "https://runsignup.com/Race/NH/Brookline/GhostTrainTrailRaces?aflt_token=mBX3jPRzwidCz6YqBWNr5yajv4IQmFEf",
+  "registrationUrl": "https://ultrasignup.com/register.aspx?eid=2908",
   "slug": "ghost-train-trail-races-us",
   "source": {
-    "fetchedAt": "2026-10-13T14:22:37.944Z",
+    "fetchedAt": "2026-12-13T08:32:38.655Z",
     "id": "runraceusa",
     "ref": "ghost-train-trail-races-nh",
-    "url": "https://runsignup.com/Race/NH/Brookline/GhostTrainTrailRaces?aflt_token=mBX3jPRzwidCz6YqBWNr5yajv4IQmFEf"
+    "url": "https://ultrasignup.com/register.aspx?eid=2908"
   },
   "start": {
     "lat": 42.74,
@@ -48,6 +46,6 @@
     "trail"
   ],
   "type": "trail",
-  "updatedAt": "2026-10-13T14:22:28.193Z",
-  "website": "https://runsignup.com/Race/NH/Brookline/GhostTrainTrailRaces?aflt_token=mBX3jPRzwidCz6YqBWNr5yajv4IQmFEf"
+  "updatedAt": "2026-12-13T08:32:33.459Z",
+  "website": "https://ultrasignup.com/register.aspx?eid=2908"
 }

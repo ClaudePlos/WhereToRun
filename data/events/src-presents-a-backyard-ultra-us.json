@@ -10,7 +10,7 @@
     }
   },
   "createdAt": "2026-09-13T12:01:25.177Z",
-  "date": "2026-12-12",
+  "date": "2026-12-13",
   "dateStatus": "confirmed",
   "distances": [
     "ultra",
@@ -31,7 +31,7 @@
   "registrationUrl": "https://runsignup.com/Race/NY/Hauppauge/SRCBackyardUltra?aflt_token=mBX3jPRzwidCz6YqBWNr5yajv4IQmFEf",
   "slug": "src-presents-a-backyard-ultra-us",
   "source": {
-    "fetchedAt": "2026-09-13T12:01:34.232Z",
+    "fetchedAt": "2026-12-13T08:32:38.655Z",
     "id": "runraceusa",
     "ref": "src-presents-a-backyard-ultra-ny",
     "url": "https://runsignup.com/Race/NY/Hauppauge/SRCBackyardUltra?aflt_token=mBX3jPRzwidCz6YqBWNr5yajv4IQmFEf"
@@ -47,6 +47,6 @@
     "ultra"
   ],
   "type": "ultra",
-  "updatedAt": "2026-09-13T12:01:25.177Z",
+  "updatedAt": "2026-12-13T08:32:33.459Z",
   "website": "https://runsignup.com/Race/NY/Hauppauge/SRCBackyardUltra?aflt_token=mBX3jPRzwidCz6YqBWNr5yajv4IQmFEf"
 }

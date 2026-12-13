@@ -20,7 +20,8 @@
     "10 km",
     "5 km",
     "ultra",
-    "1.6 km"
+    "1.6 km",
+    "u100m"
   ],
   "endDate": null,
   "featured": false,
@@ -37,7 +38,7 @@
   "registrationUrl": "https://runsignup.com/Race/TX/Spicewood/PaceBendMarathon?aflt_token=mBX3jPRzwidCz6YqBWNr5yajv4IQmFEf",
   "slug": "star-of-texas-50-miler-50k-marathon-half-marathon-10k-5k-one-mile-advent-run-las",
   "source": {
-    "fetchedAt": "2026-12-04T15:03:15.838Z",
+    "fetchedAt": "2026-12-13T08:32:38.655Z",
     "id": "runraceusa",
     "ref": "star-of-texas-50-miler-50k-marathon-half-marathon-10k-5k-one-mile",
     "url": "https://runsignup.com/Race/TX/Spicewood/PaceBendMarathon?aflt_token=mBX3jPRzwidCz6YqBWNr5yajv4IQmFEf"
@@ -53,6 +54,6 @@
     "runraceusa"
   ],
   "type": "road",
-  "updatedAt": "2026-12-04T15:03:07.520Z",
+  "updatedAt": "2026-12-13T08:32:33.459Z",
   "website": "https://runsignup.com/Race/TX/Spicewood/PaceBendMarathon?aflt_token=mBX3jPRzwidCz6YqBWNr5yajv4IQmFEf"
 }

@@ -10,7 +10,7 @@
     }
   },
   "createdAt": "2026-09-20T22:25:00.188Z",
-  "date": "2026-12-05",
+  "date": "2027-12-04",
   "dateStatus": "confirmed",
   "distances": [
     "5 km",
@@ -31,7 +31,7 @@
   "registrationUrl": "https://runsignup.com/Race/TX/Willis/TheLastManStanding?aflt_token=mBX3jPRzwidCz6YqBWNr5yajv4IQmFEf",
   "slug": "last-man-standing-ultra-us",
   "source": {
-    "fetchedAt": "2026-09-20T22:25:10.111Z",
+    "fetchedAt": "2026-12-13T08:32:38.655Z",
     "id": "runraceusa",
     "ref": "last-man-standing-ultra-tx",
     "url": "https://runsignup.com/Race/TX/Willis/TheLastManStanding?aflt_token=mBX3jPRzwidCz6YqBWNr5yajv4IQmFEf"
@@ -47,6 +47,6 @@
     "ultra"
   ],
   "type": "ultra",
-  "updatedAt": "2026-09-20T22:25:00.188Z",
+  "updatedAt": "2026-12-13T08:32:33.459Z",
   "website": "https://runsignup.com/Race/TX/Willis/TheLastManStanding?aflt_token=mBX3jPRzwidCz6YqBWNr5yajv4IQmFEf"
 }

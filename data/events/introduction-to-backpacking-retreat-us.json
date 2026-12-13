@@ -1,0 +1,51 @@
+{
+  "content": {
+    "en": {
+      "description": "Introduction to Backpacking Retreat is a road race. Location: Roan Mountain, United States. Date: 8 April 2027 – 11 April 2027. Distances: Backpacking Retreat. Entry fee: check with the organiser. The start location is marked on the map below.",
+      "summary": "Road race — Roan Mountain, United States, 8 April 2027 – 11 April 2027"
+    },
+    "pl": {
+      "description": "Introduction to Backpacking Retreat to bieg uliczny. Lokalizacja: Roan Mountain, Stany Zjednoczone. Termin: 8 kwietnia 2027 – 11 kwietnia 2027. Dystanse: Backpacking Retreat. Opłata startowa: sprawdź na stronie organizatora. Miejsce startu zaznaczone na mapie poniżej.",
+      "summary": "Bieg uliczny — Roan Mountain, Stany Zjednoczone, 8 kwietnia 2027 – 11 kwietnia 2027"
+    }
+  },
+  "createdAt": "2026-12-13T08:32:33.459Z",
+  "date": "2027-04-08",
+  "dateStatus": "confirmed",
+  "distances": [
+    "Backpacking Retreat"
+  ],
+  "endDate": "2027-04-11",
+  "featured": false,
+  "fees": [],
+  "links": [],
+  "location": {
+    "city": "Roan Mountain",
+    "country": "United States",
+    "countryCode": "US",
+    "region": "TN"
+  },
+  "manual": false,
+  "name": "Introduction to Backpacking Retreat",
+  "registrationUrl": "https://ultrasignup.com/register.aspx?did=68697",
+  "slug": "introduction-to-backpacking-retreat-us",
+  "source": {
+    "fetchedAt": "2026-12-13T08:32:38.227Z",
+    "id": "ultrasignup",
+    "ref": "20992",
+    "url": "https://ultrasignup.com/register.aspx?did=68697"
+  },
+  "start": {
+    "lat": 36.184,
+    "lon": -82.075,
+    "name": null,
+    "precision": "exact"
+  },
+  "tags": [
+    "road",
+    "ultrasignup"
+  ],
+  "type": "road",
+  "updatedAt": "2026-12-13T08:32:33.459Z",
+  "website": "https://www.misfitmountainathletics.com/backpackingretreats"
+}

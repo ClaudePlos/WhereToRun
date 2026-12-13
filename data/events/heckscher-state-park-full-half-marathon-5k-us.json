@@ -1,0 +1,53 @@
+{
+  "content": {
+    "en": {
+      "description": "Heckscher State Park Full & Half Marathon & 5K is a road race. Location: East Islip, United States. Date: Saturday, 27 March 2027. Distances: 42.2 km, 21.1 km, 5 km. Entry fee: check with the organiser. The start location is marked on the map below.",
+      "summary": "Road race — East Islip, United States, Saturday, 27 March 2027"
+    },
+    "pl": {
+      "description": "Heckscher State Park Full & Half Marathon & 5K to bieg uliczny. Lokalizacja: East Islip, Stany Zjednoczone. Termin: sobota, 27 marca 2027. Dystanse: 42.2 km, 21.1 km, 5 km. Opłata startowa: sprawdź na stronie organizatora. Miejsce startu zaznaczone na mapie poniżej.",
+      "summary": "Bieg uliczny — East Islip, Stany Zjednoczone, sobota, 27 marca 2027"
+    }
+  },
+  "createdAt": "2026-12-13T08:32:33.459Z",
+  "date": "2027-03-27",
+  "dateStatus": "confirmed",
+  "distances": [
+    "42.2 km",
+    "21.1 km",
+    "5 km"
+  ],
+  "endDate": null,
+  "featured": false,
+  "fees": [],
+  "links": [],
+  "location": {
+    "city": "East Islip",
+    "country": "United States",
+    "countryCode": "US",
+    "region": "NY"
+  },
+  "manual": false,
+  "name": "Heckscher State Park Full & Half Marathon & 5K",
+  "registrationUrl": "https://events.elitefeats.com/27heckscher",
+  "slug": "heckscher-state-park-full-half-marathon-5k-us",
+  "source": {
+    "fetchedAt": "2026-12-13T08:32:38.655Z",
+    "id": "runraceusa",
+    "ref": "heckscher-state-park-full-half-marathon-5k-ny",
+    "url": "https://events.elitefeats.com/27heckscher"
+  },
+  "start": {
+    "lat": 40.73,
+    "lon": -73.18,
+    "name": null,
+    "precision": "exact"
+  },
+  "tags": [
+    "road",
+    "runraceusa"
+  ],
+  "type": "road",
+  "updatedAt": "2026-12-13T08:32:33.459Z",
+  "website": "https://events.elitefeats.com/27heckscher"
+}

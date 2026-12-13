@@ -10,7 +10,7 @@
     }
   },
   "createdAt": "2026-09-12T22:15:14.303Z",
-  "date": "2026-12-05",
+  "date": "2027-12-04",
   "dateStatus": "confirmed",
   "distances": [
     "u50k",
@@ -32,7 +32,7 @@
   "registrationUrl": "https://runsignup.com/Race/CA/Friant/SJRT50k?aflt_token=mBX3jPRzwidCz6YqBWNr5yajv4IQmFEf",
   "slug": "san-joaquin-river-trail-10k-25k-50k-us",
   "source": {
-    "fetchedAt": "2026-09-12T22:15:20.576Z",
+    "fetchedAt": "2026-12-13T08:32:38.655Z",
     "id": "runraceusa",
     "ref": "san-joaquin-river-trail-10k-25k-50k-ca",
     "url": "https://runsignup.com/Race/CA/Friant/SJRT50k?aflt_token=mBX3jPRzwidCz6YqBWNr5yajv4IQmFEf"
@@ -48,6 +48,6 @@
     "trail"
   ],
   "type": "trail",
-  "updatedAt": "2026-09-12T22:15:14.303Z",
+  "updatedAt": "2026-12-13T08:32:33.459Z",
   "website": "https://runsignup.com/Race/CA/Friant/SJRT50k?aflt_token=mBX3jPRzwidCz6YqBWNr5yajv4IQmFEf"
 }

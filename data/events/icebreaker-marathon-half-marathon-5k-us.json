@@ -1,0 +1,53 @@
+{
+  "content": {
+    "en": {
+      "description": "Icebreaker Marathon, Half Marathon & 5K is a road race. Location: East Meadow, United States. Date: Saturday, 23 January 2027. Distances: 42.2 km, 21.1 km, 5 km. Entry fee: check with the organiser. The start location is marked on the map below.",
+      "summary": "Road race — East Meadow, United States, Saturday, 23 January 2027"
+    },
+    "pl": {
+      "description": "Icebreaker Marathon, Half Marathon & 5K to bieg uliczny. Lokalizacja: East Meadow, Stany Zjednoczone. Termin: sobota, 23 stycznia 2027. Dystanse: 42.2 km, 21.1 km, 5 km. Opłata startowa: sprawdź na stronie organizatora. Miejsce startu zaznaczone na mapie poniżej.",
+      "summary": "Bieg uliczny — East Meadow, Stany Zjednoczone, sobota, 23 stycznia 2027"
+    }
+  },
+  "createdAt": "2026-12-13T08:32:33.459Z",
+  "date": "2027-01-23",
+  "dateStatus": "confirmed",
+  "distances": [
+    "42.2 km",
+    "21.1 km",
+    "5 km"
+  ],
+  "endDate": null,
+  "featured": false,
+  "fees": [],
+  "links": [],
+  "location": {
+    "city": "East Meadow",
+    "country": "United States",
+    "countryCode": "US",
+    "region": "NY"
+  },
+  "manual": false,
+  "name": "Icebreaker Marathon, Half Marathon & 5K",
+  "registrationUrl": "https://events.elitefeats.com/27icebreaker",
+  "slug": "icebreaker-marathon-half-marathon-5k-us",
+  "source": {
+    "fetchedAt": "2026-12-13T08:32:38.655Z",
+    "id": "runraceusa",
+    "ref": "icebreaker-marathon-half-marathon-5k-ny",
+    "url": "https://events.elitefeats.com/27icebreaker"
+  },
+  "start": {
+    "lat": 40.71,
+    "lon": -73.56,
+    "name": null,
+    "precision": "exact"
+  },
+  "tags": [
+    "road",
+    "runraceusa"
+  ],
+  "type": "road",
+  "updatedAt": "2026-12-13T08:32:33.459Z",
+  "website": "https://events.elitefeats.com/27icebreaker"
+}

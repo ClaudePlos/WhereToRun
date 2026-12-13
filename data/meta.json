@@ -1,7 +1,7 @@
 {
-  "added": 0,
+  "added": 12,
   "dryRun": false,
-  "eventCount": 3365,
+  "eventCount": 3377,
   "geocoding": {
     "capped": 0,
     "errors": 0,
@@ -9,8 +9,8 @@
     "lookups": 0,
     "misses": 0
   },
-  "lastRun": "2026-12-13T05:13:58.550Z",
-  "skipped": 7,
+  "lastRun": "2026-12-13T08:32:33.459Z",
+  "skipped": 6,
   "sources": {
     "ai-discovery": {
       "error": null,
@@ -26,7 +26,7 @@
     },
     "runraceusa": {
       "error": null,
-      "fetched": 1340
+      "fetched": 1354
     },
     "runsignup": {
       "error": null,
@@ -34,13 +34,13 @@
     },
     "ultrasignup": {
       "error": null,
-      "fetched": 328
+      "fetched": 330
     },
     "wikidata": {
       "error": "Wikidata SPARQL returned 500 Internal Server Error",
       "fetched": 0
     }
   },
-  "unchanged": 1635,
-  "updated": 41
+  "unchanged": 1627,
+  "updated": 54
 }

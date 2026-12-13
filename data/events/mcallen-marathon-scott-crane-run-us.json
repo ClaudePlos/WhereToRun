@@ -1,0 +1,54 @@
+{
+  "content": {
+    "en": {
+      "description": "McAllen Marathon Scott Crane Run is a road race. Location: McAllen, United States. Date: Saturday, 16 January 2027. Distances: 42.2 km, 21.1 km, 10 km, 5 km. Entry fee: check with the organiser. The start location is marked on the map below.",
+      "summary": "Road race — McAllen, United States, Saturday, 16 January 2027"
+    },
+    "pl": {
+      "description": "McAllen Marathon Scott Crane Run to bieg uliczny. Lokalizacja: McAllen, Stany Zjednoczone. Termin: sobota, 16 stycznia 2027. Dystanse: 42.2 km, 21.1 km, 10 km, 5 km. Opłata startowa: sprawdź na stronie organizatora. Miejsce startu zaznaczone na mapie poniżej.",
+      "summary": "Bieg uliczny — McAllen, Stany Zjednoczone, sobota, 16 stycznia 2027"
+    }
+  },
+  "createdAt": "2026-12-13T08:32:33.459Z",
+  "date": "2027-01-16",
+  "dateStatus": "confirmed",
+  "distances": [
+    "42.2 km",
+    "21.1 km",
+    "10 km",
+    "5 km"
+  ],
+  "endDate": null,
+  "featured": false,
+  "fees": [],
+  "links": [],
+  "location": {
+    "city": "McAllen",
+    "country": "United States",
+    "countryCode": "US",
+    "region": "TX"
+  },
+  "manual": false,
+  "name": "McAllen Marathon Scott Crane Run",
+  "registrationUrl": "https://www.athleteguild.com/event/mcallen-tx/2027-14th-annual-mcallen-marathon-scott-crane-run",
+  "slug": "mcallen-marathon-scott-crane-run-us",
+  "source": {
+    "fetchedAt": "2026-12-13T08:32:38.655Z",
+    "id": "runraceusa",
+    "ref": "mcallen-marathon-scott-crane-run-tx",
+    "url": "https://www.athleteguild.com/event/mcallen-tx/2027-14th-annual-mcallen-marathon-scott-crane-run"
+  },
+  "start": {
+    "lat": 26.22,
+    "lon": -98.24,
+    "name": null,
+    "precision": "exact"
+  },
+  "tags": [
+    "road",
+    "runraceusa"
+  ],
+  "type": "road",
+  "updatedAt": "2026-12-13T08:32:33.459Z",
+  "website": "https://www.athleteguild.com/event/mcallen-tx/2027-14th-annual-mcallen-marathon-scott-crane-run"
+}

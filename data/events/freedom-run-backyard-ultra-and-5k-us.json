@@ -1,0 +1,51 @@
+{
+  "content": {
+    "en": {
+      "description": "Freedom Run Backyard Ultra and 5K is a ultramarathon. Location: Goodridge, United States. Date: Friday, 30 July 2027. Distances: ultra. Entry fee: check with the organiser. The start location is marked on the map below.",
+      "summary": "Ultramarathon — Goodridge, United States, Friday, 30 July 2027"
+    },
+    "pl": {
+      "description": "Freedom Run Backyard Ultra and 5K to ultramaraton. Lokalizacja: Goodridge, Stany Zjednoczone. Termin: piątek, 30 lipca 2027. Dystanse: ultra. Opłata startowa: sprawdź na stronie organizatora. Miejsce startu zaznaczone na mapie poniżej.",
+      "summary": "Ultramaraton — Goodridge, Stany Zjednoczone, piątek, 30 lipca 2027"
+    }
+  },
+  "createdAt": "2026-12-13T08:32:33.459Z",
+  "date": "2027-07-30",
+  "dateStatus": "confirmed",
+  "distances": [
+    "ultra"
+  ],
+  "endDate": null,
+  "featured": false,
+  "fees": [],
+  "links": [],
+  "location": {
+    "city": "Goodridge",
+    "country": "United States",
+    "countryCode": "US",
+    "region": "MN"
+  },
+  "manual": false,
+  "name": "Freedom Run Backyard Ultra and 5K",
+  "registrationUrl": "https://ultrasignup.com/register.aspx?eid=20312",
+  "slug": "freedom-run-backyard-ultra-and-5k-us",
+  "source": {
+    "fetchedAt": "2026-12-13T08:32:38.655Z",
+    "id": "runraceusa",
+    "ref": "freedom-run-backyard-ultra-and-5k-mn",
+    "url": "https://ultrasignup.com/register.aspx?eid=20312"
+  },
+  "start": {
+    "lat": 48.14,
+    "lon": -95.81,
+    "name": null,
+    "precision": "exact"
+  },
+  "tags": [
+    "runraceusa",
+    "ultra"
+  ],
+  "type": "ultra",
+  "updatedAt": "2026-12-13T08:32:33.459Z",
+  "website": "https://ultrasignup.com/register.aspx?eid=20312"
+}

@@ -30,14 +30,14 @@
   "registrationUrl": "https://ultrasignup.com/register.aspx?eid=19757",
   "slug": "pain-is-currency-backyard-ultra-us",
   "source": {
-    "fetchedAt": "2026-12-11T06:36:13.670Z",
+    "fetchedAt": "2026-12-13T08:32:38.655Z",
     "id": "runraceusa",
     "ref": "pain-is-currency-backyard-ultra-va",
     "url": "https://ultrasignup.com/register.aspx?eid=19757"
   },
   "start": {
-    "lat": 37.68,
-    "lon": -77.89,
+    "lat": 37.71,
+    "lon": -77.96,
     "name": null,
     "precision": "exact"
   },
@@ -46,6 +46,6 @@
     "ultra"
   ],
   "type": "ultra",
-  "updatedAt": "2026-12-11T06:36:06.356Z",
+  "updatedAt": "2026-12-13T08:32:33.459Z",
   "website": "https://ultrasignup.com/register.aspx?eid=19757"
 }

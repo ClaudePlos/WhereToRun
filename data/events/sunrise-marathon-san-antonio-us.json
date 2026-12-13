@@ -33,14 +33,14 @@
   "registrationUrl": "https://runsignup.com/Race/TX/SanAntonio/SunriseMarathonSANANTONIO724?aflt_token=mBX3jPRzwidCz6YqBWNr5yajv4IQmFEf",
   "slug": "sunrise-marathon-san-antonio-us",
   "source": {
-    "fetchedAt": "2026-11-19T15:53:11.633Z",
+    "fetchedAt": "2026-12-13T08:32:38.655Z",
     "id": "runraceusa",
     "ref": "sunrise-marathon-san-antonio-tx",
     "url": "https://runsignup.com/Race/TX/SanAntonio/SunriseMarathonSANANTONIO724?aflt_token=mBX3jPRzwidCz6YqBWNr5yajv4IQmFEf"
   },
   "start": {
-    "lat": 29.44,
-    "lon": -98.49,
+    "lat": 29.54,
+    "lon": -98.42,
     "name": null,
     "precision": "exact"
   },
@@ -49,6 +49,6 @@
     "runraceusa"
   ],
   "type": "road",
-  "updatedAt": "2026-11-19T15:53:02.879Z",
+  "updatedAt": "2026-12-13T08:32:33.459Z",
   "website": "https://runsignup.com/Race/TX/SanAntonio/SunriseMarathonSANANTONIO724?aflt_token=mBX3jPRzwidCz6YqBWNr5yajv4IQmFEf"
 }

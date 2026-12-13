@@ -1,0 +1,52 @@
+{
+  "content": {
+    "en": {
+      "description": "Gulf Coast Conservation Trailfest is a ultramarathon. Location: Panama City Beach, United States. Date: Saturday, 3 April 2027. Distances: 50 km, 15 km. Entry fee: check with the organiser. The start location is marked on the map below.",
+      "summary": "Ultramarathon — Panama City Beach, United States, Saturday, 3 April 2027"
+    },
+    "pl": {
+      "description": "Gulf Coast Conservation Trailfest to ultramaraton. Lokalizacja: Panama City Beach, Stany Zjednoczone. Termin: sobota, 3 kwietnia 2027. Dystanse: 50 km, 15 km. Opłata startowa: sprawdź na stronie organizatora. Miejsce startu zaznaczone na mapie poniżej.",
+      "summary": "Ultramaraton — Panama City Beach, Stany Zjednoczone, sobota, 3 kwietnia 2027"
+    }
+  },
+  "createdAt": "2026-12-13T08:32:33.459Z",
+  "date": "2027-04-03",
+  "dateStatus": "confirmed",
+  "distances": [
+    "50 km",
+    "15 km"
+  ],
+  "endDate": null,
+  "featured": false,
+  "fees": [],
+  "links": [],
+  "location": {
+    "city": "Panama City Beach",
+    "country": "United States",
+    "countryCode": "US",
+    "region": "FL"
+  },
+  "manual": false,
+  "name": "Gulf Coast Conservation Trailfest",
+  "registrationUrl": "https://ultrasignup.com/register.aspx?did=69983",
+  "slug": "gulf-coast-conservation-trailfest-us",
+  "source": {
+    "fetchedAt": "2026-12-13T08:32:38.227Z",
+    "id": "ultrasignup",
+    "ref": "18073",
+    "url": "https://ultrasignup.com/register.aspx?did=69983"
+  },
+  "start": {
+    "lat": 30.2593,
+    "lon": -85.897,
+    "name": null,
+    "precision": "exact"
+  },
+  "tags": [
+    "ultra",
+    "ultrasignup"
+  ],
+  "type": "ultra",
+  "updatedAt": "2026-12-13T08:32:33.459Z",
+  "website": "https://Gulfcoastconservationtrailfest.com"
+}

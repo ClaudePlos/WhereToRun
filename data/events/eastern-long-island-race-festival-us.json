@@ -1,0 +1,53 @@
+{
+  "content": {
+    "en": {
+      "description": "Eastern Long Island Race Festival is a road race. Location: Calverton, United States. Date: Sunday, 11 April 2027. Distances: 42.2 km, 21.1 km, 5 km. Entry fee: check with the organiser. The start location is marked on the map below.",
+      "summary": "Road race — Calverton, United States, Sunday, 11 April 2027"
+    },
+    "pl": {
+      "description": "Eastern Long Island Race Festival to bieg uliczny. Lokalizacja: Calverton, Stany Zjednoczone. Termin: niedziela, 11 kwietnia 2027. Dystanse: 42.2 km, 21.1 km, 5 km. Opłata startowa: sprawdź na stronie organizatora. Miejsce startu zaznaczone na mapie poniżej.",
+      "summary": "Bieg uliczny — Calverton, Stany Zjednoczone, niedziela, 11 kwietnia 2027"
+    }
+  },
+  "createdAt": "2026-12-13T08:32:33.459Z",
+  "date": "2027-04-11",
+  "dateStatus": "confirmed",
+  "distances": [
+    "42.2 km",
+    "21.1 km",
+    "5 km"
+  ],
+  "endDate": null,
+  "featured": false,
+  "fees": [],
+  "links": [],
+  "location": {
+    "city": "Calverton",
+    "country": "United States",
+    "countryCode": "US",
+    "region": "NY"
+  },
+  "manual": false,
+  "name": "Eastern Long Island Race Festival",
+  "registrationUrl": "https://events.elitefeats.com/27easternliracefestival",
+  "slug": "eastern-long-island-race-festival-us",
+  "source": {
+    "fetchedAt": "2026-12-13T08:32:38.655Z",
+    "id": "runraceusa",
+    "ref": "eastern-long-island-race-festival-ny",
+    "url": "https://events.elitefeats.com/27easternliracefestival"
+  },
+  "start": {
+    "lat": 40.95,
+    "lon": -72.83,
+    "name": null,
+    "precision": "exact"
+  },
+  "tags": [
+    "road",
+    "runraceusa"
+  ],
+  "type": "road",
+  "updatedAt": "2026-12-13T08:32:33.459Z",
+  "website": "https://events.elitefeats.com/27easternliracefestival"
+}
