@@ -1,0 +1,54 @@
+{
+  "content": {
+    "en": {
+      "description": "Cross Timbers Trail Run is a trail race. Location: Gordonville, United States. Date: Saturday, 11 September 2027. Distances: u50k, 42.2 km, 21.1 km, other. Entry fee: check with the organiser. The start location is marked on the map below.",
+      "summary": "Trail race — Gordonville, United States, Saturday, 11 September 2027"
+    },
+    "pl": {
+      "description": "Cross Timbers Trail Run to bieg trailowy. Lokalizacja: Gordonville, Stany Zjednoczone. Termin: sobota, 11 września 2027. Dystanse: u50k, 42.2 km, 21.1 km, other. Opłata startowa: sprawdź na stronie organizatora. Miejsce startu zaznaczone na mapie poniżej.",
+      "summary": "Bieg trailowy — Gordonville, Stany Zjednoczone, sobota, 11 września 2027"
+    }
+  },
+  "createdAt": "2026-12-14T08:58:43.666Z",
+  "date": "2027-09-11",
+  "dateStatus": "confirmed",
+  "distances": [
+    "u50k",
+    "42.2 km",
+    "21.1 km",
+    "other"
+  ],
+  "endDate": null,
+  "featured": false,
+  "fees": [],
+  "links": [],
+  "location": {
+    "city": "Gordonville",
+    "country": "United States",
+    "countryCode": "US",
+    "region": "TX"
+  },
+  "manual": false,
+  "name": "Cross Timbers Trail Run",
+  "registrationUrl": "https://ultrasignup.com/register.aspx?eid=127",
+  "slug": "cross-timbers-trail-run-us",
+  "source": {
+    "fetchedAt": "2026-12-14T08:58:49.581Z",
+    "id": "runraceusa",
+    "ref": "cross-timbers-trail-run-tx",
+    "url": "https://ultrasignup.com/register.aspx?eid=127"
+  },
+  "start": {
+    "lat": 33.86,
+    "lon": -96.84,
+    "name": null,
+    "precision": "exact"
+  },
+  "tags": [
+    "runraceusa",
+    "trail"
+  ],
+  "type": "trail",
+  "updatedAt": "2026-12-14T08:58:43.666Z",
+  "website": "https://ultrasignup.com/register.aspx?eid=127"
+}

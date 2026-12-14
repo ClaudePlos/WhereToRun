@@ -1,0 +1,52 @@
+{
+  "content": {
+    "en": {
+      "description": "WC-50 Ultra Trail Marathon is a ultramarathon. Location: Charlotte, United States. Date: Saturday, 2 October 2027. Distances: u50k, u50m. Entry fee: check with the organiser. The start location is marked on the map below.",
+      "summary": "Ultramarathon — Charlotte, United States, Saturday, 2 October 2027"
+    },
+    "pl": {
+      "description": "WC-50 Ultra Trail Marathon to ultramaraton. Lokalizacja: Charlotte, Stany Zjednoczone. Termin: sobota, 2 października 2027. Dystanse: u50k, u50m. Opłata startowa: sprawdź na stronie organizatora. Miejsce startu zaznaczone na mapie poniżej.",
+      "summary": "Ultramaraton — Charlotte, Stany Zjednoczone, sobota, 2 października 2027"
+    }
+  },
+  "createdAt": "2026-12-14T08:58:43.666Z",
+  "date": "2027-10-02",
+  "dateStatus": "confirmed",
+  "distances": [
+    "u50k",
+    "u50m"
+  ],
+  "endDate": null,
+  "featured": false,
+  "fees": [],
+  "links": [],
+  "location": {
+    "city": "Charlotte",
+    "country": "United States",
+    "countryCode": "US",
+    "region": "NC"
+  },
+  "manual": false,
+  "name": "WC-50 Ultra Trail Marathon",
+  "registrationUrl": "https://whitewater.org/race/wc-50-ultra-trail-marathon/",
+  "slug": "wc-50-ultra-trail-marathon-us",
+  "source": {
+    "fetchedAt": "2026-12-14T08:58:49.581Z",
+    "id": "runraceusa",
+    "ref": "wc-50-ultra-trail-marathon-nc",
+    "url": "https://whitewater.org/race/wc-50-ultra-trail-marathon/"
+  },
+  "start": {
+    "lat": 35.273,
+    "lon": -81.006,
+    "name": null,
+    "precision": "exact"
+  },
+  "tags": [
+    "runraceusa",
+    "ultra"
+  ],
+  "type": "ultra",
+  "updatedAt": "2026-12-14T08:58:43.666Z",
+  "website": "https://whitewater.org/race/wc-50-ultra-trail-marathon/"
+}

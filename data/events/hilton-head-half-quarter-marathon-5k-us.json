@@ -10,7 +10,7 @@
     }
   },
   "createdAt": "2026-09-10T17:00:18.063Z",
-  "date": "2026-11-01",
+  "date": "2027-11-07",
   "dateStatus": "confirmed",
   "distances": [
     "21.1 km",
@@ -32,7 +32,7 @@
   "registrationUrl": "https://runsignup.com/Race/SC/HiltonHeadIsland/HiltonHeadHalfMarathon?aflt_token=mBX3jPRzwidCz6YqBWNr5yajv4IQmFEf",
   "slug": "hilton-head-half-quarter-marathon-5k-us",
   "source": {
-    "fetchedAt": "2026-09-10T17:00:29.573Z",
+    "fetchedAt": "2026-12-14T08:58:49.581Z",
     "id": "runraceusa",
     "ref": "hilton-head-half-quarter-marathon-5k-sc",
     "url": "https://runsignup.com/Race/SC/HiltonHeadIsland/HiltonHeadHalfMarathon?aflt_token=mBX3jPRzwidCz6YqBWNr5yajv4IQmFEf"
@@ -48,6 +48,6 @@
     "runraceusa"
   ],
   "type": "road",
-  "updatedAt": "2026-09-10T17:00:18.063Z",
+  "updatedAt": "2026-12-14T08:58:43.666Z",
   "website": "https://runsignup.com/Race/SC/HiltonHeadIsland/HiltonHeadHalfMarathon?aflt_token=mBX3jPRzwidCz6YqBWNr5yajv4IQmFEf"
 }

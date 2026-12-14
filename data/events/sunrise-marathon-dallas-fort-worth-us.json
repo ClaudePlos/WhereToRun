@@ -1,0 +1,54 @@
+{
+  "content": {
+    "en": {
+      "description": "Sunrise Marathon DALLAS FORT WORTH is a road race. Location: Fort Worth, United States. Date: Saturday, 12 June 2027. Distances: 5 km, 10 km, 21.1 km, 1.6 km. Entry fee: check with the organiser. The start location is marked on the map below.",
+      "summary": "Road race — Fort Worth, United States, Saturday, 12 June 2027"
+    },
+    "pl": {
+      "description": "Sunrise Marathon DALLAS FORT WORTH to bieg uliczny. Lokalizacja: Fort Worth, Stany Zjednoczone. Termin: sobota, 12 czerwca 2027. Dystanse: 5 km, 10 km, 21.1 km, 1.6 km. Opłata startowa: sprawdź na stronie organizatora. Miejsce startu zaznaczone na mapie poniżej.",
+      "summary": "Bieg uliczny — Fort Worth, Stany Zjednoczone, sobota, 12 czerwca 2027"
+    }
+  },
+  "createdAt": "2026-12-14T08:58:43.666Z",
+  "date": "2027-06-12",
+  "dateStatus": "confirmed",
+  "distances": [
+    "5 km",
+    "10 km",
+    "21.1 km",
+    "1.6 km"
+  ],
+  "endDate": null,
+  "featured": false,
+  "fees": [],
+  "links": [],
+  "location": {
+    "city": "Fort Worth",
+    "country": "United States",
+    "countryCode": "US",
+    "region": "TX"
+  },
+  "manual": false,
+  "name": "Sunrise Marathon DALLAS FORT WORTH",
+  "registrationUrl": "https://runsignup.com/Race/TX/FortWorth/SunriseMarathonDALLASFORTWORTH0612?aflt_token=mBX3jPRzwidCz6YqBWNr5yajv4IQmFEf",
+  "slug": "sunrise-marathon-dallas-fort-worth-us",
+  "source": {
+    "fetchedAt": "2026-12-14T08:58:49.581Z",
+    "id": "runraceusa",
+    "ref": "sunrise-marathon-dallas-fort-worth-tx",
+    "url": "https://runsignup.com/Race/TX/FortWorth/SunriseMarathonDALLASFORTWORTH0612?aflt_token=mBX3jPRzwidCz6YqBWNr5yajv4IQmFEf"
+  },
+  "start": {
+    "lat": 32.74,
+    "lon": -97.39,
+    "name": null,
+    "precision": "exact"
+  },
+  "tags": [
+    "road",
+    "runraceusa"
+  ],
+  "type": "road",
+  "updatedAt": "2026-12-14T08:58:43.666Z",
+  "website": "https://runsignup.com/Race/TX/FortWorth/SunriseMarathonDALLASFORTWORTH0612?aflt_token=mBX3jPRzwidCz6YqBWNr5yajv4IQmFEf"
+}

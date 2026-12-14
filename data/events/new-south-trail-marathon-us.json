@@ -1,0 +1,52 @@
+{
+  "content": {
+    "en": {
+      "description": "New South Trail Marathon is a trail race. Location: Charlotte, United States. Date: Saturday, 10 April 2027. Distances: 42.2 km, 21.1 km. Entry fee: check with the organiser. The start location is marked on the map below.",
+      "summary": "Trail race — Charlotte, United States, Saturday, 10 April 2027"
+    },
+    "pl": {
+      "description": "New South Trail Marathon to bieg trailowy. Lokalizacja: Charlotte, Stany Zjednoczone. Termin: sobota, 10 kwietnia 2027. Dystanse: 42.2 km, 21.1 km. Opłata startowa: sprawdź na stronie organizatora. Miejsce startu zaznaczone na mapie poniżej.",
+      "summary": "Bieg trailowy — Charlotte, Stany Zjednoczone, sobota, 10 kwietnia 2027"
+    }
+  },
+  "createdAt": "2026-12-14T08:58:43.666Z",
+  "date": "2027-04-10",
+  "dateStatus": "confirmed",
+  "distances": [
+    "42.2 km",
+    "21.1 km"
+  ],
+  "endDate": null,
+  "featured": false,
+  "fees": [],
+  "links": [],
+  "location": {
+    "city": "Charlotte",
+    "country": "United States",
+    "countryCode": "US",
+    "region": "NC"
+  },
+  "manual": false,
+  "name": "New South Trail Marathon",
+  "registrationUrl": "https://whitewater.org/race/new-south-trail-marathon/",
+  "slug": "new-south-trail-marathon-us",
+  "source": {
+    "fetchedAt": "2026-12-14T08:58:49.581Z",
+    "id": "runraceusa",
+    "ref": "new-south-trail-marathon-nc",
+    "url": "https://whitewater.org/race/new-south-trail-marathon/"
+  },
+  "start": {
+    "lat": 35.273,
+    "lon": -81.006,
+    "name": null,
+    "precision": "exact"
+  },
+  "tags": [
+    "runraceusa",
+    "trail"
+  ],
+  "type": "trail",
+  "updatedAt": "2026-12-14T08:58:43.666Z",
+  "website": "https://whitewater.org/race/new-south-trail-marathon/"
+}

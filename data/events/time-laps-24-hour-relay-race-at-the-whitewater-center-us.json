@@ -1,0 +1,51 @@
+{
+  "content": {
+    "en": {
+      "description": "Time Laps 24-Hour Relay Race at the Whitewater Center is a road race. Location: Charlotte, United States. Date: Friday, 21 May 2027. Distances: other. Entry fee: check with the organiser. The start location is marked on the map below.",
+      "summary": "Road race — Charlotte, United States, Friday, 21 May 2027"
+    },
+    "pl": {
+      "description": "Time Laps 24-Hour Relay Race at the Whitewater Center to bieg uliczny. Lokalizacja: Charlotte, Stany Zjednoczone. Termin: piątek, 21 maja 2027. Dystanse: other. Opłata startowa: sprawdź na stronie organizatora. Miejsce startu zaznaczone na mapie poniżej.",
+      "summary": "Bieg uliczny — Charlotte, Stany Zjednoczone, piątek, 21 maja 2027"
+    }
+  },
+  "createdAt": "2026-12-14T08:58:43.666Z",
+  "date": "2027-05-21",
+  "dateStatus": "confirmed",
+  "distances": [
+    "other"
+  ],
+  "endDate": null,
+  "featured": false,
+  "fees": [],
+  "links": [],
+  "location": {
+    "city": "Charlotte",
+    "country": "United States",
+    "countryCode": "US",
+    "region": "NC"
+  },
+  "manual": false,
+  "name": "Time Laps 24-Hour Relay Race at the Whitewater Center",
+  "registrationUrl": "https://whitewater.org/race/time-laps-24-hour-relay-race/",
+  "slug": "time-laps-24-hour-relay-race-at-the-whitewater-center-us",
+  "source": {
+    "fetchedAt": "2026-12-14T08:58:49.581Z",
+    "id": "runraceusa",
+    "ref": "time-laps-24-hour-relay-race-at-the-whitewater-center-nc",
+    "url": "https://whitewater.org/race/time-laps-24-hour-relay-race/"
+  },
+  "start": {
+    "lat": 35.273,
+    "lon": -81.006,
+    "name": null,
+    "precision": "exact"
+  },
+  "tags": [
+    "road",
+    "runraceusa"
+  ],
+  "type": "road",
+  "updatedAt": "2026-12-14T08:58:43.666Z",
+  "website": "https://whitewater.org/race/time-laps-24-hour-relay-race/"
+}
