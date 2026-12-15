@@ -33,14 +33,14 @@
   "registrationUrl": "https://ultrasignup.com/register.aspx?did=69734",
   "slug": "pullman-winter-ultras-january-us",
   "source": {
-    "fetchedAt": "2026-11-02T16:14:01.980Z",
+    "fetchedAt": "2026-12-15T02:10:21.022Z",
     "id": "ultrasignup",
     "ref": "3217",
     "url": "https://ultrasignup.com/register.aspx?did=69734"
   },
   "start": {
-    "lat": 46.7197,
-    "lon": -117.164,
+    "lat": 46.7421,
+    "lon": -117.149,
     "name": null,
     "precision": "exact"
   },
@@ -49,6 +49,6 @@
     "ultrasignup"
   ],
   "type": "ultra",
-  "updatedAt": "2026-11-02T16:13:53.519Z",
+  "updatedAt": "2026-12-15T02:10:15.943Z",
   "website": "https://www.palouseroadrunners.org/winter-ultras"
 }

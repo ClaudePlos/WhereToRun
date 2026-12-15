@@ -1,0 +1,58 @@
+{
+  "content": {
+    "en": {
+      "description": "Chili Pepper Series is a ultramarathon. Location: Las Cruces, United States. Date: 6 March 2027 – 7 March 2027. Distances: 50K Double, Marathon Double, Half Marathon Double, 10K Double, 5K Double, 160.9 km, 100 km, 80.5 km. Entry fee: check with the organiser. The start location is marked on the map below.",
+      "summary": "Ultramarathon — Las Cruces, United States, 6 March 2027 – 7 March 2027"
+    },
+    "pl": {
+      "description": "Chili Pepper Series to ultramaraton. Lokalizacja: Las Cruces, Stany Zjednoczone. Termin: 6 marca 2027 – 7 marca 2027. Dystanse: 50K Double, Marathon Double, Half Marathon Double, 10K Double, 5K Double, 160.9 km, 100 km, 80.5 km. Opłata startowa: sprawdź na stronie organizatora. Miejsce startu zaznaczone na mapie poniżej.",
+      "summary": "Ultramaraton — Las Cruces, Stany Zjednoczone, 6 marca 2027 – 7 marca 2027"
+    }
+  },
+  "createdAt": "2026-12-15T02:10:15.943Z",
+  "date": "2027-03-06",
+  "dateStatus": "confirmed",
+  "distances": [
+    "50K Double",
+    "Marathon Double",
+    "Half Marathon Double",
+    "10K Double",
+    "5K Double",
+    "160.9 km",
+    "100 km",
+    "80.5 km"
+  ],
+  "endDate": "2027-03-07",
+  "featured": false,
+  "fees": [],
+  "links": [],
+  "location": {
+    "city": "Las Cruces",
+    "country": "United States",
+    "countryCode": "US",
+    "region": "NM"
+  },
+  "manual": false,
+  "name": "Chili Pepper Series",
+  "registrationUrl": "https://ultrasignup.com/register.aspx?did=70666",
+  "slug": "chili-pepper-series-us",
+  "source": {
+    "fetchedAt": "2026-12-15T02:10:21.022Z",
+    "id": "ultrasignup",
+    "ref": "15071",
+    "url": "https://ultrasignup.com/register.aspx?did=70666"
+  },
+  "start": {
+    "lat": 32.3115,
+    "lon": -106.827,
+    "name": null,
+    "precision": "exact"
+  },
+  "tags": [
+    "ultra",
+    "ultrasignup"
+  ],
+  "type": "ultra",
+  "updatedAt": "2026-12-15T02:10:15.943Z",
+  "website": "https://www.deadrunning.net/chili-pepper-series/"
+}
