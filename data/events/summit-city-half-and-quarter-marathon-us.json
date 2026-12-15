@@ -1,0 +1,52 @@
+{
+  "content": {
+    "en": {
+      "description": "Summit City Half and Quarter Marathon is a road race. Location: Fort Wayne, United States. Date: Saturday, 10 April 2027. Distances: 21.1 km, 10 km. Entry fee: check with the organiser. The start location is marked on the map below.",
+      "summary": "Road race — Fort Wayne, United States, Saturday, 10 April 2027"
+    },
+    "pl": {
+      "description": "Summit City Half and Quarter Marathon to bieg uliczny. Lokalizacja: Fort Wayne, Stany Zjednoczone. Termin: sobota, 10 kwietnia 2027. Dystanse: 21.1 km, 10 km. Opłata startowa: sprawdź na stronie organizatora. Miejsce startu zaznaczone na mapie poniżej.",
+      "summary": "Bieg uliczny — Fort Wayne, Stany Zjednoczone, sobota, 10 kwietnia 2027"
+    }
+  },
+  "createdAt": "2026-12-15T10:49:07.568Z",
+  "date": "2027-04-10",
+  "dateStatus": "confirmed",
+  "distances": [
+    "21.1 km",
+    "10 km"
+  ],
+  "endDate": null,
+  "featured": false,
+  "fees": [],
+  "links": [],
+  "location": {
+    "city": "Fort Wayne",
+    "country": "United States",
+    "countryCode": "US",
+    "region": "IN"
+  },
+  "manual": false,
+  "name": "Summit City Half and Quarter Marathon",
+  "registrationUrl": "https://runsignup.com/Race/IN/FortWayne/SummitCityHalfMarathonand10K?aflt_token=mBX3jPRzwidCz6YqBWNr5yajv4IQmFEf",
+  "slug": "summit-city-half-and-quarter-marathon-us",
+  "source": {
+    "fetchedAt": "2026-12-15T10:49:15.164Z",
+    "id": "runraceusa",
+    "ref": "summit-city-half-and-quarter-marathon-in",
+    "url": "https://runsignup.com/Race/IN/FortWayne/SummitCityHalfMarathonand10K?aflt_token=mBX3jPRzwidCz6YqBWNr5yajv4IQmFEf"
+  },
+  "start": {
+    "lat": 41.1,
+    "lon": -85.12,
+    "name": null,
+    "precision": "exact"
+  },
+  "tags": [
+    "road",
+    "runraceusa"
+  ],
+  "type": "road",
+  "updatedAt": "2026-12-15T10:49:07.568Z",
+  "website": "https://runsignup.com/Race/IN/FortWayne/SummitCityHalfMarathonand10K?aflt_token=mBX3jPRzwidCz6YqBWNr5yajv4IQmFEf"
+}

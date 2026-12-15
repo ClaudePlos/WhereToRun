@@ -27,17 +27,17 @@
   },
   "manual": false,
   "name": "Coz's Backyard Ultra",
-  "registrationUrl": "https://ultrasignup.com/register.aspx?eid=20065",
+  "registrationUrl": "https://runsignup.com/Race/NY/HollandPatent/CozsBackyardUltra?aflt_token=mBX3jPRzwidCz6YqBWNr5yajv4IQmFEf",
   "slug": "coz-s-backyard-ultra-us",
   "source": {
-    "fetchedAt": "2026-09-21T18:43:21.546Z",
+    "fetchedAt": "2026-12-15T10:49:15.164Z",
     "id": "runraceusa",
     "ref": "coz-s-backyard-ultra-ny",
-    "url": "https://ultrasignup.com/register.aspx?eid=20065"
+    "url": "https://runsignup.com/Race/NY/HollandPatent/CozsBackyardUltra?aflt_token=mBX3jPRzwidCz6YqBWNr5yajv4IQmFEf"
   },
   "start": {
     "lat": 43.25,
-    "lon": -75.22,
+    "lon": -75.25,
     "name": null,
     "precision": "exact"
   },
@@ -46,6 +46,6 @@
     "ultra"
   ],
   "type": "ultra",
-  "updatedAt": "2026-09-21T18:43:12.713Z",
-  "website": "https://ultrasignup.com/register.aspx?eid=20065"
+  "updatedAt": "2026-12-15T10:49:07.568Z",
+  "website": "https://runsignup.com/Race/NY/HollandPatent/CozsBackyardUltra?aflt_token=mBX3jPRzwidCz6YqBWNr5yajv4IQmFEf"
 }

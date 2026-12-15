@@ -1,0 +1,55 @@
+{
+  "content": {
+    "en": {
+      "description": "North Olympic Discovery Marathon (Marathon / Half / Relay / Walk / 5K / 10K / Kids) is a road race. Location: Port Angeles, United States. Date: Saturday, 5 June 2027. Distances: 5 km, 10 km, 21.1 km, 42.2 km, 1.6 km. Entry fee: check with the organiser. The start location is marked on the map below.",
+      "summary": "Road race — Port Angeles, United States, Saturday, 5 June 2027"
+    },
+    "pl": {
+      "description": "North Olympic Discovery Marathon (Marathon / Half / Relay / Walk / 5K / 10K / Kids) to bieg uliczny. Lokalizacja: Port Angeles, Stany Zjednoczone. Termin: sobota, 5 czerwca 2027. Dystanse: 5 km, 10 km, 21.1 km, 42.2 km, 1.6 km. Opłata startowa: sprawdź na stronie organizatora. Miejsce startu zaznaczone na mapie poniżej.",
+      "summary": "Bieg uliczny — Port Angeles, Stany Zjednoczone, sobota, 5 czerwca 2027"
+    }
+  },
+  "createdAt": "2026-12-15T10:49:07.568Z",
+  "date": "2027-06-05",
+  "dateStatus": "confirmed",
+  "distances": [
+    "5 km",
+    "10 km",
+    "21.1 km",
+    "42.2 km",
+    "1.6 km"
+  ],
+  "endDate": null,
+  "featured": false,
+  "fees": [],
+  "links": [],
+  "location": {
+    "city": "Port Angeles",
+    "country": "United States",
+    "countryCode": "US",
+    "region": "WA"
+  },
+  "manual": false,
+  "name": "North Olympic Discovery Marathon (Marathon / Half / Relay / Walk / 5K / 10K / Kids)",
+  "registrationUrl": "https://runsignup.com/Race/WA/PortAngeles/NorthOlympicDiscoveryMarathon?aflt_token=mBX3jPRzwidCz6YqBWNr5yajv4IQmFEf",
+  "slug": "north-olympic-discovery-marathon-marathon-half-relay-walk-5k-10k-kids-us",
+  "source": {
+    "fetchedAt": "2026-12-15T10:49:15.164Z",
+    "id": "runraceusa",
+    "ref": "north-olympic-discovery-marathon-marathon-half-relay-walk-5k-10k-kids",
+    "url": "https://runsignup.com/Race/WA/PortAngeles/NorthOlympicDiscoveryMarathon?aflt_token=mBX3jPRzwidCz6YqBWNr5yajv4IQmFEf"
+  },
+  "start": {
+    "lat": 48.11,
+    "lon": -123.44,
+    "name": null,
+    "precision": "exact"
+  },
+  "tags": [
+    "road",
+    "runraceusa"
+  ],
+  "type": "road",
+  "updatedAt": "2026-12-15T10:49:07.568Z",
+  "website": "https://runsignup.com/Race/WA/PortAngeles/NorthOlympicDiscoveryMarathon?aflt_token=mBX3jPRzwidCz6YqBWNr5yajv4IQmFEf"
+}

@@ -1,0 +1,51 @@
+{
+  "content": {
+    "en": {
+      "description": "Yakima Skyline 50K is a road race. Location: Ellensburg, United States. Date: Saturday, 17 April 2027. Distances: ultra. Entry fee: check with the organiser. The map below shows the host town; check the organiser for the exact start line.",
+      "summary": "Road race — Ellensburg, United States, Saturday, 17 April 2027"
+    },
+    "pl": {
+      "description": "Yakima Skyline 50K to bieg uliczny. Lokalizacja: Ellensburg, Stany Zjednoczone. Termin: sobota, 17 kwietnia 2027. Dystanse: ultra. Opłata startowa: sprawdź na stronie organizatora. Mapa poniżej pokazuje miejscowość — dokładnego miejsca startu szukaj u organizatora.",
+      "summary": "Bieg uliczny — Ellensburg, Stany Zjednoczone, sobota, 17 kwietnia 2027"
+    }
+  },
+  "createdAt": "2026-12-15T10:49:07.568Z",
+  "date": "2027-04-17",
+  "dateStatus": "confirmed",
+  "distances": [
+    "ultra"
+  ],
+  "endDate": null,
+  "featured": false,
+  "fees": [],
+  "links": [],
+  "location": {
+    "city": "Ellensburg",
+    "country": "United States",
+    "countryCode": "US",
+    "region": "WA"
+  },
+  "manual": false,
+  "name": "Yakima Skyline 50K",
+  "registrationUrl": "https://rainshadowrunning.com/yakima50km.html",
+  "slug": "yakima-skyline-50k-us",
+  "source": {
+    "fetchedAt": "2026-12-15T10:49:15.164Z",
+    "id": "runraceusa",
+    "ref": "yakima-skyline-50k-wa",
+    "url": "https://rainshadowrunning.com/yakima50km.html"
+  },
+  "start": {
+    "lat": 46.9996,
+    "lon": -120.5163,
+    "name": null,
+    "precision": "city"
+  },
+  "tags": [
+    "road",
+    "runraceusa"
+  ],
+  "type": "road",
+  "updatedAt": "2026-12-15T10:49:07.568Z",
+  "website": "https://rainshadowrunning.com/yakima50km.html"
+}

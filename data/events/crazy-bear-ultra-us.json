@@ -1,0 +1,53 @@
+{
+  "content": {
+    "en": {
+      "description": "Crazy Bear Ultra is a ultramarathon. Location: Sioux Falls, United States. Date: Saturday, 31 July 2027. Distances: u50k, other, 21.1 km. Entry fee: check with the organiser. The start location is marked on the map below.",
+      "summary": "Ultramarathon — Sioux Falls, United States, Saturday, 31 July 2027"
+    },
+    "pl": {
+      "description": "Crazy Bear Ultra to ultramaraton. Lokalizacja: Sioux Falls, Stany Zjednoczone. Termin: sobota, 31 lipca 2027. Dystanse: u50k, other, 21.1 km. Opłata startowa: sprawdź na stronie organizatora. Miejsce startu zaznaczone na mapie poniżej.",
+      "summary": "Ultramaraton — Sioux Falls, Stany Zjednoczone, sobota, 31 lipca 2027"
+    }
+  },
+  "createdAt": "2026-12-15T10:49:07.568Z",
+  "date": "2027-07-31",
+  "dateStatus": "confirmed",
+  "distances": [
+    "u50k",
+    "other",
+    "21.1 km"
+  ],
+  "endDate": null,
+  "featured": false,
+  "fees": [],
+  "links": [],
+  "location": {
+    "city": "Sioux Falls",
+    "country": "United States",
+    "countryCode": "US",
+    "region": "SD"
+  },
+  "manual": false,
+  "name": "Crazy Bear Ultra",
+  "registrationUrl": "https://ultrasignup.com/register.aspx?eid=20155",
+  "slug": "crazy-bear-ultra-us",
+  "source": {
+    "fetchedAt": "2026-12-15T10:49:15.164Z",
+    "id": "runraceusa",
+    "ref": "crazy-bear-ultra-sd",
+    "url": "https://ultrasignup.com/register.aspx?eid=20155"
+  },
+  "start": {
+    "lat": 43.58,
+    "lon": -96.66,
+    "name": null,
+    "precision": "exact"
+  },
+  "tags": [
+    "runraceusa",
+    "ultra"
+  ],
+  "type": "ultra",
+  "updatedAt": "2026-12-15T10:49:07.568Z",
+  "website": "https://ultrasignup.com/register.aspx?eid=20155"
+}

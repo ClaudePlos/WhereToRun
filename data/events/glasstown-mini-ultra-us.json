@@ -1,0 +1,51 @@
+{
+  "content": {
+    "en": {
+      "description": "Glasstown Mini Ultra is a ultramarathon. Location: Millville, United States. Date: Saturday, 22 May 2027. Distances: ultra. Entry fee: check with the organiser. The start location is marked on the map below.",
+      "summary": "Ultramarathon — Millville, United States, Saturday, 22 May 2027"
+    },
+    "pl": {
+      "description": "Glasstown Mini Ultra to ultramaraton. Lokalizacja: Millville, Stany Zjednoczone. Termin: sobota, 22 maja 2027. Dystanse: ultra. Opłata startowa: sprawdź na stronie organizatora. Miejsce startu zaznaczone na mapie poniżej.",
+      "summary": "Ultramaraton — Millville, Stany Zjednoczone, sobota, 22 maja 2027"
+    }
+  },
+  "createdAt": "2026-12-15T10:49:07.568Z",
+  "date": "2027-05-22",
+  "dateStatus": "confirmed",
+  "distances": [
+    "ultra"
+  ],
+  "endDate": null,
+  "featured": false,
+  "fees": [],
+  "links": [],
+  "location": {
+    "city": "Millville",
+    "country": "United States",
+    "countryCode": "US",
+    "region": "NJ"
+  },
+  "manual": false,
+  "name": "Glasstown Mini Ultra",
+  "registrationUrl": "https://runsignup.com/Race/NJ/Millville/GlasstownMiniUltra?aflt_token=mBX3jPRzwidCz6YqBWNr5yajv4IQmFEf",
+  "slug": "glasstown-mini-ultra-us",
+  "source": {
+    "fetchedAt": "2026-12-15T10:49:15.164Z",
+    "id": "runraceusa",
+    "ref": "glasstown-mini-ultra-nj",
+    "url": "https://runsignup.com/Race/NJ/Millville/GlasstownMiniUltra?aflt_token=mBX3jPRzwidCz6YqBWNr5yajv4IQmFEf"
+  },
+  "start": {
+    "lat": 39.37,
+    "lon": -75.03,
+    "name": null,
+    "precision": "exact"
+  },
+  "tags": [
+    "runraceusa",
+    "ultra"
+  ],
+  "type": "ultra",
+  "updatedAt": "2026-12-15T10:49:07.568Z",
+  "website": "https://runsignup.com/Race/NJ/Millville/GlasstownMiniUltra?aflt_token=mBX3jPRzwidCz6YqBWNr5yajv4IQmFEf"
+}

@@ -1,0 +1,54 @@
+{
+  "content": {
+    "en": {
+      "description": "Spring Deception Pass Trail Races (50K, Marathon, Half, 10K) is a trail race. Location: Oak Harbor, United States. Date: Saturday, 27 March 2027. Distances: ultra, 42.2 km, 21.1 km, 10 km. Entry fee: check with the organiser. The map below shows the host town; check the organiser for the exact start line.",
+      "summary": "Trail race — Oak Harbor, United States, Saturday, 27 March 2027"
+    },
+    "pl": {
+      "description": "Spring Deception Pass Trail Races (50K, Marathon, Half, 10K) to bieg trailowy. Lokalizacja: Oak Harbor, Stany Zjednoczone. Termin: sobota, 27 marca 2027. Dystanse: ultra, 42.2 km, 21.1 km, 10 km. Opłata startowa: sprawdź na stronie organizatora. Mapa poniżej pokazuje miejscowość — dokładnego miejsca startu szukaj u organizatora.",
+      "summary": "Bieg trailowy — Oak Harbor, Stany Zjednoczone, sobota, 27 marca 2027"
+    }
+  },
+  "createdAt": "2026-12-15T10:49:07.568Z",
+  "date": "2027-03-27",
+  "dateStatus": "confirmed",
+  "distances": [
+    "ultra",
+    "42.2 km",
+    "21.1 km",
+    "10 km"
+  ],
+  "endDate": null,
+  "featured": false,
+  "fees": [],
+  "links": [],
+  "location": {
+    "city": "Oak Harbor",
+    "country": "United States",
+    "countryCode": "US",
+    "region": "WA"
+  },
+  "manual": false,
+  "name": "Spring Deception Pass Trail Races (50K, Marathon, Half, 10K)",
+  "registrationUrl": "https://rainshadowrunning.com/deceptionpassspring.html",
+  "slug": "spring-deception-pass-trail-races-50k-marathon-half-10k-us",
+  "source": {
+    "fetchedAt": "2026-12-15T10:49:15.164Z",
+    "id": "runraceusa",
+    "ref": "spring-deception-pass-trail-races-50k-marathon-half-10k-wa",
+    "url": "https://rainshadowrunning.com/deceptionpassspring.html"
+  },
+  "start": {
+    "lat": 48.3151,
+    "lon": -122.6374,
+    "name": null,
+    "precision": "city"
+  },
+  "tags": [
+    "runraceusa",
+    "trail"
+  ],
+  "type": "trail",
+  "updatedAt": "2026-12-15T10:49:07.568Z",
+  "website": "https://rainshadowrunning.com/deceptionpassspring.html"
+}

@@ -1,0 +1,51 @@
+{
+  "content": {
+    "en": {
+      "description": "Orcas Island 50K is a road race. Location: Olga, United States. Date: Saturday, 5 June 2027. Distances: ultra. Entry fee: check with the organiser. The map below shows the host town; check the organiser for the exact start line.",
+      "summary": "Road race — Olga, United States, Saturday, 5 June 2027"
+    },
+    "pl": {
+      "description": "Orcas Island 50K to bieg uliczny. Lokalizacja: Olga, Stany Zjednoczone. Termin: sobota, 5 czerwca 2027. Dystanse: ultra. Opłata startowa: sprawdź na stronie organizatora. Mapa poniżej pokazuje miejscowość — dokładnego miejsca startu szukaj u organizatora.",
+      "summary": "Bieg uliczny — Olga, Stany Zjednoczone, sobota, 5 czerwca 2027"
+    }
+  },
+  "createdAt": "2026-12-15T10:49:07.568Z",
+  "date": "2027-06-05",
+  "dateStatus": "confirmed",
+  "distances": [
+    "ultra"
+  ],
+  "endDate": null,
+  "featured": false,
+  "fees": [],
+  "links": [],
+  "location": {
+    "city": "Olga",
+    "country": "United States",
+    "countryCode": "US",
+    "region": "WA"
+  },
+  "manual": false,
+  "name": "Orcas Island 50K",
+  "registrationUrl": "https://rainshadowrunning.com/orcas50k25k.html",
+  "slug": "orcas-island-50k-us",
+  "source": {
+    "fetchedAt": "2026-12-15T10:49:15.164Z",
+    "id": "runraceusa",
+    "ref": "orcas-island-50k-wa",
+    "url": "https://rainshadowrunning.com/orcas50k25k.html"
+  },
+  "start": {
+    "lat": 48.6195,
+    "lon": -122.8355,
+    "name": null,
+    "precision": "city"
+  },
+  "tags": [
+    "road",
+    "runraceusa"
+  ],
+  "type": "road",
+  "updatedAt": "2026-12-15T10:49:07.568Z",
+  "website": "https://rainshadowrunning.com/orcas50k25k.html"
+}

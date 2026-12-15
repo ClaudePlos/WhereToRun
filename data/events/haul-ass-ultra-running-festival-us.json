@@ -13,13 +13,13 @@
   "date": "2027-06-05",
   "dateStatus": "confirmed",
   "distances": [
-    "u100m",
-    "u100k",
-    "u50m",
-    "u50k",
-    "ultra",
+    "5 km",
     "10 km",
-    "5 km"
+    "u50k",
+    "u50m",
+    "u100k",
+    "u100m",
+    "ultra"
   ],
   "endDate": null,
   "featured": false,
@@ -36,7 +36,7 @@
   "registrationUrl": "https://ultrasignup.com/register.aspx?eid=20153",
   "slug": "haul-ass-ultra-running-festival-us",
   "source": {
-    "fetchedAt": "2026-12-13T08:32:38.655Z",
+    "fetchedAt": "2026-12-15T10:49:15.164Z",
     "id": "runraceusa",
     "ref": "haul-ass-ultra-running-festival-co",
     "url": "https://ultrasignup.com/register.aspx?eid=20153"
@@ -52,6 +52,6 @@
     "ultra"
   ],
   "type": "ultra",
-  "updatedAt": "2026-12-13T08:32:33.459Z",
+  "updatedAt": "2026-12-15T10:49:07.568Z",
   "website": "https://ultrasignup.com/register.aspx?eid=20153"
 }

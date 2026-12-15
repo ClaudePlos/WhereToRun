@@ -1,0 +1,53 @@
+{
+  "content": {
+    "en": {
+      "description": "Fox Valley Marathon Races is a road race. Location: St. Charles, United States. Date: Sunday, 19 September 2027. Distances: 42.2 km, 21.1 km, 5 km. Entry fee: check with the organiser. The map below shows the host town; check the organiser for the exact start line.",
+      "summary": "Road race — St. Charles, United States, Sunday, 19 September 2027"
+    },
+    "pl": {
+      "description": "Fox Valley Marathon Races to bieg uliczny. Lokalizacja: St. Charles, Stany Zjednoczone. Termin: niedziela, 19 września 2027. Dystanse: 42.2 km, 21.1 km, 5 km. Opłata startowa: sprawdź na stronie organizatora. Mapa poniżej pokazuje miejscowość — dokładnego miejsca startu szukaj u organizatora.",
+      "summary": "Bieg uliczny — St. Charles, Stany Zjednoczone, niedziela, 19 września 2027"
+    }
+  },
+  "createdAt": "2026-12-15T10:49:07.568Z",
+  "date": "2027-09-19",
+  "dateStatus": "confirmed",
+  "distances": [
+    "42.2 km",
+    "21.1 km",
+    "5 km"
+  ],
+  "endDate": null,
+  "featured": false,
+  "fees": [],
+  "links": [],
+  "location": {
+    "city": "St. Charles",
+    "country": "United States",
+    "countryCode": "US",
+    "region": "IL"
+  },
+  "manual": false,
+  "name": "Fox Valley Marathon Races",
+  "registrationUrl": "https://fv26.com/",
+  "slug": "fox-valley-marathon-races-us",
+  "source": {
+    "fetchedAt": "2026-12-15T10:49:15.164Z",
+    "id": "runraceusa",
+    "ref": "fox-valley-marathon-races-il",
+    "url": "https://fv26.com/"
+  },
+  "start": {
+    "lat": 41.9194,
+    "lon": -88.307,
+    "name": null,
+    "precision": "city"
+  },
+  "tags": [
+    "road",
+    "runraceusa"
+  ],
+  "type": "road",
+  "updatedAt": "2026-12-15T10:49:07.568Z",
+  "website": "https://fv26.com/"
+}

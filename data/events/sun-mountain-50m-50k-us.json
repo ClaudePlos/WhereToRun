@@ -1,0 +1,51 @@
+{
+  "content": {
+    "en": {
+      "description": "Sun Mountain 50M/50K is a trail race. Location: Winthrop, United States. Date: Saturday, 1 May 2027. Distances: ultra. Entry fee: check with the organiser. The map below shows the host town; check the organiser for the exact start line.",
+      "summary": "Trail race — Winthrop, United States, Saturday, 1 May 2027"
+    },
+    "pl": {
+      "description": "Sun Mountain 50M/50K to bieg trailowy. Lokalizacja: Winthrop, Stany Zjednoczone. Termin: sobota, 1 maja 2027. Dystanse: ultra. Opłata startowa: sprawdź na stronie organizatora. Mapa poniżej pokazuje miejscowość — dokładnego miejsca startu szukaj u organizatora.",
+      "summary": "Bieg trailowy — Winthrop, Stany Zjednoczone, sobota, 1 maja 2027"
+    }
+  },
+  "createdAt": "2026-12-15T10:49:07.568Z",
+  "date": "2027-05-01",
+  "dateStatus": "confirmed",
+  "distances": [
+    "ultra"
+  ],
+  "endDate": null,
+  "featured": false,
+  "fees": [],
+  "links": [],
+  "location": {
+    "city": "Winthrop",
+    "country": "United States",
+    "countryCode": "US",
+    "region": "WA"
+  },
+  "manual": false,
+  "name": "Sun Mountain 50M/50K",
+  "registrationUrl": "https://rainshadowrunning.com/sunmountain.html",
+  "slug": "sun-mountain-50m-50k-us",
+  "source": {
+    "fetchedAt": "2026-12-15T10:49:15.164Z",
+    "id": "runraceusa",
+    "ref": "sun-mountain-50m-50k-wa",
+    "url": "https://rainshadowrunning.com/sunmountain.html"
+  },
+  "start": {
+    "lat": 48.4756,
+    "lon": -120.1805,
+    "name": null,
+    "precision": "city"
+  },
+  "tags": [
+    "runraceusa",
+    "trail"
+  ],
+  "type": "trail",
+  "updatedAt": "2026-12-15T10:49:07.568Z",
+  "website": "https://rainshadowrunning.com/sunmountain.html"
+}
