@@ -1,0 +1,51 @@
+{
+  "content": {
+    "en": {
+      "description": "Embark Sap Run Scramble LPS is a road race. Location: Cashton, United States. Date: Saturday, 20 March 2027. Distances: Last Person Standing. Entry fee: check with the organiser. The start location is marked on the map below.",
+      "summary": "Road race — Cashton, United States, Saturday, 20 March 2027"
+    },
+    "pl": {
+      "description": "Embark Sap Run Scramble LPS to bieg uliczny. Lokalizacja: Cashton, Stany Zjednoczone. Termin: sobota, 20 marca 2027. Dystanse: Last Person Standing. Opłata startowa: sprawdź na stronie organizatora. Miejsce startu zaznaczone na mapie poniżej.",
+      "summary": "Bieg uliczny — Cashton, Stany Zjednoczone, sobota, 20 marca 2027"
+    }
+  },
+  "createdAt": "2026-12-16T02:28:08.374Z",
+  "date": "2027-03-20",
+  "dateStatus": "confirmed",
+  "distances": [
+    "Last Person Standing"
+  ],
+  "endDate": null,
+  "featured": false,
+  "fees": [],
+  "links": [],
+  "location": {
+    "city": "Cashton",
+    "country": "United States",
+    "countryCode": "US",
+    "region": "WI"
+  },
+  "manual": false,
+  "name": "Embark Sap Run Scramble LPS",
+  "registrationUrl": "https://ultrasignup.com/register.aspx?did=70742",
+  "slug": "embark-sap-run-scramble-lps-us",
+  "source": {
+    "fetchedAt": "2026-12-16T02:28:14.802Z",
+    "id": "ultrasignup",
+    "ref": "19495",
+    "url": "https://ultrasignup.com/register.aspx?did=70742"
+  },
+  "start": {
+    "lat": 43.7267,
+    "lon": -90.8803,
+    "name": null,
+    "precision": "exact"
+  },
+  "tags": [
+    "road",
+    "ultrasignup"
+  ],
+  "type": "road",
+  "updatedAt": "2026-12-16T02:28:08.374Z",
+  "website": "https://www.embarkmaple.com/saprun"
+}

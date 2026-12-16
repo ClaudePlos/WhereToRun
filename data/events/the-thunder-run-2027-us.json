@@ -14,9 +14,10 @@
   "dateStatus": "confirmed",
   "distances": [
     "Pre-Race Spaghetti Dinner",
+    "Thunder Ruck",
     "24 Hour - Individual",
     "24 Hour - Relay (4 person)",
-    "24 Hour - Relay (2 pe"
+    "24 h"
   ],
   "endDate": null,
   "featured": false,
@@ -33,7 +34,7 @@
   "registrationUrl": "https://ultrasignup.com/register.aspx?did=69452",
   "slug": "the-thunder-run-2027-us",
   "source": {
-    "fetchedAt": "2026-12-02T03:02:03.027Z",
+    "fetchedAt": "2026-12-16T02:28:14.802Z",
     "id": "ultrasignup",
     "ref": "21209",
     "url": "https://ultrasignup.com/register.aspx?did=69452"
@@ -45,10 +46,10 @@
     "precision": "exact"
   },
   "tags": [
-    "road",
+    "ultra",
     "ultrasignup"
   ],
-  "type": "road",
-  "updatedAt": "2026-12-02T03:01:55.714Z",
+  "type": "ultra",
+  "updatedAt": "2026-12-16T02:28:08.374Z",
   "website": "https://thethunderrun.com"
 }
