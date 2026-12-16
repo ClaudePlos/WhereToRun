@@ -10,7 +10,7 @@
     }
   },
   "createdAt": "2026-09-20T16:48:23.963Z",
-  "date": "2026-11-15",
+  "date": "2027-11-21",
   "dateStatus": "confirmed",
   "distances": [
     "u50k"
@@ -30,7 +30,7 @@
   "registrationUrl": "https://runsignup.com/Race/IN/Westfield/HamiltonCountyTacoBell50k?aflt_token=mBX3jPRzwidCz6YqBWNr5yajv4IQmFEf",
   "slug": "hamilton-county-taco-bell-50k-us",
   "source": {
-    "fetchedAt": "2026-09-24T11:56:49.985Z",
+    "fetchedAt": "2026-12-16T06:33:52.878Z",
     "id": "runraceusa",
     "ref": "hamilton-county-taco-bell-50k-in",
     "url": "https://runsignup.com/Race/IN/Westfield/HamiltonCountyTacoBell50k?aflt_token=mBX3jPRzwidCz6YqBWNr5yajv4IQmFEf"
@@ -46,6 +46,6 @@
     "runraceusa"
   ],
   "type": "road",
-  "updatedAt": "2026-09-24T11:56:40.673Z",
+  "updatedAt": "2026-12-16T06:33:45.557Z",
   "website": "https://runsignup.com/Race/IN/Westfield/HamiltonCountyTacoBell50k?aflt_token=mBX3jPRzwidCz6YqBWNr5yajv4IQmFEf"
 }

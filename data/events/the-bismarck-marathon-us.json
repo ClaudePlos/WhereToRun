@@ -10,7 +10,7 @@
     }
   },
   "createdAt": "2026-09-06T22:06:37.596Z",
-  "date": "2026-09-19",
+  "date": "2027-09-18",
   "dateStatus": "confirmed",
   "distances": [
     "42.2 km",
@@ -30,13 +30,13 @@
   },
   "manual": false,
   "name": "The Bismarck Marathon",
-  "registrationUrl": "https://raceroster.com/events/2026/113309/the-bismarck-marathon",
+  "registrationUrl": "https://raceroster.com/events/2027/167674/the-bismarck-marathon",
   "slug": "the-bismarck-marathon-us",
   "source": {
-    "fetchedAt": "2026-09-06T22:06:46.698Z",
+    "fetchedAt": "2026-12-16T06:33:52.878Z",
     "id": "runraceusa",
     "ref": "the-bismarck-marathon-nd",
-    "url": "https://raceroster.com/events/2026/113309/the-bismarck-marathon"
+    "url": "https://raceroster.com/events/2027/167674/the-bismarck-marathon"
   },
   "start": {
     "lat": 46.8083,
@@ -49,6 +49,6 @@
     "runraceusa"
   ],
   "type": "road",
-  "updatedAt": "2026-09-06T22:06:37.596Z",
-  "website": "https://raceroster.com/events/2026/113309/the-bismarck-marathon"
+  "updatedAt": "2026-12-16T06:33:45.557Z",
+  "website": "https://raceroster.com/events/2027/167674/the-bismarck-marathon"
 }

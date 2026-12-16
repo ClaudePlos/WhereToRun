@@ -1,0 +1,51 @@
+{
+  "content": {
+    "en": {
+      "description": "Heat Wave Ultra is a ultramarathon. Location: ROSE HILL, United States. Date: Friday, 11 June 2027. Distances: ultra. Entry fee: check with the organiser. The start location is marked on the map below.",
+      "summary": "Ultramarathon — ROSE HILL, United States, Friday, 11 June 2027"
+    },
+    "pl": {
+      "description": "Heat Wave Ultra to ultramaraton. Lokalizacja: ROSE HILL, Stany Zjednoczone. Termin: piątek, 11 czerwca 2027. Dystanse: ultra. Opłata startowa: sprawdź na stronie organizatora. Miejsce startu zaznaczone na mapie poniżej.",
+      "summary": "Ultramaraton — ROSE HILL, Stany Zjednoczone, piątek, 11 czerwca 2027"
+    }
+  },
+  "createdAt": "2026-12-16T06:33:45.557Z",
+  "date": "2027-06-11",
+  "dateStatus": "confirmed",
+  "distances": [
+    "ultra"
+  ],
+  "endDate": null,
+  "featured": false,
+  "fees": [],
+  "links": [],
+  "location": {
+    "city": "ROSE HILL",
+    "country": "United States",
+    "countryCode": "US",
+    "region": "KS"
+  },
+  "manual": false,
+  "name": "Heat Wave Ultra",
+  "registrationUrl": "https://ultrasignup.com/register.aspx?eid=18348",
+  "slug": "heat-wave-ultra-us",
+  "source": {
+    "fetchedAt": "2026-12-16T06:33:52.878Z",
+    "id": "runraceusa",
+    "ref": "heat-wave-ultra-ks",
+    "url": "https://ultrasignup.com/register.aspx?eid=18348"
+  },
+  "start": {
+    "lat": 37.55,
+    "lon": -97.13,
+    "name": null,
+    "precision": "exact"
+  },
+  "tags": [
+    "runraceusa",
+    "ultra"
+  ],
+  "type": "ultra",
+  "updatedAt": "2026-12-16T06:33:45.557Z",
+  "website": "https://ultrasignup.com/register.aspx?eid=18348"
+}

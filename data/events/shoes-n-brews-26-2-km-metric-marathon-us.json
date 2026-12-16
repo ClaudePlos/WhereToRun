@@ -10,7 +10,7 @@
     }
   },
   "createdAt": "2026-09-07T22:48:59.007Z",
-  "date": "2026-10-04",
+  "date": "2027-10-03",
   "dateStatus": "confirmed",
   "distances": [
     "other"
@@ -30,7 +30,7 @@
   "registrationUrl": "https://runsignup.com/Race/PA/Conshohocken/ShoesNBrews?aflt_token=mBX3jPRzwidCz6YqBWNr5yajv4IQmFEf",
   "slug": "shoes-n-brews-26-2-km-metric-marathon-us",
   "source": {
-    "fetchedAt": "2026-09-07T22:49:07.159Z",
+    "fetchedAt": "2026-12-16T06:33:52.878Z",
     "id": "runraceusa",
     "ref": "shoes-n-brews-26-2-km-metric-marathon-pa",
     "url": "https://runsignup.com/Race/PA/Conshohocken/ShoesNBrews?aflt_token=mBX3jPRzwidCz6YqBWNr5yajv4IQmFEf"
@@ -46,6 +46,6 @@
     "runraceusa"
   ],
   "type": "road",
-  "updatedAt": "2026-09-07T22:48:59.007Z",
+  "updatedAt": "2026-12-16T06:33:45.557Z",
   "website": "https://runsignup.com/Race/PA/Conshohocken/ShoesNBrews?aflt_token=mBX3jPRzwidCz6YqBWNr5yajv4IQmFEf"
 }

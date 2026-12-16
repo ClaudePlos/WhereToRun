@@ -1,0 +1,51 @@
+{
+  "content": {
+    "en": {
+      "description": "Bob Cook Memorial Blue Sky Hill Climb is a road race. Location: Idaho Springs, United States. Date: Saturday, 24 July 2027. Distances: 42.2 km. Entry fee: check with the organiser. The start location is marked on the map below.",
+      "summary": "Road race — Idaho Springs, United States, Saturday, 24 July 2027"
+    },
+    "pl": {
+      "description": "Bob Cook Memorial Blue Sky Hill Climb to bieg uliczny. Lokalizacja: Idaho Springs, Stany Zjednoczone. Termin: sobota, 24 lipca 2027. Dystanse: 42.2 km. Opłata startowa: sprawdź na stronie organizatora. Miejsce startu zaznaczone na mapie poniżej.",
+      "summary": "Bieg uliczny — Idaho Springs, Stany Zjednoczone, sobota, 24 lipca 2027"
+    }
+  },
+  "createdAt": "2026-12-16T06:33:45.557Z",
+  "date": "2027-07-24",
+  "dateStatus": "confirmed",
+  "distances": [
+    "42.2 km"
+  ],
+  "endDate": null,
+  "featured": false,
+  "fees": [],
+  "links": [],
+  "location": {
+    "city": "Idaho Springs",
+    "country": "United States",
+    "countryCode": "US",
+    "region": "CO"
+  },
+  "manual": false,
+  "name": "Bob Cook Memorial Blue Sky Hill Climb",
+  "registrationUrl": "https://runsignup.com/Race/CO/IdahoSprings/BlueSkyHillClimb?aflt_token=mBX3jPRzwidCz6YqBWNr5yajv4IQmFEf",
+  "slug": "bob-cook-memorial-blue-sky-hill-climb-us",
+  "source": {
+    "fetchedAt": "2026-12-16T06:33:52.878Z",
+    "id": "runraceusa",
+    "ref": "bob-cook-memorial-blue-sky-hill-climb-co",
+    "url": "https://runsignup.com/Race/CO/IdahoSprings/BlueSkyHillClimb?aflt_token=mBX3jPRzwidCz6YqBWNr5yajv4IQmFEf"
+  },
+  "start": {
+    "lat": 39.74,
+    "lon": -105.6,
+    "name": null,
+    "precision": "exact"
+  },
+  "tags": [
+    "road",
+    "runraceusa"
+  ],
+  "type": "road",
+  "updatedAt": "2026-12-16T06:33:45.557Z",
+  "website": "https://runsignup.com/Race/CO/IdahoSprings/BlueSkyHillClimb?aflt_token=mBX3jPRzwidCz6YqBWNr5yajv4IQmFEf"
+}

@@ -1,0 +1,52 @@
+{
+  "content": {
+    "en": {
+      "description": "The Shimmy in Shickshinny 1/2 and 1/4 Marathon is a road race. Location: Shickshinny, United States. Date: Saturday, 7 August 2027. Distances: 21.1 km, 10 km. Entry fee: check with the organiser. The start location is marked on the map below.",
+      "summary": "Road race — Shickshinny, United States, Saturday, 7 August 2027"
+    },
+    "pl": {
+      "description": "The Shimmy in Shickshinny 1/2 and 1/4 Marathon to bieg uliczny. Lokalizacja: Shickshinny, Stany Zjednoczone. Termin: sobota, 7 sierpnia 2027. Dystanse: 21.1 km, 10 km. Opłata startowa: sprawdź na stronie organizatora. Miejsce startu zaznaczone na mapie poniżej.",
+      "summary": "Bieg uliczny — Shickshinny, Stany Zjednoczone, sobota, 7 sierpnia 2027"
+    }
+  },
+  "createdAt": "2026-12-16T06:33:45.557Z",
+  "date": "2027-08-07",
+  "dateStatus": "confirmed",
+  "distances": [
+    "21.1 km",
+    "10 km"
+  ],
+  "endDate": null,
+  "featured": false,
+  "fees": [],
+  "links": [],
+  "location": {
+    "city": "Shickshinny",
+    "country": "United States",
+    "countryCode": "US",
+    "region": "PA"
+  },
+  "manual": false,
+  "name": "The Shimmy in Shickshinny 1/2 and 1/4 Marathon",
+  "registrationUrl": "https://runsignup.com/Race/PA/Shickshinny/RUNegadesWarriorTrail?aflt_token=mBX3jPRzwidCz6YqBWNr5yajv4IQmFEf",
+  "slug": "the-shimmy-in-shickshinny-1-2-and-1-4-marathon-us",
+  "source": {
+    "fetchedAt": "2026-12-16T06:33:52.878Z",
+    "id": "runraceusa",
+    "ref": "the-shimmy-in-shickshinny-1-2-and-1-4-marathon-pa",
+    "url": "https://runsignup.com/Race/PA/Shickshinny/RUNegadesWarriorTrail?aflt_token=mBX3jPRzwidCz6YqBWNr5yajv4IQmFEf"
+  },
+  "start": {
+    "lat": 41.15,
+    "lon": -76.11,
+    "name": null,
+    "precision": "exact"
+  },
+  "tags": [
+    "road",
+    "runraceusa"
+  ],
+  "type": "road",
+  "updatedAt": "2026-12-16T06:33:45.557Z",
+  "website": "https://runsignup.com/Race/PA/Shickshinny/RUNegadesWarriorTrail?aflt_token=mBX3jPRzwidCz6YqBWNr5yajv4IQmFEf"
+}

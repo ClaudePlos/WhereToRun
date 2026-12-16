@@ -1,0 +1,51 @@
+{
+  "content": {
+    "en": {
+      "description": "Around the Hedges Backyard Ultra — Rice University is a ultramarathon. Location: Houston, United States. Date: Saturday, 20 February 2027. Distances: ultra. Entry fee: check with the organiser. The start location is marked on the map below.",
+      "summary": "Ultramarathon — Houston, United States, Saturday, 20 February 2027"
+    },
+    "pl": {
+      "description": "Around the Hedges Backyard Ultra — Rice University to ultramaraton. Lokalizacja: Houston, Stany Zjednoczone. Termin: sobota, 20 lutego 2027. Dystanse: ultra. Opłata startowa: sprawdź na stronie organizatora. Miejsce startu zaznaczone na mapie poniżej.",
+      "summary": "Ultramaraton — Houston, Stany Zjednoczone, sobota, 20 lutego 2027"
+    }
+  },
+  "createdAt": "2026-12-16T06:33:45.557Z",
+  "date": "2027-02-20",
+  "dateStatus": "confirmed",
+  "distances": [
+    "ultra"
+  ],
+  "endDate": null,
+  "featured": false,
+  "fees": [],
+  "links": [],
+  "location": {
+    "city": "Houston",
+    "country": "United States",
+    "countryCode": "US",
+    "region": "TX"
+  },
+  "manual": false,
+  "name": "Around the Hedges Backyard Ultra — Rice University",
+  "registrationUrl": "https://runsignup.com/Race/TX/Houston/AroundTheHedgesBackyardUltraRiceUniversity?aflt_token=mBX3jPRzwidCz6YqBWNr5yajv4IQmFEf",
+  "slug": "around-the-hedges-backyard-ultra-rice-university-us",
+  "source": {
+    "fetchedAt": "2026-12-16T06:33:52.878Z",
+    "id": "runraceusa",
+    "ref": "around-the-hedges-backyard-ultra-rice-university-tx",
+    "url": "https://runsignup.com/Race/TX/Houston/AroundTheHedgesBackyardUltraRiceUniversity?aflt_token=mBX3jPRzwidCz6YqBWNr5yajv4IQmFEf"
+  },
+  "start": {
+    "lat": 29.72,
+    "lon": -95.43,
+    "name": null,
+    "precision": "exact"
+  },
+  "tags": [
+    "runraceusa",
+    "ultra"
+  ],
+  "type": "ultra",
+  "updatedAt": "2026-12-16T06:33:45.557Z",
+  "website": "https://runsignup.com/Race/TX/Houston/AroundTheHedgesBackyardUltraRiceUniversity?aflt_token=mBX3jPRzwidCz6YqBWNr5yajv4IQmFEf"
+}

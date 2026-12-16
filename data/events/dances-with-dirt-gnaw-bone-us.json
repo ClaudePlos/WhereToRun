@@ -1,0 +1,55 @@
+{
+  "content": {
+    "en": {
+      "description": "Dances With Dirt Gnaw Bone is a road race. Location: Nashville, United States. Date: Sunday, 23 May 2027. Distances: 5 km, 10 km, 21.1 km, 42.2 km, ultra. Entry fee: check with the organiser. The start location is marked on the map below.",
+      "summary": "Road race — Nashville, United States, Sunday, 23 May 2027"
+    },
+    "pl": {
+      "description": "Dances With Dirt Gnaw Bone to bieg uliczny. Lokalizacja: Nashville, Stany Zjednoczone. Termin: niedziela, 23 maja 2027. Dystanse: 5 km, 10 km, 21.1 km, 42.2 km, ultra. Opłata startowa: sprawdź na stronie organizatora. Miejsce startu zaznaczone na mapie poniżej.",
+      "summary": "Bieg uliczny — Nashville, Stany Zjednoczone, niedziela, 23 maja 2027"
+    }
+  },
+  "createdAt": "2026-12-16T06:33:45.557Z",
+  "date": "2027-05-23",
+  "dateStatus": "confirmed",
+  "distances": [
+    "5 km",
+    "10 km",
+    "21.1 km",
+    "42.2 km",
+    "ultra"
+  ],
+  "endDate": null,
+  "featured": false,
+  "fees": [],
+  "links": [],
+  "location": {
+    "city": "Nashville",
+    "country": "United States",
+    "countryCode": "US",
+    "region": "IN"
+  },
+  "manual": false,
+  "name": "Dances With Dirt Gnaw Bone",
+  "registrationUrl": "https://organizations.hakuapp.com/sites/organization_sites/5abfc388906049e0e62b",
+  "slug": "dances-with-dirt-gnaw-bone-us",
+  "source": {
+    "fetchedAt": "2026-12-16T06:33:52.878Z",
+    "id": "runraceusa",
+    "ref": "dances-with-dirt-gnaw-bone-in",
+    "url": "https://organizations.hakuapp.com/sites/organization_sites/5abfc388906049e0e62b"
+  },
+  "start": {
+    "lat": 39.24,
+    "lon": -86.22,
+    "name": null,
+    "precision": "exact"
+  },
+  "tags": [
+    "road",
+    "runraceusa"
+  ],
+  "type": "road",
+  "updatedAt": "2026-12-16T06:33:45.557Z",
+  "website": "https://organizations.hakuapp.com/sites/organization_sites/5abfc388906049e0e62b"
+}

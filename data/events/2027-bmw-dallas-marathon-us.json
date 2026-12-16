@@ -1,0 +1,57 @@
+{
+  "content": {
+    "en": {
+      "description": "2027 BMW Dallas Marathon is a road race. Location: Dallas, United States. Date: Sunday, 12 December 2027. Distances: 1.6 km, 5 km, 10 km, 21.1 km, 42.2 km, u50k, other. Entry fee: check with the organiser. The map below shows the host town; check the organiser for the exact start line.",
+      "summary": "Road race — Dallas, United States, Sunday, 12 December 2027"
+    },
+    "pl": {
+      "description": "2027 BMW Dallas Marathon to bieg uliczny. Lokalizacja: Dallas, Stany Zjednoczone. Termin: niedziela, 12 grudnia 2027. Dystanse: 1.6 km, 5 km, 10 km, 21.1 km, 42.2 km, u50k, other. Opłata startowa: sprawdź na stronie organizatora. Mapa poniżej pokazuje miejscowość — dokładnego miejsca startu szukaj u organizatora.",
+      "summary": "Bieg uliczny — Dallas, Stany Zjednoczone, niedziela, 12 grudnia 2027"
+    }
+  },
+  "createdAt": "2026-12-16T06:33:45.557Z",
+  "date": "2027-12-12",
+  "dateStatus": "confirmed",
+  "distances": [
+    "1.6 km",
+    "5 km",
+    "10 km",
+    "21.1 km",
+    "42.2 km",
+    "u50k",
+    "other"
+  ],
+  "endDate": null,
+  "featured": false,
+  "fees": [],
+  "links": [],
+  "location": {
+    "city": "Dallas",
+    "country": "United States",
+    "countryCode": "US",
+    "region": "TX"
+  },
+  "manual": false,
+  "name": "2027 BMW Dallas Marathon",
+  "registrationUrl": "https://raceroster.com/events/2027/167849/2027-bmw-dallas-marathon",
+  "slug": "2027-bmw-dallas-marathon-us",
+  "source": {
+    "fetchedAt": "2026-12-16T06:33:52.878Z",
+    "id": "runraceusa",
+    "ref": "2027-bmw-dallas-marathon-tx",
+    "url": "https://raceroster.com/events/2027/167849/2027-bmw-dallas-marathon"
+  },
+  "start": {
+    "lat": 32.7813,
+    "lon": -96.8019,
+    "name": null,
+    "precision": "city"
+  },
+  "tags": [
+    "road",
+    "runraceusa"
+  ],
+  "type": "road",
+  "updatedAt": "2026-12-16T06:33:45.557Z",
+  "website": "https://raceroster.com/events/2027/167849/2027-bmw-dallas-marathon"
+}

@@ -1,0 +1,54 @@
+{
+  "content": {
+    "en": {
+      "description": "Kiawah Island Golf Resort Marathon is a road race. Location: Kiawah Island, United States. Date: Friday, 10 December 2027. Distances: 42.2 km, 21.1 km, 5 km, 1.6 km. Entry fee: check with the organiser. The start location is marked on the map below.",
+      "summary": "Road race — Kiawah Island, United States, Friday, 10 December 2027"
+    },
+    "pl": {
+      "description": "Kiawah Island Golf Resort Marathon to bieg uliczny. Lokalizacja: Kiawah Island, Stany Zjednoczone. Termin: piątek, 10 grudnia 2027. Dystanse: 42.2 km, 21.1 km, 5 km, 1.6 km. Opłata startowa: sprawdź na stronie organizatora. Miejsce startu zaznaczone na mapie poniżej.",
+      "summary": "Bieg uliczny — Kiawah Island, Stany Zjednoczone, piątek, 10 grudnia 2027"
+    }
+  },
+  "createdAt": "2026-12-16T06:33:45.557Z",
+  "date": "2027-12-10",
+  "dateStatus": "confirmed",
+  "distances": [
+    "42.2 km",
+    "21.1 km",
+    "5 km",
+    "1.6 km"
+  ],
+  "endDate": null,
+  "featured": false,
+  "fees": [],
+  "links": [],
+  "location": {
+    "city": "Kiawah Island",
+    "country": "United States",
+    "countryCode": "US",
+    "region": "SC"
+  },
+  "manual": false,
+  "name": "Kiawah Island Golf Resort Marathon",
+  "registrationUrl": "https://runsignup.com/Race/SC/KiawahIsland/KiawahMarathon?aflt_token=mBX3jPRzwidCz6YqBWNr5yajv4IQmFEf",
+  "slug": "kiawah-island-golf-resort-marathon-us",
+  "source": {
+    "fetchedAt": "2026-12-16T06:33:52.878Z",
+    "id": "runraceusa",
+    "ref": "kiawah-island-golf-resort-marathon-sc",
+    "url": "https://runsignup.com/Race/SC/KiawahIsland/KiawahMarathon?aflt_token=mBX3jPRzwidCz6YqBWNr5yajv4IQmFEf"
+  },
+  "start": {
+    "lat": 32.79,
+    "lon": -80.11,
+    "name": null,
+    "precision": "exact"
+  },
+  "tags": [
+    "road",
+    "runraceusa"
+  ],
+  "type": "road",
+  "updatedAt": "2026-12-16T06:33:45.557Z",
+  "website": "https://runsignup.com/Race/SC/KiawahIsland/KiawahMarathon?aflt_token=mBX3jPRzwidCz6YqBWNr5yajv4IQmFEf"
+}

@@ -1,0 +1,51 @@
+{
+  "content": {
+    "en": {
+      "description": "Ragged 75 Stage Race and 50k is a road race. Location: Danbury, United States. Date: Friday, 6 August 2027. Distances: ultra. Entry fee: check with the organiser. The start location is marked on the map below.",
+      "summary": "Road race — Danbury, United States, Friday, 6 August 2027"
+    },
+    "pl": {
+      "description": "Ragged 75 Stage Race and 50k to bieg uliczny. Lokalizacja: Danbury, Stany Zjednoczone. Termin: piątek, 6 sierpnia 2027. Dystanse: ultra. Opłata startowa: sprawdź na stronie organizatora. Miejsce startu zaznaczone na mapie poniżej.",
+      "summary": "Bieg uliczny — Danbury, Stany Zjednoczone, piątek, 6 sierpnia 2027"
+    }
+  },
+  "createdAt": "2026-12-16T06:33:45.557Z",
+  "date": "2027-08-06",
+  "dateStatus": "confirmed",
+  "distances": [
+    "ultra"
+  ],
+  "endDate": null,
+  "featured": false,
+  "fees": [],
+  "links": [],
+  "location": {
+    "city": "Danbury",
+    "country": "United States",
+    "countryCode": "US",
+    "region": "NH"
+  },
+  "manual": false,
+  "name": "Ragged 75 Stage Race and 50k",
+  "registrationUrl": "https://ultrasignup.com/register.aspx?eid=6350",
+  "slug": "ragged-75-stage-race-and-50k-us",
+  "source": {
+    "fetchedAt": "2026-12-16T06:33:52.878Z",
+    "id": "runraceusa",
+    "ref": "ragged-75-stage-race-and-50k-nh",
+    "url": "https://ultrasignup.com/register.aspx?eid=6350"
+  },
+  "start": {
+    "lat": 43.49,
+    "lon": -71.84,
+    "name": null,
+    "precision": "exact"
+  },
+  "tags": [
+    "road",
+    "runraceusa"
+  ],
+  "type": "road",
+  "updatedAt": "2026-12-16T06:33:45.557Z",
+  "website": "https://ultrasignup.com/register.aspx?eid=6350"
+}
