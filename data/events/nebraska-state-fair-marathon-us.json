@@ -1,0 +1,54 @@
+{
+  "content": {
+    "en": {
+      "description": "Nebraska State Fair Marathon is a road race. Location: Grand Island, United States. Date: Saturday, 28 August 2027. Distances: 42.2 km, 21.1 km, 5 km, 1.6 km. Entry fee: check with the organiser. The map below shows the host town; check the organiser for the exact start line.",
+      "summary": "Road race — Grand Island, United States, Saturday, 28 August 2027"
+    },
+    "pl": {
+      "description": "Nebraska State Fair Marathon to bieg uliczny. Lokalizacja: Grand Island, Stany Zjednoczone. Termin: sobota, 28 sierpnia 2027. Dystanse: 42.2 km, 21.1 km, 5 km, 1.6 km. Opłata startowa: sprawdź na stronie organizatora. Mapa poniżej pokazuje miejscowość — dokładnego miejsca startu szukaj u organizatora.",
+      "summary": "Bieg uliczny — Grand Island, Stany Zjednoczone, sobota, 28 sierpnia 2027"
+    }
+  },
+  "createdAt": "2026-12-17T13:26:57.244Z",
+  "date": "2027-08-28",
+  "dateStatus": "confirmed",
+  "distances": [
+    "42.2 km",
+    "21.1 km",
+    "5 km",
+    "1.6 km"
+  ],
+  "endDate": null,
+  "featured": false,
+  "fees": [],
+  "links": [],
+  "location": {
+    "city": "Grand Island",
+    "country": "United States",
+    "countryCode": "US",
+    "region": "NE"
+  },
+  "manual": false,
+  "name": "Nebraska State Fair Marathon",
+  "registrationUrl": "https://raceroster.com/events/2027/167604/nebraska-state-fair-marathon",
+  "slug": "nebraska-state-fair-marathon-us",
+  "source": {
+    "fetchedAt": "2026-12-17T13:27:05.154Z",
+    "id": "runraceusa",
+    "ref": "nebraska-state-fair-marathon-ne",
+    "url": "https://raceroster.com/events/2027/167604/nebraska-state-fair-marathon"
+  },
+  "start": {
+    "lat": 40.9286,
+    "lon": -98.3873,
+    "name": null,
+    "precision": "city"
+  },
+  "tags": [
+    "road",
+    "runraceusa"
+  ],
+  "type": "road",
+  "updatedAt": "2026-12-17T13:26:57.244Z",
+  "website": "https://raceroster.com/events/2027/167604/nebraska-state-fair-marathon"
+}

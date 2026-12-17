@@ -1,0 +1,54 @@
+{
+  "content": {
+    "en": {
+      "description": "Panther Claus Trail Race is a trail race. Location: Fort Worth, United States. Date: Saturday, 11 December 2027. Distances: 42.2 km, 21.1 km, 10 km, 5 km. Entry fee: check with the organiser. The start location is marked on the map below.",
+      "summary": "Trail race — Fort Worth, United States, Saturday, 11 December 2027"
+    },
+    "pl": {
+      "description": "Panther Claus Trail Race to bieg trailowy. Lokalizacja: Fort Worth, Stany Zjednoczone. Termin: sobota, 11 grudnia 2027. Dystanse: 42.2 km, 21.1 km, 10 km, 5 km. Opłata startowa: sprawdź na stronie organizatora. Miejsce startu zaznaczone na mapie poniżej.",
+      "summary": "Bieg trailowy — Fort Worth, Stany Zjednoczone, sobota, 11 grudnia 2027"
+    }
+  },
+  "createdAt": "2026-12-17T13:26:57.244Z",
+  "date": "2027-12-11",
+  "dateStatus": "confirmed",
+  "distances": [
+    "42.2 km",
+    "21.1 km",
+    "10 km",
+    "5 km"
+  ],
+  "endDate": null,
+  "featured": false,
+  "fees": [],
+  "links": [],
+  "location": {
+    "city": "Fort Worth",
+    "country": "United States",
+    "countryCode": "US",
+    "region": "TX"
+  },
+  "manual": false,
+  "name": "Panther Claus Trail Race",
+  "registrationUrl": "https://runsignup.com/Race/TX/FortWorth/PantherClausTrailRace?aflt_token=mBX3jPRzwidCz6YqBWNr5yajv4IQmFEf",
+  "slug": "panther-claus-trail-race-us",
+  "source": {
+    "fetchedAt": "2026-12-17T13:27:05.154Z",
+    "id": "runraceusa",
+    "ref": "panther-claus-trail-race-tx",
+    "url": "https://runsignup.com/Race/TX/FortWorth/PantherClausTrailRace?aflt_token=mBX3jPRzwidCz6YqBWNr5yajv4IQmFEf"
+  },
+  "start": {
+    "lat": 32.78,
+    "lon": -97.39,
+    "name": null,
+    "precision": "exact"
+  },
+  "tags": [
+    "runraceusa",
+    "trail"
+  ],
+  "type": "trail",
+  "updatedAt": "2026-12-17T13:26:57.244Z",
+  "website": "https://runsignup.com/Race/TX/FortWorth/PantherClausTrailRace?aflt_token=mBX3jPRzwidCz6YqBWNr5yajv4IQmFEf"
+}

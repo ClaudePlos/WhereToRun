@@ -10,7 +10,7 @@
     }
   },
   "createdAt": "2026-11-19T15:53:02.879Z",
-  "date": "2027-07-24",
+  "date": "2027-06-12",
   "dateStatus": "confirmed",
   "distances": [
     "5 km",
@@ -30,13 +30,13 @@
   },
   "manual": false,
   "name": "Sunrise Marathon SEATTLE",
-  "registrationUrl": "https://runsignup.com/Race/WA/Seattle/SunriseMarathonSEATTLE0724?aflt_token=mBX3jPRzwidCz6YqBWNr5yajv4IQmFEf",
+  "registrationUrl": "https://runsignup.com/Race/WA/Seattle/SunriseMarathonSEATTLE0612?aflt_token=mBX3jPRzwidCz6YqBWNr5yajv4IQmFEf",
   "slug": "sunrise-marathon-seattle-us",
   "source": {
-    "fetchedAt": "2026-12-17T01:24:31.895Z",
+    "fetchedAt": "2026-12-17T13:27:05.154Z",
     "id": "runraceusa",
     "ref": "sunrise-marathon-seattle-wa",
-    "url": "https://runsignup.com/Race/WA/Seattle/SunriseMarathonSEATTLE0724?aflt_token=mBX3jPRzwidCz6YqBWNr5yajv4IQmFEf"
+    "url": "https://runsignup.com/Race/WA/Seattle/SunriseMarathonSEATTLE0612?aflt_token=mBX3jPRzwidCz6YqBWNr5yajv4IQmFEf"
   },
   "start": {
     "lat": 47.54,
@@ -49,6 +49,6 @@
     "runraceusa"
   ],
   "type": "road",
-  "updatedAt": "2026-12-17T01:24:24.852Z",
-  "website": "https://runsignup.com/Race/WA/Seattle/SunriseMarathonSEATTLE0724?aflt_token=mBX3jPRzwidCz6YqBWNr5yajv4IQmFEf"
+  "updatedAt": "2026-12-17T13:26:57.244Z",
+  "website": "https://runsignup.com/Race/WA/Seattle/SunriseMarathonSEATTLE0612?aflt_token=mBX3jPRzwidCz6YqBWNr5yajv4IQmFEf"
 }

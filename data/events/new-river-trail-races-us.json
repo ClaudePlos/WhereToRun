@@ -1,0 +1,55 @@
+{
+  "content": {
+    "en": {
+      "description": "New River Trail Races is a ultramarathon. Location: Fries, United States. Date: Friday, 9 April 2027. Distances: 160.9 km, 100 km, 50 km, 25 km, New River Trail 10K. Entry fee: check with the organiser. The start location is marked on the map below.",
+      "summary": "Ultramarathon — Fries, United States, Friday, 9 April 2027"
+    },
+    "pl": {
+      "description": "New River Trail Races to ultramaraton. Lokalizacja: Fries, Stany Zjednoczone. Termin: piątek, 9 kwietnia 2027. Dystanse: 160.9 km, 100 km, 50 km, 25 km, New River Trail 10K. Opłata startowa: sprawdź na stronie organizatora. Miejsce startu zaznaczone na mapie poniżej.",
+      "summary": "Ultramaraton — Fries, Stany Zjednoczone, piątek, 9 kwietnia 2027"
+    }
+  },
+  "createdAt": "2026-12-17T13:26:57.244Z",
+  "date": "2027-04-09",
+  "dateStatus": "confirmed",
+  "distances": [
+    "160.9 km",
+    "100 km",
+    "50 km",
+    "25 km",
+    "New River Trail 10K"
+  ],
+  "endDate": null,
+  "featured": false,
+  "fees": [],
+  "links": [],
+  "location": {
+    "city": "Fries",
+    "country": "United States",
+    "countryCode": "US",
+    "region": "VA"
+  },
+  "manual": false,
+  "name": "New River Trail Races",
+  "registrationUrl": "https://ultrasignup.com/register.aspx?did=68219",
+  "slug": "new-river-trail-races-us",
+  "source": {
+    "fetchedAt": "2026-12-17T13:27:04.113Z",
+    "id": "ultrasignup",
+    "ref": "1797",
+    "url": "https://ultrasignup.com/register.aspx?did=68219"
+  },
+  "start": {
+    "lat": 36.7151,
+    "lon": -80.9773,
+    "name": null,
+    "precision": "exact"
+  },
+  "tags": [
+    "ultra",
+    "ultrasignup"
+  ],
+  "type": "ultra",
+  "updatedAt": "2026-12-17T13:26:57.244Z",
+  "website": "https://www.newrivertrail50k.com/"
+}

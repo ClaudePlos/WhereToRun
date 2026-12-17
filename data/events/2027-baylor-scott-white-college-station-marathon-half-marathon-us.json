@@ -1,0 +1,54 @@
+{
+  "content": {
+    "en": {
+      "description": "2027 Baylor Scott & White College Station Marathon + Half Marathon is a road race. Location: College Station, United States. Date: Sunday, 12 December 2027. Distances: 21.1 km, 42.2 km, 5 km, 10 km. Entry fee: check with the organiser. The start location is marked on the map below.",
+      "summary": "Road race — College Station, United States, Sunday, 12 December 2027"
+    },
+    "pl": {
+      "description": "2027 Baylor Scott & White College Station Marathon + Half Marathon to bieg uliczny. Lokalizacja: College Station, Stany Zjednoczone. Termin: niedziela, 12 grudnia 2027. Dystanse: 21.1 km, 42.2 km, 5 km, 10 km. Opłata startowa: sprawdź na stronie organizatora. Miejsce startu zaznaczone na mapie poniżej.",
+      "summary": "Bieg uliczny — College Station, Stany Zjednoczone, niedziela, 12 grudnia 2027"
+    }
+  },
+  "createdAt": "2026-12-17T13:26:57.244Z",
+  "date": "2027-12-12",
+  "dateStatus": "confirmed",
+  "distances": [
+    "21.1 km",
+    "42.2 km",
+    "5 km",
+    "10 km"
+  ],
+  "endDate": null,
+  "featured": false,
+  "fees": [],
+  "links": [],
+  "location": {
+    "city": "College Station",
+    "country": "United States",
+    "countryCode": "US",
+    "region": "TX"
+  },
+  "manual": false,
+  "name": "2027 Baylor Scott & White College Station Marathon + Half Marathon",
+  "registrationUrl": "https://raceroster.com/events/2027/168034/2027-baylor-scott-and-white-college-station-marathon-half-marathon",
+  "slug": "2027-baylor-scott-white-college-station-marathon-half-marathon-us",
+  "source": {
+    "fetchedAt": "2026-12-17T13:27:05.154Z",
+    "id": "runraceusa",
+    "ref": "2027-baylor-scott-white-college-station-marathon-half-marathon-tx",
+    "url": "https://raceroster.com/events/2027/168034/2027-baylor-scott-and-white-college-station-marathon-half-marathon"
+  },
+  "start": {
+    "lat": 30.6,
+    "lon": -96.31,
+    "name": null,
+    "precision": "exact"
+  },
+  "tags": [
+    "road",
+    "runraceusa"
+  ],
+  "type": "road",
+  "updatedAt": "2026-12-17T13:26:57.244Z",
+  "website": "https://raceroster.com/events/2027/168034/2027-baylor-scott-and-white-college-station-marathon-half-marathon"
+}

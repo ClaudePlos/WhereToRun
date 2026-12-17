@@ -10,7 +10,7 @@
     }
   },
   "createdAt": "2026-09-08T17:15:45.729Z",
-  "date": "2026-10-11",
+  "date": "2027-10-10",
   "dateStatus": "confirmed",
   "distances": [
     "42.2 km",
@@ -30,25 +30,25 @@
   },
   "manual": false,
   "name": "City of Trees Marathon",
-  "registrationUrl": "https://runsignup.com/Race/ID/Boise/CityofTreesMarathon?aflt_token=mBX3jPRzwidCz6YqBWNr5yajv4IQmFEf",
+  "registrationUrl": "https://cityoftreesmarathon.com/",
   "slug": "city-of-trees-marathon-us",
   "source": {
-    "fetchedAt": "2026-09-08T17:15:55.317Z",
+    "fetchedAt": "2026-12-17T13:27:05.154Z",
     "id": "runraceusa",
     "ref": "city-of-trees-marathon-id",
-    "url": "https://runsignup.com/Race/ID/Boise/CityofTreesMarathon?aflt_token=mBX3jPRzwidCz6YqBWNr5yajv4IQmFEf"
+    "url": "https://cityoftreesmarathon.com/"
   },
   "start": {
-    "lat": 43.59,
-    "lon": -116.19,
+    "lat": 43.4599,
+    "lon": -116.244,
     "name": null,
-    "precision": "exact"
+    "precision": "city"
   },
   "tags": [
     "road",
     "runraceusa"
   ],
   "type": "road",
-  "updatedAt": "2026-09-08T17:15:45.729Z",
-  "website": "https://runsignup.com/Race/ID/Boise/CityofTreesMarathon?aflt_token=mBX3jPRzwidCz6YqBWNr5yajv4IQmFEf"
+  "updatedAt": "2026-12-17T13:26:57.244Z",
+  "website": "https://cityoftreesmarathon.com/"
 }

@@ -1,0 +1,54 @@
+{
+  "content": {
+    "en": {
+      "description": "Sorta Mountain Stage Race is a trail race. Location: Borden, United States. Date: Saturday, 11 September 2027. Distances: u50m, 42.2 km, 21.1 km, other. Entry fee: check with the organiser. The start location is marked on the map below.",
+      "summary": "Trail race — Borden, United States, Saturday, 11 September 2027"
+    },
+    "pl": {
+      "description": "Sorta Mountain Stage Race to bieg trailowy. Lokalizacja: Borden, Stany Zjednoczone. Termin: sobota, 11 września 2027. Dystanse: u50m, 42.2 km, 21.1 km, other. Opłata startowa: sprawdź na stronie organizatora. Miejsce startu zaznaczone na mapie poniżej.",
+      "summary": "Bieg trailowy — Borden, Stany Zjednoczone, sobota, 11 września 2027"
+    }
+  },
+  "createdAt": "2026-12-17T13:26:57.244Z",
+  "date": "2027-09-11",
+  "dateStatus": "confirmed",
+  "distances": [
+    "u50m",
+    "42.2 km",
+    "21.1 km",
+    "other"
+  ],
+  "endDate": null,
+  "featured": false,
+  "fees": [],
+  "links": [],
+  "location": {
+    "city": "Borden",
+    "country": "United States",
+    "countryCode": "US",
+    "region": "IN"
+  },
+  "manual": false,
+  "name": "Sorta Mountain Stage Race",
+  "registrationUrl": "https://ultrasignup.com/register.aspx?eid=15033",
+  "slug": "sorta-mountain-stage-race-us",
+  "source": {
+    "fetchedAt": "2026-12-17T13:27:05.154Z",
+    "id": "runraceusa",
+    "ref": "sorta-mountain-stage-race-in",
+    "url": "https://ultrasignup.com/register.aspx?eid=15033"
+  },
+  "start": {
+    "lat": 38.46,
+    "lon": -85.86,
+    "name": null,
+    "precision": "exact"
+  },
+  "tags": [
+    "runraceusa",
+    "trail"
+  ],
+  "type": "trail",
+  "updatedAt": "2026-12-17T13:26:57.244Z",
+  "website": "https://ultrasignup.com/register.aspx?eid=15033"
+}

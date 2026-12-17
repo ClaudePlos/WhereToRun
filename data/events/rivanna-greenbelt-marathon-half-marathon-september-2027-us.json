@@ -1,0 +1,52 @@
+{
+  "content": {
+    "en": {
+      "description": "Rivanna Greenbelt Marathon & Half Marathon (September 2027) is a road race. Location: Charlottesville, United States. Date: Sunday, 12 September 2027. Distances: 21.1 km, 42.2 km. Entry fee: check with the organiser. The start location is marked on the map below.",
+      "summary": "Road race — Charlottesville, United States, Sunday, 12 September 2027"
+    },
+    "pl": {
+      "description": "Rivanna Greenbelt Marathon & Half Marathon (September 2027) to bieg uliczny. Lokalizacja: Charlottesville, Stany Zjednoczone. Termin: niedziela, 12 września 2027. Dystanse: 21.1 km, 42.2 km. Opłata startowa: sprawdź na stronie organizatora. Miejsce startu zaznaczone na mapie poniżej.",
+      "summary": "Bieg uliczny — Charlottesville, Stany Zjednoczone, niedziela, 12 września 2027"
+    }
+  },
+  "createdAt": "2026-12-17T13:26:57.244Z",
+  "date": "2027-09-12",
+  "dateStatus": "confirmed",
+  "distances": [
+    "21.1 km",
+    "42.2 km"
+  ],
+  "endDate": null,
+  "featured": false,
+  "fees": [],
+  "links": [],
+  "location": {
+    "city": "Charlottesville",
+    "country": "United States",
+    "countryCode": "US",
+    "region": "VA"
+  },
+  "manual": false,
+  "name": "Rivanna Greenbelt Marathon & Half Marathon (September 2027)",
+  "registrationUrl": "https://runsignup.com/Race/VA/Charlottesville/RivannaGreenbelt?aflt_token=mBX3jPRzwidCz6YqBWNr5yajv4IQmFEf",
+  "slug": "rivanna-greenbelt-marathon-half-marathon-september-2027-us",
+  "source": {
+    "fetchedAt": "2026-12-17T13:27:05.154Z",
+    "id": "runraceusa",
+    "ref": "rivanna-greenbelt-marathon-half-marathon-september-2027-va",
+    "url": "https://runsignup.com/Race/VA/Charlottesville/RivannaGreenbelt?aflt_token=mBX3jPRzwidCz6YqBWNr5yajv4IQmFEf"
+  },
+  "start": {
+    "lat": 38.03,
+    "lon": -78.48,
+    "name": null,
+    "precision": "exact"
+  },
+  "tags": [
+    "road",
+    "runraceusa"
+  ],
+  "type": "road",
+  "updatedAt": "2026-12-17T13:26:57.244Z",
+  "website": "https://runsignup.com/Race/VA/Charlottesville/RivannaGreenbelt?aflt_token=mBX3jPRzwidCz6YqBWNr5yajv4IQmFEf"
+}

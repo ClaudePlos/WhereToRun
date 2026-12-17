@@ -1,0 +1,51 @@
+{
+  "content": {
+    "en": {
+      "description": "Rim Runner Trail Races is a ultramarathon. Location: Sewanee, United States. Date: 9 April 2027 – 10 April 2027. Distances: 160.9 km. Entry fee: check with the organiser. The start location is marked on the map below.",
+      "summary": "Ultramarathon — Sewanee, United States, 9 April 2027 – 10 April 2027"
+    },
+    "pl": {
+      "description": "Rim Runner Trail Races to ultramaraton. Lokalizacja: Sewanee, Stany Zjednoczone. Termin: 9 kwietnia 2027 – 10 kwietnia 2027. Dystanse: 160.9 km. Opłata startowa: sprawdź na stronie organizatora. Miejsce startu zaznaczone na mapie poniżej.",
+      "summary": "Ultramaraton — Sewanee, Stany Zjednoczone, 9 kwietnia 2027 – 10 kwietnia 2027"
+    }
+  },
+  "createdAt": "2026-12-17T13:26:57.244Z",
+  "date": "2027-04-09",
+  "dateStatus": "confirmed",
+  "distances": [
+    "160.9 km"
+  ],
+  "endDate": "2027-04-10",
+  "featured": false,
+  "fees": [],
+  "links": [],
+  "location": {
+    "city": "Sewanee",
+    "country": "United States",
+    "countryCode": "US",
+    "region": "TN"
+  },
+  "manual": false,
+  "name": "Rim Runner Trail Races",
+  "registrationUrl": "https://ultrasignup.com/register.aspx?did=68094",
+  "slug": "rim-runner-trail-races-us",
+  "source": {
+    "fetchedAt": "2026-12-17T13:27:04.113Z",
+    "id": "ultrasignup",
+    "ref": "13296",
+    "url": "https://ultrasignup.com/register.aspx?did=68094"
+  },
+  "start": {
+    "lat": 35.1176,
+    "lon": -85.8656,
+    "name": null,
+    "precision": "exact"
+  },
+  "tags": [
+    "ultra",
+    "ultrasignup"
+  ],
+  "type": "ultra",
+  "updatedAt": "2026-12-17T13:26:57.244Z",
+  "website": "https://www.greentunnelevents.com/rimrunnertrailraces"
+}

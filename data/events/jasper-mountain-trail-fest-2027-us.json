@@ -15,7 +15,9 @@
   "distances": [
     "21.1 km",
     "42.2 km",
-    "other"
+    "other",
+    "u50k",
+    "u50m"
   ],
   "endDate": null,
   "featured": false,
@@ -32,7 +34,7 @@
   "registrationUrl": "https://runsignup.com/Race/WA/Dayton/JasperMountainTrailFest?aflt_token=mBX3jPRzwidCz6YqBWNr5yajv4IQmFEf",
   "slug": "jasper-mountain-trail-fest-2027-us",
   "source": {
-    "fetchedAt": "2026-09-20T11:34:55.622Z",
+    "fetchedAt": "2026-12-17T13:27:05.154Z",
     "id": "runraceusa",
     "ref": "jasper-mountain-trail-fest-2027-wa",
     "url": "https://runsignup.com/Race/WA/Dayton/JasperMountainTrailFest?aflt_token=mBX3jPRzwidCz6YqBWNr5yajv4IQmFEf"
@@ -48,6 +50,6 @@
     "trail"
   ],
   "type": "trail",
-  "updatedAt": "2026-09-20T11:34:46.617Z",
+  "updatedAt": "2026-12-17T13:26:57.244Z",
   "website": "https://runsignup.com/Race/WA/Dayton/JasperMountainTrailFest?aflt_token=mBX3jPRzwidCz6YqBWNr5yajv4IQmFEf"
 }
