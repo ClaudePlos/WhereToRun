@@ -1,7 +1,7 @@
 {
-  "added": 0,
+  "added": 1,
   "dryRun": false,
-  "eventCount": 3426,
+  "eventCount": 3427,
   "geocoding": {
     "capped": 0,
     "errors": 0,
@@ -9,7 +9,7 @@
     "lookups": 0,
     "misses": 0
   },
-  "lastRun": "2026-12-17T18:26:48.436Z",
+  "lastRun": "2026-12-17T23:35:54.771Z",
   "skipped": 6,
   "sources": {
     "ai-discovery": {
@@ -34,13 +34,13 @@
     },
     "ultrasignup": {
       "error": null,
-      "fetched": 326
+      "fetched": 327
     },
     "wikidata": {
-      "error": "Wikidata SPARQL returned 500 Internal Server Error",
+      "error": "Wikidata SPARQL returned 502 Bad Gateway",
       "fetched": 0
     }
   },
-  "unchanged": 1684,
-  "updated": 62
+  "unchanged": 1686,
+  "updated": 60
 }

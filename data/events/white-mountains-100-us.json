@@ -1,0 +1,51 @@
+{
+  "content": {
+    "en": {
+      "description": "White Mountains 100 is a ultramarathon. Location: Fairbanks, United States. Date: Saturday, 3 April 2027. Distances: 160.9 km. Entry fee: check with the organiser. The start location is marked on the map below.",
+      "summary": "Ultramarathon — Fairbanks, United States, Saturday, 3 April 2027"
+    },
+    "pl": {
+      "description": "White Mountains 100 to ultramaraton. Lokalizacja: Fairbanks, Stany Zjednoczone. Termin: sobota, 3 kwietnia 2027. Dystanse: 160.9 km. Opłata startowa: sprawdź na stronie organizatora. Miejsce startu zaznaczone na mapie poniżej.",
+      "summary": "Ultramaraton — Fairbanks, Stany Zjednoczone, sobota, 3 kwietnia 2027"
+    }
+  },
+  "createdAt": "2026-12-17T23:35:54.771Z",
+  "date": "2027-04-03",
+  "dateStatus": "confirmed",
+  "distances": [
+    "160.9 km"
+  ],
+  "endDate": null,
+  "featured": false,
+  "fees": [],
+  "links": [],
+  "location": {
+    "city": "Fairbanks",
+    "country": "United States",
+    "countryCode": "US",
+    "region": "AK"
+  },
+  "manual": false,
+  "name": "White Mountains 100",
+  "registrationUrl": "https://ultrasignup.com/register.aspx?did=69865",
+  "slug": "white-mountains-100-us",
+  "source": {
+    "fetchedAt": "2026-12-17T23:36:00.894Z",
+    "id": "ultrasignup",
+    "ref": "2910",
+    "url": "https://ultrasignup.com/register.aspx?did=69865"
+  },
+  "start": {
+    "lat": 65.2124,
+    "lon": -148.093,
+    "name": null,
+    "precision": "exact"
+  },
+  "tags": [
+    "ultra",
+    "ultrasignup"
+  ],
+  "type": "ultra",
+  "updatedAt": "2026-12-17T23:35:54.771Z",
+  "website": "https://www.endurancenorth.org/wm-100"
+}
