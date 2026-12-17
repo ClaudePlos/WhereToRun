@@ -10,7 +10,7 @@
     }
   },
   "createdAt": "2026-10-30T13:10:12.084Z",
-  "date": "2027-06-12",
+  "date": "2027-07-24",
   "dateStatus": "confirmed",
   "distances": [
     "5 km",
@@ -30,13 +30,13 @@
   },
   "manual": false,
   "name": "Sunrise Marathon AUSTIN/ROUNDROCK",
-  "registrationUrl": "https://runsignup.com/Race/TX/Austin/SunriseMarathonAUSTINROUNDROCK0612?aflt_token=mBX3jPRzwidCz6YqBWNr5yajv4IQmFEf",
+  "registrationUrl": "https://runsignup.com/Race/TX/Austin/SunriseMarathonAUSTINROUNDROCK0724?aflt_token=mBX3jPRzwidCz6YqBWNr5yajv4IQmFEf",
   "slug": "sunrise-marathon-austin-roundrock-us",
   "source": {
-    "fetchedAt": "2026-12-16T21:45:08.169Z",
+    "fetchedAt": "2026-12-17T01:24:31.895Z",
     "id": "runraceusa",
     "ref": "sunrise-marathon-austin-roundrock-tx",
-    "url": "https://runsignup.com/Race/TX/Austin/SunriseMarathonAUSTINROUNDROCK0612?aflt_token=mBX3jPRzwidCz6YqBWNr5yajv4IQmFEf"
+    "url": "https://runsignup.com/Race/TX/Austin/SunriseMarathonAUSTINROUNDROCK0724?aflt_token=mBX3jPRzwidCz6YqBWNr5yajv4IQmFEf"
   },
   "start": {
     "lat": 30.18,
@@ -49,6 +49,6 @@
     "runraceusa"
   ],
   "type": "road",
-  "updatedAt": "2026-12-16T21:45:02.066Z",
-  "website": "https://runsignup.com/Race/TX/Austin/SunriseMarathonAUSTINROUNDROCK0612?aflt_token=mBX3jPRzwidCz6YqBWNr5yajv4IQmFEf"
+  "updatedAt": "2026-12-17T01:24:24.852Z",
+  "website": "https://runsignup.com/Race/TX/Austin/SunriseMarathonAUSTINROUNDROCK0724?aflt_token=mBX3jPRzwidCz6YqBWNr5yajv4IQmFEf"
 }
