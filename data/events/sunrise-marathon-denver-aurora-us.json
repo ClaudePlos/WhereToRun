@@ -10,7 +10,7 @@
     }
   },
   "createdAt": "2026-11-19T15:53:02.879Z",
-  "date": "2027-06-12",
+  "date": "2027-07-24",
   "dateStatus": "confirmed",
   "distances": [
     "5 km",
@@ -30,13 +30,13 @@
   },
   "manual": false,
   "name": "Sunrise Marathon DENVER/AURORA",
-  "registrationUrl": "https://runsignup.com/Race/CO/Centennial/SunriseMarathonDENVERAURORA0612?aflt_token=mBX3jPRzwidCz6YqBWNr5yajv4IQmFEf",
+  "registrationUrl": "https://runsignup.com/Race/CO/Centennial/SunriseMarathonDENVERAURORA0724?aflt_token=mBX3jPRzwidCz6YqBWNr5yajv4IQmFEf",
   "slug": "sunrise-marathon-denver-aurora-us",
   "source": {
-    "fetchedAt": "2026-12-17T13:27:05.154Z",
+    "fetchedAt": "2026-12-17T18:26:55.318Z",
     "id": "runraceusa",
     "ref": "sunrise-marathon-denver-aurora-co",
-    "url": "https://runsignup.com/Race/CO/Centennial/SunriseMarathonDENVERAURORA0612?aflt_token=mBX3jPRzwidCz6YqBWNr5yajv4IQmFEf"
+    "url": "https://runsignup.com/Race/CO/Centennial/SunriseMarathonDENVERAURORA0724?aflt_token=mBX3jPRzwidCz6YqBWNr5yajv4IQmFEf"
   },
   "start": {
     "lat": 39.6,
@@ -49,6 +49,6 @@
     "runraceusa"
   ],
   "type": "road",
-  "updatedAt": "2026-12-17T13:26:57.244Z",
-  "website": "https://runsignup.com/Race/CO/Centennial/SunriseMarathonDENVERAURORA0612?aflt_token=mBX3jPRzwidCz6YqBWNr5yajv4IQmFEf"
+  "updatedAt": "2026-12-17T18:26:48.436Z",
+  "website": "https://runsignup.com/Race/CO/Centennial/SunriseMarathonDENVERAURORA0724?aflt_token=mBX3jPRzwidCz6YqBWNr5yajv4IQmFEf"
 }
