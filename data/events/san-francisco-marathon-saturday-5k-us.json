@@ -1,0 +1,51 @@
+{
+  "content": {
+    "en": {
+      "description": "San Francisco Marathon Saturday 5K is a road race. Location: San Francisco, United States. Date: Saturday, 24 July 2027. Distances: 5 km. Entry fee: check with the organiser. The map below shows the host town; check the organiser for the exact start line.",
+      "summary": "Road race — San Francisco, United States, Saturday, 24 July 2027"
+    },
+    "pl": {
+      "description": "San Francisco Marathon Saturday 5K to bieg uliczny. Lokalizacja: San Francisco, Stany Zjednoczone. Termin: sobota, 24 lipca 2027. Dystanse: 5 km. Opłata startowa: sprawdź na stronie organizatora. Mapa poniżej pokazuje miejscowość — dokładnego miejsca startu szukaj u organizatora.",
+      "summary": "Bieg uliczny — San Francisco, Stany Zjednoczone, sobota, 24 lipca 2027"
+    }
+  },
+  "createdAt": "2026-12-18T13:00:07.547Z",
+  "date": "2027-07-24",
+  "dateStatus": "confirmed",
+  "distances": [
+    "5 km"
+  ],
+  "endDate": null,
+  "featured": false,
+  "fees": [],
+  "links": [],
+  "location": {
+    "city": "San Francisco",
+    "country": "United States",
+    "countryCode": "US",
+    "region": "CA"
+  },
+  "manual": false,
+  "name": "San Francisco Marathon Saturday 5K",
+  "registrationUrl": "https://www.thesfmarathon.com/saturday-5k/",
+  "slug": "san-francisco-marathon-saturday-5k-us",
+  "source": {
+    "fetchedAt": "2026-12-18T13:00:15.981Z",
+    "id": "runraceusa",
+    "ref": "san-francisco-marathon-saturday-5k-ca",
+    "url": "https://www.thesfmarathon.com/saturday-5k/"
+  },
+  "start": {
+    "lat": 37.7749,
+    "lon": -122.4194,
+    "name": null,
+    "precision": "city"
+  },
+  "tags": [
+    "road",
+    "runraceusa"
+  ],
+  "type": "road",
+  "updatedAt": "2026-12-18T13:00:07.547Z",
+  "website": "https://www.thesfmarathon.com/saturday-5k/"
+}

@@ -1,0 +1,52 @@
+{
+  "content": {
+    "en": {
+      "description": "Mohawk Hudson River Marathon & Half Marathon is a road race. Location: Schenectady, United States. Date: Sunday, 10 October 2027. Distances: 21.1 km, 42.2 km. Entry fee: check with the organiser. The start location is marked on the map below.",
+      "summary": "Road race — Schenectady, United States, Sunday, 10 October 2027"
+    },
+    "pl": {
+      "description": "Mohawk Hudson River Marathon & Half Marathon to bieg uliczny. Lokalizacja: Schenectady, Stany Zjednoczone. Termin: niedziela, 10 października 2027. Dystanse: 21.1 km, 42.2 km. Opłata startowa: sprawdź na stronie organizatora. Miejsce startu zaznaczone na mapie poniżej.",
+      "summary": "Bieg uliczny — Schenectady, Stany Zjednoczone, niedziela, 10 października 2027"
+    }
+  },
+  "createdAt": "2026-12-18T13:00:07.547Z",
+  "date": "2027-10-10",
+  "dateStatus": "confirmed",
+  "distances": [
+    "21.1 km",
+    "42.2 km"
+  ],
+  "endDate": null,
+  "featured": false,
+  "fees": [],
+  "links": [],
+  "location": {
+    "city": "Schenectady",
+    "country": "United States",
+    "countryCode": "US",
+    "region": "NY"
+  },
+  "manual": false,
+  "name": "Mohawk Hudson River Marathon & Half Marathon",
+  "registrationUrl": "https://www.hmrrc.com/races/2027/mohawk-hudson-river-marathon",
+  "slug": "mohawk-hudson-river-marathon-half-marathon-us",
+  "source": {
+    "fetchedAt": "2026-12-18T13:00:15.981Z",
+    "id": "runraceusa",
+    "ref": "mohawk-hudson-river-marathon-half-marathon-ny",
+    "url": "https://www.hmrrc.com/races/2027/mohawk-hudson-river-marathon"
+  },
+  "start": {
+    "lat": 42.82,
+    "lon": -73.92,
+    "name": null,
+    "precision": "exact"
+  },
+  "tags": [
+    "road",
+    "runraceusa"
+  ],
+  "type": "road",
+  "updatedAt": "2026-12-18T13:00:07.547Z",
+  "website": "https://www.hmrrc.com/races/2027/mohawk-hudson-river-marathon"
+}

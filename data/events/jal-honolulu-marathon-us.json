@@ -1,0 +1,52 @@
+{
+  "content": {
+    "en": {
+      "description": "JAL Honolulu Marathon is a road race. Location: Honolulu, United States. Date: Sunday, 12 December 2027. Distances: 10 km, 42.2 km. Entry fee: check with the organiser. The map below shows the host town; check the organiser for the exact start line.",
+      "summary": "Road race — Honolulu, United States, Sunday, 12 December 2027"
+    },
+    "pl": {
+      "description": "JAL Honolulu Marathon to bieg uliczny. Lokalizacja: Honolulu, Stany Zjednoczone. Termin: niedziela, 12 grudnia 2027. Dystanse: 10 km, 42.2 km. Opłata startowa: sprawdź na stronie organizatora. Mapa poniżej pokazuje miejscowość — dokładnego miejsca startu szukaj u organizatora.",
+      "summary": "Bieg uliczny — Honolulu, Stany Zjednoczone, niedziela, 12 grudnia 2027"
+    }
+  },
+  "createdAt": "2026-12-18T13:00:07.547Z",
+  "date": "2027-12-12",
+  "dateStatus": "confirmed",
+  "distances": [
+    "10 km",
+    "42.2 km"
+  ],
+  "endDate": null,
+  "featured": false,
+  "fees": [],
+  "links": [],
+  "location": {
+    "city": "Honolulu",
+    "country": "United States",
+    "countryCode": "US",
+    "region": "HI"
+  },
+  "manual": false,
+  "name": "JAL Honolulu Marathon",
+  "registrationUrl": "https://www.honolulumarathon.org/our-events/jal-honolulu-marathon/",
+  "slug": "jal-honolulu-marathon-us",
+  "source": {
+    "fetchedAt": "2026-12-18T13:00:15.981Z",
+    "id": "runraceusa",
+    "ref": "jal-honolulu-marathon-hi",
+    "url": "https://www.honolulumarathon.org/our-events/jal-honolulu-marathon/"
+  },
+  "start": {
+    "lat": 21.3062,
+    "lon": -157.8585,
+    "name": null,
+    "precision": "city"
+  },
+  "tags": [
+    "road",
+    "runraceusa"
+  ],
+  "type": "road",
+  "updatedAt": "2026-12-18T13:00:07.547Z",
+  "website": "https://www.honolulumarathon.org/our-events/jal-honolulu-marathon/"
+}

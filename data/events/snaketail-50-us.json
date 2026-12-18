@@ -1,0 +1,57 @@
+{
+  "content": {
+    "en": {
+      "description": "Snaketail 50 is a road race. Location: Summertown, United States. Date: Saturday, 10 April 2027. Distances: u50m, u50k, 42.2 km, 21.1 km, 10 km, 5 km, 1.6 km. Entry fee: check with the organiser. The start location is marked on the map below.",
+      "summary": "Road race — Summertown, United States, Saturday, 10 April 2027"
+    },
+    "pl": {
+      "description": "Snaketail 50 to bieg uliczny. Lokalizacja: Summertown, Stany Zjednoczone. Termin: sobota, 10 kwietnia 2027. Dystanse: u50m, u50k, 42.2 km, 21.1 km, 10 km, 5 km, 1.6 km. Opłata startowa: sprawdź na stronie organizatora. Miejsce startu zaznaczone na mapie poniżej.",
+      "summary": "Bieg uliczny — Summertown, Stany Zjednoczone, sobota, 10 kwietnia 2027"
+    }
+  },
+  "createdAt": "2026-12-18T13:00:07.547Z",
+  "date": "2027-04-10",
+  "dateStatus": "confirmed",
+  "distances": [
+    "u50m",
+    "u50k",
+    "42.2 km",
+    "21.1 km",
+    "10 km",
+    "5 km",
+    "1.6 km"
+  ],
+  "endDate": null,
+  "featured": false,
+  "fees": [],
+  "links": [],
+  "location": {
+    "city": "Summertown",
+    "country": "United States",
+    "countryCode": "US",
+    "region": "TN"
+  },
+  "manual": false,
+  "name": "Snaketail 50",
+  "registrationUrl": "https://ultrasignup.com/register.aspx?eid=17177",
+  "slug": "snaketail-50-us",
+  "source": {
+    "fetchedAt": "2026-12-18T13:00:15.981Z",
+    "id": "runraceusa",
+    "ref": "snaketail-50-tn",
+    "url": "https://ultrasignup.com/register.aspx?eid=17177"
+  },
+  "start": {
+    "lat": 35.47,
+    "lon": -87.32,
+    "name": null,
+    "precision": "exact"
+  },
+  "tags": [
+    "road",
+    "runraceusa"
+  ],
+  "type": "road",
+  "updatedAt": "2026-12-18T13:00:07.547Z",
+  "website": "https://ultrasignup.com/register.aspx?eid=17177"
+}

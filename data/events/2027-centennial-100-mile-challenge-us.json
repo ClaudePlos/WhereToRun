@@ -27,13 +27,13 @@
   },
   "manual": false,
   "name": "2027 Centennial 100 Mile Challenge",
-  "registrationUrl": "http://www.active.com/joliet-il/running/distance-running-races/centennial-100-mile-challenge-2027",
+  "registrationUrl": "http://www.active.com/joliet-il/running/distance-running-classes/centennial-100-mile-challenge-2027",
   "slug": "2027-centennial-100-mile-challenge-us",
   "source": {
-    "fetchedAt": "2026-12-04T15:03:15.838Z",
+    "fetchedAt": "2026-12-18T13:00:15.981Z",
     "id": "runraceusa",
     "ref": "2027-centennial-100-mile-challenge-il",
-    "url": "http://www.active.com/joliet-il/running/distance-running-races/centennial-100-mile-challenge-2027"
+    "url": "http://www.active.com/joliet-il/running/distance-running-classes/centennial-100-mile-challenge-2027"
   },
   "start": {
     "lat": 41.48,
@@ -46,6 +46,6 @@
     "runraceusa"
   ],
   "type": "road",
-  "updatedAt": "2026-12-04T15:03:07.520Z",
-  "website": "http://www.active.com/joliet-il/running/distance-running-races/centennial-100-mile-challenge-2027"
+  "updatedAt": "2026-12-18T13:00:07.547Z",
+  "website": "http://www.active.com/joliet-il/running/distance-running-classes/centennial-100-mile-challenge-2027"
 }

@@ -1,0 +1,54 @@
+{
+  "content": {
+    "en": {
+      "description": "Team Laradon is a road race. Location: Denver, United States. Date: Saturday, 15 May 2027. Distances: 42.2 km, 21.1 km, other, 5 km. Entry fee: check with the organiser. The start location is marked on the map below.",
+      "summary": "Road race — Denver, United States, Saturday, 15 May 2027"
+    },
+    "pl": {
+      "description": "Team Laradon to bieg uliczny. Lokalizacja: Denver, Stany Zjednoczone. Termin: sobota, 15 maja 2027. Dystanse: 42.2 km, 21.1 km, other, 5 km. Opłata startowa: sprawdź na stronie organizatora. Miejsce startu zaznaczone na mapie poniżej.",
+      "summary": "Bieg uliczny — Denver, Stany Zjednoczone, sobota, 15 maja 2027"
+    }
+  },
+  "createdAt": "2026-12-18T13:00:07.547Z",
+  "date": "2027-05-15",
+  "dateStatus": "confirmed",
+  "distances": [
+    "42.2 km",
+    "21.1 km",
+    "other",
+    "5 km"
+  ],
+  "endDate": null,
+  "featured": false,
+  "fees": [],
+  "links": [],
+  "location": {
+    "city": "Denver",
+    "country": "United States",
+    "countryCode": "US",
+    "region": "CO"
+  },
+  "manual": false,
+  "name": "Team Laradon",
+  "registrationUrl": "https://runsignup.com/Race/CO/Denver/LaradonatColfax2027?aflt_token=mBX3jPRzwidCz6YqBWNr5yajv4IQmFEf",
+  "slug": "team-laradon-us",
+  "source": {
+    "fetchedAt": "2026-12-18T13:00:15.981Z",
+    "id": "runraceusa",
+    "ref": "team-laradon-co",
+    "url": "https://runsignup.com/Race/CO/Denver/LaradonatColfax2027?aflt_token=mBX3jPRzwidCz6YqBWNr5yajv4IQmFEf"
+  },
+  "start": {
+    "lat": 39.76,
+    "lon": -104.97,
+    "name": null,
+    "precision": "exact"
+  },
+  "tags": [
+    "road",
+    "runraceusa"
+  ],
+  "type": "road",
+  "updatedAt": "2026-12-18T13:00:07.547Z",
+  "website": "https://runsignup.com/Race/CO/Denver/LaradonatColfax2027?aflt_token=mBX3jPRzwidCz6YqBWNr5yajv4IQmFEf"
+}

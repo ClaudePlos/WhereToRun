@@ -32,14 +32,14 @@
   "registrationUrl": "https://ultrasignup.com/register.aspx?did=64891",
   "slug": "loop-out-the-year-us",
   "source": {
-    "fetchedAt": "2026-10-14T12:05:11.559Z",
+    "fetchedAt": "2026-12-18T13:00:14.792Z",
     "id": "ultrasignup",
     "ref": "19662",
     "url": "https://ultrasignup.com/register.aspx?did=64891"
   },
   "start": {
-    "lat": 47.176,
-    "lon": -122.556,
+    "lat": 47.1732,
+    "lon": -122.561,
     "name": null,
     "precision": "exact"
   },
@@ -48,6 +48,6 @@
     "ultrasignup"
   ],
   "type": "ultra",
-  "updatedAt": "2026-10-14T12:05:01.599Z",
+  "updatedAt": "2026-12-18T13:00:07.547Z",
   "website": "https://www.trailtherapyrunning.com"
 }
