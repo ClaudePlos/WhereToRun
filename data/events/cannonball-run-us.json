@@ -1,0 +1,53 @@
+{
+  "content": {
+    "en": {
+      "description": "Cannonball Run is a ultramarathon. Location: Ehrhardt, United States. Date: 9 April 2027 – 11 April 2027. Distances: Last Man Standing, 34 h, Kids Registration (14 and under). Entry fee: check with the organiser. The start location is marked on the map below.",
+      "summary": "Ultramarathon — Ehrhardt, United States, 9 April 2027 – 11 April 2027"
+    },
+    "pl": {
+      "description": "Cannonball Run to ultramaraton. Lokalizacja: Ehrhardt, Stany Zjednoczone. Termin: 9 kwietnia 2027 – 11 kwietnia 2027. Dystanse: Last Man Standing, 34 h, Kids Registration (14 and under). Opłata startowa: sprawdź na stronie organizatora. Miejsce startu zaznaczone na mapie poniżej.",
+      "summary": "Ultramaraton — Ehrhardt, Stany Zjednoczone, 9 kwietnia 2027 – 11 kwietnia 2027"
+    }
+  },
+  "createdAt": "2026-12-18T23:40:12.876Z",
+  "date": "2027-04-09",
+  "dateStatus": "confirmed",
+  "distances": [
+    "Last Man Standing",
+    "34 h",
+    "Kids Registration (14 and under)"
+  ],
+  "endDate": "2027-04-11",
+  "featured": false,
+  "fees": [],
+  "links": [],
+  "location": {
+    "city": "Ehrhardt",
+    "country": "United States",
+    "countryCode": "US",
+    "region": "SC"
+  },
+  "manual": false,
+  "name": "Cannonball Run",
+  "registrationUrl": "https://ultrasignup.com/register.aspx?did=66427",
+  "slug": "cannonball-run-us",
+  "source": {
+    "fetchedAt": "2026-12-18T23:40:18.092Z",
+    "id": "ultrasignup",
+    "ref": "17969",
+    "url": "https://ultrasignup.com/register.aspx?did=66427"
+  },
+  "start": {
+    "lat": 32.9981,
+    "lon": -81.0525,
+    "name": null,
+    "precision": "exact"
+  },
+  "tags": [
+    "ultra",
+    "ultrasignup"
+  ],
+  "type": "ultra",
+  "updatedAt": "2026-12-18T23:40:12.876Z",
+  "website": "https://www.palmettoultras.com/"
+}
