@@ -1,0 +1,56 @@
+{
+  "content": {
+    "en": {
+      "description": "Lake McMurtry Run is a ultramarathon. Location: Stillwater, United States. Date: Saturday, 10 April 2027. Distances: 50 km, 25K Ruck, 25 km, 12 km, 12K Ruck, 5 km. Entry fee: check with the organiser. The start location is marked on the map below.",
+      "summary": "Ultramarathon — Stillwater, United States, Saturday, 10 April 2027"
+    },
+    "pl": {
+      "description": "Lake McMurtry Run to ultramaraton. Lokalizacja: Stillwater, Stany Zjednoczone. Termin: sobota, 10 kwietnia 2027. Dystanse: 50 km, 25K Ruck, 25 km, 12 km, 12K Ruck, 5 km. Opłata startowa: sprawdź na stronie organizatora. Miejsce startu zaznaczone na mapie poniżej.",
+      "summary": "Ultramaraton — Stillwater, Stany Zjednoczone, sobota, 10 kwietnia 2027"
+    }
+  },
+  "createdAt": "2026-12-19T17:38:47.809Z",
+  "date": "2027-04-10",
+  "dateStatus": "confirmed",
+  "distances": [
+    "50 km",
+    "25K Ruck",
+    "25 km",
+    "12 km",
+    "12K Ruck",
+    "5 km"
+  ],
+  "endDate": null,
+  "featured": false,
+  "fees": [],
+  "links": [],
+  "location": {
+    "city": "Stillwater",
+    "country": "United States",
+    "countryCode": "US",
+    "region": "OK"
+  },
+  "manual": false,
+  "name": "Lake McMurtry Run",
+  "registrationUrl": "https://ultrasignup.com/register.aspx?did=69532",
+  "slug": "lake-mcmurtry-run-us",
+  "source": {
+    "fetchedAt": "2026-12-19T17:38:56.063Z",
+    "id": "ultrasignup",
+    "ref": "161",
+    "url": "https://ultrasignup.com/register.aspx?did=69532"
+  },
+  "start": {
+    "lat": 36.1698,
+    "lon": -97.1878,
+    "name": null,
+    "precision": "exact"
+  },
+  "tags": [
+    "ultra",
+    "ultrasignup"
+  ],
+  "type": "ultra",
+  "updatedAt": "2026-12-19T17:38:47.809Z",
+  "website": "http://runstw.com"
+}
