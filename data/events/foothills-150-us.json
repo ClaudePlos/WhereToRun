@@ -1,0 +1,52 @@
+{
+  "content": {
+    "en": {
+      "description": "Foothills 150 is a road race. Location: Pickens, United States. Date: Friday, 9 April 2027. Distances: 150, 75. Entry fee: check with the organiser. The start location is marked on the map below.",
+      "summary": "Road race — Pickens, United States, Friday, 9 April 2027"
+    },
+    "pl": {
+      "description": "Foothills 150 to bieg uliczny. Lokalizacja: Pickens, Stany Zjednoczone. Termin: piątek, 9 kwietnia 2027. Dystanse: 150, 75. Opłata startowa: sprawdź na stronie organizatora. Miejsce startu zaznaczone na mapie poniżej.",
+      "summary": "Bieg uliczny — Pickens, Stany Zjednoczone, piątek, 9 kwietnia 2027"
+    }
+  },
+  "createdAt": "2026-12-19T12:30:28.140Z",
+  "date": "2027-04-09",
+  "dateStatus": "confirmed",
+  "distances": [
+    "150",
+    "75"
+  ],
+  "endDate": null,
+  "featured": false,
+  "fees": [],
+  "links": [],
+  "location": {
+    "city": "Pickens",
+    "country": "United States",
+    "countryCode": "US",
+    "region": "SC"
+  },
+  "manual": false,
+  "name": "Foothills 150",
+  "registrationUrl": "https://ultrasignup.com/register.aspx?did=68702",
+  "slug": "foothills-150-us",
+  "source": {
+    "fetchedAt": "2026-12-19T12:30:34.076Z",
+    "id": "ultrasignup",
+    "ref": "20994",
+    "url": "https://ultrasignup.com/register.aspx?did=68702"
+  },
+  "start": {
+    "lat": 35.0201,
+    "lon": -82.693,
+    "name": null,
+    "precision": "exact"
+  },
+  "tags": [
+    "road",
+    "ultrasignup"
+  ],
+  "type": "road",
+  "updatedAt": "2026-12-19T12:30:28.140Z",
+  "website": "https://www.warriorraces.com/trail-runs/foothills"
+}

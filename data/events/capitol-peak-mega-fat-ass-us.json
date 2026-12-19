@@ -1,0 +1,52 @@
+{
+  "content": {
+    "en": {
+      "description": "Capitol Peak Mega Fat Ass is a ultramarathon. Location: Olympia, United States. Date: Saturday, 16 January 2027. Distances: 50 km, 26 km. Entry fee: check with the organiser. The start location is marked on the map below.",
+      "summary": "Ultramarathon — Olympia, United States, Saturday, 16 January 2027"
+    },
+    "pl": {
+      "description": "Capitol Peak Mega Fat Ass to ultramaraton. Lokalizacja: Olympia, Stany Zjednoczone. Termin: sobota, 16 stycznia 2027. Dystanse: 50 km, 26 km. Opłata startowa: sprawdź na stronie organizatora. Miejsce startu zaznaczone na mapie poniżej.",
+      "summary": "Ultramaraton — Olympia, Stany Zjednoczone, sobota, 16 stycznia 2027"
+    }
+  },
+  "createdAt": "2026-12-19T12:30:28.140Z",
+  "date": "2027-01-16",
+  "dateStatus": "confirmed",
+  "distances": [
+    "50 km",
+    "26 km"
+  ],
+  "endDate": null,
+  "featured": false,
+  "fees": [],
+  "links": [],
+  "location": {
+    "city": "Olympia",
+    "country": "United States",
+    "countryCode": "US",
+    "region": "WA"
+  },
+  "manual": false,
+  "name": "Capitol Peak Mega Fat Ass",
+  "registrationUrl": "https://ultrasignup.com/register.aspx?did=70811",
+  "slug": "capitol-peak-mega-fat-ass-us",
+  "source": {
+    "fetchedAt": "2026-12-19T12:30:34.076Z",
+    "id": "ultrasignup",
+    "ref": "96",
+    "url": "https://ultrasignup.com/register.aspx?did=70811"
+  },
+  "start": {
+    "lat": 46.9027,
+    "lon": -123.062,
+    "name": null,
+    "precision": "exact"
+  },
+  "tags": [
+    "ultra",
+    "ultrasignup"
+  ],
+  "type": "ultra",
+  "updatedAt": "2026-12-19T12:30:28.140Z",
+  "website": "http://www.olytrailrunners.com/capitol-peak-mega-fatass/"
+}

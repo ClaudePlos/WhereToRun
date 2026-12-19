@@ -1,0 +1,51 @@
+{
+  "content": {
+    "en": {
+      "description": "Oriflamme is a ultramarathon. Location: Julian, United States. Date: Saturday, 10 April 2027. Distances: 50 km. Entry fee: check with the organiser. The start location is marked on the map below.",
+      "summary": "Ultramarathon — Julian, United States, Saturday, 10 April 2027"
+    },
+    "pl": {
+      "description": "Oriflamme to ultramaraton. Lokalizacja: Julian, Stany Zjednoczone. Termin: sobota, 10 kwietnia 2027. Dystanse: 50 km. Opłata startowa: sprawdź na stronie organizatora. Miejsce startu zaznaczone na mapie poniżej.",
+      "summary": "Ultramaraton — Julian, Stany Zjednoczone, sobota, 10 kwietnia 2027"
+    }
+  },
+  "createdAt": "2026-12-19T12:30:28.140Z",
+  "date": "2027-04-10",
+  "dateStatus": "confirmed",
+  "distances": [
+    "50 km"
+  ],
+  "endDate": null,
+  "featured": false,
+  "fees": [],
+  "links": [],
+  "location": {
+    "city": "Julian",
+    "country": "United States",
+    "countryCode": "US",
+    "region": "CA"
+  },
+  "manual": false,
+  "name": "Oriflamme",
+  "registrationUrl": "https://ultrasignup.com/register.aspx?did=69291",
+  "slug": "oriflamme-us",
+  "source": {
+    "fetchedAt": "2026-12-19T12:30:34.076Z",
+    "id": "ultrasignup",
+    "ref": "2178",
+    "url": "https://ultrasignup.com/register.aspx?did=69291"
+  },
+  "start": {
+    "lat": 32.9779,
+    "lon": -116.524,
+    "name": null,
+    "precision": "exact"
+  },
+  "tags": [
+    "ultra",
+    "ultrasignup"
+  ],
+  "type": "ultra",
+  "updatedAt": "2026-12-19T12:30:28.140Z",
+  "website": "https://secondwindtrailrunning.com/oriflamme50k"
+}

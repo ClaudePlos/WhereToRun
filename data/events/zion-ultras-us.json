@@ -1,0 +1,55 @@
+{
+  "content": {
+    "en": {
+      "description": "Zion Ultras is a ultramarathon. Location: Apple Valley, United States. Date: Saturday, 10 April 2027. Distances: 160.9 km, 100 km, 60 km, 30 km, 21.1 km. Entry fee: check with the organiser. The start location is marked on the map below.",
+      "summary": "Ultramarathon — Apple Valley, United States, Saturday, 10 April 2027"
+    },
+    "pl": {
+      "description": "Zion Ultras to ultramaraton. Lokalizacja: Apple Valley, Stany Zjednoczone. Termin: sobota, 10 kwietnia 2027. Dystanse: 160.9 km, 100 km, 60 km, 30 km, 21.1 km. Opłata startowa: sprawdź na stronie organizatora. Miejsce startu zaznaczone na mapie poniżej.",
+      "summary": "Ultramaraton — Apple Valley, Stany Zjednoczone, sobota, 10 kwietnia 2027"
+    }
+  },
+  "createdAt": "2026-12-19T12:30:28.140Z",
+  "date": "2027-04-10",
+  "dateStatus": "confirmed",
+  "distances": [
+    "160.9 km",
+    "100 km",
+    "60 km",
+    "30 km",
+    "21.1 km"
+  ],
+  "endDate": null,
+  "featured": false,
+  "fees": [],
+  "links": [],
+  "location": {
+    "city": "Apple Valley",
+    "country": "United States",
+    "countryCode": "US",
+    "region": "UT"
+  },
+  "manual": false,
+  "name": "Zion Ultras",
+  "registrationUrl": "https://ultrasignup.com/register.aspx?did=66545",
+  "slug": "zion-ultras-us",
+  "source": {
+    "fetchedAt": "2026-12-19T12:30:34.076Z",
+    "id": "ultrasignup",
+    "ref": "19235",
+    "url": "https://ultrasignup.com/register.aspx?did=66545"
+  },
+  "start": {
+    "lat": 37.1142,
+    "lon": -113.107,
+    "name": null,
+    "precision": "exact"
+  },
+  "tags": [
+    "ultra",
+    "ultrasignup"
+  ],
+  "type": "ultra",
+  "updatedAt": "2026-12-19T12:30:28.140Z",
+  "website": "https://www.aravaiparunning.com/zion/"
+}

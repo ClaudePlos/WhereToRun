@@ -28,25 +28,25 @@
   },
   "manual": false,
   "name": "Happy Trails Marathon",
-  "registrationUrl": "https://ultrasignup.com/register.aspx?eid=15282",
+  "registrationUrl": "https://ultrasignup.com/register.aspx?did=66532",
   "slug": "happy-trails-marathon-us",
   "source": {
-    "fetchedAt": "2026-10-16T11:35:39.705Z",
-    "id": "runraceusa",
-    "ref": "happy-trails-marathon-ut",
-    "url": "https://ultrasignup.com/register.aspx?eid=15282"
+    "fetchedAt": "2026-12-19T12:30:34.076Z",
+    "id": "ultrasignup",
+    "ref": "15282",
+    "url": "https://ultrasignup.com/register.aspx?did=66532"
   },
   "start": {
-    "lat": 40.55,
-    "lon": -111.92,
+    "lat": 40.5525,
+    "lon": -111.915,
     "name": null,
     "precision": "exact"
   },
   "tags": [
-    "runraceusa",
-    "trail"
+    "trail",
+    "ultrasignup"
   ],
   "type": "trail",
-  "updatedAt": "2026-10-16T11:35:30.531Z",
-  "website": "https://ultrasignup.com/register.aspx?eid=15282"
+  "updatedAt": "2026-12-19T12:30:28.140Z",
+  "website": "http://www.happytrailsrace.com/happy-trails-marathon"
 }

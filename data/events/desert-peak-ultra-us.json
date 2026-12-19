@@ -13,9 +13,9 @@
   "date": "2027-04-10",
   "dateStatus": "confirmed",
   "distances": [
-    "u100k"
+    "100 km"
   ],
-  "endDate": null,
+  "endDate": "2027-04-11",
   "featured": false,
   "fees": [],
   "links": [],
@@ -27,25 +27,25 @@
   },
   "manual": false,
   "name": "Desert Peak Ultra",
-  "registrationUrl": "https://ultrasignup.com/register.aspx?eid=19392",
+  "registrationUrl": "https://ultrasignup.com/register.aspx?did=66832",
   "slug": "desert-peak-ultra-us",
   "source": {
-    "fetchedAt": "2026-09-17T17:38:23.476Z",
-    "id": "runraceusa",
-    "ref": "desert-peak-ultra-az",
-    "url": "https://ultrasignup.com/register.aspx?eid=19392"
+    "fetchedAt": "2026-12-19T12:30:34.076Z",
+    "id": "ultrasignup",
+    "ref": "19392",
+    "url": "https://ultrasignup.com/register.aspx?did=66832"
   },
   "start": {
-    "lat": 32.55,
-    "lon": -110.7,
+    "lat": 32.548,
+    "lon": -110.705,
     "name": null,
     "precision": "exact"
   },
   "tags": [
-    "runraceusa",
-    "ultra"
+    "ultra",
+    "ultrasignup"
   ],
   "type": "ultra",
-  "updatedAt": "2026-09-17T17:38:14.220Z",
-  "website": "https://ultrasignup.com/register.aspx?eid=19392"
+  "updatedAt": "2026-12-19T12:30:28.140Z",
+  "website": "http://www.desertpeakultra.com"
 }

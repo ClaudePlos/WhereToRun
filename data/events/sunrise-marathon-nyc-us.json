@@ -10,7 +10,7 @@
     }
   },
   "createdAt": "2026-11-19T15:53:02.879Z",
-  "date": "2027-07-24",
+  "date": "2027-06-12",
   "dateStatus": "confirmed",
   "distances": [
     "5 km",
@@ -30,13 +30,13 @@
   },
   "manual": false,
   "name": "Sunrise Marathon NYC",
-  "registrationUrl": "https://runsignup.com/Race/NY/NewYorkCity/SunriseMarathonNYC0724?aflt_token=mBX3jPRzwidCz6YqBWNr5yajv4IQmFEf",
+  "registrationUrl": "https://runsignup.com/Race/NY/NewYorkCity/SunriseMarathonNYC0612?aflt_token=mBX3jPRzwidCz6YqBWNr5yajv4IQmFEf",
   "slug": "sunrise-marathon-nyc-us",
   "source": {
-    "fetchedAt": "2026-12-18T23:40:18.690Z",
+    "fetchedAt": "2026-12-19T12:30:34.635Z",
     "id": "runraceusa",
     "ref": "sunrise-marathon-nyc-ny",
-    "url": "https://runsignup.com/Race/NY/NewYorkCity/SunriseMarathonNYC0724?aflt_token=mBX3jPRzwidCz6YqBWNr5yajv4IQmFEf"
+    "url": "https://runsignup.com/Race/NY/NewYorkCity/SunriseMarathonNYC0612?aflt_token=mBX3jPRzwidCz6YqBWNr5yajv4IQmFEf"
   },
   "start": {
     "lat": 40.75,
@@ -49,6 +49,6 @@
     "runraceusa"
   ],
   "type": "road",
-  "updatedAt": "2026-12-18T23:40:12.876Z",
-  "website": "https://runsignup.com/Race/NY/NewYorkCity/SunriseMarathonNYC0724?aflt_token=mBX3jPRzwidCz6YqBWNr5yajv4IQmFEf"
+  "updatedAt": "2026-12-19T12:30:28.140Z",
+  "website": "https://runsignup.com/Race/NY/NewYorkCity/SunriseMarathonNYC0612?aflt_token=mBX3jPRzwidCz6YqBWNr5yajv4IQmFEf"
 }
