@@ -13,16 +13,14 @@
   "date": "2027-03-06",
   "dateStatus": "confirmed",
   "distances": [
-    "24-Hour",
-    "12-Hour",
-    "6-Hour",
     "160.9 km",
     "100 km",
     "50K Double",
     "Marathon Double",
     "80.5 km",
     "Saturday 50K",
-    "Sa"
+    "Saturday Marathon",
+    "36-Hour"
   ],
   "endDate": "2027-03-07",
   "featured": false,
@@ -39,7 +37,7 @@
   "registrationUrl": "https://ultrasignup.com/register.aspx?did=70666",
   "slug": "chili-pepper-series-us",
   "source": {
-    "fetchedAt": "2026-12-17T18:26:54.659Z",
+    "fetchedAt": "2026-12-19T22:59:18.417Z",
     "id": "ultrasignup",
     "ref": "15071",
     "url": "https://ultrasignup.com/register.aspx?did=70666"
@@ -55,6 +53,6 @@
     "ultrasignup"
   ],
   "type": "ultra",
-  "updatedAt": "2026-12-17T18:26:48.436Z",
+  "updatedAt": "2026-12-19T22:59:13.686Z",
   "website": "https://www.deadrunning.net/chili-pepper-series/"
 }
