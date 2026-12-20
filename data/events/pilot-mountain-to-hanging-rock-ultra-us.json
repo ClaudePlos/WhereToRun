@@ -10,7 +10,7 @@
     }
   },
   "createdAt": "2026-09-06T22:06:37.596Z",
-  "date": "2026-09-19",
+  "date": "2027-09-18",
   "dateStatus": "confirmed",
   "distances": [
     "u50m",
@@ -31,7 +31,7 @@
   "registrationUrl": "https://runsignup.com/Race/NC/Danbury/PM2HR?aflt_token=mBX3jPRzwidCz6YqBWNr5yajv4IQmFEf",
   "slug": "pilot-mountain-to-hanging-rock-ultra-us",
   "source": {
-    "fetchedAt": "2026-09-06T22:06:46.698Z",
+    "fetchedAt": "2026-12-20T17:47:23.422Z",
     "id": "runraceusa",
     "ref": "pilot-mountain-to-hanging-rock-ultra-nc",
     "url": "https://runsignup.com/Race/NC/Danbury/PM2HR?aflt_token=mBX3jPRzwidCz6YqBWNr5yajv4IQmFEf"
@@ -47,6 +47,6 @@
     "ultra"
   ],
   "type": "ultra",
-  "updatedAt": "2026-09-06T22:06:37.596Z",
+  "updatedAt": "2026-12-20T17:47:13.967Z",
   "website": "https://runsignup.com/Race/NC/Danbury/PM2HR?aflt_token=mBX3jPRzwidCz6YqBWNr5yajv4IQmFEf"
 }

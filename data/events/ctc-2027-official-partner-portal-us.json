@@ -1,0 +1,51 @@
+{
+  "content": {
+    "en": {
+      "description": "CTC 2027: Official Partner Portal is a road race. Location: Columbia, United States. Date: Sunday, 5 September 2027. Distances: 42.2 km. Entry fee: check with the organiser. The start location is marked on the map below.",
+      "summary": "Road race — Columbia, United States, Sunday, 5 September 2027"
+    },
+    "pl": {
+      "description": "CTC 2027: Official Partner Portal to bieg uliczny. Lokalizacja: Columbia, Stany Zjednoczone. Termin: niedziela, 5 września 2027. Dystanse: 42.2 km. Opłata startowa: sprawdź na stronie organizatora. Miejsce startu zaznaczone na mapie poniżej.",
+      "summary": "Bieg uliczny — Columbia, Stany Zjednoczone, niedziela, 5 września 2027"
+    }
+  },
+  "createdAt": "2026-12-20T17:47:13.967Z",
+  "date": "2027-09-05",
+  "dateStatus": "confirmed",
+  "distances": [
+    "42.2 km"
+  ],
+  "endDate": null,
+  "featured": false,
+  "fees": [],
+  "links": [],
+  "location": {
+    "city": "Columbia",
+    "country": "United States",
+    "countryCode": "US",
+    "region": "MO"
+  },
+  "manual": false,
+  "name": "CTC 2027: Official Partner Portal",
+  "registrationUrl": "https://runsignup.com/Race/MO/Columbia/CTCOfficialPartnerPortal?aflt_token=mBX3jPRzwidCz6YqBWNr5yajv4IQmFEf",
+  "slug": "ctc-2027-official-partner-portal-us",
+  "source": {
+    "fetchedAt": "2026-12-20T17:47:23.422Z",
+    "id": "runraceusa",
+    "ref": "ctc-2027-official-partner-portal-mo",
+    "url": "https://runsignup.com/Race/MO/Columbia/CTCOfficialPartnerPortal?aflt_token=mBX3jPRzwidCz6YqBWNr5yajv4IQmFEf"
+  },
+  "start": {
+    "lat": 38.93,
+    "lon": -92.36,
+    "name": null,
+    "precision": "exact"
+  },
+  "tags": [
+    "road",
+    "runraceusa"
+  ],
+  "type": "road",
+  "updatedAt": "2026-12-20T17:47:13.967Z",
+  "website": "https://runsignup.com/Race/MO/Columbia/CTCOfficialPartnerPortal?aflt_token=mBX3jPRzwidCz6YqBWNr5yajv4IQmFEf"
+}

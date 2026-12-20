@@ -15,8 +15,7 @@
   "distances": [
     "42.2 km",
     "21.1 km",
-    "5 km",
-    "1.6 km"
+    "5 km"
   ],
   "endDate": null,
   "featured": false,
@@ -33,7 +32,7 @@
   "registrationUrl": "https://raceroster.com/events/2027/166776/little-apple-marathon",
   "slug": "little-apple-marathon-us",
   "source": {
-    "fetchedAt": "2026-11-12T15:25:02.587Z",
+    "fetchedAt": "2026-12-20T17:47:23.422Z",
     "id": "runraceusa",
     "ref": "little-apple-marathon-ks",
     "url": "https://raceroster.com/events/2027/166776/little-apple-marathon"
@@ -49,6 +48,6 @@
     "runraceusa"
   ],
   "type": "road",
-  "updatedAt": "2026-11-12T15:24:54.028Z",
+  "updatedAt": "2026-12-20T17:47:13.967Z",
   "website": "https://raceroster.com/events/2027/166776/little-apple-marathon"
 }

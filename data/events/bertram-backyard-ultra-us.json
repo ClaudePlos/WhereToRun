@@ -1,0 +1,51 @@
+{
+  "content": {
+    "en": {
+      "description": "Bertram Backyard Ultra is a ultramarathon. Location: Monticello, United States. Date: Saturday, 26 June 2027. Distances: other. Entry fee: check with the organiser. The start location is marked on the map below.",
+      "summary": "Ultramarathon — Monticello, United States, Saturday, 26 June 2027"
+    },
+    "pl": {
+      "description": "Bertram Backyard Ultra to ultramaraton. Lokalizacja: Monticello, Stany Zjednoczone. Termin: sobota, 26 czerwca 2027. Dystanse: other. Opłata startowa: sprawdź na stronie organizatora. Miejsce startu zaznaczone na mapie poniżej.",
+      "summary": "Ultramaraton — Monticello, Stany Zjednoczone, sobota, 26 czerwca 2027"
+    }
+  },
+  "createdAt": "2026-12-20T17:47:13.967Z",
+  "date": "2027-06-26",
+  "dateStatus": "confirmed",
+  "distances": [
+    "other"
+  ],
+  "endDate": null,
+  "featured": false,
+  "fees": [],
+  "links": [],
+  "location": {
+    "city": "Monticello",
+    "country": "United States",
+    "countryCode": "US",
+    "region": "MN"
+  },
+  "manual": false,
+  "name": "Bertram Backyard Ultra",
+  "registrationUrl": "https://runsignup.com/Race/MN/Monticello/BertramBackyardUltra?aflt_token=mBX3jPRzwidCz6YqBWNr5yajv4IQmFEf",
+  "slug": "bertram-backyard-ultra-us",
+  "source": {
+    "fetchedAt": "2026-12-20T17:47:23.422Z",
+    "id": "runraceusa",
+    "ref": "bertram-backyard-ultra-mn",
+    "url": "https://runsignup.com/Race/MN/Monticello/BertramBackyardUltra?aflt_token=mBX3jPRzwidCz6YqBWNr5yajv4IQmFEf"
+  },
+  "start": {
+    "lat": 45.3,
+    "lon": -93.8,
+    "name": null,
+    "precision": "exact"
+  },
+  "tags": [
+    "runraceusa",
+    "ultra"
+  ],
+  "type": "ultra",
+  "updatedAt": "2026-12-20T17:47:13.967Z",
+  "website": "https://runsignup.com/Race/MN/Monticello/BertramBackyardUltra?aflt_token=mBX3jPRzwidCz6YqBWNr5yajv4IQmFEf"
+}

@@ -1,0 +1,51 @@
+{
+  "content": {
+    "en": {
+      "description": "MugClub Scottsdale is a road race. Location: Scottsdale, United States. Date: Sunday, 17 January 2027. Distances: Group Run. Entry fee: check with the organiser. The start location is marked on the map below.",
+      "summary": "Road race — Scottsdale, United States, Sunday, 17 January 2027"
+    },
+    "pl": {
+      "description": "MugClub Scottsdale to bieg uliczny. Lokalizacja: Scottsdale, Stany Zjednoczone. Termin: niedziela, 17 stycznia 2027. Dystanse: Group Run. Opłata startowa: sprawdź na stronie organizatora. Miejsce startu zaznaczone na mapie poniżej.",
+      "summary": "Bieg uliczny — Scottsdale, Stany Zjednoczone, niedziela, 17 stycznia 2027"
+    }
+  },
+  "createdAt": "2026-12-20T17:47:13.967Z",
+  "date": "2027-01-17",
+  "dateStatus": "confirmed",
+  "distances": [
+    "Group Run"
+  ],
+  "endDate": null,
+  "featured": false,
+  "fees": [],
+  "links": [],
+  "location": {
+    "city": "Scottsdale",
+    "country": "United States",
+    "countryCode": "US",
+    "region": "AZ"
+  },
+  "manual": false,
+  "name": "MugClub Scottsdale",
+  "registrationUrl": "https://ultrasignup.com/register.aspx?did=70822",
+  "slug": "mugclub-scottsdale-us",
+  "source": {
+    "fetchedAt": "2026-12-20T17:47:22.332Z",
+    "id": "ultrasignup",
+    "ref": "21563",
+    "url": "https://ultrasignup.com/register.aspx?did=70822"
+  },
+  "start": {
+    "lat": 33.7464,
+    "lon": -111.887,
+    "name": null,
+    "precision": "exact"
+  },
+  "tags": [
+    "road",
+    "ultrasignup"
+  ],
+  "type": "road",
+  "updatedAt": "2026-12-20T17:47:13.967Z",
+  "website": "https://www.instagram.com/itsmugclub"
+}

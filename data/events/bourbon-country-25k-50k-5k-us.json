@@ -1,0 +1,53 @@
+{
+  "content": {
+    "en": {
+      "description": "Bourbon Country 25k/50k/5k is a road race. Location: Shepherdsville, United States. Date: Saturday, 27 March 2027. Distances: other, u50k, 5 km. Entry fee: check with the organiser. The start location is marked on the map below.",
+      "summary": "Road race — Shepherdsville, United States, Saturday, 27 March 2027"
+    },
+    "pl": {
+      "description": "Bourbon Country 25k/50k/5k to bieg uliczny. Lokalizacja: Shepherdsville, Stany Zjednoczone. Termin: sobota, 27 marca 2027. Dystanse: other, u50k, 5 km. Opłata startowa: sprawdź na stronie organizatora. Miejsce startu zaznaczone na mapie poniżej.",
+      "summary": "Bieg uliczny — Shepherdsville, Stany Zjednoczone, sobota, 27 marca 2027"
+    }
+  },
+  "createdAt": "2026-12-20T17:47:13.967Z",
+  "date": "2027-03-27",
+  "dateStatus": "confirmed",
+  "distances": [
+    "other",
+    "u50k",
+    "5 km"
+  ],
+  "endDate": null,
+  "featured": false,
+  "fees": [],
+  "links": [],
+  "location": {
+    "city": "Shepherdsville",
+    "country": "United States",
+    "countryCode": "US",
+    "region": "KY"
+  },
+  "manual": false,
+  "name": "Bourbon Country 25k/50k/5k",
+  "registrationUrl": "https://runsignup.com/Race/KY/Shepherdsville/BourbonCountry25k50k?aflt_token=mBX3jPRzwidCz6YqBWNr5yajv4IQmFEf",
+  "slug": "bourbon-country-25k-50k-5k-us",
+  "source": {
+    "fetchedAt": "2026-12-20T17:47:23.422Z",
+    "id": "runraceusa",
+    "ref": "bourbon-country-25k-50k-5k-ky",
+    "url": "https://runsignup.com/Race/KY/Shepherdsville/BourbonCountry25k50k?aflt_token=mBX3jPRzwidCz6YqBWNr5yajv4IQmFEf"
+  },
+  "start": {
+    "lat": 38,
+    "lon": -85.69,
+    "name": null,
+    "precision": "exact"
+  },
+  "tags": [
+    "road",
+    "runraceusa"
+  ],
+  "type": "road",
+  "updatedAt": "2026-12-20T17:47:13.967Z",
+  "website": "https://runsignup.com/Race/KY/Shepherdsville/BourbonCountry25k50k?aflt_token=mBX3jPRzwidCz6YqBWNr5yajv4IQmFEf"
+}

@@ -1,0 +1,52 @@
+{
+  "content": {
+    "en": {
+      "description": "Newport Marathon & Half Marathon (Oregon) is a road race. Location: Newport, United States. Date: Saturday, 5 June 2027. Distances: 21.1 km, 42.2 km. Entry fee: check with the organiser. The map below shows the host town; check the organiser for the exact start line.",
+      "summary": "Road race — Newport, United States, Saturday, 5 June 2027"
+    },
+    "pl": {
+      "description": "Newport Marathon & Half Marathon (Oregon) to bieg uliczny. Lokalizacja: Newport, Stany Zjednoczone. Termin: sobota, 5 czerwca 2027. Dystanse: 21.1 km, 42.2 km. Opłata startowa: sprawdź na stronie organizatora. Mapa poniżej pokazuje miejscowość — dokładnego miejsca startu szukaj u organizatora.",
+      "summary": "Bieg uliczny — Newport, Stany Zjednoczone, sobota, 5 czerwca 2027"
+    }
+  },
+  "createdAt": "2026-12-20T17:47:13.967Z",
+  "date": "2027-06-05",
+  "dateStatus": "confirmed",
+  "distances": [
+    "21.1 km",
+    "42.2 km"
+  ],
+  "endDate": null,
+  "featured": false,
+  "fees": [],
+  "links": [],
+  "location": {
+    "city": "Newport",
+    "country": "United States",
+    "countryCode": "US",
+    "region": "OR"
+  },
+  "manual": false,
+  "name": "Newport Marathon & Half Marathon (Oregon)",
+  "registrationUrl": "https://www.getyourbib.com/e/14",
+  "slug": "newport-marathon-half-marathon-oregon-us",
+  "source": {
+    "fetchedAt": "2026-12-20T17:47:23.422Z",
+    "id": "runraceusa",
+    "ref": "newport-marathon-half-marathon-oregon-or",
+    "url": "https://www.getyourbib.com/e/14"
+  },
+  "start": {
+    "lat": 44.6487,
+    "lon": -124.0509,
+    "name": null,
+    "precision": "city"
+  },
+  "tags": [
+    "road",
+    "runraceusa"
+  ],
+  "type": "road",
+  "updatedAt": "2026-12-20T17:47:13.967Z",
+  "website": "https://www.getyourbib.com/e/14"
+}

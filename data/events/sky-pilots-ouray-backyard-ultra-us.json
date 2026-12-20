@@ -1,0 +1,51 @@
+{
+  "content": {
+    "en": {
+      "description": "Sky Pilots Ouray Backyard Ultra is a ultramarathon. Location: Ouray, United States. Date: Saturday, 15 May 2027. Distances: ultra. Entry fee: check with the organiser. The start location is marked on the map below.",
+      "summary": "Ultramarathon — Ouray, United States, Saturday, 15 May 2027"
+    },
+    "pl": {
+      "description": "Sky Pilots Ouray Backyard Ultra to ultramaraton. Lokalizacja: Ouray, Stany Zjednoczone. Termin: sobota, 15 maja 2027. Dystanse: ultra. Opłata startowa: sprawdź na stronie organizatora. Miejsce startu zaznaczone na mapie poniżej.",
+      "summary": "Ultramaraton — Ouray, Stany Zjednoczone, sobota, 15 maja 2027"
+    }
+  },
+  "createdAt": "2026-12-20T17:47:13.967Z",
+  "date": "2027-05-15",
+  "dateStatus": "confirmed",
+  "distances": [
+    "ultra"
+  ],
+  "endDate": null,
+  "featured": false,
+  "fees": [],
+  "links": [],
+  "location": {
+    "city": "Ouray",
+    "country": "United States",
+    "countryCode": "US",
+    "region": "CO"
+  },
+  "manual": false,
+  "name": "Sky Pilots Ouray Backyard Ultra",
+  "registrationUrl": "https://ultrasignup.com/register.aspx?eid=12125",
+  "slug": "sky-pilots-ouray-backyard-ultra-us",
+  "source": {
+    "fetchedAt": "2026-12-20T17:47:23.422Z",
+    "id": "runraceusa",
+    "ref": "sky-pilots-ouray-backyard-ultra-co",
+    "url": "https://ultrasignup.com/register.aspx?eid=12125"
+  },
+  "start": {
+    "lat": 38.03,
+    "lon": -107.67,
+    "name": null,
+    "precision": "exact"
+  },
+  "tags": [
+    "runraceusa",
+    "ultra"
+  ],
+  "type": "ultra",
+  "updatedAt": "2026-12-20T17:47:13.967Z",
+  "website": "https://ultrasignup.com/register.aspx?eid=12125"
+}

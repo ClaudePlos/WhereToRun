@@ -10,7 +10,7 @@
     }
   },
   "createdAt": "2026-09-13T22:23:08.200Z",
-  "date": "2026-12-19",
+  "date": "2026-12-20",
   "dateStatus": "confirmed",
   "distances": [
     "21.1 km",
@@ -32,7 +32,7 @@
   "registrationUrl": "https://runsignup.com/Race/TX/Dallas/TexasDouble?aflt_token=mBX3jPRzwidCz6YqBWNr5yajv4IQmFEf",
   "slug": "texas-double-us",
   "source": {
-    "fetchedAt": "2026-09-13T22:23:17.679Z",
+    "fetchedAt": "2026-12-20T17:47:23.422Z",
     "id": "runraceusa",
     "ref": "texas-double-tx",
     "url": "https://runsignup.com/Race/TX/Dallas/TexasDouble?aflt_token=mBX3jPRzwidCz6YqBWNr5yajv4IQmFEf"
@@ -48,6 +48,6 @@
     "runraceusa"
   ],
   "type": "road",
-  "updatedAt": "2026-09-13T22:23:08.200Z",
+  "updatedAt": "2026-12-20T17:47:13.967Z",
   "website": "https://runsignup.com/Race/TX/Dallas/TexasDouble?aflt_token=mBX3jPRzwidCz6YqBWNr5yajv4IQmFEf"
 }

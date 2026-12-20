@@ -1,0 +1,51 @@
+{
+  "content": {
+    "en": {
+      "description": "APRIL FOOLS' Marathon & 5.5K is a road race. Location: Spring Arbor, United States. Date: Saturday, 3 April 2027. Distances: 5 km. Entry fee: check with the organiser. The start location is marked on the map below.",
+      "summary": "Road race — Spring Arbor, United States, Saturday, 3 April 2027"
+    },
+    "pl": {
+      "description": "APRIL FOOLS' Marathon & 5.5K to bieg uliczny. Lokalizacja: Spring Arbor, Stany Zjednoczone. Termin: sobota, 3 kwietnia 2027. Dystanse: 5 km. Opłata startowa: sprawdź na stronie organizatora. Miejsce startu zaznaczone na mapie poniżej.",
+      "summary": "Bieg uliczny — Spring Arbor, Stany Zjednoczone, sobota, 3 kwietnia 2027"
+    }
+  },
+  "createdAt": "2026-12-20T17:47:13.967Z",
+  "date": "2027-04-03",
+  "dateStatus": "confirmed",
+  "distances": [
+    "5 km"
+  ],
+  "endDate": null,
+  "featured": false,
+  "fees": [],
+  "links": [],
+  "location": {
+    "city": "Spring Arbor",
+    "country": "United States",
+    "countryCode": "US",
+    "region": "MI"
+  },
+  "manual": false,
+  "name": "APRIL FOOLS' Marathon & 5.5K",
+  "registrationUrl": "https://runsignup.com/Race/MI/SpringArbor/AprilFoolsMarathons?aflt_token=mBX3jPRzwidCz6YqBWNr5yajv4IQmFEf",
+  "slug": "april-fools-marathon-5-5k-us",
+  "source": {
+    "fetchedAt": "2026-12-20T17:47:23.422Z",
+    "id": "runraceusa",
+    "ref": "april-fools-marathon-5-5k-mi",
+    "url": "https://runsignup.com/Race/MI/SpringArbor/AprilFoolsMarathons?aflt_token=mBX3jPRzwidCz6YqBWNr5yajv4IQmFEf"
+  },
+  "start": {
+    "lat": 42.21,
+    "lon": -84.55,
+    "name": null,
+    "precision": "exact"
+  },
+  "tags": [
+    "road",
+    "runraceusa"
+  ],
+  "type": "road",
+  "updatedAt": "2026-12-20T17:47:13.967Z",
+  "website": "https://runsignup.com/Race/MI/SpringArbor/AprilFoolsMarathons?aflt_token=mBX3jPRzwidCz6YqBWNr5yajv4IQmFEf"
+}

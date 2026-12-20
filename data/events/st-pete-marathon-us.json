@@ -1,0 +1,51 @@
+{
+  "content": {
+    "en": {
+      "description": "St. Pete Marathon is a road race. Location: St. Petersburg, United States. Date: Sunday, 19 December 2027. Distances: 42.2 km. Entry fee: check with the organiser. The map below shows the host town; check the organiser for the exact start line.",
+      "summary": "Road race — St. Petersburg, United States, Sunday, 19 December 2027"
+    },
+    "pl": {
+      "description": "St. Pete Marathon to bieg uliczny. Lokalizacja: St. Petersburg, Stany Zjednoczone. Termin: niedziela, 19 grudnia 2027. Dystanse: 42.2 km. Opłata startowa: sprawdź na stronie organizatora. Mapa poniżej pokazuje miejscowość — dokładnego miejsca startu szukaj u organizatora.",
+      "summary": "Bieg uliczny — St. Petersburg, Stany Zjednoczone, niedziela, 19 grudnia 2027"
+    }
+  },
+  "createdAt": "2026-12-20T17:47:13.967Z",
+  "date": "2027-12-19",
+  "dateStatus": "confirmed",
+  "distances": [
+    "42.2 km"
+  ],
+  "endDate": null,
+  "featured": false,
+  "fees": [],
+  "links": [],
+  "location": {
+    "city": "St. Petersburg",
+    "country": "United States",
+    "countryCode": "US",
+    "region": "FL"
+  },
+  "manual": false,
+  "name": "St. Pete Marathon",
+  "registrationUrl": "https://raceroster.com/events/2027/122472/st-pete-marathon",
+  "slug": "st-pete-marathon-us",
+  "source": {
+    "fetchedAt": "2026-12-20T17:47:23.422Z",
+    "id": "runraceusa",
+    "ref": "st-pete-marathon-fl",
+    "url": "https://raceroster.com/events/2027/122472/st-pete-marathon"
+  },
+  "start": {
+    "lat": 27.8176,
+    "lon": -82.6776,
+    "name": null,
+    "precision": "city"
+  },
+  "tags": [
+    "road",
+    "runraceusa"
+  ],
+  "type": "road",
+  "updatedAt": "2026-12-20T17:47:13.967Z",
+  "website": "https://raceroster.com/events/2027/122472/st-pete-marathon"
+}
