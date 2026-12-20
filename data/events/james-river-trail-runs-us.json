@@ -1,0 +1,58 @@
+{
+  "content": {
+    "en": {
+      "description": "James River Trail Runs is a ultramarathon. Location: Gladstone, United States. Date: Saturday, 10 April 2027. Distances: 80.5 km, 50 Mile Relay, 50 km, 50K Hiker, 50K 3 Person Relay, 10 Mile Hiker, 16.1 km, 10 Mile Nigh. Entry fee: check with the organiser. The start location is marked on the map below.",
+      "summary": "Ultramarathon — Gladstone, United States, Saturday, 10 April 2027"
+    },
+    "pl": {
+      "description": "James River Trail Runs to ultramaraton. Lokalizacja: Gladstone, Stany Zjednoczone. Termin: sobota, 10 kwietnia 2027. Dystanse: 80.5 km, 50 Mile Relay, 50 km, 50K Hiker, 50K 3 Person Relay, 10 Mile Hiker, 16.1 km, 10 Mile Nigh. Opłata startowa: sprawdź na stronie organizatora. Miejsce startu zaznaczone na mapie poniżej.",
+      "summary": "Ultramaraton — Gladstone, Stany Zjednoczone, sobota, 10 kwietnia 2027"
+    }
+  },
+  "createdAt": "2026-12-20T12:37:03.828Z",
+  "date": "2027-04-10",
+  "dateStatus": "confirmed",
+  "distances": [
+    "80.5 km",
+    "50 Mile Relay",
+    "50 km",
+    "50K Hiker",
+    "50K 3 Person Relay",
+    "10 Mile Hiker",
+    "16.1 km",
+    "10 Mile Nigh"
+  ],
+  "endDate": null,
+  "featured": false,
+  "fees": [],
+  "links": [],
+  "location": {
+    "city": "Gladstone",
+    "country": "United States",
+    "countryCode": "US",
+    "region": "VA"
+  },
+  "manual": false,
+  "name": "James River Trail Runs",
+  "registrationUrl": "https://ultrasignup.com/register.aspx?did=67050",
+  "slug": "james-river-trail-runs-us",
+  "source": {
+    "fetchedAt": "2026-12-20T12:37:11.674Z",
+    "id": "ultrasignup",
+    "ref": "14928",
+    "url": "https://ultrasignup.com/register.aspx?did=67050"
+  },
+  "start": {
+    "lat": 37.6305,
+    "lon": -78.8139,
+    "name": null,
+    "precision": "exact"
+  },
+  "tags": [
+    "ultra",
+    "ultrasignup"
+  ],
+  "type": "ultra",
+  "updatedAt": "2026-12-20T12:37:03.828Z",
+  "website": "http://virginiaadventures.com"
+}

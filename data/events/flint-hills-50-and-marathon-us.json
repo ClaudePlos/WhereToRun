@@ -13,7 +13,7 @@
   "date": "2027-04-10",
   "dateStatus": "confirmed",
   "distances": [
-    "u50m",
+    "80.5 km",
     "42.2 km"
   ],
   "endDate": null,
@@ -28,25 +28,25 @@
   },
   "manual": false,
   "name": "Flint Hills 50 and Marathon",
-  "registrationUrl": "https://ultrasignup.com/register.aspx?eid=6098",
+  "registrationUrl": "https://ultrasignup.com/register.aspx?did=69548",
   "slug": "flint-hills-50-and-marathon-us",
   "source": {
-    "fetchedAt": "2026-10-25T11:44:45.224Z",
-    "id": "runraceusa",
-    "ref": "flint-hills-50-and-marathon-ks",
-    "url": "https://ultrasignup.com/register.aspx?eid=6098"
+    "fetchedAt": "2026-12-20T12:37:11.674Z",
+    "id": "ultrasignup",
+    "ref": "6098",
+    "url": "https://ultrasignup.com/register.aspx?did=69548"
   },
   "start": {
-    "lat": 39.2,
-    "lon": -96.51,
+    "lat": 39.1995,
+    "lon": -96.5113,
     "name": null,
     "precision": "exact"
   },
   "tags": [
-    "road",
-    "runraceusa"
+    "ultra",
+    "ultrasignup"
   ],
-  "type": "road",
-  "updatedAt": "2026-10-25T11:44:35.473Z",
-  "website": "https://ultrasignup.com/register.aspx?eid=6098"
+  "type": "ultra",
+  "updatedAt": "2026-12-20T12:37:03.828Z",
+  "website": "https://chrissydolezal.wixsite.com/my-site-1/"
 }
