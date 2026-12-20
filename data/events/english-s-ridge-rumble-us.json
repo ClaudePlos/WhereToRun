@@ -1,0 +1,53 @@
+{
+  "content": {
+    "en": {
+      "description": "English's Ridge Rumble is a ultramarathon. Location: Fayetteville, United States. Date: Saturday, 10 April 2027. Distances: 50 km, 32.2 km, 16.1 km. Entry fee: check with the organiser. The start location is marked on the map below.",
+      "summary": "Ultramarathon — Fayetteville, United States, Saturday, 10 April 2027"
+    },
+    "pl": {
+      "description": "English's Ridge Rumble to ultramaraton. Lokalizacja: Fayetteville, Stany Zjednoczone. Termin: sobota, 10 kwietnia 2027. Dystanse: 50 km, 32.2 km, 16.1 km. Opłata startowa: sprawdź na stronie organizatora. Miejsce startu zaznaczone na mapie poniżej.",
+      "summary": "Ultramaraton — Fayetteville, Stany Zjednoczone, sobota, 10 kwietnia 2027"
+    }
+  },
+  "createdAt": "2026-12-20T23:29:05.459Z",
+  "date": "2027-04-10",
+  "dateStatus": "confirmed",
+  "distances": [
+    "50 km",
+    "32.2 km",
+    "16.1 km"
+  ],
+  "endDate": null,
+  "featured": false,
+  "fees": [],
+  "links": [],
+  "location": {
+    "city": "Fayetteville",
+    "country": "United States",
+    "countryCode": "US",
+    "region": "NY"
+  },
+  "manual": false,
+  "name": "English's Ridge Rumble",
+  "registrationUrl": "https://ultrasignup.com/register.aspx?did=66471",
+  "slug": "english-s-ridge-rumble-us",
+  "source": {
+    "fetchedAt": "2026-12-20T23:29:11.899Z",
+    "id": "ultrasignup",
+    "ref": "8277",
+    "url": "https://ultrasignup.com/register.aspx?did=66471"
+  },
+  "start": {
+    "lat": 43.0582,
+    "lon": -75.9714,
+    "name": null,
+    "precision": "exact"
+  },
+  "tags": [
+    "ultra",
+    "ultrasignup"
+  ],
+  "type": "ultra",
+  "updatedAt": "2026-12-20T23:29:05.459Z",
+  "website": "https://www.reluctantrunnerracing.com/general-6"
+}

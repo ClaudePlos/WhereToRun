@@ -13,9 +13,10 @@
   "date": "2027-04-10",
   "dateStatus": "confirmed",
   "distances": [
-    "u50k",
+    "50 km",
     "42.2 km",
-    "21.1 km",
+    "1",
+    "2 Marathon",
     "10 km",
     "5 km"
   ],
@@ -31,25 +32,25 @@
   },
   "manual": false,
   "name": "Gulf Coast Grind",
-  "registrationUrl": "https://runsignup.com/Race/TX/SurfsideBeach/GulfCoastGrind?aflt_token=mBX3jPRzwidCz6YqBWNr5yajv4IQmFEf",
+  "registrationUrl": "https://ultrasignup.com/register.aspx?did=68554",
   "slug": "gulf-coast-grind-us",
   "source": {
-    "fetchedAt": "2026-11-03T14:27:48.107Z",
-    "id": "runraceusa",
-    "ref": "gulf-coast-grind-tx",
-    "url": "https://runsignup.com/Race/TX/SurfsideBeach/GulfCoastGrind?aflt_token=mBX3jPRzwidCz6YqBWNr5yajv4IQmFEf"
+    "fetchedAt": "2026-12-20T23:29:11.899Z",
+    "id": "ultrasignup",
+    "ref": "7921",
+    "url": "https://ultrasignup.com/register.aspx?did=68554"
   },
   "start": {
-    "lat": 29.04,
-    "lon": -95.34,
+    "lat": 28.9886,
+    "lon": -95.2401,
     "name": null,
     "precision": "exact"
   },
   "tags": [
-    "road",
-    "runraceusa"
+    "ultra",
+    "ultrasignup"
   ],
-  "type": "road",
-  "updatedAt": "2026-11-03T14:27:40.266Z",
-  "website": "https://runsignup.com/Race/TX/SurfsideBeach/GulfCoastGrind?aflt_token=mBX3jPRzwidCz6YqBWNr5yajv4IQmFEf"
+  "type": "ultra",
+  "updatedAt": "2026-12-20T23:29:05.459Z",
+  "website": "https://www.riseracingco.com/gulf-coast-grind"
 }
