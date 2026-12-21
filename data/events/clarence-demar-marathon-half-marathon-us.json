@@ -1,0 +1,52 @@
+{
+  "content": {
+    "en": {
+      "description": "Clarence DeMar Marathon & Half Marathon is a road race. Location: Keene, United States. Date: Sunday, 26 September 2027. Distances: 42.2 km, 21.1 km. Entry fee: check with the organiser. The map below shows the host town; check the organiser for the exact start line.",
+      "summary": "Road race — Keene, United States, Sunday, 26 September 2027"
+    },
+    "pl": {
+      "description": "Clarence DeMar Marathon & Half Marathon to bieg uliczny. Lokalizacja: Keene, Stany Zjednoczone. Termin: niedziela, 26 września 2027. Dystanse: 42.2 km, 21.1 km. Opłata startowa: sprawdź na stronie organizatora. Mapa poniżej pokazuje miejscowość — dokładnego miejsca startu szukaj u organizatora.",
+      "summary": "Bieg uliczny — Keene, Stany Zjednoczone, niedziela, 26 września 2027"
+    }
+  },
+  "createdAt": "2026-12-21T15:46:29.066Z",
+  "date": "2027-09-26",
+  "dateStatus": "confirmed",
+  "distances": [
+    "42.2 km",
+    "21.1 km"
+  ],
+  "endDate": null,
+  "featured": false,
+  "fees": [],
+  "links": [],
+  "location": {
+    "city": "Keene",
+    "country": "United States",
+    "countryCode": "US",
+    "region": "NH"
+  },
+  "manual": false,
+  "name": "Clarence DeMar Marathon & Half Marathon",
+  "registrationUrl": "https://clarencedemar.com/",
+  "slug": "clarence-demar-marathon-half-marathon-us",
+  "source": {
+    "fetchedAt": "2026-12-21T15:46:38.879Z",
+    "id": "runraceusa",
+    "ref": "clarence-demar-marathon-half-marathon-nh",
+    "url": "https://clarencedemar.com/"
+  },
+  "start": {
+    "lat": 42.9627,
+    "lon": -72.2955,
+    "name": null,
+    "precision": "city"
+  },
+  "tags": [
+    "road",
+    "runraceusa"
+  ],
+  "type": "road",
+  "updatedAt": "2026-12-21T15:46:29.066Z",
+  "website": "https://clarencedemar.com/"
+}

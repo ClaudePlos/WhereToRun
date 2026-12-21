@@ -13,12 +13,12 @@
   "date": "2027-04-10",
   "dateStatus": "confirmed",
   "distances": [
-    "u50k",
-    "42.2 km",
-    "21.1 km",
-    "10 km",
-    "5 km",
-    "1.6 km"
+    "50 km",
+    "50k Virtual",
+    "50k Relay-6 person",
+    "50k Relay-5 person",
+    "50k Relay-4 person",
+    "50k Relay-3 person"
   ],
   "endDate": null,
   "featured": false,
@@ -31,26 +31,26 @@
     "region": "NV"
   },
   "manual": false,
-  "name": "Déjà Vu",
-  "registrationUrl": "https://runsignup.com/Race/NV/LasVegas/dejavu?aflt_token=mBX3jPRzwidCz6YqBWNr5yajv4IQmFEf",
+  "name": "Deja Vu",
+  "registrationUrl": "https://ultrasignup.com/register.aspx?did=68330",
   "slug": "deja-vu-us",
   "source": {
-    "fetchedAt": "2026-12-09T21:21:06.691Z",
-    "id": "runraceusa",
-    "ref": "d-j-vu-nv",
-    "url": "https://runsignup.com/Race/NV/LasVegas/dejavu?aflt_token=mBX3jPRzwidCz6YqBWNr5yajv4IQmFEf"
+    "fetchedAt": "2026-12-21T15:46:37.839Z",
+    "id": "ultrasignup",
+    "ref": "5347",
+    "url": "https://ultrasignup.com/register.aspx?did=68330"
   },
   "start": {
-    "lat": 36,
-    "lon": -115.29,
+    "lat": 36.004,
+    "lon": -115.268,
     "name": null,
     "precision": "exact"
   },
   "tags": [
-    "road",
-    "runraceusa"
+    "ultra",
+    "ultrasignup"
   ],
-  "type": "road",
-  "updatedAt": "2026-12-09T21:20:58.159Z",
-  "website": "https://runsignup.com/Race/NV/LasVegas/dejavu?aflt_token=mBX3jPRzwidCz6YqBWNr5yajv4IQmFEf"
+  "type": "ultra",
+  "updatedAt": "2026-12-21T15:46:29.066Z",
+  "website": "http://www.tripledareruns.com/events/"
 }

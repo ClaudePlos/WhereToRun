@@ -1,7 +1,7 @@
 {
-  "added": 1,
+  "added": 2,
   "dryRun": false,
-  "eventCount": 3458,
+  "eventCount": 3460,
   "geocoding": {
     "capped": 0,
     "errors": 0,
@@ -9,7 +9,7 @@
     "lookups": 0,
     "misses": 0
   },
-  "lastRun": "2026-12-20T23:29:05.459Z",
+  "lastRun": "2026-12-21T15:46:29.066Z",
   "skipped": 6,
   "sources": {
     "ai-discovery": {
@@ -26,7 +26,7 @@
     },
     "runraceusa": {
       "error": null,
-      "fetched": 1417
+      "fetched": 1419
     },
     "runsignup": {
       "error": null,
@@ -34,13 +34,13 @@
     },
     "ultrasignup": {
       "error": null,
-      "fetched": 330
+      "fetched": 332
     },
     "wikidata": {
-      "error": "Wikidata SPARQL returned 500 Internal Server Error",
+      "error": "Wikidata SPARQL returned 403 Suspected cause of WDQS instability; will reenable access shortly if WDQS service does not recover. (269d488)",
       "fetched": 0
     }
   },
   "unchanged": 1693,
-  "updated": 62
+  "updated": 65
 }
