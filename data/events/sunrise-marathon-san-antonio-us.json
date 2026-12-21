@@ -10,7 +10,7 @@
     }
   },
   "createdAt": "2026-11-19T15:53:02.879Z",
-  "date": "2027-06-12",
+  "date": "2027-07-24",
   "dateStatus": "confirmed",
   "distances": [
     "5 km",
@@ -30,17 +30,17 @@
   },
   "manual": false,
   "name": "Sunrise Marathon SAN ANTONIO",
-  "registrationUrl": "https://runsignup.com/Race/TX/SanAntonio/SunriseMarathonSANANTONIO612?aflt_token=mBX3jPRzwidCz6YqBWNr5yajv4IQmFEf",
+  "registrationUrl": "https://runsignup.com/Race/TX/SanAntonio/SunriseMarathonSANANTONIO724?aflt_token=mBX3jPRzwidCz6YqBWNr5yajv4IQmFEf",
   "slug": "sunrise-marathon-san-antonio-us",
   "source": {
-    "fetchedAt": "2026-12-21T15:46:38.879Z",
+    "fetchedAt": "2026-12-21T21:40:39.227Z",
     "id": "runraceusa",
     "ref": "sunrise-marathon-san-antonio-tx",
-    "url": "https://runsignup.com/Race/TX/SanAntonio/SunriseMarathonSANANTONIO612?aflt_token=mBX3jPRzwidCz6YqBWNr5yajv4IQmFEf"
+    "url": "https://runsignup.com/Race/TX/SanAntonio/SunriseMarathonSANANTONIO724?aflt_token=mBX3jPRzwidCz6YqBWNr5yajv4IQmFEf"
   },
   "start": {
-    "lat": 29.44,
-    "lon": -98.49,
+    "lat": 29.54,
+    "lon": -98.42,
     "name": null,
     "precision": "exact"
   },
@@ -49,6 +49,6 @@
     "runraceusa"
   ],
   "type": "road",
-  "updatedAt": "2026-12-21T15:46:29.066Z",
-  "website": "https://runsignup.com/Race/TX/SanAntonio/SunriseMarathonSANANTONIO612?aflt_token=mBX3jPRzwidCz6YqBWNr5yajv4IQmFEf"
+  "updatedAt": "2026-12-21T21:40:33.091Z",
+  "website": "https://runsignup.com/Race/TX/SanAntonio/SunriseMarathonSANANTONIO724?aflt_token=mBX3jPRzwidCz6YqBWNr5yajv4IQmFEf"
 }

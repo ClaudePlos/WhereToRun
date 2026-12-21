@@ -13,13 +13,13 @@
   "date": "2027-04-10",
   "dateStatus": "confirmed",
   "distances": [
-    "u50m",
-    "u50k",
+    "80.5 km",
+    "50 km",
     "42.2 km",
     "21.1 km",
-    "10 km",
-    "5 km",
-    "1.6 km"
+    "9.7 km",
+    "5k Run Walk",
+    "Kids 1 Mile Fun Run"
   ],
   "endDate": null,
   "featured": false,
@@ -33,25 +33,25 @@
   },
   "manual": false,
   "name": "Snaketail 50",
-  "registrationUrl": "https://ultrasignup.com/register.aspx?eid=17177",
+  "registrationUrl": "https://ultrasignup.com/register.aspx?did=70772",
   "slug": "snaketail-50-us",
   "source": {
-    "fetchedAt": "2026-12-18T13:00:15.981Z",
-    "id": "runraceusa",
-    "ref": "snaketail-50-tn",
-    "url": "https://ultrasignup.com/register.aspx?eid=17177"
+    "fetchedAt": "2026-12-21T21:40:38.747Z",
+    "id": "ultrasignup",
+    "ref": "17177",
+    "url": "https://ultrasignup.com/register.aspx?did=70772"
   },
   "start": {
-    "lat": 35.47,
-    "lon": -87.32,
+    "lat": 35.4714,
+    "lon": -87.3209,
     "name": null,
     "precision": "exact"
   },
   "tags": [
-    "road",
-    "runraceusa"
+    "ultra",
+    "ultrasignup"
   ],
-  "type": "road",
-  "updatedAt": "2026-12-18T13:00:07.547Z",
-  "website": "https://ultrasignup.com/register.aspx?eid=17177"
+  "type": "ultra",
+  "updatedAt": "2026-12-21T21:40:33.091Z",
+  "website": "http://www.bmfjevents.com"
 }

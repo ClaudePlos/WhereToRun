@@ -1,5 +1,5 @@
 {
-  "added": 2,
+  "added": 0,
   "dryRun": false,
   "eventCount": 3460,
   "geocoding": {
@@ -9,7 +9,7 @@
     "lookups": 0,
     "misses": 0
   },
-  "lastRun": "2026-12-21T15:46:29.066Z",
+  "lastRun": "2026-12-21T21:40:33.091Z",
   "skipped": 6,
   "sources": {
     "ai-discovery": {
@@ -34,13 +34,13 @@
     },
     "ultrasignup": {
       "error": null,
-      "fetched": 332
+      "fetched": 331
     },
     "wikidata": {
-      "error": "Wikidata SPARQL returned 403 Suspected cause of WDQS instability; will reenable access shortly if WDQS service does not recover. (269d488)",
+      "error": "Wikidata SPARQL returned 500 Internal Server Error",
       "fetched": 0
     }
   },
-  "unchanged": 1693,
+  "unchanged": 1694,
   "updated": 65
 }
