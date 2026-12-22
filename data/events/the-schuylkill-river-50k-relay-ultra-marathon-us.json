@@ -1,0 +1,51 @@
+{
+  "content": {
+    "en": {
+      "description": "The Schuylkill River 50k Relay & Ultra Marathon is a ultramarathon. Location: Mont Clare, United States. Date: Saturday, 24 April 2027. Distances: u50k. Entry fee: check with the organiser. The start location is marked on the map below.",
+      "summary": "Ultramarathon — Mont Clare, United States, Saturday, 24 April 2027"
+    },
+    "pl": {
+      "description": "The Schuylkill River 50k Relay & Ultra Marathon to ultramaraton. Lokalizacja: Mont Clare, Stany Zjednoczone. Termin: sobota, 24 kwietnia 2027. Dystanse: u50k. Opłata startowa: sprawdź na stronie organizatora. Miejsce startu zaznaczone na mapie poniżej.",
+      "summary": "Ultramaraton — Mont Clare, Stany Zjednoczone, sobota, 24 kwietnia 2027"
+    }
+  },
+  "createdAt": "2026-12-22T14:20:42.684Z",
+  "date": "2027-04-24",
+  "dateStatus": "confirmed",
+  "distances": [
+    "u50k"
+  ],
+  "endDate": null,
+  "featured": false,
+  "fees": [],
+  "links": [],
+  "location": {
+    "city": "Mont Clare",
+    "country": "United States",
+    "countryCode": "US",
+    "region": "PA"
+  },
+  "manual": false,
+  "name": "The Schuylkill River 50k Relay & Ultra Marathon",
+  "registrationUrl": "https://runsignup.com/Race/PA/MontClare/TheSchuylkillRiver50kRelay?aflt_token=mBX3jPRzwidCz6YqBWNr5yajv4IQmFEf",
+  "slug": "the-schuylkill-river-50k-relay-ultra-marathon-us",
+  "source": {
+    "fetchedAt": "2026-12-22T14:20:50.657Z",
+    "id": "runraceusa",
+    "ref": "the-schuylkill-river-50k-relay-ultra-marathon-pa",
+    "url": "https://runsignup.com/Race/PA/MontClare/TheSchuylkillRiver50kRelay?aflt_token=mBX3jPRzwidCz6YqBWNr5yajv4IQmFEf"
+  },
+  "start": {
+    "lat": 40.14,
+    "lon": -75.5,
+    "name": null,
+    "precision": "exact"
+  },
+  "tags": [
+    "runraceusa",
+    "ultra"
+  ],
+  "type": "ultra",
+  "updatedAt": "2026-12-22T14:20:42.684Z",
+  "website": "https://runsignup.com/Race/PA/MontClare/TheSchuylkillRiver50kRelay?aflt_token=mBX3jPRzwidCz6YqBWNr5yajv4IQmFEf"
+}

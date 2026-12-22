@@ -10,14 +10,13 @@
     }
   },
   "createdAt": "2026-10-28T13:11:12.427Z",
-  "date": "2026-11-07",
+  "date": "2027-11-06",
   "dateStatus": "confirmed",
   "distances": [
-    "u100k",
-    "u50m",
-    "42.2 km",
+    "10 km",
     "21.1 km",
-    "10 km"
+    "42.2 km",
+    "ultra"
   ],
   "endDate": null,
   "featured": false,
@@ -31,13 +30,13 @@
   },
   "manual": false,
   "name": "TARC Stone Cat Trail Festival",
-  "registrationUrl": "https://runsignup.com/Race/MA/Ipswich/TARCStoneCatTrailFestival?aflt_token=mBX3jPRzwidCz6YqBWNr5yajv4IQmFEf",
+  "registrationUrl": "https://www.trailanimals.com/tarcstonecattrailfestival",
   "slug": "tarc-stone-cat-trail-festival-us",
   "source": {
-    "fetchedAt": "2026-10-28T13:11:22.303Z",
+    "fetchedAt": "2026-12-22T14:20:50.657Z",
     "id": "runraceusa",
     "ref": "tarc-stone-cat-trail-festival-ma",
-    "url": "https://runsignup.com/Race/MA/Ipswich/TARCStoneCatTrailFestival?aflt_token=mBX3jPRzwidCz6YqBWNr5yajv4IQmFEf"
+    "url": "https://www.trailanimals.com/tarcstonecattrailfestival"
   },
   "start": {
     "lat": 42.68,
@@ -50,6 +49,6 @@
     "trail"
   ],
   "type": "trail",
-  "updatedAt": "2026-10-28T13:11:12.427Z",
-  "website": "https://runsignup.com/Race/MA/Ipswich/TARCStoneCatTrailFestival?aflt_token=mBX3jPRzwidCz6YqBWNr5yajv4IQmFEf"
+  "updatedAt": "2026-12-22T14:20:42.684Z",
+  "website": "https://www.trailanimals.com/tarcstonecattrailfestival"
 }

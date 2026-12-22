@@ -10,7 +10,7 @@
     }
   },
   "createdAt": "2026-09-13T22:23:08.200Z",
-  "date": "2026-12-19",
+  "date": "2027-12-18",
   "dateStatus": "confirmed",
   "distances": [
     "42.2 km",
@@ -33,7 +33,7 @@
   "registrationUrl": "https://runsignup.com/Race/TX/Irving/IrvingFrostHalf?aflt_token=mBX3jPRzwidCz6YqBWNr5yajv4IQmFEf",
   "slug": "irving-frost-marathon-us",
   "source": {
-    "fetchedAt": "2026-09-13T22:23:17.679Z",
+    "fetchedAt": "2026-12-22T14:20:50.657Z",
     "id": "runraceusa",
     "ref": "irving-frost-marathon-tx",
     "url": "https://runsignup.com/Race/TX/Irving/IrvingFrostHalf?aflt_token=mBX3jPRzwidCz6YqBWNr5yajv4IQmFEf"
@@ -49,6 +49,6 @@
     "runraceusa"
   ],
   "type": "road",
-  "updatedAt": "2026-09-13T22:23:08.200Z",
+  "updatedAt": "2026-12-22T14:20:42.684Z",
   "website": "https://runsignup.com/Race/TX/Irving/IrvingFrostHalf?aflt_token=mBX3jPRzwidCz6YqBWNr5yajv4IQmFEf"
 }

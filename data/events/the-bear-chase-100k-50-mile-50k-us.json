@@ -1,0 +1,51 @@
+{
+  "content": {
+    "en": {
+      "description": "The Bear Chase 100K, 50 Mile & 50K is a road race. Location: Lakewood, United States. Date: Saturday, 2 October 2027. Distances: ultra. Entry fee: check with the organiser. The map below shows the host town; check the organiser for the exact start line.",
+      "summary": "Road race — Lakewood, United States, Saturday, 2 October 2027"
+    },
+    "pl": {
+      "description": "The Bear Chase 100K, 50 Mile & 50K to bieg uliczny. Lokalizacja: Lakewood, Stany Zjednoczone. Termin: sobota, 2 października 2027. Dystanse: ultra. Opłata startowa: sprawdź na stronie organizatora. Mapa poniżej pokazuje miejscowość — dokładnego miejsca startu szukaj u organizatora.",
+      "summary": "Bieg uliczny — Lakewood, Stany Zjednoczone, sobota, 2 października 2027"
+    }
+  },
+  "createdAt": "2026-12-22T14:20:42.684Z",
+  "date": "2027-10-02",
+  "dateStatus": "confirmed",
+  "distances": [
+    "ultra"
+  ],
+  "endDate": null,
+  "featured": false,
+  "fees": [],
+  "links": [],
+  "location": {
+    "city": "Lakewood",
+    "country": "United States",
+    "countryCode": "US",
+    "region": "CO"
+  },
+  "manual": false,
+  "name": "The Bear Chase 100K, 50 Mile & 50K",
+  "registrationUrl": "https://aravaiparunning.com/the-bear-chase-race/",
+  "slug": "the-bear-chase-100k-50-mile-50k-us",
+  "source": {
+    "fetchedAt": "2026-12-22T14:20:50.657Z",
+    "id": "runraceusa",
+    "ref": "the-bear-chase-100k-50-mile-50k-co",
+    "url": "https://aravaiparunning.com/the-bear-chase-race/"
+  },
+  "start": {
+    "lat": 39.7047,
+    "lon": -105.0814,
+    "name": null,
+    "precision": "city"
+  },
+  "tags": [
+    "road",
+    "runraceusa"
+  ],
+  "type": "road",
+  "updatedAt": "2026-12-22T14:20:42.684Z",
+  "website": "https://aravaiparunning.com/the-bear-chase-race/"
+}

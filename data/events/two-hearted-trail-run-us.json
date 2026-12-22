@@ -1,0 +1,53 @@
+{
+  "content": {
+    "en": {
+      "description": "Two Hearted Trail Run is a trail race. Location: Paradise, United States. Date: Saturday, 12 June 2027. Distances: 21.1 km, 42.2 km, ultra. Entry fee: check with the organiser. The start location is marked on the map below.",
+      "summary": "Trail race — Paradise, United States, Saturday, 12 June 2027"
+    },
+    "pl": {
+      "description": "Two Hearted Trail Run to bieg trailowy. Lokalizacja: Paradise, Stany Zjednoczone. Termin: sobota, 12 czerwca 2027. Dystanse: 21.1 km, 42.2 km, ultra. Opłata startowa: sprawdź na stronie organizatora. Miejsce startu zaznaczone na mapie poniżej.",
+      "summary": "Bieg trailowy — Paradise, Stany Zjednoczone, sobota, 12 czerwca 2027"
+    }
+  },
+  "createdAt": "2026-12-22T14:20:42.684Z",
+  "date": "2027-06-12",
+  "dateStatus": "confirmed",
+  "distances": [
+    "21.1 km",
+    "42.2 km",
+    "ultra"
+  ],
+  "endDate": null,
+  "featured": false,
+  "fees": [],
+  "links": [],
+  "location": {
+    "city": "Paradise",
+    "country": "United States",
+    "countryCode": "US",
+    "region": "MI"
+  },
+  "manual": false,
+  "name": "Two Hearted Trail Run",
+  "registrationUrl": "https://aravaiparunning.com/great-lakes-endurance/two-hearted/",
+  "slug": "two-hearted-trail-run-us",
+  "source": {
+    "fetchedAt": "2026-12-22T14:20:50.657Z",
+    "id": "runraceusa",
+    "ref": "two-hearted-trail-run-mi",
+    "url": "https://aravaiparunning.com/great-lakes-endurance/two-hearted/"
+  },
+  "start": {
+    "lat": 46.6,
+    "lon": -85.1,
+    "name": null,
+    "precision": "exact"
+  },
+  "tags": [
+    "runraceusa",
+    "trail"
+  ],
+  "type": "trail",
+  "updatedAt": "2026-12-22T14:20:42.684Z",
+  "website": "https://aravaiparunning.com/great-lakes-endurance/two-hearted/"
+}

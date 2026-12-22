@@ -1,0 +1,53 @@
+{
+  "content": {
+    "en": {
+      "description": "Omaha Marathon 2027 is a road race. Location: Omaha, United States. Date: Sunday, 26 September 2027. Distances: 42.2 km, 21.1 km, 5 km. Entry fee: check with the organiser. The map below shows the host town; check the organiser for the exact start line.",
+      "summary": "Road race — Omaha, United States, Sunday, 26 September 2027"
+    },
+    "pl": {
+      "description": "Omaha Marathon 2027 to bieg uliczny. Lokalizacja: Omaha, Stany Zjednoczone. Termin: niedziela, 26 września 2027. Dystanse: 42.2 km, 21.1 km, 5 km. Opłata startowa: sprawdź na stronie organizatora. Mapa poniżej pokazuje miejscowość — dokładnego miejsca startu szukaj u organizatora.",
+      "summary": "Bieg uliczny — Omaha, Stany Zjednoczone, niedziela, 26 września 2027"
+    }
+  },
+  "createdAt": "2026-12-22T14:20:42.684Z",
+  "date": "2027-09-26",
+  "dateStatus": "confirmed",
+  "distances": [
+    "42.2 km",
+    "21.1 km",
+    "5 km"
+  ],
+  "endDate": null,
+  "featured": false,
+  "fees": [],
+  "links": [],
+  "location": {
+    "city": "Omaha",
+    "country": "United States",
+    "countryCode": "US",
+    "region": "NE"
+  },
+  "manual": false,
+  "name": "Omaha Marathon 2027",
+  "registrationUrl": "https://raceroster.com/events/2027/165999/omaha-marathon-2027",
+  "slug": "omaha-marathon-2027-us",
+  "source": {
+    "fetchedAt": "2026-12-22T14:20:50.657Z",
+    "id": "runraceusa",
+    "ref": "omaha-marathon-2027-ne",
+    "url": "https://raceroster.com/events/2027/165999/omaha-marathon-2027"
+  },
+  "start": {
+    "lat": 41.2647,
+    "lon": -95.9639,
+    "name": null,
+    "precision": "city"
+  },
+  "tags": [
+    "road",
+    "runraceusa"
+  ],
+  "type": "road",
+  "updatedAt": "2026-12-22T14:20:42.684Z",
+  "website": "https://raceroster.com/events/2027/165999/omaha-marathon-2027"
+}

@@ -10,36 +10,36 @@
     }
   },
   "createdAt": "2026-09-09T11:33:01.537Z",
-  "date": "2026-10-17",
+  "date": "2027-10-16",
   "dateStatus": "confirmed",
   "distances": [
-    "u100m",
-    "u50m",
-    "42.2 km"
+    "21.1 km",
+    "42.2 km",
+    "ultra"
   ],
   "endDate": null,
   "featured": false,
   "fees": [],
   "links": [],
   "location": {
-    "city": "Healdsburg",
+    "city": "Geyserville",
     "country": "United States",
     "countryCode": "US",
     "region": "CA"
   },
   "manual": false,
   "name": "Sonoma Fall Classic",
-  "registrationUrl": "https://ultrasignup.com/register.aspx?eid=157",
+  "registrationUrl": "https://aravaiparunning.com/california-races/sonoma/",
   "slug": "sonoma-fall-classic-us",
   "source": {
-    "fetchedAt": "2026-09-09T11:33:09.746Z",
+    "fetchedAt": "2026-12-22T14:20:50.657Z",
     "id": "runraceusa",
     "ref": "sonoma-fall-classic-ca",
-    "url": "https://ultrasignup.com/register.aspx?eid=157"
+    "url": "https://aravaiparunning.com/california-races/sonoma/"
   },
   "start": {
-    "lat": 38.71,
-    "lon": -123.01,
+    "lat": 38.72,
+    "lon": -122.88,
     "name": null,
     "precision": "exact"
   },
@@ -48,6 +48,6 @@
     "runraceusa"
   ],
   "type": "road",
-  "updatedAt": "2026-09-09T11:33:01.537Z",
-  "website": "https://ultrasignup.com/register.aspx?eid=157"
+  "updatedAt": "2026-12-22T14:20:42.684Z",
+  "website": "https://aravaiparunning.com/california-races/sonoma/"
 }

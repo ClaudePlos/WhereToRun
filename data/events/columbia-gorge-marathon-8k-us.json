@@ -1,0 +1,51 @@
+{
+  "content": {
+    "en": {
+      "description": "Columbia Gorge Marathon 8K is a road race. Location: Hood River, United States. Date: Saturday, 16 October 2027. Distances: 42.2 km. Entry fee: check with the organiser. The map below shows the host town; check the organiser for the exact start line.",
+      "summary": "Road race — Hood River, United States, Saturday, 16 October 2027"
+    },
+    "pl": {
+      "description": "Columbia Gorge Marathon 8K to bieg uliczny. Lokalizacja: Hood River, Stany Zjednoczone. Termin: sobota, 16 października 2027. Dystanse: 42.2 km. Opłata startowa: sprawdź na stronie organizatora. Mapa poniżej pokazuje miejscowość — dokładnego miejsca startu szukaj u organizatora.",
+      "summary": "Bieg uliczny — Hood River, Stany Zjednoczone, sobota, 16 października 2027"
+    }
+  },
+  "createdAt": "2026-12-22T14:20:42.684Z",
+  "date": "2027-10-16",
+  "dateStatus": "confirmed",
+  "distances": [
+    "42.2 km"
+  ],
+  "endDate": null,
+  "featured": false,
+  "fees": [],
+  "links": [],
+  "location": {
+    "city": "Hood River",
+    "country": "United States",
+    "countryCode": "US",
+    "region": "OR"
+  },
+  "manual": false,
+  "name": "Columbia Gorge Marathon 8K",
+  "registrationUrl": "https://www.columbiagorgemarathon.com/race-details",
+  "slug": "columbia-gorge-marathon-8k-us",
+  "source": {
+    "fetchedAt": "2026-12-22T14:20:50.657Z",
+    "id": "runraceusa",
+    "ref": "columbia-gorge-marathon-8k-or",
+    "url": "https://www.columbiagorgemarathon.com/race-details"
+  },
+  "start": {
+    "lat": 45.6711,
+    "lon": -121.5391,
+    "name": null,
+    "precision": "city"
+  },
+  "tags": [
+    "road",
+    "runraceusa"
+  ],
+  "type": "road",
+  "updatedAt": "2026-12-22T14:20:42.684Z",
+  "website": "https://www.columbiagorgemarathon.com/race-details"
+}

@@ -10,13 +10,13 @@
     }
   },
   "createdAt": "2026-09-06T16:17:46.960Z",
-  "date": "2026-09-19",
+  "date": "2027-09-04",
   "dateStatus": "confirmed",
   "distances": [
-    "42.2 km",
-    "21.1 km",
+    "5 km",
     "10 km",
-    "5 km"
+    "21.1 km",
+    "42.2 km"
   ],
   "endDate": null,
   "featured": false,
@@ -30,17 +30,17 @@
   },
   "manual": false,
   "name": "Devil After Dark",
-  "registrationUrl": "https://runsignup.com/Race/NV/LasVegas/DevilAfterDark?aflt_token=mBX3jPRzwidCz6YqBWNr5yajv4IQmFEf",
+  "registrationUrl": "https://aravaiparunning.com/devil-after-dark/",
   "slug": "devil-after-dark-us",
   "source": {
-    "fetchedAt": "2026-09-06T16:17:56.432Z",
+    "fetchedAt": "2026-12-22T14:20:50.657Z",
     "id": "runraceusa",
     "ref": "devil-after-dark-nv",
-    "url": "https://runsignup.com/Race/NV/LasVegas/DevilAfterDark?aflt_token=mBX3jPRzwidCz6YqBWNr5yajv4IQmFEf"
+    "url": "https://aravaiparunning.com/devil-after-dark/"
   },
   "start": {
-    "lat": 36.43,
-    "lon": -115.48,
+    "lat": 36,
+    "lon": -115.36,
     "name": null,
     "precision": "exact"
   },
@@ -49,6 +49,6 @@
     "runraceusa"
   ],
   "type": "road",
-  "updatedAt": "2026-09-06T16:17:46.960Z",
-  "website": "https://runsignup.com/Race/NV/LasVegas/DevilAfterDark?aflt_token=mBX3jPRzwidCz6YqBWNr5yajv4IQmFEf"
+  "updatedAt": "2026-12-22T14:20:42.684Z",
+  "website": "https://aravaiparunning.com/devil-after-dark/"
 }

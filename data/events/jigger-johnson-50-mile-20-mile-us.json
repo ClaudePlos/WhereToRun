@@ -1,0 +1,51 @@
+{
+  "content": {
+    "en": {
+      "description": "Jigger Johnson 50 Mile & 20 Mile is a road race. Location: Waterville Valley, United States. Date: Saturday, 14 August 2027. Distances: ultra. Entry fee: check with the organiser. The start location is marked on the map below.",
+      "summary": "Road race — Waterville Valley, United States, Saturday, 14 August 2027"
+    },
+    "pl": {
+      "description": "Jigger Johnson 50 Mile & 20 Mile to bieg uliczny. Lokalizacja: Waterville Valley, Stany Zjednoczone. Termin: sobota, 14 sierpnia 2027. Dystanse: ultra. Opłata startowa: sprawdź na stronie organizatora. Miejsce startu zaznaczone na mapie poniżej.",
+      "summary": "Bieg uliczny — Waterville Valley, Stany Zjednoczone, sobota, 14 sierpnia 2027"
+    }
+  },
+  "createdAt": "2026-12-22T14:20:42.684Z",
+  "date": "2027-08-14",
+  "dateStatus": "confirmed",
+  "distances": [
+    "ultra"
+  ],
+  "endDate": null,
+  "featured": false,
+  "fees": [],
+  "links": [],
+  "location": {
+    "city": "Waterville Valley",
+    "country": "United States",
+    "countryCode": "US",
+    "region": "NH"
+  },
+  "manual": false,
+  "name": "Jigger Johnson 50 Mile & 20 Mile",
+  "registrationUrl": "https://aravaiparunning.com/white-mountain-endurance/jigger/",
+  "slug": "jigger-johnson-50-mile-20-mile-us",
+  "source": {
+    "fetchedAt": "2026-12-22T14:20:50.657Z",
+    "id": "runraceusa",
+    "ref": "jigger-johnson-50-mile-20-mile-nh",
+    "url": "https://aravaiparunning.com/white-mountain-endurance/jigger/"
+  },
+  "start": {
+    "lat": 43.95,
+    "lon": -71.5,
+    "name": null,
+    "precision": "exact"
+  },
+  "tags": [
+    "road",
+    "runraceusa"
+  ],
+  "type": "road",
+  "updatedAt": "2026-12-22T14:20:42.684Z",
+  "website": "https://aravaiparunning.com/white-mountain-endurance/jigger/"
+}

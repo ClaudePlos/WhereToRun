@@ -1,0 +1,53 @@
+{
+  "content": {
+    "en": {
+      "description": "Aspen Backcountry is a road race. Location: Aspen, United States. Date: Saturday, 31 July 2027. Distances: 21.1 km, 42.2 km, ultra. Entry fee: check with the organiser. The start location is marked on the map below.",
+      "summary": "Road race — Aspen, United States, Saturday, 31 July 2027"
+    },
+    "pl": {
+      "description": "Aspen Backcountry to bieg uliczny. Lokalizacja: Aspen, Stany Zjednoczone. Termin: sobota, 31 lipca 2027. Dystanse: 21.1 km, 42.2 km, ultra. Opłata startowa: sprawdź na stronie organizatora. Miejsce startu zaznaczone na mapie poniżej.",
+      "summary": "Bieg uliczny — Aspen, Stany Zjednoczone, sobota, 31 lipca 2027"
+    }
+  },
+  "createdAt": "2026-12-22T14:20:42.684Z",
+  "date": "2027-07-31",
+  "dateStatus": "confirmed",
+  "distances": [
+    "21.1 km",
+    "42.2 km",
+    "ultra"
+  ],
+  "endDate": null,
+  "featured": false,
+  "fees": [],
+  "links": [],
+  "location": {
+    "city": "Aspen",
+    "country": "United States",
+    "countryCode": "US",
+    "region": "CO"
+  },
+  "manual": false,
+  "name": "Aspen Backcountry",
+  "registrationUrl": "https://aravaiparunning.com/colorado/aspen-backcountry/",
+  "slug": "aspen-backcountry-us",
+  "source": {
+    "fetchedAt": "2026-12-22T14:20:50.657Z",
+    "id": "runraceusa",
+    "ref": "aspen-backcountry-co",
+    "url": "https://aravaiparunning.com/colorado/aspen-backcountry/"
+  },
+  "start": {
+    "lat": 39.2,
+    "lon": -106.82,
+    "name": null,
+    "precision": "exact"
+  },
+  "tags": [
+    "road",
+    "runraceusa"
+  ],
+  "type": "road",
+  "updatedAt": "2026-12-22T14:20:42.684Z",
+  "website": "https://aravaiparunning.com/colorado/aspen-backcountry/"
+}

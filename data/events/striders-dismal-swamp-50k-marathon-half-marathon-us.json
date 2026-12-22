@@ -1,0 +1,53 @@
+{
+  "content": {
+    "en": {
+      "description": "Striders Dismal Swamp 50K, Marathon & Half Marathon is a road race. Location: Chesapeake, United States. Date: Sunday, 5 December 2027. Distances: 21.1 km, 42.2 km, ultra. Entry fee: check with the organiser. The map below shows the host town; check the organiser for the exact start line.",
+      "summary": "Road race — Chesapeake, United States, Sunday, 5 December 2027"
+    },
+    "pl": {
+      "description": "Striders Dismal Swamp 50K, Marathon & Half Marathon to bieg uliczny. Lokalizacja: Chesapeake, Stany Zjednoczone. Termin: niedziela, 5 grudnia 2027. Dystanse: 21.1 km, 42.2 km, ultra. Opłata startowa: sprawdź na stronie organizatora. Mapa poniżej pokazuje miejscowość — dokładnego miejsca startu szukaj u organizatora.",
+      "summary": "Bieg uliczny — Chesapeake, Stany Zjednoczone, niedziela, 5 grudnia 2027"
+    }
+  },
+  "createdAt": "2026-12-22T14:20:42.684Z",
+  "date": "2027-12-05",
+  "dateStatus": "confirmed",
+  "distances": [
+    "21.1 km",
+    "42.2 km",
+    "ultra"
+  ],
+  "endDate": null,
+  "featured": false,
+  "fees": [],
+  "links": [],
+  "location": {
+    "city": "Chesapeake",
+    "country": "United States",
+    "countryCode": "US",
+    "region": "VA"
+  },
+  "manual": false,
+  "name": "Striders Dismal Swamp 50K, Marathon & Half Marathon",
+  "registrationUrl": "https://www.tidewaterstriders.com/races/race-schedule",
+  "slug": "striders-dismal-swamp-50k-marathon-half-marathon-us",
+  "source": {
+    "fetchedAt": "2026-12-22T14:20:50.657Z",
+    "id": "runraceusa",
+    "ref": "striders-dismal-swamp-50k-marathon-half-marathon-va",
+    "url": "https://www.tidewaterstriders.com/races/race-schedule"
+  },
+  "start": {
+    "lat": 36.7352,
+    "lon": -76.2384,
+    "name": null,
+    "precision": "city"
+  },
+  "tags": [
+    "road",
+    "runraceusa"
+  ],
+  "type": "road",
+  "updatedAt": "2026-12-22T14:20:42.684Z",
+  "website": "https://www.tidewaterstriders.com/races/race-schedule"
+}

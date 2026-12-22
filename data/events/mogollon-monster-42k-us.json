@@ -1,0 +1,51 @@
+{
+  "content": {
+    "en": {
+      "description": "Mogollon Monster 42K is a road race. Location: Pine, United States. Date: Sunday, 12 September 2027. Distances: 42.2 km. Entry fee: check with the organiser. The start location is marked on the map below.",
+      "summary": "Road race — Pine, United States, Sunday, 12 September 2027"
+    },
+    "pl": {
+      "description": "Mogollon Monster 42K to bieg uliczny. Lokalizacja: Pine, Stany Zjednoczone. Termin: niedziela, 12 września 2027. Dystanse: 42.2 km. Opłata startowa: sprawdź na stronie organizatora. Miejsce startu zaznaczone na mapie poniżej.",
+      "summary": "Bieg uliczny — Pine, Stany Zjednoczone, niedziela, 12 września 2027"
+    }
+  },
+  "createdAt": "2026-12-22T14:20:42.684Z",
+  "date": "2027-09-12",
+  "dateStatus": "confirmed",
+  "distances": [
+    "42.2 km"
+  ],
+  "endDate": null,
+  "featured": false,
+  "fees": [],
+  "links": [],
+  "location": {
+    "city": "Pine",
+    "country": "United States",
+    "countryCode": "US",
+    "region": "AZ"
+  },
+  "manual": false,
+  "name": "Mogollon Monster 42K",
+  "registrationUrl": "https://aravaiparunning.com/mogollon-monster/",
+  "slug": "mogollon-monster-42k-us",
+  "source": {
+    "fetchedAt": "2026-12-22T14:20:50.657Z",
+    "id": "runraceusa",
+    "ref": "mogollon-monster-42k-az",
+    "url": "https://aravaiparunning.com/mogollon-monster/"
+  },
+  "start": {
+    "lat": 34.34,
+    "lon": -111.54,
+    "name": null,
+    "precision": "exact"
+  },
+  "tags": [
+    "road",
+    "runraceusa"
+  ],
+  "type": "road",
+  "updatedAt": "2026-12-22T14:20:42.684Z",
+  "website": "https://aravaiparunning.com/mogollon-monster/"
+}

@@ -1,0 +1,51 @@
+{
+  "content": {
+    "en": {
+      "description": "2027 UH Cleveland Marathon Shake Out Run presented by Rise & Reign Training + Nutrition is a road race. Location: Cleveland, United States. Date: Saturday, 15 May 2027. Distances: 42.2 km. Entry fee: check with the organiser. The map below shows the host town; check the organiser for the exact start line.",
+      "summary": "Road race — Cleveland, United States, Saturday, 15 May 2027"
+    },
+    "pl": {
+      "description": "2027 UH Cleveland Marathon Shake Out Run presented by Rise & Reign Training + Nutrition to bieg uliczny. Lokalizacja: Cleveland, Stany Zjednoczone. Termin: sobota, 15 maja 2027. Dystanse: 42.2 km. Opłata startowa: sprawdź na stronie organizatora. Mapa poniżej pokazuje miejscowość — dokładnego miejsca startu szukaj u organizatora.",
+      "summary": "Bieg uliczny — Cleveland, Stany Zjednoczone, sobota, 15 maja 2027"
+    }
+  },
+  "createdAt": "2026-12-22T14:20:42.684Z",
+  "date": "2027-05-15",
+  "dateStatus": "confirmed",
+  "distances": [
+    "42.2 km"
+  ],
+  "endDate": null,
+  "featured": false,
+  "fees": [],
+  "links": [],
+  "location": {
+    "city": "Cleveland",
+    "country": "United States",
+    "countryCode": "US",
+    "region": "OH"
+  },
+  "manual": false,
+  "name": "2027 UH Cleveland Marathon Shake Out Run presented by Rise & Reign Training + Nutrition",
+  "registrationUrl": "https://raceroster.com/events/2027/141724/2027-uh-cleveland-marathon-shake-out-run-presented-by-rise-and-reign-training-nutrition",
+  "slug": "2027-uh-cleveland-marathon-shake-out-run-presented-by-rise-reign-training-nutrit",
+  "source": {
+    "fetchedAt": "2026-12-22T14:20:50.657Z",
+    "id": "runraceusa",
+    "ref": "2027-uh-cleveland-marathon-shake-out-run-presented-by-rise-reign",
+    "url": "https://raceroster.com/events/2027/141724/2027-uh-cleveland-marathon-shake-out-run-presented-by-rise-and-reign-training-nutrition"
+  },
+  "start": {
+    "lat": 41.5157,
+    "lon": -81.6405,
+    "name": null,
+    "precision": "city"
+  },
+  "tags": [
+    "road",
+    "runraceusa"
+  ],
+  "type": "road",
+  "updatedAt": "2026-12-22T14:20:42.684Z",
+  "website": "https://raceroster.com/events/2027/141724/2027-uh-cleveland-marathon-shake-out-run-presented-by-rise-and-reign-training-nutrition"
+}

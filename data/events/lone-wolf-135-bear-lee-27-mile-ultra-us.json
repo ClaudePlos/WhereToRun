@@ -1,0 +1,51 @@
+{
+  "content": {
+    "en": {
+      "description": "Lone Wolf 135 & Bear Lee 27 Mile Ultra is a ultramarathon. Location: Griffin, United States. Date: Friday, 29 October 2027. Distances: ultra. Entry fee: check with the organiser. The start location is marked on the map below.",
+      "summary": "Ultramarathon — Griffin, United States, Friday, 29 October 2027"
+    },
+    "pl": {
+      "description": "Lone Wolf 135 & Bear Lee 27 Mile Ultra to ultramaraton. Lokalizacja: Griffin, Stany Zjednoczone. Termin: piątek, 29 października 2027. Dystanse: ultra. Opłata startowa: sprawdź na stronie organizatora. Miejsce startu zaznaczone na mapie poniżej.",
+      "summary": "Ultramaraton — Griffin, Stany Zjednoczone, piątek, 29 października 2027"
+    }
+  },
+  "createdAt": "2026-12-22T14:20:42.684Z",
+  "date": "2027-10-29",
+  "dateStatus": "confirmed",
+  "distances": [
+    "ultra"
+  ],
+  "endDate": null,
+  "featured": false,
+  "fees": [],
+  "links": [],
+  "location": {
+    "city": "Griffin",
+    "country": "United States",
+    "countryCode": "US",
+    "region": "GA"
+  },
+  "manual": false,
+  "name": "Lone Wolf 135 & Bear Lee 27 Mile Ultra",
+  "registrationUrl": "https://racegoat.com/events/lone-wolf-135-griffin",
+  "slug": "lone-wolf-135-bear-lee-27-mile-ultra-us",
+  "source": {
+    "fetchedAt": "2026-12-22T14:20:50.657Z",
+    "id": "runraceusa",
+    "ref": "lone-wolf-135-bear-lee-27-mile-ultra-ga",
+    "url": "https://racegoat.com/events/lone-wolf-135-griffin"
+  },
+  "start": {
+    "lat": 33.25,
+    "lon": -84.27,
+    "name": null,
+    "precision": "exact"
+  },
+  "tags": [
+    "runraceusa",
+    "ultra"
+  ],
+  "type": "ultra",
+  "updatedAt": "2026-12-22T14:20:42.684Z",
+  "website": "https://racegoat.com/events/lone-wolf-135-griffin"
+}

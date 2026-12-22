@@ -1,0 +1,52 @@
+{
+  "content": {
+    "en": {
+      "description": "Santa Fe Trail Run is a trail race. Location: Santa Fe, United States. Date: Saturday, 18 September 2027. Distances: ultra, 42.2 km. Entry fee: check with the organiser. The start location is marked on the map below.",
+      "summary": "Trail race — Santa Fe, United States, Saturday, 18 September 2027"
+    },
+    "pl": {
+      "description": "Santa Fe Trail Run to bieg trailowy. Lokalizacja: Santa Fe, Stany Zjednoczone. Termin: sobota, 18 września 2027. Dystanse: ultra, 42.2 km. Opłata startowa: sprawdź na stronie organizatora. Miejsce startu zaznaczone na mapie poniżej.",
+      "summary": "Bieg trailowy — Santa Fe, Stany Zjednoczone, sobota, 18 września 2027"
+    }
+  },
+  "createdAt": "2026-12-22T14:20:42.684Z",
+  "date": "2027-09-18",
+  "dateStatus": "confirmed",
+  "distances": [
+    "ultra",
+    "42.2 km"
+  ],
+  "endDate": null,
+  "featured": false,
+  "fees": [],
+  "links": [],
+  "location": {
+    "city": "Santa Fe",
+    "country": "United States",
+    "countryCode": "US",
+    "region": "NM"
+  },
+  "manual": false,
+  "name": "Santa Fe Trail Run",
+  "registrationUrl": "https://ultrasignup.com/register.aspx?eid=21556",
+  "slug": "santa-fe-trail-run-us",
+  "source": {
+    "fetchedAt": "2026-12-22T14:20:50.657Z",
+    "id": "runraceusa",
+    "ref": "santa-fe-trail-run-nm",
+    "url": "https://ultrasignup.com/register.aspx?eid=21556"
+  },
+  "start": {
+    "lat": 35.8,
+    "lon": -105.8,
+    "name": null,
+    "precision": "exact"
+  },
+  "tags": [
+    "runraceusa",
+    "trail"
+  ],
+  "type": "trail",
+  "updatedAt": "2026-12-22T14:20:42.684Z",
+  "website": "https://ultrasignup.com/register.aspx?eid=21556"
+}

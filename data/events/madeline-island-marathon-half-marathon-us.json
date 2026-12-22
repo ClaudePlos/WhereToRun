@@ -1,0 +1,52 @@
+{
+  "content": {
+    "en": {
+      "description": "Madeline Island Marathon & Half Marathon is a road race. Location: La Pointe, United States. Date: Saturday, 22 May 2027. Distances: 21.1 km, 42.2 km. Entry fee: check with the organiser. The start location is marked on the map below.",
+      "summary": "Road race — La Pointe, United States, Saturday, 22 May 2027"
+    },
+    "pl": {
+      "description": "Madeline Island Marathon & Half Marathon to bieg uliczny. Lokalizacja: La Pointe, Stany Zjednoczone. Termin: sobota, 22 maja 2027. Dystanse: 21.1 km, 42.2 km. Opłata startowa: sprawdź na stronie organizatora. Miejsce startu zaznaczone na mapie poniżej.",
+      "summary": "Bieg uliczny — La Pointe, Stany Zjednoczone, sobota, 22 maja 2027"
+    }
+  },
+  "createdAt": "2026-12-22T14:20:42.684Z",
+  "date": "2027-05-22",
+  "dateStatus": "confirmed",
+  "distances": [
+    "21.1 km",
+    "42.2 km"
+  ],
+  "endDate": null,
+  "featured": false,
+  "fees": [],
+  "links": [],
+  "location": {
+    "city": "La Pointe",
+    "country": "United States",
+    "countryCode": "US",
+    "region": "WI"
+  },
+  "manual": false,
+  "name": "Madeline Island Marathon & Half Marathon",
+  "registrationUrl": "https://aravaiparunning.com/great-lakes-endurance/madeline-island/",
+  "slug": "madeline-island-marathon-half-marathon-us",
+  "source": {
+    "fetchedAt": "2026-12-22T14:20:50.657Z",
+    "id": "runraceusa",
+    "ref": "madeline-island-marathon-half-marathon-wi",
+    "url": "https://aravaiparunning.com/great-lakes-endurance/madeline-island/"
+  },
+  "start": {
+    "lat": 46.85,
+    "lon": -90.6,
+    "name": null,
+    "precision": "exact"
+  },
+  "tags": [
+    "road",
+    "runraceusa"
+  ],
+  "type": "road",
+  "updatedAt": "2026-12-22T14:20:42.684Z",
+  "website": "https://aravaiparunning.com/great-lakes-endurance/madeline-island/"
+}
