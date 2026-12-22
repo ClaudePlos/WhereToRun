@@ -13,9 +13,9 @@
   "date": "2027-04-10",
   "dateStatus": "confirmed",
   "distances": [
-    "u100k",
-    "u50k",
-    "21.1 km"
+    "100 km",
+    "50 km",
+    "TS Half Marathon"
   ],
   "endDate": null,
   "featured": false,
@@ -29,25 +29,25 @@
   },
   "manual": false,
   "name": "Lake Sonoma 100K, 50K & TS Half",
-  "registrationUrl": "https://ultrasignup.com/register.aspx?eid=19566",
+  "registrationUrl": "https://ultrasignup.com/register.aspx?did=68962",
   "slug": "lake-sonoma-100k-50k-ts-half-us",
   "source": {
-    "fetchedAt": "2026-09-26T11:33:39.262Z",
-    "id": "runraceusa",
-    "ref": "lake-sonoma-100k-50k-ts-half-ca",
-    "url": "https://ultrasignup.com/register.aspx?eid=19566"
+    "fetchedAt": "2026-12-22T02:06:27.541Z",
+    "id": "ultrasignup",
+    "ref": "19566",
+    "url": "https://ultrasignup.com/register.aspx?did=68962"
   },
   "start": {
-    "lat": 38.72,
+    "lat": 38.7176,
     "lon": -123,
     "name": null,
     "precision": "exact"
   },
   "tags": [
-    "road",
-    "runraceusa"
+    "ultra",
+    "ultrasignup"
   ],
-  "type": "road",
-  "updatedAt": "2026-09-26T11:33:30.366Z",
-  "website": "https://ultrasignup.com/register.aspx?eid=19566"
+  "type": "ultra",
+  "updatedAt": "2026-12-22T02:06:22.086Z",
+  "website": "https://runlakesonoma.com/"
 }

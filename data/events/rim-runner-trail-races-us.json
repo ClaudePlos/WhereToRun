@@ -10,12 +10,10 @@
     }
   },
   "createdAt": "2026-12-17T13:26:57.244Z",
-  "date": "2027-04-10",
+  "date": "2027-04-09",
   "dateStatus": "confirmed",
   "distances": [
-    "80.5 km",
-    "50 km",
-    "21.1 km"
+    "160.9 km"
   ],
   "endDate": "2027-04-10",
   "featured": false,
@@ -32,7 +30,7 @@
   "registrationUrl": "https://ultrasignup.com/register.aspx?did=68094",
   "slug": "rim-runner-trail-races-us",
   "source": {
-    "fetchedAt": "2026-12-21T21:40:38.747Z",
+    "fetchedAt": "2026-12-22T02:06:27.541Z",
     "id": "ultrasignup",
     "ref": "13296",
     "url": "https://ultrasignup.com/register.aspx?did=68094"
@@ -48,6 +46,6 @@
     "ultrasignup"
   ],
   "type": "ultra",
-  "updatedAt": "2026-12-21T21:40:33.091Z",
+  "updatedAt": "2026-12-22T02:06:22.086Z",
   "website": "https://www.greentunnelevents.com/rimrunnertrailraces"
 }

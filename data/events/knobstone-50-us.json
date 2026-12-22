@@ -1,0 +1,52 @@
+{
+  "content": {
+    "en": {
+      "description": "Knobstone 50 is a ultramarathon. Location: Borden, United States. Date: Saturday, 10 April 2027. Distances: 80.5 km, PACER. Entry fee: check with the organiser. The start location is marked on the map below.",
+      "summary": "Ultramarathon — Borden, United States, Saturday, 10 April 2027"
+    },
+    "pl": {
+      "description": "Knobstone 50 to ultramaraton. Lokalizacja: Borden, Stany Zjednoczone. Termin: sobota, 10 kwietnia 2027. Dystanse: 80.5 km, PACER. Opłata startowa: sprawdź na stronie organizatora. Miejsce startu zaznaczone na mapie poniżej.",
+      "summary": "Ultramaraton — Borden, Stany Zjednoczone, sobota, 10 kwietnia 2027"
+    }
+  },
+  "createdAt": "2026-12-22T02:06:22.086Z",
+  "date": "2027-04-10",
+  "dateStatus": "confirmed",
+  "distances": [
+    "80.5 km",
+    "PACER"
+  ],
+  "endDate": null,
+  "featured": false,
+  "fees": [],
+  "links": [],
+  "location": {
+    "city": "Borden",
+    "country": "United States",
+    "countryCode": "US",
+    "region": "IN"
+  },
+  "manual": false,
+  "name": "Knobstone 50",
+  "registrationUrl": "https://ultrasignup.com/register.aspx?did=66478",
+  "slug": "knobstone-50-us",
+  "source": {
+    "fetchedAt": "2026-12-22T02:06:27.541Z",
+    "id": "ultrasignup",
+    "ref": "18206",
+    "url": "https://ultrasignup.com/register.aspx?did=66478"
+  },
+  "start": {
+    "lat": 38.4667,
+    "lon": -85.9458,
+    "name": null,
+    "precision": "exact"
+  },
+  "tags": [
+    "ultra",
+    "ultrasignup"
+  ],
+  "type": "ultra",
+  "updatedAt": "2026-12-22T02:06:22.086Z",
+  "website": "https://www.trailblazerrunning.co/knobstone50"
+}
