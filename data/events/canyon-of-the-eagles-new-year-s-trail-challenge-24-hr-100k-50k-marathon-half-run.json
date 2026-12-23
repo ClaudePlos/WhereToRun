@@ -13,9 +13,9 @@
   "date": "2027-01-01",
   "dateStatus": "confirmed",
   "distances": [
-    "ultra",
     "u100k",
     "u50k",
+    "ultra",
     "other",
     "21.1 km",
     "5 km",
@@ -37,7 +37,7 @@
   "registrationUrl": "https://runsignup.com/Race/TX/Burnet/NorthlakeshoreTrailRace?aflt_token=mBX3jPRzwidCz6YqBWNr5yajv4IQmFEf",
   "slug": "canyon-of-the-eagles-new-year-s-trail-challenge-24-hr-100k-50k-marathon-half-run",
   "source": {
-    "fetchedAt": "2026-12-13T08:32:38.655Z",
+    "fetchedAt": "2026-12-23T14:01:10.491Z",
     "id": "runraceusa",
     "ref": "canyon-of-the-eagles-new-year-s-trail-challenge-24-hr-100k-50k",
     "url": "https://runsignup.com/Race/TX/Burnet/NorthlakeshoreTrailRace?aflt_token=mBX3jPRzwidCz6YqBWNr5yajv4IQmFEf"
@@ -53,6 +53,6 @@
     "trail"
   ],
   "type": "trail",
-  "updatedAt": "2026-12-13T08:32:33.459Z",
+  "updatedAt": "2026-12-23T14:01:03.437Z",
   "website": "https://runsignup.com/Race/TX/Burnet/NorthlakeshoreTrailRace?aflt_token=mBX3jPRzwidCz6YqBWNr5yajv4IQmFEf"
 }

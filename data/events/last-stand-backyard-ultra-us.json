@@ -1,0 +1,51 @@
+{
+  "content": {
+    "en": {
+      "description": "Last Stand Backyard Ultra is a ultramarathon. Location: Midlothian, United States. Date: Saturday, 12 June 2027. Distances: ultra. Entry fee: check with the organiser. The start location is marked on the map below.",
+      "summary": "Ultramarathon — Midlothian, United States, Saturday, 12 June 2027"
+    },
+    "pl": {
+      "description": "Last Stand Backyard Ultra to ultramaraton. Lokalizacja: Midlothian, Stany Zjednoczone. Termin: sobota, 12 czerwca 2027. Dystanse: ultra. Opłata startowa: sprawdź na stronie organizatora. Miejsce startu zaznaczone na mapie poniżej.",
+      "summary": "Ultramaraton — Midlothian, Stany Zjednoczone, sobota, 12 czerwca 2027"
+    }
+  },
+  "createdAt": "2026-12-23T14:01:03.437Z",
+  "date": "2027-06-12",
+  "dateStatus": "confirmed",
+  "distances": [
+    "ultra"
+  ],
+  "endDate": null,
+  "featured": false,
+  "fees": [],
+  "links": [],
+  "location": {
+    "city": "Midlothian",
+    "country": "United States",
+    "countryCode": "US",
+    "region": "VA"
+  },
+  "manual": false,
+  "name": "Last Stand Backyard Ultra",
+  "registrationUrl": "https://runsignup.com/Race/VA/Midlothian/LastStandBackyardUltra?aflt_token=mBX3jPRzwidCz6YqBWNr5yajv4IQmFEf",
+  "slug": "last-stand-backyard-ultra-us",
+  "source": {
+    "fetchedAt": "2026-12-23T14:01:10.491Z",
+    "id": "runraceusa",
+    "ref": "last-stand-backyard-ultra-va",
+    "url": "https://runsignup.com/Race/VA/Midlothian/LastStandBackyardUltra?aflt_token=mBX3jPRzwidCz6YqBWNr5yajv4IQmFEf"
+  },
+  "start": {
+    "lat": 37.51,
+    "lon": -77.64,
+    "name": null,
+    "precision": "exact"
+  },
+  "tags": [
+    "runraceusa",
+    "ultra"
+  ],
+  "type": "ultra",
+  "updatedAt": "2026-12-23T14:01:03.437Z",
+  "website": "https://runsignup.com/Race/VA/Midlothian/LastStandBackyardUltra?aflt_token=mBX3jPRzwidCz6YqBWNr5yajv4IQmFEf"
+}

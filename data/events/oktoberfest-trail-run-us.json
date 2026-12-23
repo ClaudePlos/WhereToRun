@@ -1,0 +1,55 @@
+{
+  "content": {
+    "en": {
+      "description": "Oktoberfest Trail Run is a trail race. Location: Farmersville, United States. Date: Saturday, 16 October 2027. Distances: 5 km, 10 km, 21.1 km, 42.2 km, u50k. Entry fee: check with the organiser. The start location is marked on the map below.",
+      "summary": "Trail race — Farmersville, United States, Saturday, 16 October 2027"
+    },
+    "pl": {
+      "description": "Oktoberfest Trail Run to bieg trailowy. Lokalizacja: Farmersville, Stany Zjednoczone. Termin: sobota, 16 października 2027. Dystanse: 5 km, 10 km, 21.1 km, 42.2 km, u50k. Opłata startowa: sprawdź na stronie organizatora. Miejsce startu zaznaczone na mapie poniżej.",
+      "summary": "Bieg trailowy — Farmersville, Stany Zjednoczone, sobota, 16 października 2027"
+    }
+  },
+  "createdAt": "2026-12-23T14:01:03.437Z",
+  "date": "2027-10-16",
+  "dateStatus": "confirmed",
+  "distances": [
+    "5 km",
+    "10 km",
+    "21.1 km",
+    "42.2 km",
+    "u50k"
+  ],
+  "endDate": null,
+  "featured": false,
+  "fees": [],
+  "links": [],
+  "location": {
+    "city": "Farmersville",
+    "country": "United States",
+    "countryCode": "US",
+    "region": "TX"
+  },
+  "manual": false,
+  "name": "Oktoberfest Trail Run",
+  "registrationUrl": "https://runsignup.com/Race/TX/Farmersville/OktoberfestTrailRun?aflt_token=mBX3jPRzwidCz6YqBWNr5yajv4IQmFEf",
+  "slug": "oktoberfest-trail-run-us",
+  "source": {
+    "fetchedAt": "2026-12-23T14:01:10.491Z",
+    "id": "runraceusa",
+    "ref": "oktoberfest-trail-run-tx",
+    "url": "https://runsignup.com/Race/TX/Farmersville/OktoberfestTrailRun?aflt_token=mBX3jPRzwidCz6YqBWNr5yajv4IQmFEf"
+  },
+  "start": {
+    "lat": 33.17,
+    "lon": -96.37,
+    "name": null,
+    "precision": "exact"
+  },
+  "tags": [
+    "runraceusa",
+    "trail"
+  ],
+  "type": "trail",
+  "updatedAt": "2026-12-23T14:01:03.437Z",
+  "website": "https://runsignup.com/Race/TX/Farmersville/OktoberfestTrailRun?aflt_token=mBX3jPRzwidCz6YqBWNr5yajv4IQmFEf"
+}

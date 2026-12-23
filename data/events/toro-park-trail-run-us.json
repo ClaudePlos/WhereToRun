@@ -1,0 +1,53 @@
+{
+  "content": {
+    "en": {
+      "description": "Toro Park Trail Run is a trail race. Location: Salinas, United States. Date: Sunday, 30 May 2027. Distances: 10 km, 21.1 km, 42.2 km. Entry fee: check with the organiser. The map below shows the host town; check the organiser for the exact start line.",
+      "summary": "Trail race — Salinas, United States, Sunday, 30 May 2027"
+    },
+    "pl": {
+      "description": "Toro Park Trail Run to bieg trailowy. Lokalizacja: Salinas, Stany Zjednoczone. Termin: niedziela, 30 maja 2027. Dystanse: 10 km, 21.1 km, 42.2 km. Opłata startowa: sprawdź na stronie organizatora. Mapa poniżej pokazuje miejscowość — dokładnego miejsca startu szukaj u organizatora.",
+      "summary": "Bieg trailowy — Salinas, Stany Zjednoczone, niedziela, 30 maja 2027"
+    }
+  },
+  "createdAt": "2026-12-23T14:01:03.437Z",
+  "date": "2027-05-30",
+  "dateStatus": "confirmed",
+  "distances": [
+    "10 km",
+    "21.1 km",
+    "42.2 km"
+  ],
+  "endDate": null,
+  "featured": false,
+  "fees": [],
+  "links": [],
+  "location": {
+    "city": "Salinas",
+    "country": "United States",
+    "countryCode": "US",
+    "region": "CA"
+  },
+  "manual": false,
+  "name": "Toro Park Trail Run",
+  "registrationUrl": "https://www.spartantrail.com/monterey/",
+  "slug": "toro-park-trail-run-us",
+  "source": {
+    "fetchedAt": "2026-12-23T14:01:10.491Z",
+    "id": "runraceusa",
+    "ref": "toro-park-trail-run-ca",
+    "url": "https://www.spartantrail.com/monterey/"
+  },
+  "start": {
+    "lat": 36.6777,
+    "lon": -121.6555,
+    "name": null,
+    "precision": "city"
+  },
+  "tags": [
+    "runraceusa",
+    "trail"
+  ],
+  "type": "trail",
+  "updatedAt": "2026-12-23T14:01:03.437Z",
+  "website": "https://www.spartantrail.com/monterey/"
+}

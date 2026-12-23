@@ -13,9 +13,9 @@
   "date": "2027-01-31",
   "dateStatus": "confirmed",
   "distances": [
-    "42.2 km",
     "21.1 km",
-    "5 km"
+    "5 km",
+    "42.2 km"
   ],
   "endDate": null,
   "featured": false,
@@ -32,7 +32,7 @@
   "registrationUrl": "https://runsignup.com/Race/TX/Bastrop/BastropMarathonHalf5K?aflt_token=mBX3jPRzwidCz6YqBWNr5yajv4IQmFEf",
   "slug": "bastrop-marathon-half-5k-us",
   "source": {
-    "fetchedAt": "2026-12-18T13:00:15.981Z",
+    "fetchedAt": "2026-12-23T14:01:10.491Z",
     "id": "runraceusa",
     "ref": "bastrop-marathon-half-5k-tx",
     "url": "https://runsignup.com/Race/TX/Bastrop/BastropMarathonHalf5K?aflt_token=mBX3jPRzwidCz6YqBWNr5yajv4IQmFEf"
@@ -48,6 +48,6 @@
     "runraceusa"
   ],
   "type": "road",
-  "updatedAt": "2026-12-18T13:00:07.547Z",
+  "updatedAt": "2026-12-23T14:01:03.437Z",
   "website": "https://runsignup.com/Race/TX/Bastrop/BastropMarathonHalf5K?aflt_token=mBX3jPRzwidCz6YqBWNr5yajv4IQmFEf"
 }

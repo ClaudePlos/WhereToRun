@@ -1,0 +1,52 @@
+{
+  "content": {
+    "en": {
+      "description": "Kodiak Ultra Marathons by UTMB 21K & 10K is a ultramarathon. Location: Big Bear Lake, United States. Date: Sunday, 10 October 2027. Distances: 21.1 km, 10 km. Entry fee: check with the organiser. The map below shows the host town; check the organiser for the exact start line.",
+      "summary": "Ultramarathon — Big Bear Lake, United States, Sunday, 10 October 2027"
+    },
+    "pl": {
+      "description": "Kodiak Ultra Marathons by UTMB 21K & 10K to ultramaraton. Lokalizacja: Big Bear Lake, Stany Zjednoczone. Termin: niedziela, 10 października 2027. Dystanse: 21.1 km, 10 km. Opłata startowa: sprawdź na stronie organizatora. Mapa poniżej pokazuje miejscowość — dokładnego miejsca startu szukaj u organizatora.",
+      "summary": "Ultramaraton — Big Bear Lake, Stany Zjednoczone, niedziela, 10 października 2027"
+    }
+  },
+  "createdAt": "2026-12-23T14:01:03.437Z",
+  "date": "2027-10-10",
+  "dateStatus": "confirmed",
+  "distances": [
+    "21.1 km",
+    "10 km"
+  ],
+  "endDate": null,
+  "featured": false,
+  "fees": [],
+  "links": [],
+  "location": {
+    "city": "Big Bear Lake",
+    "country": "United States",
+    "countryCode": "US",
+    "region": "CA"
+  },
+  "manual": false,
+  "name": "Kodiak Ultra Marathons by UTMB 21K & 10K",
+  "registrationUrl": "https://kodiak.utmb.world/races/21K",
+  "slug": "kodiak-ultra-marathons-by-utmb-21k-10k-us",
+  "source": {
+    "fetchedAt": "2026-12-23T14:01:10.491Z",
+    "id": "runraceusa",
+    "ref": "kodiak-ultra-marathons-by-utmb-21k-10k-ca",
+    "url": "https://kodiak.utmb.world/races/21K"
+  },
+  "start": {
+    "lat": 34.235,
+    "lon": -116.9053,
+    "name": null,
+    "precision": "city"
+  },
+  "tags": [
+    "runraceusa",
+    "ultra"
+  ],
+  "type": "ultra",
+  "updatedAt": "2026-12-23T14:01:03.437Z",
+  "website": "https://kodiak.utmb.world/races/21K"
+}

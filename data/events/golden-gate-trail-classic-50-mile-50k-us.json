@@ -1,0 +1,51 @@
+{
+  "content": {
+    "en": {
+      "description": "Golden Gate Trail Classic 50 Mile & 50K is a trail race. Location: San Francisco, United States. Date: Saturday, 23 January 2027. Distances: ultra. Entry fee: check with the organiser. The start location is marked on the map below.",
+      "summary": "Trail race — San Francisco, United States, Saturday, 23 January 2027"
+    },
+    "pl": {
+      "description": "Golden Gate Trail Classic 50 Mile & 50K to bieg trailowy. Lokalizacja: San Francisco, Stany Zjednoczone. Termin: sobota, 23 stycznia 2027. Dystanse: ultra. Opłata startowa: sprawdź na stronie organizatora. Miejsce startu zaznaczone na mapie poniżej.",
+      "summary": "Bieg trailowy — San Francisco, Stany Zjednoczone, sobota, 23 stycznia 2027"
+    }
+  },
+  "createdAt": "2026-12-23T14:01:03.437Z",
+  "date": "2027-01-23",
+  "dateStatus": "confirmed",
+  "distances": [
+    "ultra"
+  ],
+  "endDate": null,
+  "featured": false,
+  "fees": [],
+  "links": [],
+  "location": {
+    "city": "San Francisco",
+    "country": "United States",
+    "countryCode": "US",
+    "region": "CA"
+  },
+  "manual": false,
+  "name": "Golden Gate Trail Classic 50 Mile & 50K",
+  "registrationUrl": "https://www.spartantrail.com/golden-gate-trail-classic/",
+  "slug": "golden-gate-trail-classic-50-mile-50k-us",
+  "source": {
+    "fetchedAt": "2026-12-23T14:01:10.491Z",
+    "id": "runraceusa",
+    "ref": "golden-gate-trail-classic-50-mile-50k-ca",
+    "url": "https://www.spartantrail.com/golden-gate-trail-classic/"
+  },
+  "start": {
+    "lat": 37.8,
+    "lon": -122.47,
+    "name": null,
+    "precision": "exact"
+  },
+  "tags": [
+    "runraceusa",
+    "trail"
+  ],
+  "type": "trail",
+  "updatedAt": "2026-12-23T14:01:03.437Z",
+  "website": "https://www.spartantrail.com/golden-gate-trail-classic/"
+}

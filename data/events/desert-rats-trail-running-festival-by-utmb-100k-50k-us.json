@@ -1,0 +1,51 @@
+{
+  "content": {
+    "en": {
+      "description": "Desert RATS Trail Running Festival by UTMB 100K & 50K is a trail race. Location: Fruita, United States. Date: Saturday, 10 April 2027. Distances: ultra. Entry fee: check with the organiser. The map below shows the host town; check the organiser for the exact start line.",
+      "summary": "Trail race — Fruita, United States, Saturday, 10 April 2027"
+    },
+    "pl": {
+      "description": "Desert RATS Trail Running Festival by UTMB 100K & 50K to bieg trailowy. Lokalizacja: Fruita, Stany Zjednoczone. Termin: sobota, 10 kwietnia 2027. Dystanse: ultra. Opłata startowa: sprawdź na stronie organizatora. Mapa poniżej pokazuje miejscowość — dokładnego miejsca startu szukaj u organizatora.",
+      "summary": "Bieg trailowy — Fruita, Stany Zjednoczone, sobota, 10 kwietnia 2027"
+    }
+  },
+  "createdAt": "2026-12-23T14:01:03.437Z",
+  "date": "2027-04-10",
+  "dateStatus": "confirmed",
+  "distances": [
+    "ultra"
+  ],
+  "endDate": null,
+  "featured": false,
+  "fees": [],
+  "links": [],
+  "location": {
+    "city": "Fruita",
+    "country": "United States",
+    "countryCode": "US",
+    "region": "CO"
+  },
+  "manual": false,
+  "name": "Desert RATS Trail Running Festival by UTMB 100K & 50K",
+  "registrationUrl": "https://desertrats.utmb.world/races/50K",
+  "slug": "desert-rats-trail-running-festival-by-utmb-100k-50k-us",
+  "source": {
+    "fetchedAt": "2026-12-23T14:01:10.491Z",
+    "id": "runraceusa",
+    "ref": "desert-rats-trail-running-festival-by-utmb-100k-50k-co",
+    "url": "https://desertrats.utmb.world/races/50K"
+  },
+  "start": {
+    "lat": 39.1637,
+    "lon": -108.7218,
+    "name": null,
+    "precision": "city"
+  },
+  "tags": [
+    "runraceusa",
+    "trail"
+  ],
+  "type": "trail",
+  "updatedAt": "2026-12-23T14:01:03.437Z",
+  "website": "https://desertrats.utmb.world/races/50K"
+}

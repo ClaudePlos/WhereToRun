@@ -1,0 +1,51 @@
+{
+  "content": {
+    "en": {
+      "description": "Ultra Trail Chattanooga by UTMB 100K & 50K is a ultramarathon. Location: Chattanooga, United States. Date: Saturday, 5 June 2027. Distances: ultra. Entry fee: check with the organiser. The map below shows the host town; check the organiser for the exact start line.",
+      "summary": "Ultramarathon — Chattanooga, United States, Saturday, 5 June 2027"
+    },
+    "pl": {
+      "description": "Ultra Trail Chattanooga by UTMB 100K & 50K to ultramaraton. Lokalizacja: Chattanooga, Stany Zjednoczone. Termin: sobota, 5 czerwca 2027. Dystanse: ultra. Opłata startowa: sprawdź na stronie organizatora. Mapa poniżej pokazuje miejscowość — dokładnego miejsca startu szukaj u organizatora.",
+      "summary": "Ultramaraton — Chattanooga, Stany Zjednoczone, sobota, 5 czerwca 2027"
+    }
+  },
+  "createdAt": "2026-12-23T14:01:03.437Z",
+  "date": "2027-06-05",
+  "dateStatus": "confirmed",
+  "distances": [
+    "ultra"
+  ],
+  "endDate": null,
+  "featured": false,
+  "fees": [],
+  "links": [],
+  "location": {
+    "city": "Chattanooga",
+    "country": "United States",
+    "countryCode": "US",
+    "region": "TN"
+  },
+  "manual": false,
+  "name": "Ultra Trail Chattanooga by UTMB 100K & 50K",
+  "registrationUrl": "https://chattanooga.utmb.world/races/100K",
+  "slug": "ultra-trail-chattanooga-by-utmb-100k-50k-us",
+  "source": {
+    "fetchedAt": "2026-12-23T14:01:10.491Z",
+    "id": "runraceusa",
+    "ref": "ultra-trail-chattanooga-by-utmb-100k-50k-tn",
+    "url": "https://chattanooga.utmb.world/races/100K"
+  },
+  "start": {
+    "lat": 35.0456,
+    "lon": -85.3097,
+    "name": null,
+    "precision": "city"
+  },
+  "tags": [
+    "runraceusa",
+    "ultra"
+  ],
+  "type": "ultra",
+  "updatedAt": "2026-12-23T14:01:03.437Z",
+  "website": "https://chattanooga.utmb.world/races/100K"
+}

@@ -10,7 +10,7 @@
     }
   },
   "createdAt": "2026-09-13T22:23:08.200Z",
-  "date": "2026-12-19",
+  "date": "2027-12-18",
   "dateStatus": "confirmed",
   "distances": [
     "u50k"
@@ -30,7 +30,7 @@
   "registrationUrl": "https://runsignup.com/Race/SC/Greenville/TheLongestNightTrailRun?aflt_token=mBX3jPRzwidCz6YqBWNr5yajv4IQmFEf",
   "slug": "the-longest-night-50mi-50k-26-2-13-1-10k-us",
   "source": {
-    "fetchedAt": "2026-09-13T22:23:17.679Z",
+    "fetchedAt": "2026-12-23T14:01:10.491Z",
     "id": "runraceusa",
     "ref": "the-longest-night-50mi-50k-26-2-13-1-10k-sc",
     "url": "https://runsignup.com/Race/SC/Greenville/TheLongestNightTrailRun?aflt_token=mBX3jPRzwidCz6YqBWNr5yajv4IQmFEf"
@@ -46,6 +46,6 @@
     "runraceusa"
   ],
   "type": "road",
-  "updatedAt": "2026-09-13T22:23:08.200Z",
+  "updatedAt": "2026-12-23T14:01:03.437Z",
   "website": "https://runsignup.com/Race/SC/Greenville/TheLongestNightTrailRun?aflt_token=mBX3jPRzwidCz6YqBWNr5yajv4IQmFEf"
 }
