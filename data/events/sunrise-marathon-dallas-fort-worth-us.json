@@ -10,7 +10,7 @@
     }
   },
   "createdAt": "2026-12-14T08:58:43.666Z",
-  "date": "2027-07-24",
+  "date": "2027-06-12",
   "dateStatus": "confirmed",
   "distances": [
     "5 km",
@@ -30,13 +30,13 @@
   },
   "manual": false,
   "name": "Sunrise Marathon DALLAS FORT WORTH",
-  "registrationUrl": "https://runsignup.com/Race/TX/FortWorth/SunriseMarathonDALLASFORTWORTH0724?aflt_token=mBX3jPRzwidCz6YqBWNr5yajv4IQmFEf",
+  "registrationUrl": "https://runsignup.com/Race/TX/FortWorth/SunriseMarathonDALLASFORTWORTH0612?aflt_token=mBX3jPRzwidCz6YqBWNr5yajv4IQmFEf",
   "slug": "sunrise-marathon-dallas-fort-worth-us",
   "source": {
-    "fetchedAt": "2026-12-23T14:01:10.491Z",
+    "fetchedAt": "2026-12-23T19:36:22.093Z",
     "id": "runraceusa",
     "ref": "sunrise-marathon-dallas-fort-worth-tx",
-    "url": "https://runsignup.com/Race/TX/FortWorth/SunriseMarathonDALLASFORTWORTH0724?aflt_token=mBX3jPRzwidCz6YqBWNr5yajv4IQmFEf"
+    "url": "https://runsignup.com/Race/TX/FortWorth/SunriseMarathonDALLASFORTWORTH0612?aflt_token=mBX3jPRzwidCz6YqBWNr5yajv4IQmFEf"
   },
   "start": {
     "lat": 32.74,
@@ -49,6 +49,6 @@
     "runraceusa"
   ],
   "type": "road",
-  "updatedAt": "2026-12-23T14:01:03.437Z",
-  "website": "https://runsignup.com/Race/TX/FortWorth/SunriseMarathonDALLASFORTWORTH0724?aflt_token=mBX3jPRzwidCz6YqBWNr5yajv4IQmFEf"
+  "updatedAt": "2026-12-23T19:36:14.125Z",
+  "website": "https://runsignup.com/Race/TX/FortWorth/SunriseMarathonDALLASFORTWORTH0612?aflt_token=mBX3jPRzwidCz6YqBWNr5yajv4IQmFEf"
 }
