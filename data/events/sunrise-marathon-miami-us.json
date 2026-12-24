@@ -10,7 +10,7 @@
     }
   },
   "createdAt": "2026-11-19T15:53:02.879Z",
-  "date": "2027-07-24",
+  "date": "2027-06-12",
   "dateStatus": "confirmed",
   "distances": [
     "5 km",
@@ -30,17 +30,17 @@
   },
   "manual": false,
   "name": "Sunrise Marathon MIAMI",
-  "registrationUrl": "https://runsignup.com/Race/FL/KeyBiscayne/SunriseMarathonMIAMI0724?aflt_token=mBX3jPRzwidCz6YqBWNr5yajv4IQmFEf",
+  "registrationUrl": "https://runsignup.com/Race/FL/KeyBiscayne/SunriseMarathonMIAMI0612?aflt_token=mBX3jPRzwidCz6YqBWNr5yajv4IQmFEf",
   "slug": "sunrise-marathon-miami-us",
   "source": {
-    "fetchedAt": "2026-12-24T14:04:35.126Z",
+    "fetchedAt": "2026-12-24T19:31:07.855Z",
     "id": "runraceusa",
     "ref": "sunrise-marathon-miami-fl",
-    "url": "https://runsignup.com/Race/FL/KeyBiscayne/SunriseMarathonMIAMI0724?aflt_token=mBX3jPRzwidCz6YqBWNr5yajv4IQmFEf"
+    "url": "https://runsignup.com/Race/FL/KeyBiscayne/SunriseMarathonMIAMI0612?aflt_token=mBX3jPRzwidCz6YqBWNr5yajv4IQmFEf"
   },
   "start": {
-    "lat": 28.01,
-    "lon": -82.58,
+    "lat": 25.69,
+    "lon": -80.16,
     "name": null,
     "precision": "exact"
   },
@@ -49,6 +49,6 @@
     "runraceusa"
   ],
   "type": "road",
-  "updatedAt": "2026-12-24T14:04:27.172Z",
-  "website": "https://runsignup.com/Race/FL/KeyBiscayne/SunriseMarathonMIAMI0724?aflt_token=mBX3jPRzwidCz6YqBWNr5yajv4IQmFEf"
+  "updatedAt": "2026-12-24T19:31:00.463Z",
+  "website": "https://runsignup.com/Race/FL/KeyBiscayne/SunriseMarathonMIAMI0612?aflt_token=mBX3jPRzwidCz6YqBWNr5yajv4IQmFEf"
 }
