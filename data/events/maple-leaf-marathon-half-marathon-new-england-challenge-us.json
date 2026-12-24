@@ -1,0 +1,52 @@
+{
+  "content": {
+    "en": {
+      "description": "Maple Leaf Marathon & Half Marathon (New England Challenge) is a road race. Location: Fairlee, United States. Date: Friday, 7 May 2027. Distances: 21.1 km, 42.2 km. Entry fee: check with the organiser. The start location is marked on the map below.",
+      "summary": "Road race — Fairlee, United States, Friday, 7 May 2027"
+    },
+    "pl": {
+      "description": "Maple Leaf Marathon & Half Marathon (New England Challenge) to bieg uliczny. Lokalizacja: Fairlee, Stany Zjednoczone. Termin: piątek, 7 maja 2027. Dystanse: 21.1 km, 42.2 km. Opłata startowa: sprawdź na stronie organizatora. Miejsce startu zaznaczone na mapie poniżej.",
+      "summary": "Bieg uliczny — Fairlee, Stany Zjednoczone, piątek, 7 maja 2027"
+    }
+  },
+  "createdAt": "2026-12-24T14:04:27.172Z",
+  "date": "2027-05-07",
+  "dateStatus": "confirmed",
+  "distances": [
+    "21.1 km",
+    "42.2 km"
+  ],
+  "endDate": null,
+  "featured": false,
+  "fees": [],
+  "links": [],
+  "location": {
+    "city": "Fairlee",
+    "country": "United States",
+    "countryCode": "US",
+    "region": "VT"
+  },
+  "manual": false,
+  "name": "Maple Leaf Marathon & Half Marathon (New England Challenge)",
+  "registrationUrl": "https://www.starracing.org/newenglandchallenge1",
+  "slug": "maple-leaf-marathon-half-marathon-new-england-challenge-us",
+  "source": {
+    "fetchedAt": "2026-12-24T14:04:35.126Z",
+    "id": "runraceusa",
+    "ref": "maple-leaf-marathon-half-marathon-new-england-challenge-vt",
+    "url": "https://www.starracing.org/newenglandchallenge1"
+  },
+  "start": {
+    "lat": 43.9,
+    "lon": -72.19,
+    "name": null,
+    "precision": "exact"
+  },
+  "tags": [
+    "road",
+    "runraceusa"
+  ],
+  "type": "road",
+  "updatedAt": "2026-12-24T14:04:27.172Z",
+  "website": "https://www.starracing.org/newenglandchallenge1"
+}

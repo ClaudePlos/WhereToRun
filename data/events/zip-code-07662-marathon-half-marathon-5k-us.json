@@ -1,0 +1,53 @@
+{
+  "content": {
+    "en": {
+      "description": "Zip Code 07662 Marathon, Half Marathon & 5K is a road race. Location: Rochelle Park, United States. Date: Saturday, 5 June 2027. Distances: 5 km, 21.1 km, 42.2 km. Entry fee: check with the organiser. The map below shows the host town; check the organiser for the exact start line.",
+      "summary": "Road race — Rochelle Park, United States, Saturday, 5 June 2027"
+    },
+    "pl": {
+      "description": "Zip Code 07662 Marathon, Half Marathon & 5K to bieg uliczny. Lokalizacja: Rochelle Park, Stany Zjednoczone. Termin: sobota, 5 czerwca 2027. Dystanse: 5 km, 21.1 km, 42.2 km. Opłata startowa: sprawdź na stronie organizatora. Mapa poniżej pokazuje miejscowość — dokładnego miejsca startu szukaj u organizatora.",
+      "summary": "Bieg uliczny — Rochelle Park, Stany Zjednoczone, sobota, 5 czerwca 2027"
+    }
+  },
+  "createdAt": "2026-12-24T14:04:27.172Z",
+  "date": "2027-06-05",
+  "dateStatus": "confirmed",
+  "distances": [
+    "5 km",
+    "21.1 km",
+    "42.2 km"
+  ],
+  "endDate": null,
+  "featured": false,
+  "fees": [],
+  "links": [],
+  "location": {
+    "city": "Rochelle Park",
+    "country": "United States",
+    "countryCode": "US",
+    "region": "NJ"
+  },
+  "manual": false,
+  "name": "Zip Code 07662 Marathon, Half Marathon & 5K",
+  "registrationUrl": "https://www.starracing.org/tristatechallenge",
+  "slug": "zip-code-07662-marathon-half-marathon-5k-us",
+  "source": {
+    "fetchedAt": "2026-12-24T14:04:35.126Z",
+    "id": "runraceusa",
+    "ref": "zip-code-07662-marathon-half-marathon-5k-nj",
+    "url": "https://www.starracing.org/tristatechallenge"
+  },
+  "start": {
+    "lat": 40.9057,
+    "lon": -74.079,
+    "name": null,
+    "precision": "city"
+  },
+  "tags": [
+    "road",
+    "runraceusa"
+  ],
+  "type": "road",
+  "updatedAt": "2026-12-24T14:04:27.172Z",
+  "website": "https://www.starracing.org/tristatechallenge"
+}

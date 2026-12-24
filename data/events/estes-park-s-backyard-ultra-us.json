@@ -1,0 +1,51 @@
+{
+  "content": {
+    "en": {
+      "description": "Estes Park's Backyard Ultra is a ultramarathon. Location: Estes Park, United States. Date: Saturday, 26 June 2027. Distances: ultra. Entry fee: check with the organiser. The start location is marked on the map below.",
+      "summary": "Ultramarathon — Estes Park, United States, Saturday, 26 June 2027"
+    },
+    "pl": {
+      "description": "Estes Park's Backyard Ultra to ultramaraton. Lokalizacja: Estes Park, Stany Zjednoczone. Termin: sobota, 26 czerwca 2027. Dystanse: ultra. Opłata startowa: sprawdź na stronie organizatora. Miejsce startu zaznaczone na mapie poniżej.",
+      "summary": "Ultramaraton — Estes Park, Stany Zjednoczone, sobota, 26 czerwca 2027"
+    }
+  },
+  "createdAt": "2026-12-24T14:04:27.172Z",
+  "date": "2027-06-26",
+  "dateStatus": "confirmed",
+  "distances": [
+    "ultra"
+  ],
+  "endDate": null,
+  "featured": false,
+  "fees": [],
+  "links": [],
+  "location": {
+    "city": "Estes Park",
+    "country": "United States",
+    "countryCode": "US",
+    "region": "CO"
+  },
+  "manual": false,
+  "name": "Estes Park's Backyard Ultra",
+  "registrationUrl": "https://ultrasignup.com/register.aspx?eid=17202",
+  "slug": "estes-park-s-backyard-ultra-us",
+  "source": {
+    "fetchedAt": "2026-12-24T14:04:35.126Z",
+    "id": "runraceusa",
+    "ref": "estes-park-s-backyard-ultra-co",
+    "url": "https://ultrasignup.com/register.aspx?eid=17202"
+  },
+  "start": {
+    "lat": 40.37,
+    "lon": -105.5,
+    "name": null,
+    "precision": "exact"
+  },
+  "tags": [
+    "runraceusa",
+    "ultra"
+  ],
+  "type": "ultra",
+  "updatedAt": "2026-12-24T14:04:27.172Z",
+  "website": "https://ultrasignup.com/register.aspx?eid=17202"
+}

@@ -1,0 +1,52 @@
+{
+  "content": {
+    "en": {
+      "description": "Red Island State Marathon & Half Marathon (New England Challenge) is a road race. Location: Warwick, United States. Date: Sunday, 30 May 2027. Distances: 21.1 km, 42.2 km. Entry fee: check with the organiser. The start location is marked on the map below.",
+      "summary": "Road race — Warwick, United States, Sunday, 30 May 2027"
+    },
+    "pl": {
+      "description": "Red Island State Marathon & Half Marathon (New England Challenge) to bieg uliczny. Lokalizacja: Warwick, Stany Zjednoczone. Termin: niedziela, 30 maja 2027. Dystanse: 21.1 km, 42.2 km. Opłata startowa: sprawdź na stronie organizatora. Miejsce startu zaznaczone na mapie poniżej.",
+      "summary": "Bieg uliczny — Warwick, Stany Zjednoczone, niedziela, 30 maja 2027"
+    }
+  },
+  "createdAt": "2026-12-24T14:04:27.172Z",
+  "date": "2027-05-30",
+  "dateStatus": "confirmed",
+  "distances": [
+    "21.1 km",
+    "42.2 km"
+  ],
+  "endDate": null,
+  "featured": false,
+  "fees": [],
+  "links": [],
+  "location": {
+    "city": "Warwick",
+    "country": "United States",
+    "countryCode": "US",
+    "region": "RI"
+  },
+  "manual": false,
+  "name": "Red Island State Marathon & Half Marathon (New England Challenge)",
+  "registrationUrl": "https://www.starracing.org/newenglandchallenge2",
+  "slug": "red-island-state-marathon-half-marathon-new-england-challenge-us",
+  "source": {
+    "fetchedAt": "2026-12-24T14:04:35.126Z",
+    "id": "runraceusa",
+    "ref": "red-island-state-marathon-half-marathon-new-england-challenge-ri",
+    "url": "https://www.starracing.org/newenglandchallenge2"
+  },
+  "start": {
+    "lat": 41.71,
+    "lon": -71.39,
+    "name": null,
+    "precision": "exact"
+  },
+  "tags": [
+    "road",
+    "runraceusa"
+  ],
+  "type": "road",
+  "updatedAt": "2026-12-24T14:04:27.172Z",
+  "website": "https://www.starracing.org/newenglandchallenge2"
+}

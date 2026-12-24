@@ -1,0 +1,53 @@
+{
+  "content": {
+    "en": {
+      "description": "XCelsior Marathon, Half Marathon & 5K is a road race. Location: Valley Cottage, United States. Date: Sunday, 6 June 2027. Distances: 5 km, 21.1 km, 42.2 km. Entry fee: check with the organiser. The map below shows the host town; check the organiser for the exact start line.",
+      "summary": "Road race — Valley Cottage, United States, Sunday, 6 June 2027"
+    },
+    "pl": {
+      "description": "XCelsior Marathon, Half Marathon & 5K to bieg uliczny. Lokalizacja: Valley Cottage, Stany Zjednoczone. Termin: niedziela, 6 czerwca 2027. Dystanse: 5 km, 21.1 km, 42.2 km. Opłata startowa: sprawdź na stronie organizatora. Mapa poniżej pokazuje miejscowość — dokładnego miejsca startu szukaj u organizatora.",
+      "summary": "Bieg uliczny — Valley Cottage, Stany Zjednoczone, niedziela, 6 czerwca 2027"
+    }
+  },
+  "createdAt": "2026-12-24T14:04:27.172Z",
+  "date": "2027-06-06",
+  "dateStatus": "confirmed",
+  "distances": [
+    "5 km",
+    "21.1 km",
+    "42.2 km"
+  ],
+  "endDate": null,
+  "featured": false,
+  "fees": [],
+  "links": [],
+  "location": {
+    "city": "Valley Cottage",
+    "country": "United States",
+    "countryCode": "US",
+    "region": "NY"
+  },
+  "manual": false,
+  "name": "XCelsior Marathon, Half Marathon & 5K",
+  "registrationUrl": "https://www.starracing.org/tristatechallenge",
+  "slug": "xcelsior-marathon-half-marathon-5k-us",
+  "source": {
+    "fetchedAt": "2026-12-24T14:04:35.126Z",
+    "id": "runraceusa",
+    "ref": "xcelsior-marathon-half-marathon-5k-ny",
+    "url": "https://www.starracing.org/tristatechallenge"
+  },
+  "start": {
+    "lat": 41.1183,
+    "lon": -73.943,
+    "name": null,
+    "precision": "city"
+  },
+  "tags": [
+    "road",
+    "runraceusa"
+  ],
+  "type": "road",
+  "updatedAt": "2026-12-24T14:04:27.172Z",
+  "website": "https://www.starracing.org/tristatechallenge"
+}

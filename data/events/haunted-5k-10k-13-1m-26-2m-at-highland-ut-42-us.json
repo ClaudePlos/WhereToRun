@@ -10,7 +10,7 @@
     }
   },
   "createdAt": "2026-09-09T11:33:01.537Z",
-  "date": "2026-10-17",
+  "date": "2027-10-16",
   "dateStatus": "confirmed",
   "distances": [
     "5 km",
@@ -29,11 +29,11 @@
     "region": "UT"
   },
   "manual": false,
-  "name": "Haunted 5K, 10K, 13.1M & 26.2M at Highland, UT (42)",
+  "name": "Haunted 5K, 10K, 13.1M, & 26.2M at Highland, UT (42)",
   "registrationUrl": "https://runsignup.com/Race/UT/Highland/HighlandUT42?aflt_token=mBX3jPRzwidCz6YqBWNr5yajv4IQmFEf",
   "slug": "haunted-5k-10k-13-1m-26-2m-at-highland-ut-42-us",
   "source": {
-    "fetchedAt": "2026-09-09T11:33:09.746Z",
+    "fetchedAt": "2026-12-24T14:04:35.126Z",
     "id": "runraceusa",
     "ref": "haunted-5k-10k-13-1m-26-2m-at-highland-ut-42-ut",
     "url": "https://runsignup.com/Race/UT/Highland/HighlandUT42?aflt_token=mBX3jPRzwidCz6YqBWNr5yajv4IQmFEf"
@@ -49,6 +49,6 @@
     "runraceusa"
   ],
   "type": "road",
-  "updatedAt": "2026-09-09T11:33:01.537Z",
+  "updatedAt": "2026-12-24T14:04:27.172Z",
   "website": "https://runsignup.com/Race/UT/Highland/HighlandUT42?aflt_token=mBX3jPRzwidCz6YqBWNr5yajv4IQmFEf"
 }

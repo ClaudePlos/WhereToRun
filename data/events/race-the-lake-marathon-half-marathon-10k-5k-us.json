@@ -1,0 +1,54 @@
+{
+  "content": {
+    "en": {
+      "description": "Race the Lake Marathon, Half Marathon, 10K & 5K is a road race. Location: Cooperstown, United States. Date: Saturday, 5 June 2027. Distances: 5 km, 10 km, 21.1 km, 42.2 km. Entry fee: check with the organiser. The start location is marked on the map below.",
+      "summary": "Road race — Cooperstown, United States, Saturday, 5 June 2027"
+    },
+    "pl": {
+      "description": "Race the Lake Marathon, Half Marathon, 10K & 5K to bieg uliczny. Lokalizacja: Cooperstown, Stany Zjednoczone. Termin: sobota, 5 czerwca 2027. Dystanse: 5 km, 10 km, 21.1 km, 42.2 km. Opłata startowa: sprawdź na stronie organizatora. Miejsce startu zaznaczone na mapie poniżej.",
+      "summary": "Bieg uliczny — Cooperstown, Stany Zjednoczone, sobota, 5 czerwca 2027"
+    }
+  },
+  "createdAt": "2026-12-24T14:04:27.172Z",
+  "date": "2027-06-05",
+  "dateStatus": "confirmed",
+  "distances": [
+    "5 km",
+    "10 km",
+    "21.1 km",
+    "42.2 km"
+  ],
+  "endDate": null,
+  "featured": false,
+  "fees": [],
+  "links": [],
+  "location": {
+    "city": "Cooperstown",
+    "country": "United States",
+    "countryCode": "US",
+    "region": "NY"
+  },
+  "manual": false,
+  "name": "Race the Lake Marathon, Half Marathon, 10K & 5K",
+  "registrationUrl": "https://www.clarksportscenter.com/events/2027-race-the-lake-marathon-half-marathon/",
+  "slug": "race-the-lake-marathon-half-marathon-10k-5k-us",
+  "source": {
+    "fetchedAt": "2026-12-24T14:04:35.126Z",
+    "id": "runraceusa",
+    "ref": "race-the-lake-marathon-half-marathon-10k-5k-ny",
+    "url": "https://www.clarksportscenter.com/events/2027-race-the-lake-marathon-half-marathon/"
+  },
+  "start": {
+    "lat": 42.7,
+    "lon": -74.92,
+    "name": null,
+    "precision": "exact"
+  },
+  "tags": [
+    "road",
+    "runraceusa"
+  ],
+  "type": "road",
+  "updatedAt": "2026-12-24T14:04:27.172Z",
+  "website": "https://www.clarksportscenter.com/events/2027-race-the-lake-marathon-half-marathon/"
+}

@@ -1,0 +1,52 @@
+{
+  "content": {
+    "en": {
+      "description": "Half N Half Marathon is a road race. Location: Tulsa, United States. Date: Sunday, 10 January 2027. Distances: 21.1 km, 42.2 km. Entry fee: check with the organiser. The map below shows the host town; check the organiser for the exact start line.",
+      "summary": "Road race — Tulsa, United States, Sunday, 10 January 2027"
+    },
+    "pl": {
+      "description": "Half N Half Marathon to bieg uliczny. Lokalizacja: Tulsa, Stany Zjednoczone. Termin: niedziela, 10 stycznia 2027. Dystanse: 21.1 km, 42.2 km. Opłata startowa: sprawdź na stronie organizatora. Mapa poniżej pokazuje miejscowość — dokładnego miejsca startu szukaj u organizatora.",
+      "summary": "Bieg uliczny — Tulsa, Stany Zjednoczone, niedziela, 10 stycznia 2027"
+    }
+  },
+  "createdAt": "2026-12-24T14:04:27.172Z",
+  "date": "2027-01-10",
+  "dateStatus": "confirmed",
+  "distances": [
+    "21.1 km",
+    "42.2 km"
+  ],
+  "endDate": null,
+  "featured": false,
+  "fees": [],
+  "links": [],
+  "location": {
+    "city": "Tulsa",
+    "country": "United States",
+    "countryCode": "US",
+    "region": "OK"
+  },
+  "manual": false,
+  "name": "Half N Half Marathon",
+  "registrationUrl": "https://www.halfandhalf.run/",
+  "slug": "half-n-half-marathon-us",
+  "source": {
+    "fetchedAt": "2026-12-24T14:04:35.126Z",
+    "id": "runraceusa",
+    "ref": "half-n-half-marathon-ok",
+    "url": "https://www.halfandhalf.run/"
+  },
+  "start": {
+    "lat": 36.1407,
+    "lon": -95.9902,
+    "name": null,
+    "precision": "city"
+  },
+  "tags": [
+    "road",
+    "runraceusa"
+  ],
+  "type": "road",
+  "updatedAt": "2026-12-24T14:04:27.172Z",
+  "website": "https://www.halfandhalf.run/"
+}

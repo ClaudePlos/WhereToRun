@@ -1,0 +1,52 @@
+{
+  "content": {
+    "en": {
+      "description": "Pine Tree Marathon & Half Marathon (New England Challenge) is a road race. Location: Portland, United States. Date: Sunday, 9 May 2027. Distances: 21.1 km, 42.2 km. Entry fee: check with the organiser. The map below shows the host town; check the organiser for the exact start line.",
+      "summary": "Road race — Portland, United States, Sunday, 9 May 2027"
+    },
+    "pl": {
+      "description": "Pine Tree Marathon & Half Marathon (New England Challenge) to bieg uliczny. Lokalizacja: Portland, Stany Zjednoczone. Termin: niedziela, 9 maja 2027. Dystanse: 21.1 km, 42.2 km. Opłata startowa: sprawdź na stronie organizatora. Mapa poniżej pokazuje miejscowość — dokładnego miejsca startu szukaj u organizatora.",
+      "summary": "Bieg uliczny — Portland, Stany Zjednoczone, niedziela, 9 maja 2027"
+    }
+  },
+  "createdAt": "2026-12-24T14:04:27.172Z",
+  "date": "2027-05-09",
+  "dateStatus": "confirmed",
+  "distances": [
+    "21.1 km",
+    "42.2 km"
+  ],
+  "endDate": null,
+  "featured": false,
+  "fees": [],
+  "links": [],
+  "location": {
+    "city": "Portland",
+    "country": "United States",
+    "countryCode": "US",
+    "region": "ME"
+  },
+  "manual": false,
+  "name": "Pine Tree Marathon & Half Marathon (New England Challenge)",
+  "registrationUrl": "https://www.starracing.org/newenglandchallenge1",
+  "slug": "pine-tree-marathon-half-marathon-new-england-challenge-us",
+  "source": {
+    "fetchedAt": "2026-12-24T14:04:35.126Z",
+    "id": "runraceusa",
+    "ref": "pine-tree-marathon-half-marathon-new-england-challenge-me",
+    "url": "https://www.starracing.org/newenglandchallenge1"
+  },
+  "start": {
+    "lat": 43.6615,
+    "lon": -70.2553,
+    "name": null,
+    "precision": "city"
+  },
+  "tags": [
+    "road",
+    "runraceusa"
+  ],
+  "type": "road",
+  "updatedAt": "2026-12-24T14:04:27.172Z",
+  "website": "https://www.starracing.org/newenglandchallenge1"
+}

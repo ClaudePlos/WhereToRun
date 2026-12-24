@@ -10,11 +10,12 @@
     }
   },
   "createdAt": "2026-12-12T22:27:50.541Z",
-  "date": "2027-04-09",
+  "date": "2027-04-10",
   "dateStatus": "confirmed",
   "distances": [
-    "241.4 km",
-    "80.5 km"
+    "160.9 km",
+    "48.3 km",
+    "16.1 km"
   ],
   "endDate": "2027-04-11",
   "featured": false,
@@ -31,7 +32,7 @@
   "registrationUrl": "https://ultrasignup.com/register.aspx?did=68234",
   "slug": "potawatomi-trail-runs-us",
   "source": {
-    "fetchedAt": "2026-12-24T00:16:26.934Z",
+    "fetchedAt": "2026-12-24T14:04:34.545Z",
     "id": "ultrasignup",
     "ref": "2833",
     "url": "https://ultrasignup.com/register.aspx?did=68234"
@@ -47,6 +48,6 @@
     "ultrasignup"
   ],
   "type": "ultra",
-  "updatedAt": "2026-12-24T00:16:21.475Z",
+  "updatedAt": "2026-12-24T14:04:27.172Z",
   "website": "https://www.facebook.com/groups/362079840509208/?ref=share_group_link"
 }

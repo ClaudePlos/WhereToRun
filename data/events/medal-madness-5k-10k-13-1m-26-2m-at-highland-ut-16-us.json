@@ -1,0 +1,54 @@
+{
+  "content": {
+    "en": {
+      "description": "Medal Madness 5K, 10K, 13.1M, & 26.2M at Highland, UT (16) is a road race. Location: Highland, United States. Date: Saturday, 17 April 2027. Distances: 5 km, 10 km, 21.1 km, 42.2 km. Entry fee: check with the organiser. The start location is marked on the map below.",
+      "summary": "Road race — Highland, United States, Saturday, 17 April 2027"
+    },
+    "pl": {
+      "description": "Medal Madness 5K, 10K, 13.1M, & 26.2M at Highland, UT (16) to bieg uliczny. Lokalizacja: Highland, Stany Zjednoczone. Termin: sobota, 17 kwietnia 2027. Dystanse: 5 km, 10 km, 21.1 km, 42.2 km. Opłata startowa: sprawdź na stronie organizatora. Miejsce startu zaznaczone na mapie poniżej.",
+      "summary": "Bieg uliczny — Highland, Stany Zjednoczone, sobota, 17 kwietnia 2027"
+    }
+  },
+  "createdAt": "2026-12-24T14:04:27.172Z",
+  "date": "2027-04-17",
+  "dateStatus": "confirmed",
+  "distances": [
+    "5 km",
+    "10 km",
+    "21.1 km",
+    "42.2 km"
+  ],
+  "endDate": null,
+  "featured": false,
+  "fees": [],
+  "links": [],
+  "location": {
+    "city": "Highland",
+    "country": "United States",
+    "countryCode": "US",
+    "region": "UT"
+  },
+  "manual": false,
+  "name": "Medal Madness 5K, 10K, 13.1M, & 26.2M at Highland, UT (16)",
+  "registrationUrl": "https://runsignup.com/Race/UT/Highland/16HighlandUT?aflt_token=mBX3jPRzwidCz6YqBWNr5yajv4IQmFEf",
+  "slug": "medal-madness-5k-10k-13-1m-26-2m-at-highland-ut-16-us",
+  "source": {
+    "fetchedAt": "2026-12-24T14:04:35.126Z",
+    "id": "runraceusa",
+    "ref": "medal-madness-5k-10k-13-1m-26-2m-at-highland-ut-16-ut",
+    "url": "https://runsignup.com/Race/UT/Highland/16HighlandUT?aflt_token=mBX3jPRzwidCz6YqBWNr5yajv4IQmFEf"
+  },
+  "start": {
+    "lat": 40.39,
+    "lon": -111.79,
+    "name": null,
+    "precision": "exact"
+  },
+  "tags": [
+    "road",
+    "runraceusa"
+  ],
+  "type": "road",
+  "updatedAt": "2026-12-24T14:04:27.172Z",
+  "website": "https://runsignup.com/Race/UT/Highland/16HighlandUT?aflt_token=mBX3jPRzwidCz6YqBWNr5yajv4IQmFEf"
+}

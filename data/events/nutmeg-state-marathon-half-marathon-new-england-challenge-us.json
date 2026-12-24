@@ -1,0 +1,52 @@
+{
+  "content": {
+    "en": {
+      "description": "Nutmeg State Marathon & Half Marathon (New England Challenge) is a road race. Location: Hartford, United States. Date: Saturday, 29 May 2027. Distances: 21.1 km, 42.2 km. Entry fee: check with the organiser. The start location is marked on the map below.",
+      "summary": "Road race — Hartford, United States, Saturday, 29 May 2027"
+    },
+    "pl": {
+      "description": "Nutmeg State Marathon & Half Marathon (New England Challenge) to bieg uliczny. Lokalizacja: Hartford, Stany Zjednoczone. Termin: sobota, 29 maja 2027. Dystanse: 21.1 km, 42.2 km. Opłata startowa: sprawdź na stronie organizatora. Miejsce startu zaznaczone na mapie poniżej.",
+      "summary": "Bieg uliczny — Hartford, Stany Zjednoczone, sobota, 29 maja 2027"
+    }
+  },
+  "createdAt": "2026-12-24T14:04:27.172Z",
+  "date": "2027-05-29",
+  "dateStatus": "confirmed",
+  "distances": [
+    "21.1 km",
+    "42.2 km"
+  ],
+  "endDate": null,
+  "featured": false,
+  "fees": [],
+  "links": [],
+  "location": {
+    "city": "Hartford",
+    "country": "United States",
+    "countryCode": "US",
+    "region": "CT"
+  },
+  "manual": false,
+  "name": "Nutmeg State Marathon & Half Marathon (New England Challenge)",
+  "registrationUrl": "https://www.starracing.org/newenglandchallenge2",
+  "slug": "nutmeg-state-marathon-half-marathon-new-england-challenge-us",
+  "source": {
+    "fetchedAt": "2026-12-24T14:04:35.126Z",
+    "id": "runraceusa",
+    "ref": "nutmeg-state-marathon-half-marathon-new-england-challenge-ct",
+    "url": "https://www.starracing.org/newenglandchallenge2"
+  },
+  "start": {
+    "lat": 41.74,
+    "lon": -72.68,
+    "name": null,
+    "precision": "exact"
+  },
+  "tags": [
+    "road",
+    "runraceusa"
+  ],
+  "type": "road",
+  "updatedAt": "2026-12-24T14:04:27.172Z",
+  "website": "https://www.starracing.org/newenglandchallenge2"
+}

@@ -1,0 +1,51 @@
+{
+  "content": {
+    "en": {
+      "description": "Big Bloops Ultra is a ultramarathon. Location: Palo Alto, United States. Date: Friday, 26 February 2027. Distances: 24 h. Entry fee: check with the organiser. The start location is marked on the map below.",
+      "summary": "Ultramarathon — Palo Alto, United States, Friday, 26 February 2027"
+    },
+    "pl": {
+      "description": "Big Bloops Ultra to ultramaraton. Lokalizacja: Palo Alto, Stany Zjednoczone. Termin: piątek, 26 lutego 2027. Dystanse: 24 h. Opłata startowa: sprawdź na stronie organizatora. Miejsce startu zaznaczone na mapie poniżej.",
+      "summary": "Ultramaraton — Palo Alto, Stany Zjednoczone, piątek, 26 lutego 2027"
+    }
+  },
+  "createdAt": "2026-12-24T14:04:27.172Z",
+  "date": "2027-02-26",
+  "dateStatus": "confirmed",
+  "distances": [
+    "24 h"
+  ],
+  "endDate": null,
+  "featured": false,
+  "fees": [],
+  "links": [],
+  "location": {
+    "city": "Palo Alto",
+    "country": "United States",
+    "countryCode": "US",
+    "region": "CA"
+  },
+  "manual": false,
+  "name": "Big Bloops Ultra",
+  "registrationUrl": "https://ultrasignup.com/register.aspx?did=70904",
+  "slug": "big-bloops-ultra-us",
+  "source": {
+    "fetchedAt": "2026-12-24T14:04:34.545Z",
+    "id": "ultrasignup",
+    "ref": "10963",
+    "url": "https://ultrasignup.com/register.aspx?did=70904"
+  },
+  "start": {
+    "lat": 37.4358,
+    "lon": -122.1,
+    "name": null,
+    "precision": "exact"
+  },
+  "tags": [
+    "ultra",
+    "ultrasignup"
+  ],
+  "type": "ultra",
+  "updatedAt": "2026-12-24T14:04:27.172Z",
+  "website": "https://www.bayloops.com/bbu"
+}
