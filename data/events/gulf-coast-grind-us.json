@@ -35,14 +35,14 @@
   "registrationUrl": "https://ultrasignup.com/register.aspx?did=68554",
   "slug": "gulf-coast-grind-us",
   "source": {
-    "fetchedAt": "2026-12-20T23:29:11.899Z",
+    "fetchedAt": "2026-12-25T00:11:12.068Z",
     "id": "ultrasignup",
     "ref": "7921",
     "url": "https://ultrasignup.com/register.aspx?did=68554"
   },
   "start": {
-    "lat": 28.9886,
-    "lon": -95.2401,
+    "lat": 28.9797,
+    "lon": -95.2505,
     "name": null,
     "precision": "exact"
   },
@@ -51,6 +51,6 @@
     "ultrasignup"
   ],
   "type": "ultra",
-  "updatedAt": "2026-12-20T23:29:05.459Z",
+  "updatedAt": "2026-12-25T00:11:04.828Z",
   "website": "https://www.riseracingco.com/gulf-coast-grind"
 }

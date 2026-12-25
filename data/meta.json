@@ -1,5 +1,5 @@
 {
-  "added": 1,
+  "added": 0,
   "dryRun": false,
   "eventCount": 3515,
   "geocoding": {
@@ -9,7 +9,7 @@
     "lookups": 0,
     "misses": 0
   },
-  "lastRun": "2026-12-24T19:31:00.463Z",
+  "lastRun": "2026-12-25T00:11:04.828Z",
   "skipped": 6,
   "sources": {
     "ai-discovery": {
@@ -42,5 +42,5 @@
     }
   },
   "unchanged": 1754,
-  "updated": 62
+  "updated": 63
 }
