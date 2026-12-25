@@ -1,0 +1,54 @@
+{
+  "content": {
+    "en": {
+      "description": "Denton Halloween Marathon is a road race. Location: Denton, United States. Date: Saturday, 9 October 2027. Distances: 42.2 km, 21.1 km, 10 km, 5 km. Entry fee: check with the organiser. The start location is marked on the map below.",
+      "summary": "Road race — Denton, United States, Saturday, 9 October 2027"
+    },
+    "pl": {
+      "description": "Denton Halloween Marathon to bieg uliczny. Lokalizacja: Denton, Stany Zjednoczone. Termin: sobota, 9 października 2027. Dystanse: 42.2 km, 21.1 km, 10 km, 5 km. Opłata startowa: sprawdź na stronie organizatora. Miejsce startu zaznaczone na mapie poniżej.",
+      "summary": "Bieg uliczny — Denton, Stany Zjednoczone, sobota, 9 października 2027"
+    }
+  },
+  "createdAt": "2026-12-25T14:01:17.970Z",
+  "date": "2027-10-09",
+  "dateStatus": "confirmed",
+  "distances": [
+    "42.2 km",
+    "21.1 km",
+    "10 km",
+    "5 km"
+  ],
+  "endDate": null,
+  "featured": false,
+  "fees": [],
+  "links": [],
+  "location": {
+    "city": "Denton",
+    "country": "United States",
+    "countryCode": "US",
+    "region": "TX"
+  },
+  "manual": false,
+  "name": "Denton Halloween Marathon",
+  "registrationUrl": "https://runsignup.com/Race/TX/Denton/DentonHalloweenMarathon?aflt_token=mBX3jPRzwidCz6YqBWNr5yajv4IQmFEf",
+  "slug": "denton-halloween-marathon-us",
+  "source": {
+    "fetchedAt": "2026-12-25T14:01:24.738Z",
+    "id": "runraceusa",
+    "ref": "denton-halloween-marathon-tx",
+    "url": "https://runsignup.com/Race/TX/Denton/DentonHalloweenMarathon?aflt_token=mBX3jPRzwidCz6YqBWNr5yajv4IQmFEf"
+  },
+  "start": {
+    "lat": 33.23,
+    "lon": -97.18,
+    "name": null,
+    "precision": "exact"
+  },
+  "tags": [
+    "road",
+    "runraceusa"
+  ],
+  "type": "road",
+  "updatedAt": "2026-12-25T14:01:17.970Z",
+  "website": "https://runsignup.com/Race/TX/Denton/DentonHalloweenMarathon?aflt_token=mBX3jPRzwidCz6YqBWNr5yajv4IQmFEf"
+}

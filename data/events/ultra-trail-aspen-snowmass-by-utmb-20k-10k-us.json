@@ -30,14 +30,14 @@
   "registrationUrl": "https://aspensnowmass.utmb.world/races/20K",
   "slug": "ultra-trail-aspen-snowmass-by-utmb-20k-10k-us",
   "source": {
-    "fetchedAt": "2026-12-23T14:01:10.491Z",
+    "fetchedAt": "2026-12-25T14:01:24.738Z",
     "id": "runraceusa",
     "ref": "ultra-trail-aspen-snowmass-by-utmb-20k-10k-co",
     "url": "https://aspensnowmass.utmb.world/races/20K"
   },
   "start": {
-    "lat": 39.2258,
-    "lon": -107.0303,
+    "lat": 39.2212,
+    "lon": -106.932,
     "name": null,
     "precision": "city"
   },
@@ -46,6 +46,6 @@
     "ultra"
   ],
   "type": "ultra",
-  "updatedAt": "2026-12-23T14:01:03.437Z",
+  "updatedAt": "2026-12-25T14:01:17.970Z",
   "website": "https://aspensnowmass.utmb.world/races/20K"
 }

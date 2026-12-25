@@ -1,0 +1,52 @@
+{
+  "content": {
+    "en": {
+      "description": "Bemidji Blue Ox Marathon, Half Marathon & 26K is a road race. Location: Bemidji, United States. Date: Saturday, 9 October 2027. Distances: 42.2 km, 21.1 km. Entry fee: check with the organiser. The start location is marked on the map below.",
+      "summary": "Road race — Bemidji, United States, Saturday, 9 October 2027"
+    },
+    "pl": {
+      "description": "Bemidji Blue Ox Marathon, Half Marathon & 26K to bieg uliczny. Lokalizacja: Bemidji, Stany Zjednoczone. Termin: sobota, 9 października 2027. Dystanse: 42.2 km, 21.1 km. Opłata startowa: sprawdź na stronie organizatora. Miejsce startu zaznaczone na mapie poniżej.",
+      "summary": "Bieg uliczny — Bemidji, Stany Zjednoczone, sobota, 9 października 2027"
+    }
+  },
+  "createdAt": "2026-12-25T14:01:17.970Z",
+  "date": "2027-10-09",
+  "dateStatus": "confirmed",
+  "distances": [
+    "42.2 km",
+    "21.1 km"
+  ],
+  "endDate": null,
+  "featured": false,
+  "fees": [],
+  "links": [],
+  "location": {
+    "city": "Bemidji",
+    "country": "United States",
+    "countryCode": "US",
+    "region": "MN"
+  },
+  "manual": false,
+  "name": "Bemidji Blue Ox Marathon, Half Marathon & 26K",
+  "registrationUrl": "https://bemidjiblueoxmarathon.com/",
+  "slug": "bemidji-blue-ox-marathon-half-marathon-26k-us",
+  "source": {
+    "fetchedAt": "2026-12-25T14:01:24.738Z",
+    "id": "runraceusa",
+    "ref": "bemidji-blue-ox-marathon-half-marathon-26k-mn",
+    "url": "https://bemidjiblueoxmarathon.com/"
+  },
+  "start": {
+    "lat": 47.57,
+    "lon": -94.8,
+    "name": null,
+    "precision": "exact"
+  },
+  "tags": [
+    "road",
+    "runraceusa"
+  ],
+  "type": "road",
+  "updatedAt": "2026-12-25T14:01:17.970Z",
+  "website": "https://bemidjiblueoxmarathon.com/"
+}

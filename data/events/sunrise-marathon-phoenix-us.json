@@ -10,7 +10,7 @@
     }
   },
   "createdAt": "2026-11-19T15:53:02.879Z",
-  "date": "2027-07-24",
+  "date": "2027-06-12",
   "dateStatus": "confirmed",
   "distances": [
     "5 km",
@@ -30,13 +30,13 @@
   },
   "manual": false,
   "name": "Sunrise Marathon PHOENIX",
-  "registrationUrl": "https://runsignup.com/Race/AZ/Phoenix/SunriseMarathonPHOENIX0724?aflt_token=mBX3jPRzwidCz6YqBWNr5yajv4IQmFEf",
+  "registrationUrl": "https://runsignup.com/Race/AZ/Phoenix/SunriseMarathonPHOENIX0612?aflt_token=mBX3jPRzwidCz6YqBWNr5yajv4IQmFEf",
   "slug": "sunrise-marathon-phoenix-us",
   "source": {
-    "fetchedAt": "2026-12-25T00:11:12.675Z",
+    "fetchedAt": "2026-12-25T14:01:24.738Z",
     "id": "runraceusa",
     "ref": "sunrise-marathon-phoenix-az",
-    "url": "https://runsignup.com/Race/AZ/Phoenix/SunriseMarathonPHOENIX0724?aflt_token=mBX3jPRzwidCz6YqBWNr5yajv4IQmFEf"
+    "url": "https://runsignup.com/Race/AZ/Phoenix/SunriseMarathonPHOENIX0612?aflt_token=mBX3jPRzwidCz6YqBWNr5yajv4IQmFEf"
   },
   "start": {
     "lat": 33.5,
@@ -49,6 +49,6 @@
     "runraceusa"
   ],
   "type": "road",
-  "updatedAt": "2026-12-25T00:11:04.828Z",
-  "website": "https://runsignup.com/Race/AZ/Phoenix/SunriseMarathonPHOENIX0724?aflt_token=mBX3jPRzwidCz6YqBWNr5yajv4IQmFEf"
+  "updatedAt": "2026-12-25T14:01:17.970Z",
+  "website": "https://runsignup.com/Race/AZ/Phoenix/SunriseMarathonPHOENIX0612?aflt_token=mBX3jPRzwidCz6YqBWNr5yajv4IQmFEf"
 }

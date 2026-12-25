@@ -1,0 +1,51 @@
+{
+  "content": {
+    "en": {
+      "description": "Bastrop Marathon, Half and 5K is a road race. Location: Bastrop, United States. Date: Sunday, 31 January 2027. Distances: 21.1 km. Entry fee: check with the organiser. The start location is marked on the map below.",
+      "summary": "Road race — Bastrop, United States, Sunday, 31 January 2027"
+    },
+    "pl": {
+      "description": "Bastrop Marathon, Half and 5K to bieg uliczny. Lokalizacja: Bastrop, Stany Zjednoczone. Termin: niedziela, 31 stycznia 2027. Dystanse: 21.1 km. Opłata startowa: sprawdź na stronie organizatora. Miejsce startu zaznaczone na mapie poniżej.",
+      "summary": "Bieg uliczny — Bastrop, Stany Zjednoczone, niedziela, 31 stycznia 2027"
+    }
+  },
+  "createdAt": "2026-12-25T14:01:17.970Z",
+  "date": "2027-01-31",
+  "dateStatus": "confirmed",
+  "distances": [
+    "21.1 km"
+  ],
+  "endDate": null,
+  "featured": false,
+  "fees": [],
+  "links": [],
+  "location": {
+    "city": "Bastrop",
+    "country": "United States",
+    "countryCode": "US",
+    "region": "TX"
+  },
+  "manual": false,
+  "name": "Bastrop Marathon, Half and 5K",
+  "registrationUrl": "http://www.active.com/bastrop-tx/running/distance-running-races/bastrop-marathon-half-and-5k-2027",
+  "slug": "bastrop-marathon-half-and-5k-us",
+  "source": {
+    "fetchedAt": "2026-12-25T14:01:24.738Z",
+    "id": "runraceusa",
+    "ref": "bastrop-marathon-half-and-5k-tx",
+    "url": "http://www.active.com/bastrop-tx/running/distance-running-races/bastrop-marathon-half-and-5k-2027"
+  },
+  "start": {
+    "lat": 30.11,
+    "lon": -97.32,
+    "name": null,
+    "precision": "exact"
+  },
+  "tags": [
+    "road",
+    "runraceusa"
+  ],
+  "type": "road",
+  "updatedAt": "2026-12-25T14:01:17.970Z",
+  "website": "http://www.active.com/bastrop-tx/running/distance-running-races/bastrop-marathon-half-and-5k-2027"
+}

@@ -1,0 +1,51 @@
+{
+  "content": {
+    "en": {
+      "description": "Riverbend Backyard Ultra is a ultramarathon. Location: Spencer, United States. Date: Saturday, 31 July 2027. Distances: ultra. Entry fee: check with the organiser. The start location is marked on the map below.",
+      "summary": "Ultramarathon — Spencer, United States, Saturday, 31 July 2027"
+    },
+    "pl": {
+      "description": "Riverbend Backyard Ultra to ultramaraton. Lokalizacja: Spencer, Stany Zjednoczone. Termin: sobota, 31 lipca 2027. Dystanse: ultra. Opłata startowa: sprawdź na stronie organizatora. Miejsce startu zaznaczone na mapie poniżej.",
+      "summary": "Ultramaraton — Spencer, Stany Zjednoczone, sobota, 31 lipca 2027"
+    }
+  },
+  "createdAt": "2026-12-25T14:01:17.970Z",
+  "date": "2027-07-31",
+  "dateStatus": "confirmed",
+  "distances": [
+    "ultra"
+  ],
+  "endDate": null,
+  "featured": false,
+  "fees": [],
+  "links": [],
+  "location": {
+    "city": "Spencer",
+    "country": "United States",
+    "countryCode": "US",
+    "region": "IA"
+  },
+  "manual": false,
+  "name": "Riverbend Backyard Ultra",
+  "registrationUrl": "https://ultrasignup.com/register.aspx?eid=21586",
+  "slug": "riverbend-backyard-ultra-us",
+  "source": {
+    "fetchedAt": "2026-12-25T14:01:24.738Z",
+    "id": "runraceusa",
+    "ref": "riverbend-backyard-ultra-ia",
+    "url": "https://ultrasignup.com/register.aspx?eid=21586"
+  },
+  "start": {
+    "lat": 43.13,
+    "lon": -95.14,
+    "name": null,
+    "precision": "exact"
+  },
+  "tags": [
+    "runraceusa",
+    "ultra"
+  ],
+  "type": "ultra",
+  "updatedAt": "2026-12-25T14:01:17.970Z",
+  "website": "https://ultrasignup.com/register.aspx?eid=21586"
+}

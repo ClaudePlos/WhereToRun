@@ -1,0 +1,54 @@
+{
+  "content": {
+    "en": {
+      "description": "Sombrero Marathon, Half Marathon, 10K & 5K is a road race. Location: Santa Clarita, United States. Date: Sunday, 2 May 2027. Distances: 42.2 km, 21.1 km, 10 km, 5 km. Entry fee: check with the organiser. The start location is marked on the map below.",
+      "summary": "Road race — Santa Clarita, United States, Sunday, 2 May 2027"
+    },
+    "pl": {
+      "description": "Sombrero Marathon, Half Marathon, 10K & 5K to bieg uliczny. Lokalizacja: Santa Clarita, Stany Zjednoczone. Termin: niedziela, 2 maja 2027. Dystanse: 42.2 km, 21.1 km, 10 km, 5 km. Opłata startowa: sprawdź na stronie organizatora. Miejsce startu zaznaczone na mapie poniżej.",
+      "summary": "Bieg uliczny — Santa Clarita, Stany Zjednoczone, niedziela, 2 maja 2027"
+    }
+  },
+  "createdAt": "2026-12-25T14:01:17.970Z",
+  "date": "2027-05-02",
+  "dateStatus": "confirmed",
+  "distances": [
+    "42.2 km",
+    "21.1 km",
+    "10 km",
+    "5 km"
+  ],
+  "endDate": null,
+  "featured": false,
+  "fees": [],
+  "links": [],
+  "location": {
+    "city": "Santa Clarita",
+    "country": "United States",
+    "countryCode": "US",
+    "region": "CA"
+  },
+  "manual": false,
+  "name": "Sombrero Marathon, Half Marathon, 10K & 5K",
+  "registrationUrl": "https://secure.elitesportsca.com/event/sombrero-marathon-2027",
+  "slug": "sombrero-marathon-half-marathon-10k-5k-us",
+  "source": {
+    "fetchedAt": "2026-12-25T14:01:24.738Z",
+    "id": "runraceusa",
+    "ref": "sombrero-marathon-half-marathon-10k-5k-ca",
+    "url": "https://secure.elitesportsca.com/event/sombrero-marathon-2027"
+  },
+  "start": {
+    "lat": 34.4,
+    "lon": -118.55,
+    "name": null,
+    "precision": "exact"
+  },
+  "tags": [
+    "road",
+    "runraceusa"
+  ],
+  "type": "road",
+  "updatedAt": "2026-12-25T14:01:17.970Z",
+  "website": "https://secure.elitesportsca.com/event/sombrero-marathon-2027"
+}

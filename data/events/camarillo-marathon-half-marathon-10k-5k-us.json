@@ -1,0 +1,54 @@
+{
+  "content": {
+    "en": {
+      "description": "Camarillo Marathon, Half Marathon, 10K & 5K is a road race. Location: Camarillo, United States. Date: Sunday, 1 August 2027. Distances: 42.2 km, 21.1 km, 10 km, 5 km. Entry fee: check with the organiser. The start location is marked on the map below.",
+      "summary": "Road race — Camarillo, United States, Sunday, 1 August 2027"
+    },
+    "pl": {
+      "description": "Camarillo Marathon, Half Marathon, 10K & 5K to bieg uliczny. Lokalizacja: Camarillo, Stany Zjednoczone. Termin: niedziela, 1 sierpnia 2027. Dystanse: 42.2 km, 21.1 km, 10 km, 5 km. Opłata startowa: sprawdź na stronie organizatora. Miejsce startu zaznaczone na mapie poniżej.",
+      "summary": "Bieg uliczny — Camarillo, Stany Zjednoczone, niedziela, 1 sierpnia 2027"
+    }
+  },
+  "createdAt": "2026-12-25T14:01:17.970Z",
+  "date": "2027-08-01",
+  "dateStatus": "confirmed",
+  "distances": [
+    "42.2 km",
+    "21.1 km",
+    "10 km",
+    "5 km"
+  ],
+  "endDate": null,
+  "featured": false,
+  "fees": [],
+  "links": [],
+  "location": {
+    "city": "Camarillo",
+    "country": "United States",
+    "countryCode": "US",
+    "region": "CA"
+  },
+  "manual": false,
+  "name": "Camarillo Marathon, Half Marathon, 10K & 5K",
+  "registrationUrl": "https://secure.elitesportsca.com/event/camarillo-marathon-2027",
+  "slug": "camarillo-marathon-half-marathon-10k-5k-us",
+  "source": {
+    "fetchedAt": "2026-12-25T14:01:24.738Z",
+    "id": "runraceusa",
+    "ref": "camarillo-marathon-half-marathon-10k-5k-ca",
+    "url": "https://secure.elitesportsca.com/event/camarillo-marathon-2027"
+  },
+  "start": {
+    "lat": 34.22,
+    "lon": -118.99,
+    "name": null,
+    "precision": "exact"
+  },
+  "tags": [
+    "road",
+    "runraceusa"
+  ],
+  "type": "road",
+  "updatedAt": "2026-12-25T14:01:17.970Z",
+  "website": "https://secure.elitesportsca.com/event/camarillo-marathon-2027"
+}
