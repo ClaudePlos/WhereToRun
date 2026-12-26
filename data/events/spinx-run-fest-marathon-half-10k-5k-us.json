@@ -1,0 +1,54 @@
+{
+  "content": {
+    "en": {
+      "description": "Spinx Run Fest Marathon, Half, 10K & 5K is a road race. Location: Greenville, United States. Date: Saturday, 23 October 2027. Distances: 5 km, 10 km, 21.1 km, 42.2 km. Entry fee: check with the organiser. The map below shows the host town; check the organiser for the exact start line.",
+      "summary": "Road race — Greenville, United States, Saturday, 23 October 2027"
+    },
+    "pl": {
+      "description": "Spinx Run Fest Marathon, Half, 10K & 5K to bieg uliczny. Lokalizacja: Greenville, Stany Zjednoczone. Termin: sobota, 23 października 2027. Dystanse: 5 km, 10 km, 21.1 km, 42.2 km. Opłata startowa: sprawdź na stronie organizatora. Mapa poniżej pokazuje miejscowość — dokładnego miejsca startu szukaj u organizatora.",
+      "summary": "Bieg uliczny — Greenville, Stany Zjednoczone, sobota, 23 października 2027"
+    }
+  },
+  "createdAt": "2026-12-26T13:26:22.532Z",
+  "date": "2027-10-23",
+  "dateStatus": "confirmed",
+  "distances": [
+    "5 km",
+    "10 km",
+    "21.1 km",
+    "42.2 km"
+  ],
+  "endDate": null,
+  "featured": false,
+  "fees": [],
+  "links": [],
+  "location": {
+    "city": "Greenville",
+    "country": "United States",
+    "countryCode": "US",
+    "region": "SC"
+  },
+  "manual": false,
+  "name": "Spinx Run Fest Marathon, Half, 10K & 5K",
+  "registrationUrl": "https://greenvilletrackclub.com/upcoming-events.html",
+  "slug": "spinx-run-fest-marathon-half-10k-5k-us",
+  "source": {
+    "fetchedAt": "2026-12-26T13:26:30.006Z",
+    "id": "runraceusa",
+    "ref": "spinx-run-fest-marathon-half-10k-5k-sc",
+    "url": "https://greenvilletrackclub.com/upcoming-events.html"
+  },
+  "start": {
+    "lat": 34.8472,
+    "lon": -82.406,
+    "name": null,
+    "precision": "city"
+  },
+  "tags": [
+    "road",
+    "runraceusa"
+  ],
+  "type": "road",
+  "updatedAt": "2026-12-26T13:26:22.532Z",
+  "website": "https://greenvilletrackclub.com/upcoming-events.html"
+}

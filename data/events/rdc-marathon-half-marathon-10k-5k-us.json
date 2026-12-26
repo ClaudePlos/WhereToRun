@@ -1,0 +1,54 @@
+{
+  "content": {
+    "en": {
+      "description": "RDC Marathon, Half Marathon, 10k & 5k is a road race. Location: Durham, United States. Date: Sunday, 24 October 2027. Distances: 5 km, 10 km, 21.1 km, 42.2 km. Entry fee: check with the organiser. The map below shows the host town; check the organiser for the exact start line.",
+      "summary": "Road race — Durham, United States, Sunday, 24 October 2027"
+    },
+    "pl": {
+      "description": "RDC Marathon, Half Marathon, 10k & 5k to bieg uliczny. Lokalizacja: Durham, Stany Zjednoczone. Termin: niedziela, 24 października 2027. Dystanse: 5 km, 10 km, 21.1 km, 42.2 km. Opłata startowa: sprawdź na stronie organizatora. Mapa poniżej pokazuje miejscowość — dokładnego miejsca startu szukaj u organizatora.",
+      "summary": "Bieg uliczny — Durham, Stany Zjednoczone, niedziela, 24 października 2027"
+    }
+  },
+  "createdAt": "2026-12-26T13:26:22.532Z",
+  "date": "2027-10-24",
+  "dateStatus": "confirmed",
+  "distances": [
+    "5 km",
+    "10 km",
+    "21.1 km",
+    "42.2 km"
+  ],
+  "endDate": null,
+  "featured": false,
+  "fees": [],
+  "links": [],
+  "location": {
+    "city": "Durham",
+    "country": "United States",
+    "countryCode": "US",
+    "region": "NC"
+  },
+  "manual": false,
+  "name": "RDC Marathon, Half Marathon, 10k & 5k",
+  "registrationUrl": "https://runrdc.com/",
+  "slug": "rdc-marathon-half-marathon-10k-5k-us",
+  "source": {
+    "fetchedAt": "2026-12-26T13:26:30.006Z",
+    "id": "runraceusa",
+    "ref": "rdc-marathon-half-marathon-10k-5k-nc",
+    "url": "https://runrdc.com/"
+  },
+  "start": {
+    "lat": 36.0383,
+    "lon": -78.8764,
+    "name": null,
+    "precision": "city"
+  },
+  "tags": [
+    "road",
+    "runraceusa"
+  ],
+  "type": "road",
+  "updatedAt": "2026-12-26T13:26:22.532Z",
+  "website": "https://runrdc.com/"
+}

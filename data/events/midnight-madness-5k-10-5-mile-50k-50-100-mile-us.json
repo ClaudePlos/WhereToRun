@@ -1,0 +1,52 @@
+{
+  "content": {
+    "en": {
+      "description": "Midnight Madness 5K, 10.5 Mile, 50K, 50 & 100 Mile is a road race. Location: Tulsa, United States. Date: Saturday, 26 June 2027. Distances: 5 km, ultra. Entry fee: check with the organiser. The map below shows the host town; check the organiser for the exact start line.",
+      "summary": "Road race — Tulsa, United States, Saturday, 26 June 2027"
+    },
+    "pl": {
+      "description": "Midnight Madness 5K, 10.5 Mile, 50K, 50 & 100 Mile to bieg uliczny. Lokalizacja: Tulsa, Stany Zjednoczone. Termin: sobota, 26 czerwca 2027. Dystanse: 5 km, ultra. Opłata startowa: sprawdź na stronie organizatora. Mapa poniżej pokazuje miejscowość — dokładnego miejsca startu szukaj u organizatora.",
+      "summary": "Bieg uliczny — Tulsa, Stany Zjednoczone, sobota, 26 czerwca 2027"
+    }
+  },
+  "createdAt": "2026-12-26T13:26:22.532Z",
+  "date": "2027-06-26",
+  "dateStatus": "confirmed",
+  "distances": [
+    "5 km",
+    "ultra"
+  ],
+  "endDate": null,
+  "featured": false,
+  "fees": [],
+  "links": [],
+  "location": {
+    "city": "Tulsa",
+    "country": "United States",
+    "countryCode": "US",
+    "region": "OK"
+  },
+  "manual": false,
+  "name": "Midnight Madness 5K, 10.5 Mile, 50K, 50 & 100 Mile",
+  "registrationUrl": "https://midnightmadness.run/",
+  "slug": "midnight-madness-5k-10-5-mile-50k-50-100-mile-us",
+  "source": {
+    "fetchedAt": "2026-12-26T13:26:30.006Z",
+    "id": "runraceusa",
+    "ref": "midnight-madness-5k-10-5-mile-50k-50-100-mile-ok",
+    "url": "https://midnightmadness.run/"
+  },
+  "start": {
+    "lat": 36.1407,
+    "lon": -95.9902,
+    "name": null,
+    "precision": "city"
+  },
+  "tags": [
+    "road",
+    "runraceusa"
+  ],
+  "type": "road",
+  "updatedAt": "2026-12-26T13:26:22.532Z",
+  "website": "https://midnightmadness.run/"
+}

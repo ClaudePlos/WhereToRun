@@ -1,0 +1,51 @@
+{
+  "content": {
+    "en": {
+      "description": "Palouse to Cascade Marathon & Marathon Relay is a road race. Location: Thorp, United States. Date: Saturday, 8 May 2027. Distances: 42.2 km. Entry fee: check with the organiser. The start location is marked on the map below.",
+      "summary": "Road race — Thorp, United States, Saturday, 8 May 2027"
+    },
+    "pl": {
+      "description": "Palouse to Cascade Marathon & Marathon Relay to bieg uliczny. Lokalizacja: Thorp, Stany Zjednoczone. Termin: sobota, 8 maja 2027. Dystanse: 42.2 km. Opłata startowa: sprawdź na stronie organizatora. Miejsce startu zaznaczone na mapie poniżej.",
+      "summary": "Bieg uliczny — Thorp, Stany Zjednoczone, sobota, 8 maja 2027"
+    }
+  },
+  "createdAt": "2026-12-26T13:26:22.532Z",
+  "date": "2027-05-08",
+  "dateStatus": "confirmed",
+  "distances": [
+    "42.2 km"
+  ],
+  "endDate": null,
+  "featured": false,
+  "fees": [],
+  "links": [],
+  "location": {
+    "city": "Thorp",
+    "country": "United States",
+    "countryCode": "US",
+    "region": "WA"
+  },
+  "manual": false,
+  "name": "Palouse to Cascade Marathon & Marathon Relay",
+  "registrationUrl": "https://runsignup.com/Race/WA/Thorp/PalouseToCascadeMarathonMarathonRelay?aflt_token=mBX3jPRzwidCz6YqBWNr5yajv4IQmFEf",
+  "slug": "palouse-to-cascade-marathon-marathon-relay-us",
+  "source": {
+    "fetchedAt": "2026-12-26T13:26:30.006Z",
+    "id": "runraceusa",
+    "ref": "palouse-to-cascade-marathon-marathon-relay-wa",
+    "url": "https://runsignup.com/Race/WA/Thorp/PalouseToCascadeMarathonMarathonRelay?aflt_token=mBX3jPRzwidCz6YqBWNr5yajv4IQmFEf"
+  },
+  "start": {
+    "lat": 47.07,
+    "lon": -120.67,
+    "name": null,
+    "precision": "exact"
+  },
+  "tags": [
+    "road",
+    "runraceusa"
+  ],
+  "type": "road",
+  "updatedAt": "2026-12-26T13:26:22.532Z",
+  "website": "https://runsignup.com/Race/WA/Thorp/PalouseToCascadeMarathonMarathonRelay?aflt_token=mBX3jPRzwidCz6YqBWNr5yajv4IQmFEf"
+}

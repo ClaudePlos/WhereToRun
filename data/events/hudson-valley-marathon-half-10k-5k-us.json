@@ -1,0 +1,54 @@
+{
+  "content": {
+    "en": {
+      "description": "Hudson Valley Marathon, Half, 10K & 5K is a road race. Location: Highland, United States. Date: Sunday, 2 May 2027. Distances: 5 km, 10 km, 21.1 km, 42.2 km. Entry fee: check with the organiser. The start location is marked on the map below.",
+      "summary": "Road race — Highland, United States, Sunday, 2 May 2027"
+    },
+    "pl": {
+      "description": "Hudson Valley Marathon, Half, 10K & 5K to bieg uliczny. Lokalizacja: Highland, Stany Zjednoczone. Termin: niedziela, 2 maja 2027. Dystanse: 5 km, 10 km, 21.1 km, 42.2 km. Opłata startowa: sprawdź na stronie organizatora. Miejsce startu zaznaczone na mapie poniżej.",
+      "summary": "Bieg uliczny — Highland, Stany Zjednoczone, niedziela, 2 maja 2027"
+    }
+  },
+  "createdAt": "2026-12-26T13:26:22.532Z",
+  "date": "2027-05-02",
+  "dateStatus": "confirmed",
+  "distances": [
+    "5 km",
+    "10 km",
+    "21.1 km",
+    "42.2 km"
+  ],
+  "endDate": null,
+  "featured": false,
+  "fees": [],
+  "links": [],
+  "location": {
+    "city": "Highland",
+    "country": "United States",
+    "countryCode": "US",
+    "region": "NY"
+  },
+  "manual": false,
+  "name": "Hudson Valley Marathon, Half, 10K & 5K",
+  "registrationUrl": "https://hudsonvalleymarathon.com/",
+  "slug": "hudson-valley-marathon-half-10k-5k-us",
+  "source": {
+    "fetchedAt": "2026-12-26T13:26:30.006Z",
+    "id": "runraceusa",
+    "ref": "hudson-valley-marathon-half-10k-5k-ny",
+    "url": "https://hudsonvalleymarathon.com/"
+  },
+  "start": {
+    "lat": 41.72,
+    "lon": -73.99,
+    "name": null,
+    "precision": "exact"
+  },
+  "tags": [
+    "road",
+    "runraceusa"
+  ],
+  "type": "road",
+  "updatedAt": "2026-12-26T13:26:22.532Z",
+  "website": "https://hudsonvalleymarathon.com/"
+}

@@ -1,0 +1,51 @@
+{
+  "content": {
+    "en": {
+      "description": "Iron Pony 50k+ is a road race. Location: Damascus, United States. Date: Saturday, 26 June 2027. Distances: u50k. Entry fee: check with the organiser. The start location is marked on the map below.",
+      "summary": "Road race — Damascus, United States, Saturday, 26 June 2027"
+    },
+    "pl": {
+      "description": "Iron Pony 50k+ to bieg uliczny. Lokalizacja: Damascus, Stany Zjednoczone. Termin: sobota, 26 czerwca 2027. Dystanse: u50k. Opłata startowa: sprawdź na stronie organizatora. Miejsce startu zaznaczone na mapie poniżej.",
+      "summary": "Bieg uliczny — Damascus, Stany Zjednoczone, sobota, 26 czerwca 2027"
+    }
+  },
+  "createdAt": "2026-12-26T13:26:22.532Z",
+  "date": "2027-06-26",
+  "dateStatus": "confirmed",
+  "distances": [
+    "u50k"
+  ],
+  "endDate": null,
+  "featured": false,
+  "fees": [],
+  "links": [],
+  "location": {
+    "city": "Damascus",
+    "country": "United States",
+    "countryCode": "US",
+    "region": "VA"
+  },
+  "manual": false,
+  "name": "Iron Pony 50k+",
+  "registrationUrl": "https://ultrasignup.com/register.aspx?eid=21588",
+  "slug": "iron-pony-50k-us",
+  "source": {
+    "fetchedAt": "2026-12-26T13:26:30.006Z",
+    "id": "runraceusa",
+    "ref": "iron-pony-50k-va",
+    "url": "https://ultrasignup.com/register.aspx?eid=21588"
+  },
+  "start": {
+    "lat": 36.61,
+    "lon": -81.48,
+    "name": null,
+    "precision": "exact"
+  },
+  "tags": [
+    "road",
+    "runraceusa"
+  ],
+  "type": "road",
+  "updatedAt": "2026-12-26T13:26:22.532Z",
+  "website": "https://ultrasignup.com/register.aspx?eid=21588"
+}

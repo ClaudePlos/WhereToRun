@@ -1,0 +1,51 @@
+{
+  "content": {
+    "en": {
+      "description": "Umstead Marathon is a road race. Location: Raleigh, United States. Date: Saturday, 6 March 2027. Distances: 42.2 km. Entry fee: check with the organiser. The start location is marked on the map below.",
+      "summary": "Road race — Raleigh, United States, Saturday, 6 March 2027"
+    },
+    "pl": {
+      "description": "Umstead Marathon to bieg uliczny. Lokalizacja: Raleigh, Stany Zjednoczone. Termin: sobota, 6 marca 2027. Dystanse: 42.2 km. Opłata startowa: sprawdź na stronie organizatora. Miejsce startu zaznaczone na mapie poniżej.",
+      "summary": "Bieg uliczny — Raleigh, Stany Zjednoczone, sobota, 6 marca 2027"
+    }
+  },
+  "createdAt": "2026-12-26T13:26:22.532Z",
+  "date": "2027-03-06",
+  "dateStatus": "confirmed",
+  "distances": [
+    "42.2 km"
+  ],
+  "endDate": null,
+  "featured": false,
+  "fees": [],
+  "links": [],
+  "location": {
+    "city": "Raleigh",
+    "country": "United States",
+    "countryCode": "US",
+    "region": "NC"
+  },
+  "manual": false,
+  "name": "Umstead Marathon",
+  "registrationUrl": "https://event.racereach.com/umstead-marathon",
+  "slug": "umstead-marathon-us",
+  "source": {
+    "fetchedAt": "2026-12-26T13:26:30.006Z",
+    "id": "runraceusa",
+    "ref": "umstead-marathon-nc",
+    "url": "https://event.racereach.com/umstead-marathon"
+  },
+  "start": {
+    "lat": 35.9,
+    "lon": -78.74,
+    "name": null,
+    "precision": "exact"
+  },
+  "tags": [
+    "road",
+    "runraceusa"
+  ],
+  "type": "road",
+  "updatedAt": "2026-12-26T13:26:22.532Z",
+  "website": "https://event.racereach.com/umstead-marathon"
+}

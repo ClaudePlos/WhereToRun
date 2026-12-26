@@ -1,0 +1,51 @@
+{
+  "content": {
+    "en": {
+      "description": "Ogden Marathon Winter Running Series - 5K is a road race. Location: Ogden, United States. Date: Saturday, 13 February 2027. Distances: 5 km. Entry fee: check with the organiser. The map below shows the host town; check the organiser for the exact start line.",
+      "summary": "Road race — Ogden, United States, Saturday, 13 February 2027"
+    },
+    "pl": {
+      "description": "Ogden Marathon Winter Running Series - 5K to bieg uliczny. Lokalizacja: Ogden, Stany Zjednoczone. Termin: sobota, 13 lutego 2027. Dystanse: 5 km. Opłata startowa: sprawdź na stronie organizatora. Mapa poniżej pokazuje miejscowość — dokładnego miejsca startu szukaj u organizatora.",
+      "summary": "Bieg uliczny — Ogden, Stany Zjednoczone, sobota, 13 lutego 2027"
+    }
+  },
+  "createdAt": "2026-12-26T13:26:22.532Z",
+  "date": "2027-02-13",
+  "dateStatus": "confirmed",
+  "distances": [
+    "5 km"
+  ],
+  "endDate": null,
+  "featured": false,
+  "fees": [],
+  "links": [],
+  "location": {
+    "city": "Ogden",
+    "country": "United States",
+    "countryCode": "US",
+    "region": "UT"
+  },
+  "manual": false,
+  "name": "Ogden Marathon Winter Running Series - 5K",
+  "registrationUrl": "https://www.ogdenmarathon.com/p/winterracecircuit",
+  "slug": "ogden-marathon-winter-running-series-5k-us",
+  "source": {
+    "fetchedAt": "2026-12-26T13:26:30.006Z",
+    "id": "runraceusa",
+    "ref": "ogden-marathon-winter-running-series-5k-ut",
+    "url": "https://www.ogdenmarathon.com/p/winterracecircuit"
+  },
+  "start": {
+    "lat": 41.2553,
+    "lon": -111.9567,
+    "name": null,
+    "precision": "city"
+  },
+  "tags": [
+    "road",
+    "runraceusa"
+  ],
+  "type": "road",
+  "updatedAt": "2026-12-26T13:26:22.532Z",
+  "website": "https://www.ogdenmarathon.com/p/winterracecircuit"
+}
