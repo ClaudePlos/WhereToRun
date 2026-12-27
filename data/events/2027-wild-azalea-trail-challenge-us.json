@@ -1,0 +1,55 @@
+{
+  "content": {
+    "en": {
+      "description": "2027 Wild Azalea Trail Challenge is a trail race. Location: Alexandria, United States. Date: Saturday, 2 January 2027. Distances: u50m, 42.2 km, other, 21.1 km, 10 km. Entry fee: check with the organiser. The start location is marked on the map below.",
+      "summary": "Trail race — Alexandria, United States, Saturday, 2 January 2027"
+    },
+    "pl": {
+      "description": "2027 Wild Azalea Trail Challenge to bieg trailowy. Lokalizacja: Alexandria, Stany Zjednoczone. Termin: sobota, 2 stycznia 2027. Dystanse: u50m, 42.2 km, other, 21.1 km, 10 km. Opłata startowa: sprawdź na stronie organizatora. Miejsce startu zaznaczone na mapie poniżej.",
+      "summary": "Bieg trailowy — Alexandria, Stany Zjednoczone, sobota, 2 stycznia 2027"
+    }
+  },
+  "createdAt": "2026-12-27T13:37:27.414Z",
+  "date": "2027-01-02",
+  "dateStatus": "confirmed",
+  "distances": [
+    "u50m",
+    "42.2 km",
+    "other",
+    "21.1 km",
+    "10 km"
+  ],
+  "endDate": null,
+  "featured": false,
+  "fees": [],
+  "links": [],
+  "location": {
+    "city": "Alexandria",
+    "country": "United States",
+    "countryCode": "US",
+    "region": "LA"
+  },
+  "manual": false,
+  "name": "2027 Wild Azalea Trail Challenge",
+  "registrationUrl": "https://runsignup.com/Race/LA/Alexandria/2027WildAzaleaTrailChallenge?aflt_token=mBX3jPRzwidCz6YqBWNr5yajv4IQmFEf",
+  "slug": "2027-wild-azalea-trail-challenge-us",
+  "source": {
+    "fetchedAt": "2026-12-27T13:37:34.129Z",
+    "id": "runraceusa",
+    "ref": "2027-wild-azalea-trail-challenge-la",
+    "url": "https://runsignup.com/Race/LA/Alexandria/2027WildAzaleaTrailChallenge?aflt_token=mBX3jPRzwidCz6YqBWNr5yajv4IQmFEf"
+  },
+  "start": {
+    "lat": 31.29,
+    "lon": -92.46,
+    "name": null,
+    "precision": "exact"
+  },
+  "tags": [
+    "runraceusa",
+    "trail"
+  ],
+  "type": "trail",
+  "updatedAt": "2026-12-27T13:37:27.414Z",
+  "website": "https://runsignup.com/Race/LA/Alexandria/2027WildAzaleaTrailChallenge?aflt_token=mBX3jPRzwidCz6YqBWNr5yajv4IQmFEf"
+}

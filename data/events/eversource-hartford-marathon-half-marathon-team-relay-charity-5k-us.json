@@ -1,0 +1,53 @@
+{
+  "content": {
+    "en": {
+      "description": "Eversource Hartford Marathon, Half Marathon, Team Relay & Charity 5K is a road race. Location: Hartford, United States. Date: Saturday, 9 October 2027. Distances: 5 km, 21.1 km, 42.2 km. Entry fee: check with the organiser. The map below shows the host town; check the organiser for the exact start line.",
+      "summary": "Road race — Hartford, United States, Saturday, 9 October 2027"
+    },
+    "pl": {
+      "description": "Eversource Hartford Marathon, Half Marathon, Team Relay & Charity 5K to bieg uliczny. Lokalizacja: Hartford, Stany Zjednoczone. Termin: sobota, 9 października 2027. Dystanse: 5 km, 21.1 km, 42.2 km. Opłata startowa: sprawdź na stronie organizatora. Mapa poniżej pokazuje miejscowość — dokładnego miejsca startu szukaj u organizatora.",
+      "summary": "Bieg uliczny — Hartford, Stany Zjednoczone, sobota, 9 października 2027"
+    }
+  },
+  "createdAt": "2026-12-27T13:37:27.414Z",
+  "date": "2027-10-09",
+  "dateStatus": "confirmed",
+  "distances": [
+    "5 km",
+    "21.1 km",
+    "42.2 km"
+  ],
+  "endDate": null,
+  "featured": false,
+  "fees": [],
+  "links": [],
+  "location": {
+    "city": "Hartford",
+    "country": "United States",
+    "countryCode": "US",
+    "region": "CT"
+  },
+  "manual": false,
+  "name": "Eversource Hartford Marathon, Half Marathon, Team Relay & Charity 5K",
+  "registrationUrl": "https://www.hartfordmarathon.com/eversource-hartford-marathon/",
+  "slug": "eversource-hartford-marathon-half-marathon-team-relay-charity-5k-us",
+  "source": {
+    "fetchedAt": "2026-12-27T13:37:34.129Z",
+    "id": "runraceusa",
+    "ref": "eversource-hartford-marathon-half-marathon-team-relay-charity-5k-ct",
+    "url": "https://www.hartfordmarathon.com/eversource-hartford-marathon/"
+  },
+  "start": {
+    "lat": 41.7679,
+    "lon": -72.6907,
+    "name": null,
+    "precision": "city"
+  },
+  "tags": [
+    "road",
+    "runraceusa"
+  ],
+  "type": "road",
+  "updatedAt": "2026-12-27T13:37:27.414Z",
+  "website": "https://www.hartfordmarathon.com/eversource-hartford-marathon/"
+}

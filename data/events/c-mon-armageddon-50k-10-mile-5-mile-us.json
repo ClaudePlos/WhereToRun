@@ -1,0 +1,51 @@
+{
+  "content": {
+    "en": {
+      "description": "C'mon Armageddon 50K, 10 Mile & 5 Mile is a road race. Location: West Milford, United States. Date: Sunday, 16 May 2027. Distances: ultra. Entry fee: check with the organiser. The map below shows the host town; check the organiser for the exact start line.",
+      "summary": "Road race — West Milford, United States, Sunday, 16 May 2027"
+    },
+    "pl": {
+      "description": "C'mon Armageddon 50K, 10 Mile & 5 Mile to bieg uliczny. Lokalizacja: West Milford, Stany Zjednoczone. Termin: niedziela, 16 maja 2027. Dystanse: ultra. Opłata startowa: sprawdź na stronie organizatora. Mapa poniżej pokazuje miejscowość — dokładnego miejsca startu szukaj u organizatora.",
+      "summary": "Bieg uliczny — West Milford, Stany Zjednoczone, niedziela, 16 maja 2027"
+    }
+  },
+  "createdAt": "2026-12-27T13:37:27.414Z",
+  "date": "2027-05-16",
+  "dateStatus": "confirmed",
+  "distances": [
+    "ultra"
+  ],
+  "endDate": null,
+  "featured": false,
+  "fees": [],
+  "links": [],
+  "location": {
+    "city": "West Milford",
+    "country": "United States",
+    "countryCode": "US",
+    "region": "NJ"
+  },
+  "manual": false,
+  "name": "C'mon Armageddon 50K, 10 Mile & 5 Mile",
+  "registrationUrl": "https://www.movemint.cc/events/c-mon-armageddon-2027",
+  "slug": "c-mon-armageddon-50k-10-mile-5-mile-us",
+  "source": {
+    "fetchedAt": "2026-12-27T13:37:34.129Z",
+    "id": "runraceusa",
+    "ref": "c-mon-armageddon-50k-10-mile-5-mile-nj",
+    "url": "https://www.movemint.cc/events/c-mon-armageddon-2027"
+  },
+  "start": {
+    "lat": 41.0915,
+    "lon": -74.375,
+    "name": null,
+    "precision": "city"
+  },
+  "tags": [
+    "road",
+    "runraceusa"
+  ],
+  "type": "road",
+  "updatedAt": "2026-12-27T13:37:27.414Z",
+  "website": "https://www.movemint.cc/events/c-mon-armageddon-2027"
+}

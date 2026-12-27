@@ -1,0 +1,51 @@
+{
+  "content": {
+    "en": {
+      "description": "Hocking Hills Trail Run 50K, 20 Mile & 10 Mile is a trail race. Location: Logan, United States. Date: Saturday, 11 September 2027. Distances: ultra. Entry fee: check with the organiser. The start location is marked on the map below.",
+      "summary": "Trail race — Logan, United States, Saturday, 11 September 2027"
+    },
+    "pl": {
+      "description": "Hocking Hills Trail Run 50K, 20 Mile & 10 Mile to bieg trailowy. Lokalizacja: Logan, Stany Zjednoczone. Termin: sobota, 11 września 2027. Dystanse: ultra. Opłata startowa: sprawdź na stronie organizatora. Miejsce startu zaznaczone na mapie poniżej.",
+      "summary": "Bieg trailowy — Logan, Stany Zjednoczone, sobota, 11 września 2027"
+    }
+  },
+  "createdAt": "2026-12-27T13:37:27.414Z",
+  "date": "2027-09-11",
+  "dateStatus": "confirmed",
+  "distances": [
+    "ultra"
+  ],
+  "endDate": null,
+  "featured": false,
+  "fees": [],
+  "links": [],
+  "location": {
+    "city": "Logan",
+    "country": "United States",
+    "countryCode": "US",
+    "region": "OH"
+  },
+  "manual": false,
+  "name": "Hocking Hills Trail Run 50K, 20 Mile & 10 Mile",
+  "registrationUrl": "https://www.seotrevents.com/hockinghills",
+  "slug": "hocking-hills-trail-run-50k-20-mile-10-mile-us",
+  "source": {
+    "fetchedAt": "2026-12-27T13:37:34.129Z",
+    "id": "runraceusa",
+    "ref": "hocking-hills-trail-run-50k-20-mile-10-mile-oh",
+    "url": "https://www.seotrevents.com/hockinghills"
+  },
+  "start": {
+    "lat": 39.54,
+    "lon": -82.41,
+    "name": null,
+    "precision": "exact"
+  },
+  "tags": [
+    "runraceusa",
+    "trail"
+  ],
+  "type": "trail",
+  "updatedAt": "2026-12-27T13:37:27.414Z",
+  "website": "https://www.seotrevents.com/hockinghills"
+}

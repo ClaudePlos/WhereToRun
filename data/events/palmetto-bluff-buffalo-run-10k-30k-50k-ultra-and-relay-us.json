@@ -10,7 +10,7 @@
     }
   },
   "createdAt": "2026-09-13T22:23:08.200Z",
-  "date": "2026-12-13",
+  "date": "2027-12-12",
   "dateStatus": "confirmed",
   "distances": [
     "10 km",
@@ -32,7 +32,7 @@
   "registrationUrl": "https://runsignup.com/Race/SC/Bluffton/PalmettoBluffBuffaloRun10K30K50KUltra?aflt_token=mBX3jPRzwidCz6YqBWNr5yajv4IQmFEf",
   "slug": "palmetto-bluff-buffalo-run-10k-30k-50k-ultra-and-relay-us",
   "source": {
-    "fetchedAt": "2026-09-13T22:23:17.679Z",
+    "fetchedAt": "2026-12-27T13:37:34.129Z",
     "id": "runraceusa",
     "ref": "palmetto-bluff-buffalo-run-10k-30k-50k-ultra-and-relay-sc",
     "url": "https://runsignup.com/Race/SC/Bluffton/PalmettoBluffBuffaloRun10K30K50KUltra?aflt_token=mBX3jPRzwidCz6YqBWNr5yajv4IQmFEf"
@@ -48,6 +48,6 @@
     "ultra"
   ],
   "type": "ultra",
-  "updatedAt": "2026-09-13T22:23:08.200Z",
+  "updatedAt": "2026-12-27T13:37:27.414Z",
   "website": "https://runsignup.com/Race/SC/Bluffton/PalmettoBluffBuffaloRun10K30K50KUltra?aflt_token=mBX3jPRzwidCz6YqBWNr5yajv4IQmFEf"
 }

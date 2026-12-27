@@ -1,0 +1,51 @@
+{
+  "content": {
+    "en": {
+      "description": "Golden Gate 50 is a road race. Location: Golden, United States. Date: Saturday, 8 May 2027. Distances: 42.2 km. Entry fee: check with the organiser. The start location is marked on the map below.",
+      "summary": "Road race — Golden, United States, Saturday, 8 May 2027"
+    },
+    "pl": {
+      "description": "Golden Gate 50 to bieg uliczny. Lokalizacja: Golden, Stany Zjednoczone. Termin: sobota, 8 maja 2027. Dystanse: 42.2 km. Opłata startowa: sprawdź na stronie organizatora. Miejsce startu zaznaczone na mapie poniżej.",
+      "summary": "Bieg uliczny — Golden, Stany Zjednoczone, sobota, 8 maja 2027"
+    }
+  },
+  "createdAt": "2026-12-27T13:37:27.414Z",
+  "date": "2027-05-08",
+  "dateStatus": "confirmed",
+  "distances": [
+    "42.2 km"
+  ],
+  "endDate": null,
+  "featured": false,
+  "fees": [],
+  "links": [],
+  "location": {
+    "city": "Golden",
+    "country": "United States",
+    "countryCode": "US",
+    "region": "CO"
+  },
+  "manual": false,
+  "name": "Golden Gate 50",
+  "registrationUrl": "https://runsignup.com/Race/CO/Golden/GoldenGate?aflt_token=mBX3jPRzwidCz6YqBWNr5yajv4IQmFEf",
+  "slug": "golden-gate-50-us",
+  "source": {
+    "fetchedAt": "2026-12-27T13:37:34.129Z",
+    "id": "runraceusa",
+    "ref": "golden-gate-50-co",
+    "url": "https://runsignup.com/Race/CO/Golden/GoldenGate?aflt_token=mBX3jPRzwidCz6YqBWNr5yajv4IQmFEf"
+  },
+  "start": {
+    "lat": 39.82,
+    "lon": -105.28,
+    "name": null,
+    "precision": "exact"
+  },
+  "tags": [
+    "road",
+    "runraceusa"
+  ],
+  "type": "road",
+  "updatedAt": "2026-12-27T13:37:27.414Z",
+  "website": "https://runsignup.com/Race/CO/Golden/GoldenGate?aflt_token=mBX3jPRzwidCz6YqBWNr5yajv4IQmFEf"
+}

@@ -1,0 +1,51 @@
+{
+  "content": {
+    "en": {
+      "description": "Banana Slug Backyard Ultra is a ultramarathon. Location: St. Paul, United States. Date: Friday, 23 April 2027. Distances: ultra. Entry fee: check with the organiser. The start location is marked on the map below.",
+      "summary": "Ultramarathon — St. Paul, United States, Friday, 23 April 2027"
+    },
+    "pl": {
+      "description": "Banana Slug Backyard Ultra to ultramaraton. Lokalizacja: St. Paul, Stany Zjednoczone. Termin: piątek, 23 kwietnia 2027. Dystanse: ultra. Opłata startowa: sprawdź na stronie organizatora. Miejsce startu zaznaczone na mapie poniżej.",
+      "summary": "Ultramaraton — St. Paul, Stany Zjednoczone, piątek, 23 kwietnia 2027"
+    }
+  },
+  "createdAt": "2026-12-27T13:37:27.414Z",
+  "date": "2027-04-23",
+  "dateStatus": "confirmed",
+  "distances": [
+    "ultra"
+  ],
+  "endDate": null,
+  "featured": false,
+  "fees": [],
+  "links": [],
+  "location": {
+    "city": "St. Paul",
+    "country": "United States",
+    "countryCode": "US",
+    "region": "OR"
+  },
+  "manual": false,
+  "name": "Banana Slug Backyard Ultra",
+  "registrationUrl": "https://slug.run/2027/ultra/",
+  "slug": "banana-slug-backyard-ultra-us",
+  "source": {
+    "fetchedAt": "2026-12-27T13:37:34.129Z",
+    "id": "runraceusa",
+    "ref": "banana-slug-backyard-ultra-or",
+    "url": "https://slug.run/2027/ultra/"
+  },
+  "start": {
+    "lat": 45.2,
+    "lon": -122.97,
+    "name": null,
+    "precision": "exact"
+  },
+  "tags": [
+    "runraceusa",
+    "ultra"
+  ],
+  "type": "ultra",
+  "updatedAt": "2026-12-27T13:37:27.414Z",
+  "website": "https://slug.run/2027/ultra/"
+}
