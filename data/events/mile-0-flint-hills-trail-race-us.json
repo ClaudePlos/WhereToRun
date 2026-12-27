@@ -1,0 +1,54 @@
+{
+  "content": {
+    "en": {
+      "description": "Mile 0 Flint Hills Trail Race is a ultramarathon. Location: Osawatomie, United States. Date: Saturday, 10 April 2027. Distances: 50 km, 32.2 km, 16.1 km, Fun Run. Entry fee: check with the organiser. The start location is marked on the map below.",
+      "summary": "Ultramarathon — Osawatomie, United States, Saturday, 10 April 2027"
+    },
+    "pl": {
+      "description": "Mile 0 Flint Hills Trail Race to ultramaraton. Lokalizacja: Osawatomie, Stany Zjednoczone. Termin: sobota, 10 kwietnia 2027. Dystanse: 50 km, 32.2 km, 16.1 km, Fun Run. Opłata startowa: sprawdź na stronie organizatora. Miejsce startu zaznaczone na mapie poniżej.",
+      "summary": "Ultramaraton — Osawatomie, Stany Zjednoczone, sobota, 10 kwietnia 2027"
+    }
+  },
+  "createdAt": "2026-12-27T23:47:49.187Z",
+  "date": "2027-04-10",
+  "dateStatus": "confirmed",
+  "distances": [
+    "50 km",
+    "32.2 km",
+    "16.1 km",
+    "Fun Run"
+  ],
+  "endDate": null,
+  "featured": false,
+  "fees": [],
+  "links": [],
+  "location": {
+    "city": "Osawatomie",
+    "country": "United States",
+    "countryCode": "US",
+    "region": "KS"
+  },
+  "manual": false,
+  "name": "Mile 0 Flint Hills Trail Race",
+  "registrationUrl": "https://ultrasignup.com/register.aspx?did=69959",
+  "slug": "mile-0-flint-hills-trail-race-us",
+  "source": {
+    "fetchedAt": "2026-12-27T23:47:56.271Z",
+    "id": "ultrasignup",
+    "ref": "14623",
+    "url": "https://ultrasignup.com/register.aspx?did=69959"
+  },
+  "start": {
+    "lat": 38.492,
+    "lon": -94.9666,
+    "name": null,
+    "precision": "exact"
+  },
+  "tags": [
+    "ultra",
+    "ultrasignup"
+  ],
+  "type": "ultra",
+  "updatedAt": "2026-12-27T23:47:49.187Z",
+  "website": "https://www.facebook.com/Mile-0-Flint-Hills-Trail-Race-110621664762245/"
+}

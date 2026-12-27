@@ -13,10 +13,10 @@
   "date": "2027-04-10",
   "dateStatus": "confirmed",
   "distances": [
-    "u50k",
-    "other"
+    "50 km",
+    "25 km"
   ],
-  "endDate": null,
+  "endDate": "2027-04-11",
   "featured": false,
   "fees": [],
   "links": [],
@@ -28,25 +28,25 @@
   },
   "manual": false,
   "name": "Troublesome Hollow 50K",
-  "registrationUrl": "https://ultrasignup.com/register.aspx?eid=15170",
+  "registrationUrl": "https://ultrasignup.com/register.aspx?did=68022",
   "slug": "troublesome-hollow-50k-us",
   "source": {
-    "fetchedAt": "2026-11-29T15:42:00.583Z",
-    "id": "runraceusa",
-    "ref": "troublesome-hollow-50k-va",
-    "url": "https://ultrasignup.com/register.aspx?eid=15170"
+    "fetchedAt": "2026-12-27T23:47:56.271Z",
+    "id": "ultrasignup",
+    "ref": "15170",
+    "url": "https://ultrasignup.com/register.aspx?did=68022"
   },
   "start": {
-    "lat": 36.71,
-    "lon": -82.31,
+    "lat": 36.7068,
+    "lon": -82.3059,
     "name": null,
     "precision": "exact"
   },
   "tags": [
-    "road",
-    "runraceusa"
+    "ultra",
+    "ultrasignup"
   ],
-  "type": "road",
-  "updatedAt": "2026-11-29T15:41:56.263Z",
-  "website": "https://ultrasignup.com/register.aspx?eid=15170"
+  "type": "ultra",
+  "updatedAt": "2026-12-27T23:47:49.187Z",
+  "website": "https://yetitrailrunners.com/"
 }
