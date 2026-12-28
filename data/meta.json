@@ -1,5 +1,5 @@
 {
-  "added": 14,
+  "added": 0,
   "dryRun": false,
   "eventCount": 3566,
   "geocoding": {
@@ -9,7 +9,7 @@
     "lookups": 0,
     "misses": 0
   },
-  "lastRun": "2026-12-28T16:56:43.896Z",
+  "lastRun": "2026-12-28T23:23:09.403Z",
   "skipped": 6,
   "sources": {
     "ai-discovery": {
@@ -34,13 +34,13 @@
     },
     "ultrasignup": {
       "error": null,
-      "fetched": 333
+      "fetched": 332
     },
     "wikidata": {
       "error": "Wikidata SPARQL returned 500 Internal Server Error",
       "fetched": 0
     }
   },
-  "unchanged": 1792,
-  "updated": 68
+  "unchanged": 1809,
+  "updated": 64
 }

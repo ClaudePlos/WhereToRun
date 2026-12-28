@@ -14,11 +14,11 @@
   "dateStatus": "confirmed",
   "distances": [
     "48 h",
-    "48 Hour Relay 4-6 person",
+    "48 Hour Team Relay 4-6 person",
     "24 hour 4-6 person relay",
     "24 h",
     "12 Hour Night",
-    "12 Hour - D"
+    "12 Hou"
   ],
   "endDate": null,
   "featured": false,
@@ -35,7 +35,7 @@
   "registrationUrl": "https://ultrasignup.com/register.aspx?did=66027",
   "slug": "sombrero-ultra-running-festival-surf-us",
   "source": {
-    "fetchedAt": "2026-11-12T20:50:24.938Z",
+    "fetchedAt": "2026-12-28T23:23:16.288Z",
     "id": "ultrasignup",
     "ref": "18084",
     "url": "https://ultrasignup.com/register.aspx?did=66027"
@@ -51,6 +51,6 @@
     "ultrasignup"
   ],
   "type": "ultra",
-  "updatedAt": "2026-11-12T20:50:15.994Z",
+  "updatedAt": "2026-12-28T23:23:09.403Z",
   "website": "https://sombrerorunning.com/events"
 }
