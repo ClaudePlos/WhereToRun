@@ -1,0 +1,51 @@
+{
+  "content": {
+    "en": {
+      "description": "Prairie Goat Ultra is a ultramarathon. Location: Broadview, United States. Date: Saturday, 15 May 2027. Distances: ultra. Entry fee: check with the organiser. The start location is marked on the map below.",
+      "summary": "Ultramarathon — Broadview, United States, Saturday, 15 May 2027"
+    },
+    "pl": {
+      "description": "Prairie Goat Ultra to ultramaraton. Lokalizacja: Broadview, Stany Zjednoczone. Termin: sobota, 15 maja 2027. Dystanse: ultra. Opłata startowa: sprawdź na stronie organizatora. Miejsce startu zaznaczone na mapie poniżej.",
+      "summary": "Ultramaraton — Broadview, Stany Zjednoczone, sobota, 15 maja 2027"
+    }
+  },
+  "createdAt": "2026-12-28T16:56:43.896Z",
+  "date": "2027-05-15",
+  "dateStatus": "confirmed",
+  "distances": [
+    "ultra"
+  ],
+  "endDate": null,
+  "featured": false,
+  "fees": [],
+  "links": [],
+  "location": {
+    "city": "Broadview",
+    "country": "United States",
+    "countryCode": "US",
+    "region": "MT"
+  },
+  "manual": false,
+  "name": "Prairie Goat Ultra",
+  "registrationUrl": "https://ultrasignup.com/register.aspx?eid=15977",
+  "slug": "prairie-goat-ultra-us",
+  "source": {
+    "fetchedAt": "2026-12-28T16:56:49.918Z",
+    "id": "runraceusa",
+    "ref": "prairie-goat-ultra-mt",
+    "url": "https://ultrasignup.com/register.aspx?eid=15977"
+  },
+  "start": {
+    "lat": 46.05,
+    "lon": -108.67,
+    "name": null,
+    "precision": "exact"
+  },
+  "tags": [
+    "runraceusa",
+    "ultra"
+  ],
+  "type": "ultra",
+  "updatedAt": "2026-12-28T16:56:43.896Z",
+  "website": "https://ultrasignup.com/register.aspx?eid=15977"
+}

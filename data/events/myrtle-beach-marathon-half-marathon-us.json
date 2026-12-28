@@ -1,0 +1,52 @@
+{
+  "content": {
+    "en": {
+      "description": "Myrtle Beach Marathon & Half Marathon is a road race. Location: Myrtle Beach, United States. Date: Saturday, 6 March 2027. Distances: 21.1 km, 42.2 km. Entry fee: check with the organiser. The start location is marked on the map below.",
+      "summary": "Road race — Myrtle Beach, United States, Saturday, 6 March 2027"
+    },
+    "pl": {
+      "description": "Myrtle Beach Marathon & Half Marathon to bieg uliczny. Lokalizacja: Myrtle Beach, Stany Zjednoczone. Termin: sobota, 6 marca 2027. Dystanse: 21.1 km, 42.2 km. Opłata startowa: sprawdź na stronie organizatora. Miejsce startu zaznaczone na mapie poniżej.",
+      "summary": "Bieg uliczny — Myrtle Beach, Stany Zjednoczone, sobota, 6 marca 2027"
+    }
+  },
+  "createdAt": "2026-12-28T16:56:43.896Z",
+  "date": "2027-03-06",
+  "dateStatus": "confirmed",
+  "distances": [
+    "21.1 km",
+    "42.2 km"
+  ],
+  "endDate": null,
+  "featured": false,
+  "fees": [],
+  "links": [],
+  "location": {
+    "city": "Myrtle Beach",
+    "country": "United States",
+    "countryCode": "US",
+    "region": "SC"
+  },
+  "manual": false,
+  "name": "Myrtle Beach Marathon & Half Marathon",
+  "registrationUrl": "https://mbmarathon.com/marathon/",
+  "slug": "myrtle-beach-marathon-half-marathon-us",
+  "source": {
+    "fetchedAt": "2026-12-28T16:56:49.918Z",
+    "id": "runraceusa",
+    "ref": "myrtle-beach-marathon-half-marathon-sc",
+    "url": "https://mbmarathon.com/marathon/"
+  },
+  "start": {
+    "lat": 33.7,
+    "lon": -78.91,
+    "name": null,
+    "precision": "exact"
+  },
+  "tags": [
+    "road",
+    "runraceusa"
+  ],
+  "type": "road",
+  "updatedAt": "2026-12-28T16:56:43.896Z",
+  "website": "https://mbmarathon.com/marathon/"
+}

@@ -1,0 +1,51 @@
+{
+  "content": {
+    "en": {
+      "description": "Thunder River 50K & 25K is a road race. Location: Cascade Locks, United States. Date: Saturday, 6 November 2027. Distances: ultra. Entry fee: check with the organiser. The start location is marked on the map below.",
+      "summary": "Road race — Cascade Locks, United States, Saturday, 6 November 2027"
+    },
+    "pl": {
+      "description": "Thunder River 50K & 25K to bieg uliczny. Lokalizacja: Cascade Locks, Stany Zjednoczone. Termin: sobota, 6 listopada 2027. Dystanse: ultra. Opłata startowa: sprawdź na stronie organizatora. Miejsce startu zaznaczone na mapie poniżej.",
+      "summary": "Bieg uliczny — Cascade Locks, Stany Zjednoczone, sobota, 6 listopada 2027"
+    }
+  },
+  "createdAt": "2026-12-28T16:56:43.896Z",
+  "date": "2027-11-06",
+  "dateStatus": "confirmed",
+  "distances": [
+    "ultra"
+  ],
+  "endDate": null,
+  "featured": false,
+  "fees": [],
+  "links": [],
+  "location": {
+    "city": "Cascade Locks",
+    "country": "United States",
+    "countryCode": "US",
+    "region": "OR"
+  },
+  "manual": false,
+  "name": "Thunder River 50K & 25K",
+  "registrationUrl": "https://www.daybreakracing.com/thunder-river",
+  "slug": "thunder-river-50k-25k-us",
+  "source": {
+    "fetchedAt": "2026-12-28T16:56:49.918Z",
+    "id": "runraceusa",
+    "ref": "thunder-river-50k-25k-or",
+    "url": "https://www.daybreakracing.com/thunder-river"
+  },
+  "start": {
+    "lat": 45.67,
+    "lon": -121.87,
+    "name": null,
+    "precision": "exact"
+  },
+  "tags": [
+    "road",
+    "runraceusa"
+  ],
+  "type": "road",
+  "updatedAt": "2026-12-28T16:56:43.896Z",
+  "website": "https://www.daybreakracing.com/thunder-river"
+}

@@ -1,0 +1,51 @@
+{
+  "content": {
+    "en": {
+      "description": "Rogue Gorge 100K & 50K is a road race. Location: Union Creek, United States. Date: Saturday, 9 October 2027. Distances: ultra. Entry fee: check with the organiser. The map below shows the host town; check the organiser for the exact start line.",
+      "summary": "Road race — Union Creek, United States, Saturday, 9 October 2027"
+    },
+    "pl": {
+      "description": "Rogue Gorge 100K & 50K to bieg uliczny. Lokalizacja: Union Creek, Stany Zjednoczone. Termin: sobota, 9 października 2027. Dystanse: ultra. Opłata startowa: sprawdź na stronie organizatora. Mapa poniżej pokazuje miejscowość — dokładnego miejsca startu szukaj u organizatora.",
+      "summary": "Bieg uliczny — Union Creek, Stany Zjednoczone, sobota, 9 października 2027"
+    }
+  },
+  "createdAt": "2026-12-28T16:56:43.896Z",
+  "date": "2027-10-09",
+  "dateStatus": "confirmed",
+  "distances": [
+    "ultra"
+  ],
+  "endDate": null,
+  "featured": false,
+  "fees": [],
+  "links": [],
+  "location": {
+    "city": "Union Creek",
+    "country": "United States",
+    "countryCode": "US",
+    "region": "OR"
+  },
+  "manual": false,
+  "name": "Rogue Gorge 100K & 50K",
+  "registrationUrl": "https://www.daybreakracing.com/rogue-gorge",
+  "slug": "rogue-gorge-100k-50k-us",
+  "source": {
+    "fetchedAt": "2026-12-28T16:56:49.918Z",
+    "id": "runraceusa",
+    "ref": "rogue-gorge-100k-50k-or",
+    "url": "https://www.daybreakracing.com/rogue-gorge"
+  },
+  "start": {
+    "lat": 42.9071,
+    "lon": -122.4456,
+    "name": null,
+    "precision": "city"
+  },
+  "tags": [
+    "road",
+    "runraceusa"
+  ],
+  "type": "road",
+  "updatedAt": "2026-12-28T16:56:43.896Z",
+  "website": "https://www.daybreakracing.com/rogue-gorge"
+}

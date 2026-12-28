@@ -1,0 +1,51 @@
+{
+  "content": {
+    "en": {
+      "description": "Perpetua Coast 50K & 20 Mile is a road race. Location: Yachats, United States. Date: Saturday, 23 October 2027. Distances: ultra. Entry fee: check with the organiser. The start location is marked on the map below.",
+      "summary": "Road race — Yachats, United States, Saturday, 23 October 2027"
+    },
+    "pl": {
+      "description": "Perpetua Coast 50K & 20 Mile to bieg uliczny. Lokalizacja: Yachats, Stany Zjednoczone. Termin: sobota, 23 października 2027. Dystanse: ultra. Opłata startowa: sprawdź na stronie organizatora. Miejsce startu zaznaczone na mapie poniżej.",
+      "summary": "Bieg uliczny — Yachats, Stany Zjednoczone, sobota, 23 października 2027"
+    }
+  },
+  "createdAt": "2026-12-28T16:56:43.896Z",
+  "date": "2027-10-23",
+  "dateStatus": "confirmed",
+  "distances": [
+    "ultra"
+  ],
+  "endDate": null,
+  "featured": false,
+  "fees": [],
+  "links": [],
+  "location": {
+    "city": "Yachats",
+    "country": "United States",
+    "countryCode": "US",
+    "region": "OR"
+  },
+  "manual": false,
+  "name": "Perpetua Coast 50K & 20 Mile",
+  "registrationUrl": "https://www.daybreakracing.com/perpetua-coast",
+  "slug": "perpetua-coast-50k-20-mile-us",
+  "source": {
+    "fetchedAt": "2026-12-28T16:56:49.918Z",
+    "id": "runraceusa",
+    "ref": "perpetua-coast-50k-20-mile-or",
+    "url": "https://www.daybreakracing.com/perpetua-coast"
+  },
+  "start": {
+    "lat": 44.33,
+    "lon": -124.09,
+    "name": null,
+    "precision": "exact"
+  },
+  "tags": [
+    "road",
+    "runraceusa"
+  ],
+  "type": "road",
+  "updatedAt": "2026-12-28T16:56:43.896Z",
+  "website": "https://www.daybreakracing.com/perpetua-coast"
+}

@@ -1,0 +1,53 @@
+{
+  "content": {
+    "en": {
+      "description": "Terrible, Horrible, No Good, Very Bad Day 50k is a ultramarathon. Location: Los Gatos, United States. Date: Saturday, 3 April 2027. Distances: 50 km, 29 km, Puppy Run. Entry fee: check with the organiser. The start location is marked on the map below.",
+      "summary": "Ultramarathon — Los Gatos, United States, Saturday, 3 April 2027"
+    },
+    "pl": {
+      "description": "Terrible, Horrible, No Good, Very Bad Day 50k to ultramaraton. Lokalizacja: Los Gatos, Stany Zjednoczone. Termin: sobota, 3 kwietnia 2027. Dystanse: 50 km, 29 km, Puppy Run. Opłata startowa: sprawdź na stronie organizatora. Miejsce startu zaznaczone na mapie poniżej.",
+      "summary": "Ultramaraton — Los Gatos, Stany Zjednoczone, sobota, 3 kwietnia 2027"
+    }
+  },
+  "createdAt": "2026-12-28T16:56:43.896Z",
+  "date": "2027-04-03",
+  "dateStatus": "confirmed",
+  "distances": [
+    "50 km",
+    "29 km",
+    "Puppy Run"
+  ],
+  "endDate": null,
+  "featured": false,
+  "fees": [],
+  "links": [],
+  "location": {
+    "city": "Los Gatos",
+    "country": "United States",
+    "countryCode": "US",
+    "region": "CA"
+  },
+  "manual": false,
+  "name": "Terrible, Horrible, No Good, Very Bad Day 50k",
+  "registrationUrl": "https://ultrasignup.com/register.aspx?did=70959",
+  "slug": "terrible-horrible-no-good-very-bad-day-50k-us",
+  "source": {
+    "fetchedAt": "2026-12-28T16:56:49.422Z",
+    "id": "ultrasignup",
+    "ref": "8714",
+    "url": "https://ultrasignup.com/register.aspx?did=70959"
+  },
+  "start": {
+    "lat": 37.2002,
+    "lon": -121.98,
+    "name": null,
+    "precision": "exact"
+  },
+  "tags": [
+    "ultra",
+    "ultrasignup"
+  ],
+  "type": "ultra",
+  "updatedAt": "2026-12-28T16:56:43.896Z",
+  "website": "http://greateridiot.blogspot.com/p/terrible-horrible-no-good-very-bad-day.html"
+}

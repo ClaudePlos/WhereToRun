@@ -1,0 +1,51 @@
+{
+  "content": {
+    "en": {
+      "description": "May Madness 50K is a road race. Location: Hoffman, United States. Date: Saturday, 29 May 2027. Distances: u50k. Entry fee: check with the organiser. The start location is marked on the map below.",
+      "summary": "Road race — Hoffman, United States, Saturday, 29 May 2027"
+    },
+    "pl": {
+      "description": "May Madness 50K to bieg uliczny. Lokalizacja: Hoffman, Stany Zjednoczone. Termin: sobota, 29 maja 2027. Dystanse: u50k. Opłata startowa: sprawdź na stronie organizatora. Miejsce startu zaznaczone na mapie poniżej.",
+      "summary": "Bieg uliczny — Hoffman, Stany Zjednoczone, sobota, 29 maja 2027"
+    }
+  },
+  "createdAt": "2026-12-28T16:56:43.896Z",
+  "date": "2027-05-29",
+  "dateStatus": "confirmed",
+  "distances": [
+    "u50k"
+  ],
+  "endDate": null,
+  "featured": false,
+  "fees": [],
+  "links": [],
+  "location": {
+    "city": "Hoffman",
+    "country": "United States",
+    "countryCode": "US",
+    "region": "NC"
+  },
+  "manual": false,
+  "name": "May Madness 50K",
+  "registrationUrl": "https://ultrasignup.com/register.aspx?eid=6428",
+  "slug": "may-madness-50k-us",
+  "source": {
+    "fetchedAt": "2026-12-28T16:56:49.918Z",
+    "id": "runraceusa",
+    "ref": "may-madness-50k-nc",
+    "url": "https://ultrasignup.com/register.aspx?eid=6428"
+  },
+  "start": {
+    "lat": 35.07,
+    "lon": -79.63,
+    "name": null,
+    "precision": "exact"
+  },
+  "tags": [
+    "road",
+    "runraceusa"
+  ],
+  "type": "road",
+  "updatedAt": "2026-12-28T16:56:43.896Z",
+  "website": "https://ultrasignup.com/register.aspx?eid=6428"
+}

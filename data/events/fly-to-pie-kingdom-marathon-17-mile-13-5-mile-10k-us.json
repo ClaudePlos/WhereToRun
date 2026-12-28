@@ -1,0 +1,52 @@
+{
+  "content": {
+    "en": {
+      "description": "Fly to Pie Kingdom Marathon, 17 Mile, 13.5 Mile & 10K is a road race. Location: Newport, United States. Date: Saturday, 2 October 2027. Distances: 10 km, 42.2 km. Entry fee: check with the organiser. The start location is marked on the map below.",
+      "summary": "Road race — Newport, United States, Saturday, 2 October 2027"
+    },
+    "pl": {
+      "description": "Fly to Pie Kingdom Marathon, 17 Mile, 13.5 Mile & 10K to bieg uliczny. Lokalizacja: Newport, Stany Zjednoczone. Termin: sobota, 2 października 2027. Dystanse: 10 km, 42.2 km. Opłata startowa: sprawdź na stronie organizatora. Miejsce startu zaznaczone na mapie poniżej.",
+      "summary": "Bieg uliczny — Newport, Stany Zjednoczone, sobota, 2 października 2027"
+    }
+  },
+  "createdAt": "2026-12-28T16:56:43.896Z",
+  "date": "2027-10-02",
+  "dateStatus": "confirmed",
+  "distances": [
+    "10 km",
+    "42.2 km"
+  ],
+  "endDate": null,
+  "featured": false,
+  "fees": [],
+  "links": [],
+  "location": {
+    "city": "Newport",
+    "country": "United States",
+    "countryCode": "US",
+    "region": "VT"
+  },
+  "manual": false,
+  "name": "Fly to Pie Kingdom Marathon, 17 Mile, 13.5 Mile & 10K",
+  "registrationUrl": "https://kingdomgames.co/fly-to-pie-kingdom-marathon/",
+  "slug": "fly-to-pie-kingdom-marathon-17-mile-13-5-mile-10k-us",
+  "source": {
+    "fetchedAt": "2026-12-28T16:56:49.918Z",
+    "id": "runraceusa",
+    "ref": "fly-to-pie-kingdom-marathon-17-mile-13-5-mile-10k-vt",
+    "url": "https://kingdomgames.co/fly-to-pie-kingdom-marathon/"
+  },
+  "start": {
+    "lat": 44.94,
+    "lon": -72.21,
+    "name": null,
+    "precision": "exact"
+  },
+  "tags": [
+    "road",
+    "runraceusa"
+  ],
+  "type": "road",
+  "updatedAt": "2026-12-28T16:56:43.896Z",
+  "website": "https://kingdomgames.co/fly-to-pie-kingdom-marathon/"
+}

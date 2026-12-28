@@ -1,0 +1,53 @@
+{
+  "content": {
+    "en": {
+      "description": "Dandelion Run Marathon, Half, 10K & 4 Mile is a road race. Location: Derby, United States. Date: Saturday, 22 May 2027. Distances: 10 km, 21.1 km, 42.2 km. Entry fee: check with the organiser. The start location is marked on the map below.",
+      "summary": "Road race — Derby, United States, Saturday, 22 May 2027"
+    },
+    "pl": {
+      "description": "Dandelion Run Marathon, Half, 10K & 4 Mile to bieg uliczny. Lokalizacja: Derby, Stany Zjednoczone. Termin: sobota, 22 maja 2027. Dystanse: 10 km, 21.1 km, 42.2 km. Opłata startowa: sprawdź na stronie organizatora. Miejsce startu zaznaczone na mapie poniżej.",
+      "summary": "Bieg uliczny — Derby, Stany Zjednoczone, sobota, 22 maja 2027"
+    }
+  },
+  "createdAt": "2026-12-28T16:56:43.896Z",
+  "date": "2027-05-22",
+  "dateStatus": "confirmed",
+  "distances": [
+    "10 km",
+    "21.1 km",
+    "42.2 km"
+  ],
+  "endDate": null,
+  "featured": false,
+  "fees": [],
+  "links": [],
+  "location": {
+    "city": "Derby",
+    "country": "United States",
+    "countryCode": "US",
+    "region": "VT"
+  },
+  "manual": false,
+  "name": "Dandelion Run Marathon, Half, 10K & 4 Mile",
+  "registrationUrl": "https://kingdomgames.co/dandelion-run/",
+  "slug": "dandelion-run-marathon-half-10k-4-mile-us",
+  "source": {
+    "fetchedAt": "2026-12-28T16:56:49.918Z",
+    "id": "runraceusa",
+    "ref": "dandelion-run-marathon-half-10k-4-mile-vt",
+    "url": "https://kingdomgames.co/dandelion-run/"
+  },
+  "start": {
+    "lat": 44.95,
+    "lon": -72.14,
+    "name": null,
+    "precision": "exact"
+  },
+  "tags": [
+    "road",
+    "runraceusa"
+  ],
+  "type": "road",
+  "updatedAt": "2026-12-28T16:56:43.896Z",
+  "website": "https://kingdomgames.co/dandelion-run/"
+}

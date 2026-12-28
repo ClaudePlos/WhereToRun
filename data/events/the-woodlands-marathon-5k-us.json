@@ -1,0 +1,51 @@
+{
+  "content": {
+    "en": {
+      "description": "The Woodlands Marathon 5K is a road race. Location: The Woodlands, United States. Date: Saturday, 20 February 2027. Distances: 5 km. Entry fee: check with the organiser. The map below shows the host town; check the organiser for the exact start line.",
+      "summary": "Road race — The Woodlands, United States, Saturday, 20 February 2027"
+    },
+    "pl": {
+      "description": "The Woodlands Marathon 5K to bieg uliczny. Lokalizacja: The Woodlands, Stany Zjednoczone. Termin: sobota, 20 lutego 2027. Dystanse: 5 km. Opłata startowa: sprawdź na stronie organizatora. Mapa poniżej pokazuje miejscowość — dokładnego miejsca startu szukaj u organizatora.",
+      "summary": "Bieg uliczny — The Woodlands, Stany Zjednoczone, sobota, 20 lutego 2027"
+    }
+  },
+  "createdAt": "2026-12-28T16:56:43.896Z",
+  "date": "2027-02-20",
+  "dateStatus": "confirmed",
+  "distances": [
+    "5 km"
+  ],
+  "endDate": null,
+  "featured": false,
+  "fees": [],
+  "links": [],
+  "location": {
+    "city": "The Woodlands",
+    "country": "United States",
+    "countryCode": "US",
+    "region": "TX"
+  },
+  "manual": false,
+  "name": "The Woodlands Marathon 5K",
+  "registrationUrl": "https://www.thewoodlandsmarathon.com/5k-run",
+  "slug": "the-woodlands-marathon-5k-us",
+  "source": {
+    "fetchedAt": "2026-12-28T16:56:49.918Z",
+    "id": "runraceusa",
+    "ref": "the-woodlands-marathon-5k-tx",
+    "url": "https://www.thewoodlandsmarathon.com/5k-run"
+  },
+  "start": {
+    "lat": 30.158,
+    "lon": -95.4894,
+    "name": null,
+    "precision": "city"
+  },
+  "tags": [
+    "road",
+    "runraceusa"
+  ],
+  "type": "road",
+  "updatedAt": "2026-12-28T16:56:43.896Z",
+  "website": "https://www.thewoodlandsmarathon.com/5k-run"
+}

@@ -1,0 +1,52 @@
+{
+  "content": {
+    "en": {
+      "description": "Fire on the Mountain 50k & 25k is a trail race. Location: Little Orleans, United States. Date: Sunday, 7 November 2027. Distances: u50k, other. Entry fee: check with the organiser. The start location is marked on the map below.",
+      "summary": "Trail race — Little Orleans, United States, Sunday, 7 November 2027"
+    },
+    "pl": {
+      "description": "Fire on the Mountain 50k & 25k to bieg trailowy. Lokalizacja: Little Orleans, Stany Zjednoczone. Termin: niedziela, 7 listopada 2027. Dystanse: u50k, other. Opłata startowa: sprawdź na stronie organizatora. Miejsce startu zaznaczone na mapie poniżej.",
+      "summary": "Bieg trailowy — Little Orleans, Stany Zjednoczone, niedziela, 7 listopada 2027"
+    }
+  },
+  "createdAt": "2026-12-28T16:56:43.896Z",
+  "date": "2027-11-07",
+  "dateStatus": "confirmed",
+  "distances": [
+    "u50k",
+    "other"
+  ],
+  "endDate": null,
+  "featured": false,
+  "fees": [],
+  "links": [],
+  "location": {
+    "city": "Little Orleans",
+    "country": "United States",
+    "countryCode": "US",
+    "region": "MD"
+  },
+  "manual": false,
+  "name": "Fire on the Mountain 50k & 25k",
+  "registrationUrl": "https://runsignup.com/Race/MD/LittleOrleans/FireOnTheMountain50k25k?aflt_token=mBX3jPRzwidCz6YqBWNr5yajv4IQmFEf",
+  "slug": "fire-on-the-mountain-50k-25k-us",
+  "source": {
+    "fetchedAt": "2026-12-28T16:56:49.918Z",
+    "id": "runraceusa",
+    "ref": "fire-on-the-mountain-50k-25k-md",
+    "url": "https://runsignup.com/Race/MD/LittleOrleans/FireOnTheMountain50k25k?aflt_token=mBX3jPRzwidCz6YqBWNr5yajv4IQmFEf"
+  },
+  "start": {
+    "lat": 39.69,
+    "lon": -78.38,
+    "name": null,
+    "precision": "exact"
+  },
+  "tags": [
+    "runraceusa",
+    "trail"
+  ],
+  "type": "trail",
+  "updatedAt": "2026-12-28T16:56:43.896Z",
+  "website": "https://runsignup.com/Race/MD/LittleOrleans/FireOnTheMountain50k25k?aflt_token=mBX3jPRzwidCz6YqBWNr5yajv4IQmFEf"
+}

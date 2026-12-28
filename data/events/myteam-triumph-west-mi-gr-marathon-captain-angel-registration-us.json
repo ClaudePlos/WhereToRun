@@ -10,7 +10,7 @@
     }
   },
   "createdAt": "2026-09-09T17:09:58.614Z",
-  "date": "2026-10-18",
+  "date": "2027-10-17",
   "dateStatus": "confirmed",
   "distances": [
     "21.1 km",
@@ -31,7 +31,7 @@
   "registrationUrl": "https://runsignup.com/Race/MI/GrandRapids/MTTWMMetroHealthGRMarathonHalfFull?aflt_token=mBX3jPRzwidCz6YqBWNr5yajv4IQmFEf",
   "slug": "myteam-triumph-west-mi-gr-marathon-captain-angel-registration-us",
   "source": {
-    "fetchedAt": "2026-09-09T17:10:09.093Z",
+    "fetchedAt": "2026-12-28T16:56:49.918Z",
     "id": "runraceusa",
     "ref": "myteam-triumph-west-mi-gr-marathon-captain-angel-registration-mi",
     "url": "https://runsignup.com/Race/MI/GrandRapids/MTTWMMetroHealthGRMarathonHalfFull?aflt_token=mBX3jPRzwidCz6YqBWNr5yajv4IQmFEf"
@@ -47,6 +47,6 @@
     "runraceusa"
   ],
   "type": "road",
-  "updatedAt": "2026-09-09T17:09:58.614Z",
+  "updatedAt": "2026-12-28T16:56:43.896Z",
   "website": "https://runsignup.com/Race/MI/GrandRapids/MTTWMMetroHealthGRMarathonHalfFull?aflt_token=mBX3jPRzwidCz6YqBWNr5yajv4IQmFEf"
 }
