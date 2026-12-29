@@ -1,0 +1,54 @@
+{
+  "content": {
+    "en": {
+      "description": "Medal Madness 5K, 10K, 13.1M, & 26.2M at Lansing, MI (39) is a road race. Location: Lansing, United States. Date: Saturday, 25 September 2027. Distances: 5 km, 10 km, 21.1 km, 42.2 km. Entry fee: check with the organiser. The start location is marked on the map below.",
+      "summary": "Road race — Lansing, United States, Saturday, 25 September 2027"
+    },
+    "pl": {
+      "description": "Medal Madness 5K, 10K, 13.1M, & 26.2M at Lansing, MI (39) to bieg uliczny. Lokalizacja: Lansing, Stany Zjednoczone. Termin: sobota, 25 września 2027. Dystanse: 5 km, 10 km, 21.1 km, 42.2 km. Opłata startowa: sprawdź na stronie organizatora. Miejsce startu zaznaczone na mapie poniżej.",
+      "summary": "Bieg uliczny — Lansing, Stany Zjednoczone, sobota, 25 września 2027"
+    }
+  },
+  "createdAt": "2026-12-29T15:13:08.164Z",
+  "date": "2027-09-25",
+  "dateStatus": "confirmed",
+  "distances": [
+    "5 km",
+    "10 km",
+    "21.1 km",
+    "42.2 km"
+  ],
+  "endDate": null,
+  "featured": false,
+  "fees": [],
+  "links": [],
+  "location": {
+    "city": "Lansing",
+    "country": "United States",
+    "countryCode": "US",
+    "region": "MI"
+  },
+  "manual": false,
+  "name": "Medal Madness 5K, 10K, 13.1M, & 26.2M at Lansing, MI (39)",
+  "registrationUrl": "https://runsignup.com/Race/MI/Lansing/HawkIslandParkLansingMIS39?aflt_token=mBX3jPRzwidCz6YqBWNr5yajv4IQmFEf",
+  "slug": "medal-madness-5k-10k-13-1m-26-2m-at-lansing-mi-39-us",
+  "source": {
+    "fetchedAt": "2026-12-29T15:13:15.289Z",
+    "id": "runraceusa",
+    "ref": "medal-madness-5k-10k-13-1m-26-2m-at-lansing-mi-39-mi",
+    "url": "https://runsignup.com/Race/MI/Lansing/HawkIslandParkLansingMIS39?aflt_token=mBX3jPRzwidCz6YqBWNr5yajv4IQmFEf"
+  },
+  "start": {
+    "lat": 42.7,
+    "lon": -84.55,
+    "name": null,
+    "precision": "exact"
+  },
+  "tags": [
+    "road",
+    "runraceusa"
+  ],
+  "type": "road",
+  "updatedAt": "2026-12-29T15:13:08.164Z",
+  "website": "https://runsignup.com/Race/MI/Lansing/HawkIslandParkLansingMIS39?aflt_token=mBX3jPRzwidCz6YqBWNr5yajv4IQmFEf"
+}

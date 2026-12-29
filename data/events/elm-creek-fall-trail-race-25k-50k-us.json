@@ -1,0 +1,52 @@
+{
+  "content": {
+    "en": {
+      "description": "Elm Creek Fall Trail Race 25K/50K is a trail race. Location: Osseo, United States. Date: Saturday, 9 October 2027. Distances: other, u50k. Entry fee: check with the organiser. The start location is marked on the map below.",
+      "summary": "Trail race — Osseo, United States, Saturday, 9 October 2027"
+    },
+    "pl": {
+      "description": "Elm Creek Fall Trail Race 25K/50K to bieg trailowy. Lokalizacja: Osseo, Stany Zjednoczone. Termin: sobota, 9 października 2027. Dystanse: other, u50k. Opłata startowa: sprawdź na stronie organizatora. Miejsce startu zaznaczone na mapie poniżej.",
+      "summary": "Bieg trailowy — Osseo, Stany Zjednoczone, sobota, 9 października 2027"
+    }
+  },
+  "createdAt": "2026-12-29T15:13:08.164Z",
+  "date": "2027-10-09",
+  "dateStatus": "confirmed",
+  "distances": [
+    "other",
+    "u50k"
+  ],
+  "endDate": null,
+  "featured": false,
+  "fees": [],
+  "links": [],
+  "location": {
+    "city": "Osseo",
+    "country": "United States",
+    "countryCode": "US",
+    "region": "MN"
+  },
+  "manual": false,
+  "name": "Elm Creek Fall Trail Race 25K/50K",
+  "registrationUrl": "https://runsignup.com/Race/MN/Osseo/ElmCreekFallTrailRace?aflt_token=mBX3jPRzwidCz6YqBWNr5yajv4IQmFEf",
+  "slug": "elm-creek-fall-trail-race-25k-50k-us",
+  "source": {
+    "fetchedAt": "2026-12-29T15:13:15.289Z",
+    "id": "runraceusa",
+    "ref": "elm-creek-fall-trail-race-25k-50k-mn",
+    "url": "https://runsignup.com/Race/MN/Osseo/ElmCreekFallTrailRace?aflt_token=mBX3jPRzwidCz6YqBWNr5yajv4IQmFEf"
+  },
+  "start": {
+    "lat": 45.13,
+    "lon": -93.46,
+    "name": null,
+    "precision": "exact"
+  },
+  "tags": [
+    "runraceusa",
+    "trail"
+  ],
+  "type": "trail",
+  "updatedAt": "2026-12-29T15:13:08.164Z",
+  "website": "https://runsignup.com/Race/MN/Osseo/ElmCreekFallTrailRace?aflt_token=mBX3jPRzwidCz6YqBWNr5yajv4IQmFEf"
+}

@@ -29,11 +29,11 @@
     "region": "MI"
   },
   "manual": false,
-  "name": "Pirate 5K, 10K, 13.1M & 26.2M at Lansing, MI (17)",
+  "name": "Pirate 5K, 10K, 13.1M, & 26.2M at Lansing, MI (17)",
   "registrationUrl": "https://runsignup.com/Race/MI/Lansing/Hawk17?aflt_token=mBX3jPRzwidCz6YqBWNr5yajv4IQmFEf",
   "slug": "pirate-5k-10k-13-1m-26-2m-at-lansing-mi-17-us",
   "source": {
-    "fetchedAt": "2026-11-10T15:01:38.919Z",
+    "fetchedAt": "2026-12-29T15:13:15.289Z",
     "id": "runraceusa",
     "ref": "pirate-5k-10k-13-1m-26-2m-at-lansing-mi-17-mi",
     "url": "https://runsignup.com/Race/MI/Lansing/Hawk17?aflt_token=mBX3jPRzwidCz6YqBWNr5yajv4IQmFEf"
@@ -49,6 +49,6 @@
     "runraceusa"
   ],
   "type": "road",
-  "updatedAt": "2026-11-10T15:01:29.297Z",
+  "updatedAt": "2026-12-29T15:13:08.164Z",
   "website": "https://runsignup.com/Race/MI/Lansing/Hawk17?aflt_token=mBX3jPRzwidCz6YqBWNr5yajv4IQmFEf"
 }

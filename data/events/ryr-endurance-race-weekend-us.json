@@ -13,12 +13,12 @@
   "date": "2027-11-13",
   "dateStatus": "confirmed",
   "distances": [
-    "21.1 km",
-    "5 km",
     "42.2 km",
+    "21.1 km",
     "u50k",
+    "other",
     "10 km",
-    "other"
+    "5 km"
   ],
   "endDate": null,
   "featured": false,
@@ -35,7 +35,7 @@
   "registrationUrl": "https://runsignup.com/Race/KY/Owensboro/RYREnduranceRaceWeekend?aflt_token=mBX3jPRzwidCz6YqBWNr5yajv4IQmFEf",
   "slug": "ryr-endurance-race-weekend-us",
   "source": {
-    "fetchedAt": "2026-12-26T13:26:30.006Z",
+    "fetchedAt": "2026-12-29T15:13:15.289Z",
     "id": "runraceusa",
     "ref": "ryr-endurance-race-weekend-ky",
     "url": "https://runsignup.com/Race/KY/Owensboro/RYREnduranceRaceWeekend?aflt_token=mBX3jPRzwidCz6YqBWNr5yajv4IQmFEf"
@@ -51,6 +51,6 @@
     "runraceusa"
   ],
   "type": "road",
-  "updatedAt": "2026-12-26T13:26:22.532Z",
+  "updatedAt": "2026-12-29T15:13:08.164Z",
   "website": "https://runsignup.com/Race/KY/Owensboro/RYREnduranceRaceWeekend?aflt_token=mBX3jPRzwidCz6YqBWNr5yajv4IQmFEf"
 }

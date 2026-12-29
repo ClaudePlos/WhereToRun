@@ -13,8 +13,8 @@
   "date": "2027-06-19",
   "dateStatus": "confirmed",
   "distances": [
-    "21.1 km",
-    "42.2 km"
+    "42.2 km",
+    "21.1 km"
   ],
   "endDate": null,
   "featured": false,
@@ -31,7 +31,7 @@
   "registrationUrl": "https://ultrasignup.com/register.aspx?eid=2065",
   "slug": "logan-peak-trail-run-us",
   "source": {
-    "fetchedAt": "2026-10-13T14:22:37.944Z",
+    "fetchedAt": "2026-12-29T15:13:15.289Z",
     "id": "runraceusa",
     "ref": "logan-peak-trail-run-ut",
     "url": "https://ultrasignup.com/register.aspx?eid=2065"
@@ -47,6 +47,6 @@
     "trail"
   ],
   "type": "trail",
-  "updatedAt": "2026-10-13T14:22:28.193Z",
+  "updatedAt": "2026-12-29T15:13:08.164Z",
   "website": "https://ultrasignup.com/register.aspx?eid=2065"
 }

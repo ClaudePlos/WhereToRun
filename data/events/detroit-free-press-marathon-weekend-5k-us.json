@@ -1,0 +1,51 @@
+{
+  "content": {
+    "en": {
+      "description": "Detroit Free Press Marathon Weekend 5K is a road race. Location: Detroit, United States. Date: Saturday, 16 October 2027. Distances: 5 km. Entry fee: check with the organiser. The start location is marked on the map below.",
+      "summary": "Road race — Detroit, United States, Saturday, 16 October 2027"
+    },
+    "pl": {
+      "description": "Detroit Free Press Marathon Weekend 5K to bieg uliczny. Lokalizacja: Detroit, Stany Zjednoczone. Termin: sobota, 16 października 2027. Dystanse: 5 km. Opłata startowa: sprawdź na stronie organizatora. Miejsce startu zaznaczone na mapie poniżej.",
+      "summary": "Bieg uliczny — Detroit, Stany Zjednoczone, sobota, 16 października 2027"
+    }
+  },
+  "createdAt": "2026-12-29T15:13:08.164Z",
+  "date": "2027-10-16",
+  "dateStatus": "confirmed",
+  "distances": [
+    "5 km"
+  ],
+  "endDate": null,
+  "featured": false,
+  "fees": [],
+  "links": [],
+  "location": {
+    "city": "Detroit",
+    "country": "United States",
+    "countryCode": "US",
+    "region": "MI"
+  },
+  "manual": false,
+  "name": "Detroit Free Press Marathon Weekend 5K",
+  "registrationUrl": "https://www.freepmarathon.com/5k/",
+  "slug": "detroit-free-press-marathon-weekend-5k-us",
+  "source": {
+    "fetchedAt": "2026-12-29T15:13:15.289Z",
+    "id": "runraceusa",
+    "ref": "detroit-free-press-marathon-weekend-5k-mi",
+    "url": "https://www.freepmarathon.com/5k/"
+  },
+  "start": {
+    "lat": 42.35,
+    "lon": -83.03,
+    "name": null,
+    "precision": "exact"
+  },
+  "tags": [
+    "road",
+    "runraceusa"
+  ],
+  "type": "road",
+  "updatedAt": "2026-12-29T15:13:08.164Z",
+  "website": "https://www.freepmarathon.com/5k/"
+}

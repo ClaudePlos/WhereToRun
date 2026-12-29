@@ -1,0 +1,52 @@
+{
+  "content": {
+    "en": {
+      "description": "Backyard Trail Ultra Marathon the IronHike Way | IRONHIKE ANSWER THE BELL | June 2027 | Mohawk Mountain, Cornwall, Connecticut / CT | New England USA | 30 or 105 Miles / 48K or 169K | 24 or 84 Hour | 14,280 or 49,980 ft / 4,353 or 15,234 m of Elevation | Run, Power Hike, Walk | Solo | One lap up and down a ski slope every hour on the hour. Every hour counts. We are redefining iron and race day. is a ultramarathon. Location: Mohawk Mtn Ski Area, Cornwall, United States. Date: Thursday, 3 June 2027. Distances: u100m, u50k. Entry fee: check with the organiser. The start location is marked on the map below.",
+      "summary": "Ultramarathon — Mohawk Mtn Ski Area, Cornwall, United States, Thursday, 3 June 2027"
+    },
+    "pl": {
+      "description": "Backyard Trail Ultra Marathon the IronHike Way | IRONHIKE ANSWER THE BELL | June 2027 | Mohawk Mountain, Cornwall, Connecticut / CT | New England USA | 30 or 105 Miles / 48K or 169K | 24 or 84 Hour | 14,280 or 49,980 ft / 4,353 or 15,234 m of Elevation | Run, Power Hike, Walk | Solo | One lap up and down a ski slope every hour on the hour. Every hour counts. We are redefining iron and race day. to ultramaraton. Lokalizacja: Mohawk Mtn Ski Area, Cornwall, Stany Zjednoczone. Termin: czwartek, 3 czerwca 2027. Dystanse: u100m, u50k. Opłata startowa: sprawdź na stronie organizatora. Miejsce startu zaznaczone na mapie poniżej.",
+      "summary": "Ultramaraton — Mohawk Mtn Ski Area, Cornwall, Stany Zjednoczone, czwartek, 3 czerwca 2027"
+    }
+  },
+  "createdAt": "2026-12-29T15:13:08.164Z",
+  "date": "2027-06-03",
+  "dateStatus": "confirmed",
+  "distances": [
+    "u100m",
+    "u50k"
+  ],
+  "endDate": null,
+  "featured": false,
+  "fees": [],
+  "links": [],
+  "location": {
+    "city": "Mohawk Mtn Ski Area, Cornwall",
+    "country": "United States",
+    "countryCode": "US",
+    "region": "CT"
+  },
+  "manual": false,
+  "name": "Backyard Trail Ultra Marathon the IronHike Way | IRONHIKE ANSWER THE BELL | June 2027 | Mohawk Mountain, Cornwall, Connecticut / CT | New England USA | 30 or 105 Miles / 48K or 169K | 24 or 84 Hour | 14,280 or 49,980 ft / 4,353 or 15,234 m of Elevation | Run, Power Hike, Walk | Solo | One lap up and down a ski slope every hour on the hour. Every hour counts. We are redefining iron and race day.",
+  "registrationUrl": "https://runsignup.com/Race/CT/MohawkMtnSkiAreaCornwall/ironhikeanswerthebellmohawkspring?aflt_token=mBX3jPRzwidCz6YqBWNr5yajv4IQmFEf",
+  "slug": "backyard-trail-ultra-marathon-the-ironhike-way-ironhike-answer-the-bell-june-202",
+  "source": {
+    "fetchedAt": "2026-12-29T15:13:15.289Z",
+    "id": "runraceusa",
+    "ref": "backyard-trail-ultra-marathon-the-ironhike-way-ironhike-answer-the",
+    "url": "https://runsignup.com/Race/CT/MohawkMtnSkiAreaCornwall/ironhikeanswerthebellmohawkspring?aflt_token=mBX3jPRzwidCz6YqBWNr5yajv4IQmFEf"
+  },
+  "start": {
+    "lat": 41.83,
+    "lon": -73.33,
+    "name": null,
+    "precision": "exact"
+  },
+  "tags": [
+    "runraceusa",
+    "ultra"
+  ],
+  "type": "ultra",
+  "updatedAt": "2026-12-29T15:13:08.164Z",
+  "website": "https://runsignup.com/Race/CT/MohawkMtnSkiAreaCornwall/ironhikeanswerthebellmohawkspring?aflt_token=mBX3jPRzwidCz6YqBWNr5yajv4IQmFEf"
+}

@@ -10,7 +10,7 @@
     }
   },
   "createdAt": "2026-09-09T22:32:11.988Z",
-  "date": "2026-10-24",
+  "date": "2027-10-23",
   "dateStatus": "confirmed",
   "distances": [
     "5 km",
@@ -29,11 +29,11 @@
     "region": "MI"
   },
   "manual": false,
-  "name": "Haunted 5K, 10K, 13.1M & 26.2M at Lansing, MI (43)",
+  "name": "Haunted 5K, 10K, 13.1M, & 26.2M at Lansing, MI (43)",
   "registrationUrl": "https://runsignup.com/Race/MI/Lansing/HawkIslandPark43?aflt_token=mBX3jPRzwidCz6YqBWNr5yajv4IQmFEf",
   "slug": "haunted-5k-10k-13-1m-26-2m-at-lansing-mi-43-us",
   "source": {
-    "fetchedAt": "2026-09-09T22:32:19.298Z",
+    "fetchedAt": "2026-12-29T15:13:15.289Z",
     "id": "runraceusa",
     "ref": "haunted-5k-10k-13-1m-26-2m-at-lansing-mi-43-mi",
     "url": "https://runsignup.com/Race/MI/Lansing/HawkIslandPark43?aflt_token=mBX3jPRzwidCz6YqBWNr5yajv4IQmFEf"
@@ -49,6 +49,6 @@
     "runraceusa"
   ],
   "type": "road",
-  "updatedAt": "2026-09-09T22:32:11.988Z",
+  "updatedAt": "2026-12-29T15:13:08.164Z",
   "website": "https://runsignup.com/Race/MI/Lansing/HawkIslandPark43?aflt_token=mBX3jPRzwidCz6YqBWNr5yajv4IQmFEf"
 }

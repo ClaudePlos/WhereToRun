@@ -20,24 +20,24 @@
   "fees": [],
   "links": [],
   "location": {
-    "city": "Maple Grove",
+    "city": "Osseo",
     "country": "United States",
     "countryCode": "US",
     "region": "MN"
   },
   "manual": false,
   "name": "Baby Backyard 5K - 50K ULTRA",
-  "registrationUrl": "https://ultrasignup.com/register.aspx?eid=13859",
+  "registrationUrl": "https://runsignup.com/Race/MN/Osseo/BabyBackyardULTRA?aflt_token=mBX3jPRzwidCz6YqBWNr5yajv4IQmFEf",
   "slug": "baby-backyard-5k-50k-ultra-us",
   "source": {
-    "fetchedAt": "2026-10-29T13:18:24.874Z",
+    "fetchedAt": "2026-12-29T15:13:15.289Z",
     "id": "runraceusa",
     "ref": "baby-backyard-5k-50k-ultra-mn",
-    "url": "https://ultrasignup.com/register.aspx?eid=13859"
+    "url": "https://runsignup.com/Race/MN/Osseo/BabyBackyardULTRA?aflt_token=mBX3jPRzwidCz6YqBWNr5yajv4IQmFEf"
   },
   "start": {
-    "lat": 45.14,
-    "lon": -93.44,
+    "lat": 45.13,
+    "lon": -93.46,
     "name": null,
     "precision": "exact"
   },
@@ -46,6 +46,6 @@
     "ultra"
   ],
   "type": "ultra",
-  "updatedAt": "2026-10-29T13:18:14.753Z",
-  "website": "https://ultrasignup.com/register.aspx?eid=13859"
+  "updatedAt": "2026-12-29T15:13:08.164Z",
+  "website": "https://runsignup.com/Race/MN/Osseo/BabyBackyardULTRA?aflt_token=mBX3jPRzwidCz6YqBWNr5yajv4IQmFEf"
 }

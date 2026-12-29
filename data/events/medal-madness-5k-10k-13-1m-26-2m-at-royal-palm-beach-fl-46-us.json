@@ -1,0 +1,54 @@
+{
+  "content": {
+    "en": {
+      "description": "Medal Madness 5K, 10K, 13.1M, & 26.2M at Royal Palm Beach, FL (46) is a road race. Location: Royal Palm Beach, United States. Date: Saturday, 13 November 2027. Distances: 5 km, 10 km, 21.1 km, 42.2 km. Entry fee: check with the organiser. The start location is marked on the map below.",
+      "summary": "Road race — Royal Palm Beach, United States, Saturday, 13 November 2027"
+    },
+    "pl": {
+      "description": "Medal Madness 5K, 10K, 13.1M, & 26.2M at Royal Palm Beach, FL (46) to bieg uliczny. Lokalizacja: Royal Palm Beach, Stany Zjednoczone. Termin: sobota, 13 listopada 2027. Dystanse: 5 km, 10 km, 21.1 km, 42.2 km. Opłata startowa: sprawdź na stronie organizatora. Miejsce startu zaznaczone na mapie poniżej.",
+      "summary": "Bieg uliczny — Royal Palm Beach, Stany Zjednoczone, sobota, 13 listopada 2027"
+    }
+  },
+  "createdAt": "2026-12-29T15:13:08.164Z",
+  "date": "2027-11-13",
+  "dateStatus": "confirmed",
+  "distances": [
+    "5 km",
+    "10 km",
+    "21.1 km",
+    "42.2 km"
+  ],
+  "endDate": null,
+  "featured": false,
+  "fees": [],
+  "links": [],
+  "location": {
+    "city": "Royal Palm Beach",
+    "country": "United States",
+    "countryCode": "US",
+    "region": "FL"
+  },
+  "manual": false,
+  "name": "Medal Madness 5K, 10K, 13.1M, & 26.2M at Royal Palm Beach, FL (46)",
+  "registrationUrl": "https://runsignup.com/Race/FL/RoyalPalmBeach/Commons1192024?aflt_token=mBX3jPRzwidCz6YqBWNr5yajv4IQmFEf",
+  "slug": "medal-madness-5k-10k-13-1m-26-2m-at-royal-palm-beach-fl-46-us",
+  "source": {
+    "fetchedAt": "2026-12-29T15:13:15.289Z",
+    "id": "runraceusa",
+    "ref": "medal-madness-5k-10k-13-1m-26-2m-at-royal-palm-beach-fl-46-fl",
+    "url": "https://runsignup.com/Race/FL/RoyalPalmBeach/Commons1192024?aflt_token=mBX3jPRzwidCz6YqBWNr5yajv4IQmFEf"
+  },
+  "start": {
+    "lat": 26.66,
+    "lon": -80.17,
+    "name": null,
+    "precision": "exact"
+  },
+  "tags": [
+    "road",
+    "runraceusa"
+  ],
+  "type": "road",
+  "updatedAt": "2026-12-29T15:13:08.164Z",
+  "website": "https://runsignup.com/Race/FL/RoyalPalmBeach/Commons1192024?aflt_token=mBX3jPRzwidCz6YqBWNr5yajv4IQmFEf"
+}

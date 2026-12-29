@@ -1,0 +1,54 @@
+{
+  "content": {
+    "en": {
+      "description": "Piney Woods Ultra is a ultramarathon. Location: Tyler, United States. Date: Saturday, 25 September 2027. Distances: 5 km, 10 km, other, u50k. Entry fee: check with the organiser. The start location is marked on the map below.",
+      "summary": "Ultramarathon — Tyler, United States, Saturday, 25 September 2027"
+    },
+    "pl": {
+      "description": "Piney Woods Ultra to ultramaraton. Lokalizacja: Tyler, Stany Zjednoczone. Termin: sobota, 25 września 2027. Dystanse: 5 km, 10 km, other, u50k. Opłata startowa: sprawdź na stronie organizatora. Miejsce startu zaznaczone na mapie poniżej.",
+      "summary": "Ultramaraton — Tyler, Stany Zjednoczone, sobota, 25 września 2027"
+    }
+  },
+  "createdAt": "2026-12-29T15:13:08.164Z",
+  "date": "2027-09-25",
+  "dateStatus": "confirmed",
+  "distances": [
+    "5 km",
+    "10 km",
+    "other",
+    "u50k"
+  ],
+  "endDate": null,
+  "featured": false,
+  "fees": [],
+  "links": [],
+  "location": {
+    "city": "Tyler",
+    "country": "United States",
+    "countryCode": "US",
+    "region": "TX"
+  },
+  "manual": false,
+  "name": "Piney Woods Ultra",
+  "registrationUrl": "https://runsignup.com/Race/TX/Tyler/PineyWoodsUltra?aflt_token=mBX3jPRzwidCz6YqBWNr5yajv4IQmFEf",
+  "slug": "piney-woods-ultra-us",
+  "source": {
+    "fetchedAt": "2026-12-29T15:13:15.289Z",
+    "id": "runraceusa",
+    "ref": "piney-woods-ultra-tx",
+    "url": "https://runsignup.com/Race/TX/Tyler/PineyWoodsUltra?aflt_token=mBX3jPRzwidCz6YqBWNr5yajv4IQmFEf"
+  },
+  "start": {
+    "lat": 32.44,
+    "lon": -95.33,
+    "name": null,
+    "precision": "exact"
+  },
+  "tags": [
+    "runraceusa",
+    "ultra"
+  ],
+  "type": "ultra",
+  "updatedAt": "2026-12-29T15:13:08.164Z",
+  "website": "https://runsignup.com/Race/TX/Tyler/PineyWoodsUltra?aflt_token=mBX3jPRzwidCz6YqBWNr5yajv4IQmFEf"
+}
