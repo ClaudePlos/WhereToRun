@@ -10,7 +10,7 @@
     }
   },
   "createdAt": "2026-10-29T23:55:16.564Z",
-  "date": "2026-12-05",
+  "date": "2027-03-20",
   "dateStatus": "confirmed",
   "distances": [
     "Backyard Ultra; Last Person Standing"
@@ -27,13 +27,13 @@
   },
   "manual": false,
   "name": "MontCo Backyard Ultra",
-  "registrationUrl": "https://ultrasignup.com/register.aspx?did=69378",
+  "registrationUrl": "https://ultrasignup.com/register.aspx?did=71001",
   "slug": "montco-backyard-ultra-us",
   "source": {
-    "fetchedAt": "2026-10-29T23:55:36.241Z",
+    "fetchedAt": "2026-12-29T20:47:25.434Z",
     "id": "ultrasignup",
     "ref": "21190",
-    "url": "https://ultrasignup.com/register.aspx?did=69378"
+    "url": "https://ultrasignup.com/register.aspx?did=71001"
   },
   "start": {
     "lat": 40.0726,
@@ -46,6 +46,6 @@
     "ultrasignup"
   ],
   "type": "road",
-  "updatedAt": "2026-10-29T23:55:16.564Z",
+  "updatedAt": "2026-12-29T20:47:18.121Z",
   "website": "https://www.teamfoster.org/lastpersonstanding"
 }
