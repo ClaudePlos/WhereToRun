@@ -9,7 +9,7 @@
     "lookups": 0,
     "misses": 0
   },
-  "lastRun": "2026-12-28T23:23:09.403Z",
+  "lastRun": "2026-12-29T02:55:46.399Z",
   "skipped": 6,
   "sources": {
     "ai-discovery": {
@@ -26,7 +26,7 @@
     },
     "runraceusa": {
       "error": null,
-      "fetched": 1532
+      "fetched": 1530
     },
     "runsignup": {
       "error": null,
@@ -41,6 +41,6 @@
       "fetched": 0
     }
   },
-  "unchanged": 1809,
-  "updated": 64
+  "unchanged": 1808,
+  "updated": 63
 }
