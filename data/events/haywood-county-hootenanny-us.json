@@ -1,0 +1,52 @@
+{
+  "content": {
+    "en": {
+      "description": "Haywood County Hootenanny is a ultramarathon. Location: Clyde, United States. Date: Saturday, 20 February 2027. Distances: 10 h, 5 h. Entry fee: check with the organiser. The start location is marked on the map below.",
+      "summary": "Ultramarathon — Clyde, United States, Saturday, 20 February 2027"
+    },
+    "pl": {
+      "description": "Haywood County Hootenanny to ultramaraton. Lokalizacja: Clyde, Stany Zjednoczone. Termin: sobota, 20 lutego 2027. Dystanse: 10 h, 5 h. Opłata startowa: sprawdź na stronie organizatora. Miejsce startu zaznaczone na mapie poniżej.",
+      "summary": "Ultramaraton — Clyde, Stany Zjednoczone, sobota, 20 lutego 2027"
+    }
+  },
+  "createdAt": "2026-12-30T20:15:03.278Z",
+  "date": "2027-02-20",
+  "dateStatus": "confirmed",
+  "distances": [
+    "10 h",
+    "5 h"
+  ],
+  "endDate": null,
+  "featured": false,
+  "fees": [],
+  "links": [],
+  "location": {
+    "city": "Clyde",
+    "country": "United States",
+    "countryCode": "US",
+    "region": "NC"
+  },
+  "manual": false,
+  "name": "Haywood County Hootenanny",
+  "registrationUrl": "https://ultrasignup.com/register.aspx?did=71018",
+  "slug": "haywood-county-hootenanny-us",
+  "source": {
+    "fetchedAt": "2026-12-30T20:15:10.620Z",
+    "id": "ultrasignup",
+    "ref": "21612",
+    "url": "https://ultrasignup.com/register.aspx?did=71018"
+  },
+  "start": {
+    "lat": 35.5259,
+    "lon": -82.9279,
+    "name": null,
+    "precision": "exact"
+  },
+  "tags": [
+    "ultra",
+    "ultrasignup"
+  ],
+  "type": "ultra",
+  "updatedAt": "2026-12-30T20:15:03.278Z",
+  "website": "https://www.run828foundation.org/"
+}
