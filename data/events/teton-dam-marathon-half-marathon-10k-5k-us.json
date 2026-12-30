@@ -1,0 +1,54 @@
+{
+  "content": {
+    "en": {
+      "description": "Teton Dam Marathon, Half Marathon, 10K & 5K is a road race. Location: Rexburg, United States. Date: Saturday, 5 June 2027. Distances: 5 km, 10 km, 21.1 km, 42.2 km. Entry fee: check with the organiser. The start location is marked on the map below.",
+      "summary": "Road race — Rexburg, United States, Saturday, 5 June 2027"
+    },
+    "pl": {
+      "description": "Teton Dam Marathon, Half Marathon, 10K & 5K to bieg uliczny. Lokalizacja: Rexburg, Stany Zjednoczone. Termin: sobota, 5 czerwca 2027. Dystanse: 5 km, 10 km, 21.1 km, 42.2 km. Opłata startowa: sprawdź na stronie organizatora. Miejsce startu zaznaczone na mapie poniżej.",
+      "summary": "Bieg uliczny — Rexburg, Stany Zjednoczone, sobota, 5 czerwca 2027"
+    }
+  },
+  "createdAt": "2026-12-30T14:31:14.197Z",
+  "date": "2027-06-05",
+  "dateStatus": "confirmed",
+  "distances": [
+    "5 km",
+    "10 km",
+    "21.1 km",
+    "42.2 km"
+  ],
+  "endDate": null,
+  "featured": false,
+  "fees": [],
+  "links": [],
+  "location": {
+    "city": "Rexburg",
+    "country": "United States",
+    "countryCode": "US",
+    "region": "ID"
+  },
+  "manual": false,
+  "name": "Teton Dam Marathon, Half Marathon, 10K & 5K",
+  "registrationUrl": "https://www.raceentry.com/teton-dam-marathon/race-information",
+  "slug": "teton-dam-marathon-half-marathon-10k-5k-us",
+  "source": {
+    "fetchedAt": "2026-12-30T14:31:20.776Z",
+    "id": "runraceusa",
+    "ref": "teton-dam-marathon-half-marathon-10k-5k-id",
+    "url": "https://www.raceentry.com/teton-dam-marathon/race-information"
+  },
+  "start": {
+    "lat": 43.81,
+    "lon": -111.79,
+    "name": null,
+    "precision": "exact"
+  },
+  "tags": [
+    "road",
+    "runraceusa"
+  ],
+  "type": "road",
+  "updatedAt": "2026-12-30T14:31:14.197Z",
+  "website": "https://www.raceentry.com/teton-dam-marathon/race-information"
+}

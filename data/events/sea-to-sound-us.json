@@ -1,0 +1,53 @@
+{
+  "content": {
+    "en": {
+      "description": "Sea to Sound is a road race. Location: Port Angeles, United States. Date: Thursday, 1 July 2027. Distances: other, 42.2 km, ultra. Entry fee: check with the organiser. The start location is marked on the map below.",
+      "summary": "Road race — Port Angeles, United States, Thursday, 1 July 2027"
+    },
+    "pl": {
+      "description": "Sea to Sound to bieg uliczny. Lokalizacja: Port Angeles, Stany Zjednoczone. Termin: czwartek, 1 lipca 2027. Dystanse: other, 42.2 km, ultra. Opłata startowa: sprawdź na stronie organizatora. Miejsce startu zaznaczone na mapie poniżej.",
+      "summary": "Bieg uliczny — Port Angeles, Stany Zjednoczone, czwartek, 1 lipca 2027"
+    }
+  },
+  "createdAt": "2026-12-30T14:31:14.197Z",
+  "date": "2027-07-01",
+  "dateStatus": "confirmed",
+  "distances": [
+    "other",
+    "42.2 km",
+    "ultra"
+  ],
+  "endDate": null,
+  "featured": false,
+  "fees": [],
+  "links": [],
+  "location": {
+    "city": "Port Angeles",
+    "country": "United States",
+    "countryCode": "US",
+    "region": "WA"
+  },
+  "manual": false,
+  "name": "Sea to Sound",
+  "registrationUrl": "https://runsignup.com/Race/WA/PortAngeles/SeatoSoundRide?aflt_token=mBX3jPRzwidCz6YqBWNr5yajv4IQmFEf",
+  "slug": "sea-to-sound-us",
+  "source": {
+    "fetchedAt": "2026-12-30T14:31:20.776Z",
+    "id": "runraceusa",
+    "ref": "sea-to-sound-wa",
+    "url": "https://runsignup.com/Race/WA/PortAngeles/SeatoSoundRide?aflt_token=mBX3jPRzwidCz6YqBWNr5yajv4IQmFEf"
+  },
+  "start": {
+    "lat": 48.11,
+    "lon": -123.44,
+    "name": null,
+    "precision": "exact"
+  },
+  "tags": [
+    "road",
+    "runraceusa"
+  ],
+  "type": "road",
+  "updatedAt": "2026-12-30T14:31:14.197Z",
+  "website": "https://runsignup.com/Race/WA/PortAngeles/SeatoSoundRide?aflt_token=mBX3jPRzwidCz6YqBWNr5yajv4IQmFEf"
+}

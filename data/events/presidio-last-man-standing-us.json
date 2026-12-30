@@ -1,0 +1,52 @@
+{
+  "content": {
+    "en": {
+      "description": "Presidio Last Man Standing is a ultramarathon. Location: San Francisco, United States. Date: Saturday, 3 April 2027. Distances: 12 h, 6 h. Entry fee: check with the organiser. The start location is marked on the map below.",
+      "summary": "Ultramarathon — San Francisco, United States, Saturday, 3 April 2027"
+    },
+    "pl": {
+      "description": "Presidio Last Man Standing to ultramaraton. Lokalizacja: San Francisco, Stany Zjednoczone. Termin: sobota, 3 kwietnia 2027. Dystanse: 12 h, 6 h. Opłata startowa: sprawdź na stronie organizatora. Miejsce startu zaznaczone na mapie poniżej.",
+      "summary": "Ultramaraton — San Francisco, Stany Zjednoczone, sobota, 3 kwietnia 2027"
+    }
+  },
+  "createdAt": "2026-12-30T14:31:14.197Z",
+  "date": "2027-04-03",
+  "dateStatus": "confirmed",
+  "distances": [
+    "12 h",
+    "6 h"
+  ],
+  "endDate": null,
+  "featured": false,
+  "fees": [],
+  "links": [],
+  "location": {
+    "city": "San Francisco",
+    "country": "United States",
+    "countryCode": "US",
+    "region": "CA"
+  },
+  "manual": false,
+  "name": "Presidio Last Man Standing",
+  "registrationUrl": "https://ultrasignup.com/register.aspx?did=70972",
+  "slug": "presidio-last-man-standing-us",
+  "source": {
+    "fetchedAt": "2026-12-30T14:31:20.101Z",
+    "id": "ultrasignup",
+    "ref": "21597",
+    "url": "https://ultrasignup.com/register.aspx?did=70972"
+  },
+  "start": {
+    "lat": 37.8053,
+    "lon": -122.469,
+    "name": null,
+    "precision": "exact"
+  },
+  "tags": [
+    "ultra",
+    "ultrasignup"
+  ],
+  "type": "ultra",
+  "updatedAt": "2026-12-30T14:31:14.197Z",
+  "website": "https://www.presidiolms.com"
+}

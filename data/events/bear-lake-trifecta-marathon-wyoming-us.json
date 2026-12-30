@@ -1,0 +1,52 @@
+{
+  "content": {
+    "en": {
+      "description": "Bear Lake Trifecta Marathon - Wyoming is a road race. Location: Cokeville, United States. Date: Thursday, 3 June 2027. Distances: 21.1 km, 42.2 km. Entry fee: check with the organiser. The start location is marked on the map below.",
+      "summary": "Road race — Cokeville, United States, Thursday, 3 June 2027"
+    },
+    "pl": {
+      "description": "Bear Lake Trifecta Marathon - Wyoming to bieg uliczny. Lokalizacja: Cokeville, Stany Zjednoczone. Termin: czwartek, 3 czerwca 2027. Dystanse: 21.1 km, 42.2 km. Opłata startowa: sprawdź na stronie organizatora. Miejsce startu zaznaczone na mapie poniżej.",
+      "summary": "Bieg uliczny — Cokeville, Stany Zjednoczone, czwartek, 3 czerwca 2027"
+    }
+  },
+  "createdAt": "2026-12-30T14:31:14.197Z",
+  "date": "2027-06-03",
+  "dateStatus": "confirmed",
+  "distances": [
+    "21.1 km",
+    "42.2 km"
+  ],
+  "endDate": null,
+  "featured": false,
+  "fees": [],
+  "links": [],
+  "location": {
+    "city": "Cokeville",
+    "country": "United States",
+    "countryCode": "US",
+    "region": "WY"
+  },
+  "manual": false,
+  "name": "Bear Lake Trifecta Marathon - Wyoming",
+  "registrationUrl": "https://triutah.raceentry.com/bear-lake-trifecta-marathon-wyoming/race-information",
+  "slug": "bear-lake-trifecta-marathon-wyoming-us",
+  "source": {
+    "fetchedAt": "2026-12-30T14:31:20.776Z",
+    "id": "runraceusa",
+    "ref": "bear-lake-trifecta-marathon-wyoming-wy",
+    "url": "https://triutah.raceentry.com/bear-lake-trifecta-marathon-wyoming/race-information"
+  },
+  "start": {
+    "lat": 42.06,
+    "lon": -110.92,
+    "name": null,
+    "precision": "exact"
+  },
+  "tags": [
+    "road",
+    "runraceusa"
+  ],
+  "type": "road",
+  "updatedAt": "2026-12-30T14:31:14.197Z",
+  "website": "https://triutah.raceentry.com/bear-lake-trifecta-marathon-wyoming/race-information"
+}

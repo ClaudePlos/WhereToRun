@@ -10,7 +10,7 @@
     }
   },
   "createdAt": "2026-09-09T11:33:01.537Z",
-  "date": "2026-10-17",
+  "date": "2027-10-01",
   "dateStatus": "confirmed",
   "distances": [
     "u50k",
@@ -35,7 +35,7 @@
   "registrationUrl": "https://runsignup.com/Race/NY/BAYSHORE/SuffolkCountyMarathonHalfMarathonand5K?aflt_token=mBX3jPRzwidCz6YqBWNr5yajv4IQmFEf",
   "slug": "suffolk-county-marathon-us",
   "source": {
-    "fetchedAt": "2026-09-09T11:33:09.746Z",
+    "fetchedAt": "2026-12-30T14:31:20.776Z",
     "id": "runraceusa",
     "ref": "suffolk-county-marathon-ny",
     "url": "https://runsignup.com/Race/NY/BAYSHORE/SuffolkCountyMarathonHalfMarathonand5K?aflt_token=mBX3jPRzwidCz6YqBWNr5yajv4IQmFEf"
@@ -51,6 +51,6 @@
     "runraceusa"
   ],
   "type": "road",
-  "updatedAt": "2026-09-09T11:33:01.537Z",
+  "updatedAt": "2026-12-30T14:31:14.197Z",
   "website": "https://runsignup.com/Race/NY/BAYSHORE/SuffolkCountyMarathonHalfMarathonand5K?aflt_token=mBX3jPRzwidCz6YqBWNr5yajv4IQmFEf"
 }

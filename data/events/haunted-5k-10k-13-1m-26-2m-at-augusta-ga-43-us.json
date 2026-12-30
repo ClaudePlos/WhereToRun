@@ -10,7 +10,7 @@
     }
   },
   "createdAt": "2026-09-09T17:09:58.614Z",
-  "date": "2026-10-24",
+  "date": "2027-10-23",
   "dateStatus": "confirmed",
   "distances": [
     "5 km",
@@ -33,7 +33,7 @@
   "registrationUrl": "https://runsignup.com/Race/GA/Augusta/Mill42?aflt_token=mBX3jPRzwidCz6YqBWNr5yajv4IQmFEf",
   "slug": "haunted-5k-10k-13-1m-26-2m-at-augusta-ga-43-us",
   "source": {
-    "fetchedAt": "2026-09-09T17:10:09.093Z",
+    "fetchedAt": "2026-12-30T14:31:20.776Z",
     "id": "runraceusa",
     "ref": "haunted-5k-10k-13-1m-26-2m-at-augusta-ga-43-ga",
     "url": "https://runsignup.com/Race/GA/Augusta/Mill42?aflt_token=mBX3jPRzwidCz6YqBWNr5yajv4IQmFEf"
@@ -49,6 +49,6 @@
     "runraceusa"
   ],
   "type": "road",
-  "updatedAt": "2026-09-09T17:09:58.614Z",
+  "updatedAt": "2026-12-30T14:31:14.197Z",
   "website": "https://runsignup.com/Race/GA/Augusta/Mill42?aflt_token=mBX3jPRzwidCz6YqBWNr5yajv4IQmFEf"
 }

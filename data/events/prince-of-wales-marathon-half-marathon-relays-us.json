@@ -1,0 +1,52 @@
+{
+  "content": {
+    "en": {
+      "description": "Prince of Wales Marathon, Half Marathon & Relays is a road race. Location: Craig, United States. Date: Saturday, 29 May 2027. Distances: 21.1 km, 42.2 km. Entry fee: check with the organiser. The start location is marked on the map below.",
+      "summary": "Road race — Craig, United States, Saturday, 29 May 2027"
+    },
+    "pl": {
+      "description": "Prince of Wales Marathon, Half Marathon & Relays to bieg uliczny. Lokalizacja: Craig, Stany Zjednoczone. Termin: sobota, 29 maja 2027. Dystanse: 21.1 km, 42.2 km. Opłata startowa: sprawdź na stronie organizatora. Miejsce startu zaznaczone na mapie poniżej.",
+      "summary": "Bieg uliczny — Craig, Stany Zjednoczone, sobota, 29 maja 2027"
+    }
+  },
+  "createdAt": "2026-12-30T14:31:14.197Z",
+  "date": "2027-05-29",
+  "dateStatus": "confirmed",
+  "distances": [
+    "21.1 km",
+    "42.2 km"
+  ],
+  "endDate": null,
+  "featured": false,
+  "fees": [],
+  "links": [],
+  "location": {
+    "city": "Craig",
+    "country": "United States",
+    "countryCode": "US",
+    "region": "AK"
+  },
+  "manual": false,
+  "name": "Prince of Wales Marathon, Half Marathon & Relays",
+  "registrationUrl": "https://www.raceentry.com/prince-of-wales-marathon-and-relays-and-half-marathon/race-information",
+  "slug": "prince-of-wales-marathon-half-marathon-relays-us",
+  "source": {
+    "fetchedAt": "2026-12-30T14:31:20.776Z",
+    "id": "runraceusa",
+    "ref": "prince-of-wales-marathon-half-marathon-relays-ak",
+    "url": "https://www.raceentry.com/prince-of-wales-marathon-and-relays-and-half-marathon/race-information"
+  },
+  "start": {
+    "lat": 55.47,
+    "lon": -133.12,
+    "name": null,
+    "precision": "exact"
+  },
+  "tags": [
+    "road",
+    "runraceusa"
+  ],
+  "type": "road",
+  "updatedAt": "2026-12-30T14:31:14.197Z",
+  "website": "https://www.raceentry.com/prince-of-wales-marathon-and-relays-and-half-marathon/race-information"
+}

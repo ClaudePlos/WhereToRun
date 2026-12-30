@@ -1,0 +1,52 @@
+{
+  "content": {
+    "en": {
+      "description": "The Bulldog Ultra is a ultramarathon. Location: Calabasas, United States. Date: Saturday, 21 August 2027. Distances: u50k, other. Entry fee: check with the organiser. The start location is marked on the map below.",
+      "summary": "Ultramarathon — Calabasas, United States, Saturday, 21 August 2027"
+    },
+    "pl": {
+      "description": "The Bulldog Ultra to ultramaraton. Lokalizacja: Calabasas, Stany Zjednoczone. Termin: sobota, 21 sierpnia 2027. Dystanse: u50k, other. Opłata startowa: sprawdź na stronie organizatora. Miejsce startu zaznaczone na mapie poniżej.",
+      "summary": "Ultramaraton — Calabasas, Stany Zjednoczone, sobota, 21 sierpnia 2027"
+    }
+  },
+  "createdAt": "2026-12-30T14:31:14.197Z",
+  "date": "2027-08-21",
+  "dateStatus": "confirmed",
+  "distances": [
+    "u50k",
+    "other"
+  ],
+  "endDate": null,
+  "featured": false,
+  "fees": [],
+  "links": [],
+  "location": {
+    "city": "Calabasas",
+    "country": "United States",
+    "countryCode": "US",
+    "region": "CA"
+  },
+  "manual": false,
+  "name": "The Bulldog Ultra",
+  "registrationUrl": "https://ultrasignup.com/register.aspx?eid=268",
+  "slug": "the-bulldog-ultra-us",
+  "source": {
+    "fetchedAt": "2026-12-30T14:31:20.776Z",
+    "id": "runraceusa",
+    "ref": "the-bulldog-ultra-ca",
+    "url": "https://ultrasignup.com/register.aspx?eid=268"
+  },
+  "start": {
+    "lat": 34.1,
+    "lon": -118.71,
+    "name": null,
+    "precision": "exact"
+  },
+  "tags": [
+    "runraceusa",
+    "ultra"
+  ],
+  "type": "ultra",
+  "updatedAt": "2026-12-30T14:31:14.197Z",
+  "website": "https://ultrasignup.com/register.aspx?eid=268"
+}

@@ -1,0 +1,51 @@
+{
+  "content": {
+    "en": {
+      "description": "Mountain Madness 50 Mile Relay & Ultra is a ultramarathon. Location: Vernal, United States. Date: Saturday, 14 August 2027. Distances: ultra. Entry fee: check with the organiser. The start location is marked on the map below.",
+      "summary": "Ultramarathon — Vernal, United States, Saturday, 14 August 2027"
+    },
+    "pl": {
+      "description": "Mountain Madness 50 Mile Relay & Ultra to ultramaraton. Lokalizacja: Vernal, Stany Zjednoczone. Termin: sobota, 14 sierpnia 2027. Dystanse: ultra. Opłata startowa: sprawdź na stronie organizatora. Miejsce startu zaznaczone na mapie poniżej.",
+      "summary": "Ultramaraton — Vernal, Stany Zjednoczone, sobota, 14 sierpnia 2027"
+    }
+  },
+  "createdAt": "2026-12-30T14:31:14.197Z",
+  "date": "2027-08-14",
+  "dateStatus": "confirmed",
+  "distances": [
+    "ultra"
+  ],
+  "endDate": null,
+  "featured": false,
+  "fees": [],
+  "links": [],
+  "location": {
+    "city": "Vernal",
+    "country": "United States",
+    "countryCode": "US",
+    "region": "UT"
+  },
+  "manual": false,
+  "name": "Mountain Madness 50 Mile Relay & Ultra",
+  "registrationUrl": "https://www.raceentry.com/mountain-madness/race-information",
+  "slug": "mountain-madness-50-mile-relay-ultra-us",
+  "source": {
+    "fetchedAt": "2026-12-30T14:31:20.776Z",
+    "id": "runraceusa",
+    "ref": "mountain-madness-50-mile-relay-ultra-ut",
+    "url": "https://www.raceentry.com/mountain-madness/race-information"
+  },
+  "start": {
+    "lat": 40.44,
+    "lon": -109.55,
+    "name": null,
+    "precision": "exact"
+  },
+  "tags": [
+    "runraceusa",
+    "ultra"
+  ],
+  "type": "ultra",
+  "updatedAt": "2026-12-30T14:31:14.197Z",
+  "website": "https://www.raceentry.com/mountain-madness/race-information"
+}

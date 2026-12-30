@@ -1,0 +1,51 @@
+{
+  "content": {
+    "en": {
+      "description": "Miles that matter ultra is a ultramarathon. Location: Woodhaven, United States. Date: Saturday, 5 June 2027. Distances: ultra. Entry fee: check with the organiser. The start location is marked on the map below.",
+      "summary": "Ultramarathon — Woodhaven, United States, Saturday, 5 June 2027"
+    },
+    "pl": {
+      "description": "Miles that matter ultra to ultramaraton. Lokalizacja: Woodhaven, Stany Zjednoczone. Termin: sobota, 5 czerwca 2027. Dystanse: ultra. Opłata startowa: sprawdź na stronie organizatora. Miejsce startu zaznaczone na mapie poniżej.",
+      "summary": "Ultramaraton — Woodhaven, Stany Zjednoczone, sobota, 5 czerwca 2027"
+    }
+  },
+  "createdAt": "2026-12-30T14:31:14.197Z",
+  "date": "2027-06-05",
+  "dateStatus": "confirmed",
+  "distances": [
+    "ultra"
+  ],
+  "endDate": null,
+  "featured": false,
+  "fees": [],
+  "links": [],
+  "location": {
+    "city": "Woodhaven",
+    "country": "United States",
+    "countryCode": "US",
+    "region": "MI"
+  },
+  "manual": false,
+  "name": "Miles that matter ultra",
+  "registrationUrl": "https://ultrasignup.com/register.aspx?eid=21516",
+  "slug": "miles-that-matter-ultra-us",
+  "source": {
+    "fetchedAt": "2026-12-30T14:31:20.776Z",
+    "id": "runraceusa",
+    "ref": "miles-that-matter-ultra-mi",
+    "url": "https://ultrasignup.com/register.aspx?eid=21516"
+  },
+  "start": {
+    "lat": 42.13,
+    "lon": -83.25,
+    "name": null,
+    "precision": "exact"
+  },
+  "tags": [
+    "runraceusa",
+    "ultra"
+  ],
+  "type": "ultra",
+  "updatedAt": "2026-12-30T14:31:14.197Z",
+  "website": "https://ultrasignup.com/register.aspx?eid=21516"
+}

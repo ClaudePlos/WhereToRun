@@ -1,0 +1,51 @@
+{
+  "content": {
+    "en": {
+      "description": "Spaulding Woods 50K is a road race. Location: Northfield, United States. Date: Saturday, 10 July 2027. Distances: u50k. Entry fee: check with the organiser. The start location is marked on the map below.",
+      "summary": "Road race — Northfield, United States, Saturday, 10 July 2027"
+    },
+    "pl": {
+      "description": "Spaulding Woods 50K to bieg uliczny. Lokalizacja: Northfield, Stany Zjednoczone. Termin: sobota, 10 lipca 2027. Dystanse: u50k. Opłata startowa: sprawdź na stronie organizatora. Miejsce startu zaznaczone na mapie poniżej.",
+      "summary": "Bieg uliczny — Northfield, Stany Zjednoczone, sobota, 10 lipca 2027"
+    }
+  },
+  "createdAt": "2026-12-30T14:31:14.197Z",
+  "date": "2027-07-10",
+  "dateStatus": "confirmed",
+  "distances": [
+    "u50k"
+  ],
+  "endDate": null,
+  "featured": false,
+  "fees": [],
+  "links": [],
+  "location": {
+    "city": "Northfield",
+    "country": "United States",
+    "countryCode": "US",
+    "region": "NH"
+  },
+  "manual": false,
+  "name": "Spaulding Woods 50K",
+  "registrationUrl": "https://ultrasignup.com/register.aspx?eid=17210",
+  "slug": "spaulding-woods-50k-us",
+  "source": {
+    "fetchedAt": "2026-12-30T14:31:20.776Z",
+    "id": "runraceusa",
+    "ref": "spaulding-woods-50k-nh",
+    "url": "https://ultrasignup.com/register.aspx?eid=17210"
+  },
+  "start": {
+    "lat": 43.44,
+    "lon": -71.56,
+    "name": null,
+    "precision": "exact"
+  },
+  "tags": [
+    "road",
+    "runraceusa"
+  ],
+  "type": "road",
+  "updatedAt": "2026-12-30T14:31:14.197Z",
+  "website": "https://ultrasignup.com/register.aspx?eid=17210"
+}

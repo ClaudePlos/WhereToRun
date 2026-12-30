@@ -1,0 +1,52 @@
+{
+  "content": {
+    "en": {
+      "description": "13th Annual Big Sky Marathon is a road race. Location: Ennis, United States. Date: Sunday, 11 July 2027. Distances: 42.2 km, 21.1 km. Entry fee: check with the organiser. The start location is marked on the map below.",
+      "summary": "Road race — Ennis, United States, Sunday, 11 July 2027"
+    },
+    "pl": {
+      "description": "13th Annual Big Sky Marathon to bieg uliczny. Lokalizacja: Ennis, Stany Zjednoczone. Termin: niedziela, 11 lipca 2027. Dystanse: 42.2 km, 21.1 km. Opłata startowa: sprawdź na stronie organizatora. Miejsce startu zaznaczone na mapie poniżej.",
+      "summary": "Bieg uliczny — Ennis, Stany Zjednoczone, niedziela, 11 lipca 2027"
+    }
+  },
+  "createdAt": "2026-12-30T14:31:14.197Z",
+  "date": "2027-07-11",
+  "dateStatus": "confirmed",
+  "distances": [
+    "42.2 km",
+    "21.1 km"
+  ],
+  "endDate": null,
+  "featured": false,
+  "fees": [],
+  "links": [],
+  "location": {
+    "city": "Ennis",
+    "country": "United States",
+    "countryCode": "US",
+    "region": "MT"
+  },
+  "manual": false,
+  "name": "13th Annual Big Sky Marathon",
+  "registrationUrl": "https://runsignup.com/Race/MT/Ennis/BigSkyMarathon?aflt_token=mBX3jPRzwidCz6YqBWNr5yajv4IQmFEf",
+  "slug": "13th-annual-big-sky-marathon-us",
+  "source": {
+    "fetchedAt": "2026-12-30T14:31:20.776Z",
+    "id": "runraceusa",
+    "ref": "13th-annual-big-sky-marathon-mt",
+    "url": "https://runsignup.com/Race/MT/Ennis/BigSkyMarathon?aflt_token=mBX3jPRzwidCz6YqBWNr5yajv4IQmFEf"
+  },
+  "start": {
+    "lat": 45.35,
+    "lon": -111.69,
+    "name": null,
+    "precision": "exact"
+  },
+  "tags": [
+    "road",
+    "runraceusa"
+  ],
+  "type": "road",
+  "updatedAt": "2026-12-30T14:31:14.197Z",
+  "website": "https://runsignup.com/Race/MT/Ennis/BigSkyMarathon?aflt_token=mBX3jPRzwidCz6YqBWNr5yajv4IQmFEf"
+}

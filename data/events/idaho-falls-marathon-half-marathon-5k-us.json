@@ -1,0 +1,53 @@
+{
+  "content": {
+    "en": {
+      "description": "Idaho Falls Marathon, Half Marathon & 5K is a road race. Location: Idaho Falls, United States. Date: Saturday, 24 July 2027. Distances: 5 km, 21.1 km, 42.2 km. Entry fee: check with the organiser. The start location is marked on the map below.",
+      "summary": "Road race — Idaho Falls, United States, Saturday, 24 July 2027"
+    },
+    "pl": {
+      "description": "Idaho Falls Marathon, Half Marathon & 5K to bieg uliczny. Lokalizacja: Idaho Falls, Stany Zjednoczone. Termin: sobota, 24 lipca 2027. Dystanse: 5 km, 21.1 km, 42.2 km. Opłata startowa: sprawdź na stronie organizatora. Miejsce startu zaznaczone na mapie poniżej.",
+      "summary": "Bieg uliczny — Idaho Falls, Stany Zjednoczone, sobota, 24 lipca 2027"
+    }
+  },
+  "createdAt": "2026-12-30T14:31:14.197Z",
+  "date": "2027-07-24",
+  "dateStatus": "confirmed",
+  "distances": [
+    "5 km",
+    "21.1 km",
+    "42.2 km"
+  ],
+  "endDate": null,
+  "featured": false,
+  "fees": [],
+  "links": [],
+  "location": {
+    "city": "Idaho Falls",
+    "country": "United States",
+    "countryCode": "US",
+    "region": "ID"
+  },
+  "manual": false,
+  "name": "Idaho Falls Marathon, Half Marathon & 5K",
+  "registrationUrl": "https://www.idahofallsmarathon.com/",
+  "slug": "idaho-falls-marathon-half-marathon-5k-us",
+  "source": {
+    "fetchedAt": "2026-12-30T14:31:20.776Z",
+    "id": "runraceusa",
+    "ref": "idaho-falls-marathon-half-marathon-5k-id",
+    "url": "https://www.idahofallsmarathon.com/"
+  },
+  "start": {
+    "lat": 43.49,
+    "lon": -112.06,
+    "name": null,
+    "precision": "exact"
+  },
+  "tags": [
+    "road",
+    "runraceusa"
+  ],
+  "type": "road",
+  "updatedAt": "2026-12-30T14:31:14.197Z",
+  "website": "https://www.idahofallsmarathon.com/"
+}
