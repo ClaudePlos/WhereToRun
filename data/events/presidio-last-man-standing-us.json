@@ -13,8 +13,7 @@
   "date": "2027-04-03",
   "dateStatus": "confirmed",
   "distances": [
-    "12 h",
-    "6 h"
+    "12 h"
   ],
   "endDate": null,
   "featured": false,
@@ -31,7 +30,7 @@
   "registrationUrl": "https://ultrasignup.com/register.aspx?did=70972",
   "slug": "presidio-last-man-standing-us",
   "source": {
-    "fetchedAt": "2026-12-30T14:31:20.101Z",
+    "fetchedAt": "2026-12-31T20:32:35.051Z",
     "id": "ultrasignup",
     "ref": "21597",
     "url": "https://ultrasignup.com/register.aspx?did=70972"
@@ -47,6 +46,6 @@
     "ultrasignup"
   ],
   "type": "ultra",
-  "updatedAt": "2026-12-30T14:31:14.197Z",
+  "updatedAt": "2026-12-31T20:32:29.254Z",
   "website": "https://www.presidiolms.com"
 }
