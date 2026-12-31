@@ -15,7 +15,8 @@
   "distances": [
     "50 km",
     "35 km",
-    "20 km"
+    "20 km",
+    "10 km"
   ],
   "endDate": null,
   "featured": false,
@@ -32,7 +33,7 @@
   "registrationUrl": "https://ultrasignup.com/register.aspx?did=68257",
   "slug": "willis-river-us",
   "source": {
-    "fetchedAt": "2026-10-16T17:25:16.702Z",
+    "fetchedAt": "2026-12-31T01:00:18.838Z",
     "id": "ultrasignup",
     "ref": "3597",
     "url": "https://ultrasignup.com/register.aspx?did=68257"
@@ -48,6 +49,6 @@
     "ultrasignup"
   ],
   "type": "ultra",
-  "updatedAt": "2026-10-16T17:25:06.361Z",
+  "updatedAt": "2026-12-31T01:00:13.432Z",
   "website": "http://virginiaadventures.net/willis-river-50k-or-less-fat-ass/"
 }

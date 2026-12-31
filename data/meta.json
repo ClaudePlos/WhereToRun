@@ -1,7 +1,7 @@
 {
   "added": 1,
   "dryRun": false,
-  "eventCount": 3596,
+  "eventCount": 3597,
   "geocoding": {
     "capped": 0,
     "errors": 0,
@@ -9,7 +9,7 @@
     "lookups": 0,
     "misses": 0
   },
-  "lastRun": "2026-12-30T20:15:03.278Z",
+  "lastRun": "2026-12-31T01:00:13.432Z",
   "skipped": 6,
   "sources": {
     "ai-discovery": {
@@ -26,7 +26,7 @@
     },
     "runraceusa": {
       "error": null,
-      "fetched": 1566
+      "fetched": 1564
     },
     "runsignup": {
       "error": null,
@@ -37,10 +37,10 @@
       "fetched": 332
     },
     "wikidata": {
-      "error": "Wikidata SPARQL returned 502 Bad Gateway",
+      "error": "Wikidata SPARQL returned 500 Internal Server Error",
       "fetched": 0
     }
   },
-  "unchanged": 1842,
+  "unchanged": 1840,
   "updated": 64
 }

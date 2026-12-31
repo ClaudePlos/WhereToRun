@@ -1,0 +1,52 @@
+{
+  "content": {
+    "en": {
+      "description": "Full Southeastern Trail Series - Long Series and Short Series is a trail race. Location: Pellham, United States. Date: Saturday, 27 March 2027. Distances: Long Races, Short Races. Entry fee: check with the organiser. The start location is marked on the map below.",
+      "summary": "Trail race — Pellham, United States, Saturday, 27 March 2027"
+    },
+    "pl": {
+      "description": "Full Southeastern Trail Series - Long Series and Short Series to bieg trailowy. Lokalizacja: Pellham, Stany Zjednoczone. Termin: sobota, 27 marca 2027. Dystanse: Long Races, Short Races. Opłata startowa: sprawdź na stronie organizatora. Miejsce startu zaznaczone na mapie poniżej.",
+      "summary": "Bieg trailowy — Pellham, Stany Zjednoczone, sobota, 27 marca 2027"
+    }
+  },
+  "createdAt": "2026-12-31T01:00:13.432Z",
+  "date": "2027-03-27",
+  "dateStatus": "confirmed",
+  "distances": [
+    "Long Races",
+    "Short Races"
+  ],
+  "endDate": null,
+  "featured": false,
+  "fees": [],
+  "links": [],
+  "location": {
+    "city": "Pellham",
+    "country": "United States",
+    "countryCode": "US",
+    "region": "AL"
+  },
+  "manual": false,
+  "name": "Full Southeastern Trail Series - Long Series and Short Series",
+  "registrationUrl": "https://ultrasignup.com/register.aspx?did=71043",
+  "slug": "full-southeastern-trail-series-long-series-and-short-series-us",
+  "source": {
+    "fetchedAt": "2026-12-31T01:00:18.838Z",
+    "id": "ultrasignup",
+    "ref": "3688",
+    "url": "https://ultrasignup.com/register.aspx?did=71043"
+  },
+  "start": {
+    "lat": 33.3491,
+    "lon": -86.7293,
+    "name": null,
+    "precision": "exact"
+  },
+  "tags": [
+    "trail",
+    "ultrasignup"
+  ],
+  "type": "trail",
+  "updatedAt": "2026-12-31T01:00:13.432Z",
+  "website": "http://www.southeasterntrailruns.com/SoutheasternTrailSeries.html"
+}
