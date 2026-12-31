@@ -1,0 +1,51 @@
+{
+  "content": {
+    "en": {
+      "description": "100K Trail Ultra Marathon | IRONHIKE EVEREST | October 2027 | Mohawk Mountain, Cornwall, Connecticut / CT | New England USA | 61.25 Miles / 99K | 72 Hour | 29,155 ft / 8,886 m of Elevation | Run, Power Hike, Walk | Solo, Buddy or Team Relay | 49 laps up and down a ski slope, three days and three nights. Own your Everest. We are redefining iron and race day. is a ultramarathon. Location: Mohawk Mtn Ski Area, Cornwall, United States. Date: Thursday, 7 October 2027. Distances: u100k. Entry fee: check with the organiser. The start location is marked on the map below.",
+      "summary": "Ultramarathon — Mohawk Mtn Ski Area, Cornwall, United States, Thursday, 7 October 2027"
+    },
+    "pl": {
+      "description": "100K Trail Ultra Marathon | IRONHIKE EVEREST | October 2027 | Mohawk Mountain, Cornwall, Connecticut / CT | New England USA | 61.25 Miles / 99K | 72 Hour | 29,155 ft / 8,886 m of Elevation | Run, Power Hike, Walk | Solo, Buddy or Team Relay | 49 laps up and down a ski slope, three days and three nights. Own your Everest. We are redefining iron and race day. to ultramaraton. Lokalizacja: Mohawk Mtn Ski Area, Cornwall, Stany Zjednoczone. Termin: czwartek, 7 października 2027. Dystanse: u100k. Opłata startowa: sprawdź na stronie organizatora. Miejsce startu zaznaczone na mapie poniżej.",
+      "summary": "Ultramaraton — Mohawk Mtn Ski Area, Cornwall, Stany Zjednoczone, czwartek, 7 października 2027"
+    }
+  },
+  "createdAt": "2026-12-31T14:43:31.453Z",
+  "date": "2027-10-07",
+  "dateStatus": "confirmed",
+  "distances": [
+    "u100k"
+  ],
+  "endDate": null,
+  "featured": false,
+  "fees": [],
+  "links": [],
+  "location": {
+    "city": "Mohawk Mtn Ski Area, Cornwall",
+    "country": "United States",
+    "countryCode": "US",
+    "region": "CT"
+  },
+  "manual": false,
+  "name": "100K Trail Ultra Marathon | IRONHIKE EVEREST | October 2027 | Mohawk Mountain, Cornwall, Connecticut / CT | New England USA | 61.25 Miles / 99K | 72 Hour | 29,155 ft / 8,886 m of Elevation | Run, Power Hike, Walk | Solo, Buddy or Team Relay | 49 laps up and down a ski slope, three days and three nights. Own your Everest. We are redefining iron and race day.",
+  "registrationUrl": "https://runsignup.com/Race/CT/MohawkMtnSkiAreaCornwall/ironhikeeverestmohawkfall?aflt_token=mBX3jPRzwidCz6YqBWNr5yajv4IQmFEf",
+  "slug": "100k-trail-ultra-marathon-ironhike-everest-october-2027-mohawk-mountain-cornwall",
+  "source": {
+    "fetchedAt": "2026-12-31T14:43:39.298Z",
+    "id": "runraceusa",
+    "ref": "100k-trail-ultra-marathon-ironhike-everest-october-2027-mohawk",
+    "url": "https://runsignup.com/Race/CT/MohawkMtnSkiAreaCornwall/ironhikeeverestmohawkfall?aflt_token=mBX3jPRzwidCz6YqBWNr5yajv4IQmFEf"
+  },
+  "start": {
+    "lat": 41.83,
+    "lon": -73.33,
+    "name": null,
+    "precision": "exact"
+  },
+  "tags": [
+    "runraceusa",
+    "ultra"
+  ],
+  "type": "ultra",
+  "updatedAt": "2026-12-31T14:43:31.453Z",
+  "website": "https://runsignup.com/Race/CT/MohawkMtnSkiAreaCornwall/ironhikeeverestmohawkfall?aflt_token=mBX3jPRzwidCz6YqBWNr5yajv4IQmFEf"
+}

@@ -10,7 +10,7 @@
     }
   },
   "createdAt": "2026-10-13T14:22:28.193Z",
-  "date": "2026-12-30",
+  "date": "2026-12-31",
   "dateStatus": "confirmed",
   "distances": [
     "u50k",
@@ -34,7 +34,7 @@
   "registrationUrl": "https://runsignup.com/Race/FL/WinterPark/HolidayFive?aflt_token=mBX3jPRzwidCz6YqBWNr5yajv4IQmFEf",
   "slug": "holiday-five-five-days-five-distances-to-choose-from-us",
   "source": {
-    "fetchedAt": "2026-12-30T14:31:20.776Z",
+    "fetchedAt": "2026-12-31T14:43:39.298Z",
     "id": "runraceusa",
     "ref": "holiday-five-five-days-five-distances-to-choose-from-fl",
     "url": "https://runsignup.com/Race/FL/WinterPark/HolidayFive?aflt_token=mBX3jPRzwidCz6YqBWNr5yajv4IQmFEf"
@@ -50,6 +50,6 @@
     "runraceusa"
   ],
   "type": "road",
-  "updatedAt": "2026-12-30T14:31:14.197Z",
+  "updatedAt": "2026-12-31T14:43:31.453Z",
   "website": "https://runsignup.com/Race/FL/WinterPark/HolidayFive?aflt_token=mBX3jPRzwidCz6YqBWNr5yajv4IQmFEf"
 }

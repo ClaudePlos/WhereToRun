@@ -1,0 +1,52 @@
+{
+  "content": {
+    "en": {
+      "description": "Chattanooga Epic Marathon is a road race. Location: Rising Fawn, United States. Date: Saturday, 24 April 2027. Distances: 42.2 km, 21.1 km. Entry fee: check with the organiser. The start location is marked on the map below.",
+      "summary": "Road race — Rising Fawn, United States, Saturday, 24 April 2027"
+    },
+    "pl": {
+      "description": "Chattanooga Epic Marathon to bieg uliczny. Lokalizacja: Rising Fawn, Stany Zjednoczone. Termin: sobota, 24 kwietnia 2027. Dystanse: 42.2 km, 21.1 km. Opłata startowa: sprawdź na stronie organizatora. Miejsce startu zaznaczone na mapie poniżej.",
+      "summary": "Bieg uliczny — Rising Fawn, Stany Zjednoczone, sobota, 24 kwietnia 2027"
+    }
+  },
+  "createdAt": "2026-12-31T14:43:31.453Z",
+  "date": "2027-04-24",
+  "dateStatus": "confirmed",
+  "distances": [
+    "42.2 km",
+    "21.1 km"
+  ],
+  "endDate": null,
+  "featured": false,
+  "fees": [],
+  "links": [],
+  "location": {
+    "city": "Rising Fawn",
+    "country": "United States",
+    "countryCode": "US",
+    "region": "GA"
+  },
+  "manual": false,
+  "name": "Chattanooga Epic Marathon",
+  "registrationUrl": "https://ultrasignup.com/register.aspx?eid=21532",
+  "slug": "chattanooga-epic-marathon-us",
+  "source": {
+    "fetchedAt": "2026-12-31T14:43:39.298Z",
+    "id": "runraceusa",
+    "ref": "chattanooga-epic-marathon-ga",
+    "url": "https://ultrasignup.com/register.aspx?eid=21532"
+  },
+  "start": {
+    "lat": 34.84,
+    "lon": -85.48,
+    "name": null,
+    "precision": "exact"
+  },
+  "tags": [
+    "road",
+    "runraceusa"
+  ],
+  "type": "road",
+  "updatedAt": "2026-12-31T14:43:31.453Z",
+  "website": "https://ultrasignup.com/register.aspx?eid=21532"
+}

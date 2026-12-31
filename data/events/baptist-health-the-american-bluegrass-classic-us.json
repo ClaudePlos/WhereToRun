@@ -10,11 +10,12 @@
     }
   },
   "createdAt": "2026-09-08T22:38:34.998Z",
-  "date": "2026-10-17",
+  "date": "2027-10-23",
   "dateStatus": "confirmed",
   "distances": [
     "42.2 km",
-    "21.1 km"
+    "21.1 km",
+    "10 km"
   ],
   "endDate": null,
   "featured": false,
@@ -31,7 +32,7 @@
   "registrationUrl": "https://runsignup.com/Race/KY/PADUCAH/AmericanBluegrassClassic?aflt_token=mBX3jPRzwidCz6YqBWNr5yajv4IQmFEf",
   "slug": "baptist-health-the-american-bluegrass-classic-us",
   "source": {
-    "fetchedAt": "2026-09-08T22:38:45.323Z",
+    "fetchedAt": "2026-12-31T14:43:39.298Z",
     "id": "runraceusa",
     "ref": "baptist-health-the-american-bluegrass-classic-ky",
     "url": "https://runsignup.com/Race/KY/PADUCAH/AmericanBluegrassClassic?aflt_token=mBX3jPRzwidCz6YqBWNr5yajv4IQmFEf"
@@ -47,6 +48,6 @@
     "runraceusa"
   ],
   "type": "road",
-  "updatedAt": "2026-09-08T22:38:34.998Z",
+  "updatedAt": "2026-12-31T14:43:31.453Z",
   "website": "https://runsignup.com/Race/KY/PADUCAH/AmericanBluegrassClassic?aflt_token=mBX3jPRzwidCz6YqBWNr5yajv4IQmFEf"
 }

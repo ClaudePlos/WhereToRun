@@ -1,0 +1,54 @@
+{
+  "content": {
+    "en": {
+      "description": "Medal Madness 5K, 10K, 13.1M & 26.2M at Augusta, GA (52) is a road race. Location: Augusta, United States. Date: Friday, 31 December 2027. Distances: 5 km, 10 km, 21.1 km, 42.2 km. Entry fee: check with the organiser. The start location is marked on the map below.",
+      "summary": "Road race — Augusta, United States, Friday, 31 December 2027"
+    },
+    "pl": {
+      "description": "Medal Madness 5K, 10K, 13.1M & 26.2M at Augusta, GA (52) to bieg uliczny. Lokalizacja: Augusta, Stany Zjednoczone. Termin: piątek, 31 grudnia 2027. Dystanse: 5 km, 10 km, 21.1 km, 42.2 km. Opłata startowa: sprawdź na stronie organizatora. Miejsce startu zaznaczone na mapie poniżej.",
+      "summary": "Bieg uliczny — Augusta, Stany Zjednoczone, piątek, 31 grudnia 2027"
+    }
+  },
+  "createdAt": "2026-12-31T14:43:31.453Z",
+  "date": "2027-12-31",
+  "dateStatus": "confirmed",
+  "distances": [
+    "5 km",
+    "10 km",
+    "21.1 km",
+    "42.2 km"
+  ],
+  "endDate": null,
+  "featured": false,
+  "fees": [],
+  "links": [],
+  "location": {
+    "city": "Augusta",
+    "country": "United States",
+    "countryCode": "US",
+    "region": "GA"
+  },
+  "manual": false,
+  "name": "Medal Madness 5K, 10K, 13.1M & 26.2M at Augusta, GA (52)",
+  "registrationUrl": "https://runsignup.com/Race/GA/Augusta/Mill52?aflt_token=mBX3jPRzwidCz6YqBWNr5yajv4IQmFEf",
+  "slug": "medal-madness-5k-10k-13-1m-26-2m-at-augusta-ga-52-us",
+  "source": {
+    "fetchedAt": "2026-12-31T14:43:39.298Z",
+    "id": "runraceusa",
+    "ref": "medal-madness-5k-10k-13-1m-26-2m-at-augusta-ga-52-ga",
+    "url": "https://runsignup.com/Race/GA/Augusta/Mill52?aflt_token=mBX3jPRzwidCz6YqBWNr5yajv4IQmFEf"
+  },
+  "start": {
+    "lat": 33.47,
+    "lon": -82.01,
+    "name": null,
+    "precision": "exact"
+  },
+  "tags": [
+    "road",
+    "runraceusa"
+  ],
+  "type": "road",
+  "updatedAt": "2026-12-31T14:43:31.453Z",
+  "website": "https://runsignup.com/Race/GA/Augusta/Mill52?aflt_token=mBX3jPRzwidCz6YqBWNr5yajv4IQmFEf"
+}

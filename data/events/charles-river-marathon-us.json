@@ -1,0 +1,51 @@
+{
+  "content": {
+    "en": {
+      "description": "Charles River Marathon is a road race. Location: Boston, United States. Date: Sunday, 16 May 2027. Distances: 42.2 km. Entry fee: check with the organiser. The map below shows the host town; check the organiser for the exact start line.",
+      "summary": "Road race — Boston, United States, Sunday, 16 May 2027"
+    },
+    "pl": {
+      "description": "Charles River Marathon to bieg uliczny. Lokalizacja: Boston, Stany Zjednoczone. Termin: niedziela, 16 maja 2027. Dystanse: 42.2 km. Opłata startowa: sprawdź na stronie organizatora. Mapa poniżej pokazuje miejscowość — dokładnego miejsca startu szukaj u organizatora.",
+      "summary": "Bieg uliczny — Boston, Stany Zjednoczone, niedziela, 16 maja 2027"
+    }
+  },
+  "createdAt": "2026-12-31T14:43:31.453Z",
+  "date": "2027-05-16",
+  "dateStatus": "confirmed",
+  "distances": [
+    "42.2 km"
+  ],
+  "endDate": null,
+  "featured": false,
+  "fees": [],
+  "links": [],
+  "location": {
+    "city": "Boston",
+    "country": "United States",
+    "countryCode": "US",
+    "region": "MA"
+  },
+  "manual": false,
+  "name": "Charles River Marathon",
+  "registrationUrl": "https://racecancer.org/charles",
+  "slug": "charles-river-marathon-us",
+  "source": {
+    "fetchedAt": "2026-12-31T14:43:39.298Z",
+    "id": "runraceusa",
+    "ref": "charles-river-marathon-ma",
+    "url": "https://racecancer.org/charles"
+  },
+  "start": {
+    "lat": 42.3584,
+    "lon": -71.0598,
+    "name": null,
+    "precision": "city"
+  },
+  "tags": [
+    "road",
+    "runraceusa"
+  ],
+  "type": "road",
+  "updatedAt": "2026-12-31T14:43:31.453Z",
+  "website": "https://racecancer.org/charles"
+}

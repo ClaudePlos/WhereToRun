@@ -1,0 +1,54 @@
+{
+  "content": {
+    "en": {
+      "description": "FOLSOM LAKE ULTRAS is a ultramarathon. Location: PILOT HILL, United States. Date: Saturday, 13 March 2027. Distances: 100 km, 80.5 km, 50 km, 42.2 km. Entry fee: check with the organiser. The start location is marked on the map below.",
+      "summary": "Ultramarathon — PILOT HILL, United States, Saturday, 13 March 2027"
+    },
+    "pl": {
+      "description": "FOLSOM LAKE ULTRAS to ultramaraton. Lokalizacja: PILOT HILL, Stany Zjednoczone. Termin: sobota, 13 marca 2027. Dystanse: 100 km, 80.5 km, 50 km, 42.2 km. Opłata startowa: sprawdź na stronie organizatora. Miejsce startu zaznaczone na mapie poniżej.",
+      "summary": "Ultramaraton — PILOT HILL, Stany Zjednoczone, sobota, 13 marca 2027"
+    }
+  },
+  "createdAt": "2026-12-31T14:43:31.453Z",
+  "date": "2027-03-13",
+  "dateStatus": "confirmed",
+  "distances": [
+    "100 km",
+    "80.5 km",
+    "50 km",
+    "42.2 km"
+  ],
+  "endDate": null,
+  "featured": false,
+  "fees": [],
+  "links": [],
+  "location": {
+    "city": "PILOT HILL",
+    "country": "United States",
+    "countryCode": "US",
+    "region": "CA"
+  },
+  "manual": false,
+  "name": "FOLSOM LAKE ULTRAS",
+  "registrationUrl": "https://ultrasignup.com/register.aspx?did=71048",
+  "slug": "folsom-lake-ultras-us",
+  "source": {
+    "fetchedAt": "2026-12-31T14:43:38.698Z",
+    "id": "ultrasignup",
+    "ref": "21621",
+    "url": "https://ultrasignup.com/register.aspx?did=71048"
+  },
+  "start": {
+    "lat": 38.8265,
+    "lon": -120.956,
+    "name": null,
+    "precision": "exact"
+  },
+  "tags": [
+    "ultra",
+    "ultrasignup"
+  ],
+  "type": "ultra",
+  "updatedAt": "2026-12-31T14:43:31.453Z",
+  "website": "https://tctruns.com/folsom-lake-ultras/"
+}

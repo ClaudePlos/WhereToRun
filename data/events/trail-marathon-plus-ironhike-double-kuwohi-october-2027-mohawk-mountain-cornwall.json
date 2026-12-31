@@ -1,0 +1,51 @@
+{
+  "content": {
+    "en": {
+      "description": "Trail Marathon Plus | IRONHIKE DOUBLE KUWOHI | October 2027 | Mohawk Mountain, Cornwall, Connecticut / CT | New England USA | 28.75 Miles / 46K | 24 Hour | 13,685 ft / 4,171 m of Elevation | Run, Power Hike, Walk | Solo, Buddy or Team Relay | 23 laps up and down a ski slope, day and night. Your next step. We are redefining iron and race day. is a trail race. Location: Mohawk Mtn Ski Area, Cornwall, United States. Date: Saturday, 9 October 2027. Distances: u50k. Entry fee: check with the organiser. The start location is marked on the map below.",
+      "summary": "Trail race — Mohawk Mtn Ski Area, Cornwall, United States, Saturday, 9 October 2027"
+    },
+    "pl": {
+      "description": "Trail Marathon Plus | IRONHIKE DOUBLE KUWOHI | October 2027 | Mohawk Mountain, Cornwall, Connecticut / CT | New England USA | 28.75 Miles / 46K | 24 Hour | 13,685 ft / 4,171 m of Elevation | Run, Power Hike, Walk | Solo, Buddy or Team Relay | 23 laps up and down a ski slope, day and night. Your next step. We are redefining iron and race day. to bieg trailowy. Lokalizacja: Mohawk Mtn Ski Area, Cornwall, Stany Zjednoczone. Termin: sobota, 9 października 2027. Dystanse: u50k. Opłata startowa: sprawdź na stronie organizatora. Miejsce startu zaznaczone na mapie poniżej.",
+      "summary": "Bieg trailowy — Mohawk Mtn Ski Area, Cornwall, Stany Zjednoczone, sobota, 9 października 2027"
+    }
+  },
+  "createdAt": "2026-12-31T14:43:31.453Z",
+  "date": "2027-10-09",
+  "dateStatus": "confirmed",
+  "distances": [
+    "u50k"
+  ],
+  "endDate": null,
+  "featured": false,
+  "fees": [],
+  "links": [],
+  "location": {
+    "city": "Mohawk Mtn Ski Area, Cornwall",
+    "country": "United States",
+    "countryCode": "US",
+    "region": "CT"
+  },
+  "manual": false,
+  "name": "Trail Marathon Plus | IRONHIKE DOUBLE KUWOHI | October 2027 | Mohawk Mountain, Cornwall, Connecticut / CT | New England USA | 28.75 Miles / 46K | 24 Hour | 13,685 ft / 4,171 m of Elevation | Run, Power Hike, Walk | Solo, Buddy or Team Relay | 23 laps up and down a ski slope, day and night. Your next step. We are redefining iron and race day.",
+  "registrationUrl": "https://runsignup.com/Race/CT/MohawkMtnSkiAreaCornwall/ironhikedoublekuwohimohawkfall?aflt_token=mBX3jPRzwidCz6YqBWNr5yajv4IQmFEf",
+  "slug": "trail-marathon-plus-ironhike-double-kuwohi-october-2027-mohawk-mountain-cornwall",
+  "source": {
+    "fetchedAt": "2026-12-31T14:43:39.298Z",
+    "id": "runraceusa",
+    "ref": "trail-marathon-plus-ironhike-double-kuwohi-october-2027-mohawk",
+    "url": "https://runsignup.com/Race/CT/MohawkMtnSkiAreaCornwall/ironhikedoublekuwohimohawkfall?aflt_token=mBX3jPRzwidCz6YqBWNr5yajv4IQmFEf"
+  },
+  "start": {
+    "lat": 41.83,
+    "lon": -73.33,
+    "name": null,
+    "precision": "exact"
+  },
+  "tags": [
+    "runraceusa",
+    "trail"
+  ],
+  "type": "trail",
+  "updatedAt": "2026-12-31T14:43:31.453Z",
+  "website": "https://runsignup.com/Race/CT/MohawkMtnSkiAreaCornwall/ironhikedoublekuwohimohawkfall?aflt_token=mBX3jPRzwidCz6YqBWNr5yajv4IQmFEf"
+}

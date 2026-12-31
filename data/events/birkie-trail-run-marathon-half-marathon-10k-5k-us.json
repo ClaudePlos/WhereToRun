@@ -1,0 +1,54 @@
+{
+  "content": {
+    "en": {
+      "description": "Birkie Trail Run Marathon, Half Marathon, 10K & 5K is a trail race. Location: Cable, United States. Date: Saturday, 25 September 2027. Distances: 5 km, 10 km, 21.1 km, 42.2 km. Entry fee: check with the organiser. The map below shows the host town; check the organiser for the exact start line.",
+      "summary": "Trail race — Cable, United States, Saturday, 25 September 2027"
+    },
+    "pl": {
+      "description": "Birkie Trail Run Marathon, Half Marathon, 10K & 5K to bieg trailowy. Lokalizacja: Cable, Stany Zjednoczone. Termin: sobota, 25 września 2027. Dystanse: 5 km, 10 km, 21.1 km, 42.2 km. Opłata startowa: sprawdź na stronie organizatora. Mapa poniżej pokazuje miejscowość — dokładnego miejsca startu szukaj u organizatora.",
+      "summary": "Bieg trailowy — Cable, Stany Zjednoczone, sobota, 25 września 2027"
+    }
+  },
+  "createdAt": "2026-12-31T14:43:31.453Z",
+  "date": "2027-09-25",
+  "dateStatus": "confirmed",
+  "distances": [
+    "5 km",
+    "10 km",
+    "21.1 km",
+    "42.2 km"
+  ],
+  "endDate": null,
+  "featured": false,
+  "fees": [],
+  "links": [],
+  "location": {
+    "city": "Cable",
+    "country": "United States",
+    "countryCode": "US",
+    "region": "WI"
+  },
+  "manual": false,
+  "name": "Birkie Trail Run Marathon, Half Marathon, 10K & 5K",
+  "registrationUrl": "https://www.birkie.com/run/events/birkie-trail-run/",
+  "slug": "birkie-trail-run-marathon-half-marathon-10k-5k-us",
+  "source": {
+    "fetchedAt": "2026-12-31T14:43:39.298Z",
+    "id": "runraceusa",
+    "ref": "birkie-trail-run-marathon-half-marathon-10k-5k-wi",
+    "url": "https://www.birkie.com/run/events/birkie-trail-run/"
+  },
+  "start": {
+    "lat": 46.2172,
+    "lon": -91.2244,
+    "name": null,
+    "precision": "city"
+  },
+  "tags": [
+    "runraceusa",
+    "trail"
+  ],
+  "type": "trail",
+  "updatedAt": "2026-12-31T14:43:31.453Z",
+  "website": "https://www.birkie.com/run/events/birkie-trail-run/"
+}

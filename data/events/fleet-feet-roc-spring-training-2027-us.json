@@ -1,0 +1,54 @@
+{
+  "content": {
+    "en": {
+      "description": "Fleet Feet ROC Spring Training 2027 is a road race. Location: Rochester, United States. Date: Thursday, 4 February 2027. Distances: 5 km, 10 km, 21.1 km, 42.2 km. Entry fee: check with the organiser. The start location is marked on the map below.",
+      "summary": "Road race — Rochester, United States, Thursday, 4 February 2027"
+    },
+    "pl": {
+      "description": "Fleet Feet ROC Spring Training 2027 to bieg uliczny. Lokalizacja: Rochester, Stany Zjednoczone. Termin: czwartek, 4 lutego 2027. Dystanse: 5 km, 10 km, 21.1 km, 42.2 km. Opłata startowa: sprawdź na stronie organizatora. Miejsce startu zaznaczone na mapie poniżej.",
+      "summary": "Bieg uliczny — Rochester, Stany Zjednoczone, czwartek, 4 lutego 2027"
+    }
+  },
+  "createdAt": "2026-12-31T14:43:31.453Z",
+  "date": "2027-02-04",
+  "dateStatus": "confirmed",
+  "distances": [
+    "5 km",
+    "10 km",
+    "21.1 km",
+    "42.2 km"
+  ],
+  "endDate": null,
+  "featured": false,
+  "fees": [],
+  "links": [],
+  "location": {
+    "city": "Rochester",
+    "country": "United States",
+    "countryCode": "US",
+    "region": "NY"
+  },
+  "manual": false,
+  "name": "Fleet Feet ROC Spring Training 2027",
+  "registrationUrl": "https://runsignup.com/Race/NY/Rochester/FleetFeetROCSummerTraining?aflt_token=mBX3jPRzwidCz6YqBWNr5yajv4IQmFEf",
+  "slug": "fleet-feet-roc-spring-training-2027-us",
+  "source": {
+    "fetchedAt": "2026-12-31T14:43:39.298Z",
+    "id": "runraceusa",
+    "ref": "fleet-feet-roc-spring-training-2027-ny",
+    "url": "https://runsignup.com/Race/NY/Rochester/FleetFeetROCSummerTraining?aflt_token=mBX3jPRzwidCz6YqBWNr5yajv4IQmFEf"
+  },
+  "start": {
+    "lat": 43.13,
+    "lon": -77.61,
+    "name": null,
+    "precision": "exact"
+  },
+  "tags": [
+    "road",
+    "runraceusa"
+  ],
+  "type": "road",
+  "updatedAt": "2026-12-31T14:43:31.453Z",
+  "website": "https://runsignup.com/Race/NY/Rochester/FleetFeetROCSummerTraining?aflt_token=mBX3jPRzwidCz6YqBWNr5yajv4IQmFEf"
+}

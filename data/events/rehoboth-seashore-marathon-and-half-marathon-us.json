@@ -10,7 +10,7 @@
     }
   },
   "createdAt": "2026-09-12T22:15:14.303Z",
-  "date": "2026-12-05",
+  "date": "2027-12-04",
   "dateStatus": "confirmed",
   "distances": [
     "42.2 km",
@@ -31,7 +31,7 @@
   "registrationUrl": "https://runsignup.com/Race/DE/RehobothBeach/rbmarathon?aflt_token=mBX3jPRzwidCz6YqBWNr5yajv4IQmFEf",
   "slug": "rehoboth-seashore-marathon-and-half-marathon-us",
   "source": {
-    "fetchedAt": "2026-09-12T22:15:20.576Z",
+    "fetchedAt": "2026-12-31T14:43:39.298Z",
     "id": "runraceusa",
     "ref": "rehoboth-seashore-marathon-and-half-marathon-de",
     "url": "https://runsignup.com/Race/DE/RehobothBeach/rbmarathon?aflt_token=mBX3jPRzwidCz6YqBWNr5yajv4IQmFEf"
@@ -47,6 +47,6 @@
     "runraceusa"
   ],
   "type": "road",
-  "updatedAt": "2026-09-12T22:15:14.303Z",
+  "updatedAt": "2026-12-31T14:43:31.453Z",
   "website": "https://runsignup.com/Race/DE/RehobothBeach/rbmarathon?aflt_token=mBX3jPRzwidCz6YqBWNr5yajv4IQmFEf"
 }

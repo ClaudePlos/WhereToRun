@@ -1,0 +1,51 @@
+{
+  "content": {
+    "en": {
+      "description": "Big Bastrop Backyard Ultra is a ultramarathon. Location: Bastrop, United States. Date: Friday, 31 December 2027. Distances: other. Entry fee: check with the organiser. The start location is marked on the map below.",
+      "summary": "Ultramarathon — Bastrop, United States, Friday, 31 December 2027"
+    },
+    "pl": {
+      "description": "Big Bastrop Backyard Ultra to ultramaraton. Lokalizacja: Bastrop, Stany Zjednoczone. Termin: piątek, 31 grudnia 2027. Dystanse: other. Opłata startowa: sprawdź na stronie organizatora. Miejsce startu zaznaczone na mapie poniżej.",
+      "summary": "Ultramaraton — Bastrop, Stany Zjednoczone, piątek, 31 grudnia 2027"
+    }
+  },
+  "createdAt": "2026-12-31T14:43:31.453Z",
+  "date": "2027-12-31",
+  "dateStatus": "confirmed",
+  "distances": [
+    "other"
+  ],
+  "endDate": null,
+  "featured": false,
+  "fees": [],
+  "links": [],
+  "location": {
+    "city": "Bastrop",
+    "country": "United States",
+    "countryCode": "US",
+    "region": "TX"
+  },
+  "manual": false,
+  "name": "Big Bastrop Backyard Ultra",
+  "registrationUrl": "https://runsignup.com/Race/TX/Bastrop/BigBastropBackyardUltra?aflt_token=mBX3jPRzwidCz6YqBWNr5yajv4IQmFEf",
+  "slug": "big-bastrop-backyard-ultra-us",
+  "source": {
+    "fetchedAt": "2026-12-31T14:43:39.298Z",
+    "id": "runraceusa",
+    "ref": "big-bastrop-backyard-ultra-tx",
+    "url": "https://runsignup.com/Race/TX/Bastrop/BigBastropBackyardUltra?aflt_token=mBX3jPRzwidCz6YqBWNr5yajv4IQmFEf"
+  },
+  "start": {
+    "lat": 30.14,
+    "lon": -97.29,
+    "name": null,
+    "precision": "exact"
+  },
+  "tags": [
+    "runraceusa",
+    "ultra"
+  ],
+  "type": "ultra",
+  "updatedAt": "2026-12-31T14:43:31.453Z",
+  "website": "https://runsignup.com/Race/TX/Bastrop/BigBastropBackyardUltra?aflt_token=mBX3jPRzwidCz6YqBWNr5yajv4IQmFEf"
+}
