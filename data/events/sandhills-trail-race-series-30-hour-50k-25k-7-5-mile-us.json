@@ -13,7 +13,7 @@
   "date": "2027-02-20",
   "dateStatus": "confirmed",
   "distances": [
-    "u100m",
+    "ultra",
     "u50k",
     "other"
   ],
@@ -32,7 +32,7 @@
   "registrationUrl": "https://runsignup.com/Race/SC/Columbia/Sandhills?aflt_token=mBX3jPRzwidCz6YqBWNr5yajv4IQmFEf",
   "slug": "sandhills-trail-race-series-30-hour-50k-25k-7-5-mile-us",
   "source": {
-    "fetchedAt": "2026-09-15T22:52:36.847Z",
+    "fetchedAt": "2027-01-01T15:08:56.544Z",
     "id": "runraceusa",
     "ref": "sandhills-trail-race-series-30-hour-50k-25k-7-5-mile-sc",
     "url": "https://runsignup.com/Race/SC/Columbia/Sandhills?aflt_token=mBX3jPRzwidCz6YqBWNr5yajv4IQmFEf"
@@ -48,6 +48,6 @@
     "trail"
   ],
   "type": "trail",
-  "updatedAt": "2026-09-15T22:52:27.272Z",
+  "updatedAt": "2027-01-01T15:08:48.693Z",
   "website": "https://runsignup.com/Race/SC/Columbia/Sandhills?aflt_token=mBX3jPRzwidCz6YqBWNr5yajv4IQmFEf"
 }

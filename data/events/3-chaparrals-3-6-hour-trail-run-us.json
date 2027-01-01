@@ -1,0 +1,53 @@
+{
+  "content": {
+    "en": {
+      "description": "3 Chaparrals 3/6 Hour Trail Run is a ultramarathon. Location: Canyon, United States. Date: Saturday, 27 March 2027. Distances: 6 h, 6 Hour 3 person Relay, 3 h. Entry fee: check with the organiser. The start location is marked on the map below.",
+      "summary": "Ultramarathon — Canyon, United States, Saturday, 27 March 2027"
+    },
+    "pl": {
+      "description": "3 Chaparrals 3/6 Hour Trail Run to ultramaraton. Lokalizacja: Canyon, Stany Zjednoczone. Termin: sobota, 27 marca 2027. Dystanse: 6 h, 6 Hour 3 person Relay, 3 h. Opłata startowa: sprawdź na stronie organizatora. Miejsce startu zaznaczone na mapie poniżej.",
+      "summary": "Ultramaraton — Canyon, Stany Zjednoczone, sobota, 27 marca 2027"
+    }
+  },
+  "createdAt": "2027-01-01T15:08:48.693Z",
+  "date": "2027-03-27",
+  "dateStatus": "confirmed",
+  "distances": [
+    "6 h",
+    "6 Hour 3 person Relay",
+    "3 h"
+  ],
+  "endDate": null,
+  "featured": false,
+  "fees": [],
+  "links": [],
+  "location": {
+    "city": "Canyon",
+    "country": "United States",
+    "countryCode": "US",
+    "region": "TX"
+  },
+  "manual": false,
+  "name": "3 Chaparrals 3/6 Hour Trail Run",
+  "registrationUrl": "https://ultrasignup.com/register.aspx?did=70809",
+  "slug": "3-chaparrals-3-6-hour-trail-run-us",
+  "source": {
+    "fetchedAt": "2027-01-01T15:08:55.952Z",
+    "id": "ultrasignup",
+    "ref": "18509",
+    "url": "https://ultrasignup.com/register.aspx?did=70809"
+  },
+  "start": {
+    "lat": 34.9788,
+    "lon": -101.679,
+    "name": null,
+    "precision": "exact"
+  },
+  "tags": [
+    "ultra",
+    "ultrasignup"
+  ],
+  "type": "ultra",
+  "updatedAt": "2027-01-01T15:08:48.693Z",
+  "website": "https://www.palodurotrailrun.com/"
+}

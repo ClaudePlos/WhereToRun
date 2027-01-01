@@ -1,0 +1,52 @@
+{
+  "content": {
+    "en": {
+      "description": "CedarCane Crusher Trail Run (7K/13K/30K/50K) is a trail race. Location: Burlington, United States. Date: Saturday, 9 October 2027. Distances: other, u50k. Entry fee: check with the organiser. The start location is marked on the map below.",
+      "summary": "Trail race — Burlington, United States, Saturday, 9 October 2027"
+    },
+    "pl": {
+      "description": "CedarCane Crusher Trail Run (7K/13K/30K/50K) to bieg trailowy. Lokalizacja: Burlington, Stany Zjednoczone. Termin: sobota, 9 października 2027. Dystanse: other, u50k. Opłata startowa: sprawdź na stronie organizatora. Miejsce startu zaznaczone na mapie poniżej.",
+      "summary": "Bieg trailowy — Burlington, Stany Zjednoczone, sobota, 9 października 2027"
+    }
+  },
+  "createdAt": "2027-01-01T15:08:48.693Z",
+  "date": "2027-10-09",
+  "dateStatus": "confirmed",
+  "distances": [
+    "other",
+    "u50k"
+  ],
+  "endDate": null,
+  "featured": false,
+  "fees": [],
+  "links": [],
+  "location": {
+    "city": "Burlington",
+    "country": "United States",
+    "countryCode": "US",
+    "region": "NC"
+  },
+  "manual": false,
+  "name": "CedarCane Crusher Trail Run (7K/13K/30K/50K)",
+  "registrationUrl": "https://runsignup.com/Race/NC/Burlington/CedarCaneCrusherTrailRun7K13K30K50K?aflt_token=mBX3jPRzwidCz6YqBWNr5yajv4IQmFEf",
+  "slug": "cedarcane-crusher-trail-run-7k-13k-30k-50k-us",
+  "source": {
+    "fetchedAt": "2027-01-01T15:08:56.544Z",
+    "id": "runraceusa",
+    "ref": "cedarcane-crusher-trail-run-7k-13k-30k-50k-nc",
+    "url": "https://runsignup.com/Race/NC/Burlington/CedarCaneCrusherTrailRun7K13K30K50K?aflt_token=mBX3jPRzwidCz6YqBWNr5yajv4IQmFEf"
+  },
+  "start": {
+    "lat": 36.03,
+    "lon": -79.49,
+    "name": null,
+    "precision": "exact"
+  },
+  "tags": [
+    "runraceusa",
+    "trail"
+  ],
+  "type": "trail",
+  "updatedAt": "2027-01-01T15:08:48.693Z",
+  "website": "https://runsignup.com/Race/NC/Burlington/CedarCaneCrusherTrailRun7K13K30K50K?aflt_token=mBX3jPRzwidCz6YqBWNr5yajv4IQmFEf"
+}

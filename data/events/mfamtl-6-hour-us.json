@@ -1,0 +1,51 @@
+{
+  "content": {
+    "en": {
+      "description": "MFAMTL 6 hour is a ultramarathon. Location: Rochester, United States. Date: Saturday, 3 April 2027. Distances: 6 h. Entry fee: check with the organiser. The start location is marked on the map below.",
+      "summary": "Ultramarathon — Rochester, United States, Saturday, 3 April 2027"
+    },
+    "pl": {
+      "description": "MFAMTL 6 hour to ultramaraton. Lokalizacja: Rochester, Stany Zjednoczone. Termin: sobota, 3 kwietnia 2027. Dystanse: 6 h. Opłata startowa: sprawdź na stronie organizatora. Miejsce startu zaznaczone na mapie poniżej.",
+      "summary": "Ultramaraton — Rochester, Stany Zjednoczone, sobota, 3 kwietnia 2027"
+    }
+  },
+  "createdAt": "2027-01-01T15:08:48.693Z",
+  "date": "2027-04-03",
+  "dateStatus": "confirmed",
+  "distances": [
+    "6 h"
+  ],
+  "endDate": null,
+  "featured": false,
+  "fees": [],
+  "links": [],
+  "location": {
+    "city": "Rochester",
+    "country": "United States",
+    "countryCode": "US",
+    "region": "NY"
+  },
+  "manual": false,
+  "name": "MFAMTL 6 hour",
+  "registrationUrl": "https://ultrasignup.com/register.aspx?did=69904",
+  "slug": "mfamtl-6-hour-us",
+  "source": {
+    "fetchedAt": "2027-01-01T15:08:55.952Z",
+    "id": "ultrasignup",
+    "ref": "14246",
+    "url": "https://ultrasignup.com/register.aspx?did=69904"
+  },
+  "start": {
+    "lat": 43.2379,
+    "lon": -77.5662,
+    "name": null,
+    "precision": "exact"
+  },
+  "tags": [
+    "ultra",
+    "ultrasignup"
+  ],
+  "type": "ultra",
+  "updatedAt": "2027-01-01T15:08:48.693Z",
+  "website": "https://trailsroc.org"
+}

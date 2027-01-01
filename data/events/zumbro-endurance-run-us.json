@@ -1,0 +1,53 @@
+{
+  "content": {
+    "en": {
+      "description": "Zumbro Endurance Run is a ultramarathon. Location: Theilman, United States. Date: 9 April 2027 – 10 April 2027. Distances: 160.9 km. Entry fee: check with the organiser. The start location is marked on the map below.",
+      "summary": "Ultramarathon — Theilman, United States, 9 April 2027 – 10 April 2027"
+    },
+    "pl": {
+      "description": "Zumbro Endurance Run to ultramaraton. Lokalizacja: Theilman, Stany Zjednoczone. Termin: 9 kwietnia 2027 – 10 kwietnia 2027. Dystanse: 160.9 km. Opłata startowa: sprawdź na stronie organizatora. Miejsce startu zaznaczone na mapie poniżej.",
+      "summary": "Ultramaraton — Theilman, Stany Zjednoczone, 9 kwietnia 2027 – 10 kwietnia 2027"
+    }
+  },
+  "createdAt": "2027-01-01T15:08:48.693Z",
+  "date": "2027-04-10",
+  "dateStatus": "confirmed",
+  "distances": [
+    "80.5 km",
+    "54.7 km",
+    "27.4 km"
+  ],
+  "endDate": "2027-04-10",
+  "featured": false,
+  "fees": [],
+  "links": [],
+  "location": {
+    "city": "Theilman",
+    "country": "United States",
+    "countryCode": "US",
+    "region": "MN"
+  },
+  "manual": false,
+  "name": "Zumbro Endurance Run",
+  "registrationUrl": "https://ultrasignup.com/register.aspx?did=70465",
+  "slug": "zumbro-endurance-run-us",
+  "source": {
+    "fetchedAt": "2027-01-01T15:08:55.952Z",
+    "id": "ultrasignup",
+    "ref": "1755",
+    "url": "https://ultrasignup.com/register.aspx?did=70465"
+  },
+  "start": {
+    "lat": 44.3168,
+    "lon": -92.1466,
+    "name": null,
+    "precision": "exact"
+  },
+  "tags": [
+    "ultra",
+    "ultrasignup"
+  ],
+  "type": "ultra",
+  "updatedAt": "2027-01-01T15:08:48.693Z",
+  "website": "http://www.zumbroendurancerun.com/"
+}

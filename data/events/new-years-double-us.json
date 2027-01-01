@@ -10,7 +10,7 @@
     }
   },
   "createdAt": "2026-09-14T13:00:11.188Z",
-  "date": "2026-12-31",
+  "date": "2027-01-01",
   "dateStatus": "confirmed",
   "distances": [
     "5 km",
@@ -32,7 +32,7 @@
   "registrationUrl": "https://runsignup.com/Race/TX/Allen/NewYearsDouble?aflt_token=mBX3jPRzwidCz6YqBWNr5yajv4IQmFEf",
   "slug": "new-years-double-us",
   "source": {
-    "fetchedAt": "2026-09-14T13:00:21.524Z",
+    "fetchedAt": "2027-01-01T15:08:56.544Z",
     "id": "runraceusa",
     "ref": "new-years-double-tx",
     "url": "https://runsignup.com/Race/TX/Allen/NewYearsDouble?aflt_token=mBX3jPRzwidCz6YqBWNr5yajv4IQmFEf"
@@ -48,6 +48,6 @@
     "runraceusa"
   ],
   "type": "road",
-  "updatedAt": "2026-09-14T13:00:11.188Z",
+  "updatedAt": "2027-01-01T15:08:48.693Z",
   "website": "https://runsignup.com/Race/TX/Allen/NewYearsDouble?aflt_token=mBX3jPRzwidCz6YqBWNr5yajv4IQmFEf"
 }

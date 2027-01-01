@@ -1,0 +1,51 @@
+{
+  "content": {
+    "en": {
+      "description": "Newbsanity Last Man Standing OCR Ultra is a ultramarathon. Location: Binghamton, United States. Date: Saturday, 12 June 2027. Distances: u50m. Entry fee: check with the organiser. The start location is marked on the map below.",
+      "summary": "Ultramarathon — Binghamton, United States, Saturday, 12 June 2027"
+    },
+    "pl": {
+      "description": "Newbsanity Last Man Standing OCR Ultra to ultramaraton. Lokalizacja: Binghamton, Stany Zjednoczone. Termin: sobota, 12 czerwca 2027. Dystanse: u50m. Opłata startowa: sprawdź na stronie organizatora. Miejsce startu zaznaczone na mapie poniżej.",
+      "summary": "Ultramaraton — Binghamton, Stany Zjednoczone, sobota, 12 czerwca 2027"
+    }
+  },
+  "createdAt": "2027-01-01T15:08:48.693Z",
+  "date": "2027-06-12",
+  "dateStatus": "confirmed",
+  "distances": [
+    "u50m"
+  ],
+  "endDate": null,
+  "featured": false,
+  "fees": [],
+  "links": [],
+  "location": {
+    "city": "Binghamton",
+    "country": "United States",
+    "countryCode": "US",
+    "region": "NY"
+  },
+  "manual": false,
+  "name": "Newbsanity Last Man Standing OCR Ultra",
+  "registrationUrl": "https://runsignup.com/Race/NY/Binghamton/NewbsanityLastManStandingOCRUltra?aflt_token=mBX3jPRzwidCz6YqBWNr5yajv4IQmFEf",
+  "slug": "newbsanity-last-man-standing-ocr-ultra-us",
+  "source": {
+    "fetchedAt": "2027-01-01T15:08:56.544Z",
+    "id": "runraceusa",
+    "ref": "newbsanity-last-man-standing-ocr-ultra-ny",
+    "url": "https://runsignup.com/Race/NY/Binghamton/NewbsanityLastManStandingOCRUltra?aflt_token=mBX3jPRzwidCz6YqBWNr5yajv4IQmFEf"
+  },
+  "start": {
+    "lat": 42.12,
+    "lon": -75.93,
+    "name": null,
+    "precision": "exact"
+  },
+  "tags": [
+    "runraceusa",
+    "ultra"
+  ],
+  "type": "ultra",
+  "updatedAt": "2027-01-01T15:08:48.693Z",
+  "website": "https://runsignup.com/Race/NY/Binghamton/NewbsanityLastManStandingOCRUltra?aflt_token=mBX3jPRzwidCz6YqBWNr5yajv4IQmFEf"
+}

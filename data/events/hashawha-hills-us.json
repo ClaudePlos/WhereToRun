@@ -1,0 +1,51 @@
+{
+  "content": {
+    "en": {
+      "description": "Hashawha Hills is a ultramarathon. Location: Westminster, United States. Date: Saturday, 27 February 2027. Distances: 50 km. Entry fee: check with the organiser. The start location is marked on the map below.",
+      "summary": "Ultramarathon — Westminster, United States, Saturday, 27 February 2027"
+    },
+    "pl": {
+      "description": "Hashawha Hills to ultramaraton. Lokalizacja: Westminster, Stany Zjednoczone. Termin: sobota, 27 lutego 2027. Dystanse: 50 km. Opłata startowa: sprawdź na stronie organizatora. Miejsce startu zaznaczone na mapie poniżej.",
+      "summary": "Ultramaraton — Westminster, Stany Zjednoczone, sobota, 27 lutego 2027"
+    }
+  },
+  "createdAt": "2027-01-01T15:08:48.693Z",
+  "date": "2027-02-27",
+  "dateStatus": "confirmed",
+  "distances": [
+    "50 km"
+  ],
+  "endDate": null,
+  "featured": false,
+  "fees": [],
+  "links": [],
+  "location": {
+    "city": "Westminster",
+    "country": "United States",
+    "countryCode": "US",
+    "region": "MD"
+  },
+  "manual": false,
+  "name": "Hashawha Hills",
+  "registrationUrl": "https://ultrasignup.com/register.aspx?did=70522",
+  "slug": "hashawha-hills-us",
+  "source": {
+    "fetchedAt": "2027-01-01T15:08:55.952Z",
+    "id": "ultrasignup",
+    "ref": "2707",
+    "url": "https://ultrasignup.com/register.aspx?did=70522"
+  },
+  "start": {
+    "lat": 39.6501,
+    "lon": -76.9927,
+    "name": null,
+    "precision": "exact"
+  },
+  "tags": [
+    "ultra",
+    "ultrasignup"
+  ],
+  "type": "ultra",
+  "updatedAt": "2027-01-01T15:08:48.693Z",
+  "website": "https://new.vhtrc.org/races/hh"
+}

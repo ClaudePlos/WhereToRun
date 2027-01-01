@@ -1,0 +1,54 @@
+{
+  "content": {
+    "en": {
+      "description": "Texas Marathon and Half Marathon is a road race. Location: Kingwood, United States. Date: Friday, 1 January 2027. Distances: 21.1 km, 42.2 km, other, 10 km. Entry fee: check with the organiser. The start location is marked on the map below.",
+      "summary": "Road race — Kingwood, United States, Friday, 1 January 2027"
+    },
+    "pl": {
+      "description": "Texas Marathon and Half Marathon to bieg uliczny. Lokalizacja: Kingwood, Stany Zjednoczone. Termin: piątek, 1 stycznia 2027. Dystanse: 21.1 km, 42.2 km, other, 10 km. Opłata startowa: sprawdź na stronie organizatora. Miejsce startu zaznaczone na mapie poniżej.",
+      "summary": "Bieg uliczny — Kingwood, Stany Zjednoczone, piątek, 1 stycznia 2027"
+    }
+  },
+  "createdAt": "2027-01-01T15:08:48.693Z",
+  "date": "2027-01-01",
+  "dateStatus": "confirmed",
+  "distances": [
+    "21.1 km",
+    "42.2 km",
+    "other",
+    "10 km"
+  ],
+  "endDate": null,
+  "featured": false,
+  "fees": [],
+  "links": [],
+  "location": {
+    "city": "Kingwood",
+    "country": "United States",
+    "countryCode": "US",
+    "region": "TX"
+  },
+  "manual": false,
+  "name": "Texas Marathon and Half Marathon",
+  "registrationUrl": "https://runsignup.com/Race/TX/Kingwood/2027TexasMarathonandHalfMarathon?aflt_token=mBX3jPRzwidCz6YqBWNr5yajv4IQmFEf",
+  "slug": "texas-marathon-and-half-marathon-us",
+  "source": {
+    "fetchedAt": "2027-01-01T15:08:56.544Z",
+    "id": "runraceusa",
+    "ref": "texas-marathon-and-half-marathon-tx",
+    "url": "https://runsignup.com/Race/TX/Kingwood/2027TexasMarathonandHalfMarathon?aflt_token=mBX3jPRzwidCz6YqBWNr5yajv4IQmFEf"
+  },
+  "start": {
+    "lat": 30.06,
+    "lon": -95.18,
+    "name": null,
+    "precision": "exact"
+  },
+  "tags": [
+    "road",
+    "runraceusa"
+  ],
+  "type": "road",
+  "updatedAt": "2027-01-01T15:08:48.693Z",
+  "website": "https://runsignup.com/Race/TX/Kingwood/2027TexasMarathonandHalfMarathon?aflt_token=mBX3jPRzwidCz6YqBWNr5yajv4IQmFEf"
+}

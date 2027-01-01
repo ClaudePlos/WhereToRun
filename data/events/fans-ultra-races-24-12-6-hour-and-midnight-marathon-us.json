@@ -1,0 +1,52 @@
+{
+  "content": {
+    "en": {
+      "description": "FANS Ultra Races 24, 12 & 6 Hour and Midnight Marathon is a ultramarathon. Location: Bloomington, United States. Date: Saturday, 5 June 2027. Distances: 42.2 km, ultra. Entry fee: check with the organiser. The map below shows the host town; check the organiser for the exact start line.",
+      "summary": "Ultramarathon — Bloomington, United States, Saturday, 5 June 2027"
+    },
+    "pl": {
+      "description": "FANS Ultra Races 24, 12 & 6 Hour and Midnight Marathon to ultramaraton. Lokalizacja: Bloomington, Stany Zjednoczone. Termin: sobota, 5 czerwca 2027. Dystanse: 42.2 km, ultra. Opłata startowa: sprawdź na stronie organizatora. Mapa poniżej pokazuje miejscowość — dokładnego miejsca startu szukaj u organizatora.",
+      "summary": "Ultramaraton — Bloomington, Stany Zjednoczone, sobota, 5 czerwca 2027"
+    }
+  },
+  "createdAt": "2027-01-01T15:08:48.693Z",
+  "date": "2027-06-05",
+  "dateStatus": "confirmed",
+  "distances": [
+    "42.2 km",
+    "ultra"
+  ],
+  "endDate": null,
+  "featured": false,
+  "fees": [],
+  "links": [],
+  "location": {
+    "city": "Bloomington",
+    "country": "United States",
+    "countryCode": "US",
+    "region": "MN"
+  },
+  "manual": false,
+  "name": "FANS Ultra Races 24, 12 & 6 Hour and Midnight Marathon",
+  "registrationUrl": "https://fansultraraces.org/",
+  "slug": "fans-ultra-races-24-12-6-hour-and-midnight-marathon-us",
+  "source": {
+    "fetchedAt": "2027-01-01T15:08:56.544Z",
+    "id": "runraceusa",
+    "ref": "fans-ultra-races-24-12-6-hour-and-midnight-marathon-mn",
+    "url": "https://fansultraraces.org/"
+  },
+  "start": {
+    "lat": 44.8408,
+    "lon": -93.2983,
+    "name": null,
+    "precision": "city"
+  },
+  "tags": [
+    "runraceusa",
+    "ultra"
+  ],
+  "type": "ultra",
+  "updatedAt": "2027-01-01T15:08:48.693Z",
+  "website": "https://fansultraraces.org/"
+}

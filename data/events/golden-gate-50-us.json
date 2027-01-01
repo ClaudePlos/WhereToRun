@@ -14,7 +14,8 @@
   "dateStatus": "confirmed",
   "distances": [
     "u50m",
-    "42.2 km"
+    "42.2 km",
+    "1.6 km"
   ],
   "endDate": null,
   "featured": false,
@@ -28,17 +29,17 @@
   },
   "manual": false,
   "name": "Golden Gate 50",
-  "registrationUrl": "https://runsignup.com/Race/CO/Golden/GoldenGate?aflt_token=mBX3jPRzwidCz6YqBWNr5yajv4IQmFEf",
+  "registrationUrl": "https://ultrasignup.com/register.aspx?eid=21619",
   "slug": "golden-gate-50-us",
   "source": {
-    "fetchedAt": "2026-12-28T16:56:49.918Z",
+    "fetchedAt": "2027-01-01T15:08:56.544Z",
     "id": "runraceusa",
     "ref": "golden-gate-50-co",
-    "url": "https://runsignup.com/Race/CO/Golden/GoldenGate?aflt_token=mBX3jPRzwidCz6YqBWNr5yajv4IQmFEf"
+    "url": "https://ultrasignup.com/register.aspx?eid=21619"
   },
   "start": {
-    "lat": 39.82,
-    "lon": -105.28,
+    "lat": 39.88,
+    "lon": -105.45,
     "name": null,
     "precision": "exact"
   },
@@ -47,6 +48,6 @@
     "runraceusa"
   ],
   "type": "road",
-  "updatedAt": "2026-12-28T16:56:43.896Z",
-  "website": "https://runsignup.com/Race/CO/Golden/GoldenGate?aflt_token=mBX3jPRzwidCz6YqBWNr5yajv4IQmFEf"
+  "updatedAt": "2027-01-01T15:08:48.693Z",
+  "website": "https://ultrasignup.com/register.aspx?eid=21619"
 }

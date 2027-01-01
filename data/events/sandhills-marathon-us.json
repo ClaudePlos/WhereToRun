@@ -1,0 +1,52 @@
+{
+  "content": {
+    "en": {
+      "description": "Sandhills Marathon is a road race. Location: Valentine, United States. Date: Saturday, 5 June 2027. Distances: 42.2 km, 21.1 km. Entry fee: check with the organiser. The start location is marked on the map below.",
+      "summary": "Road race — Valentine, United States, Saturday, 5 June 2027"
+    },
+    "pl": {
+      "description": "Sandhills Marathon to bieg uliczny. Lokalizacja: Valentine, Stany Zjednoczone. Termin: sobota, 5 czerwca 2027. Dystanse: 42.2 km, 21.1 km. Opłata startowa: sprawdź na stronie organizatora. Miejsce startu zaznaczone na mapie poniżej.",
+      "summary": "Bieg uliczny — Valentine, Stany Zjednoczone, sobota, 5 czerwca 2027"
+    }
+  },
+  "createdAt": "2027-01-01T15:08:48.693Z",
+  "date": "2027-06-05",
+  "dateStatus": "confirmed",
+  "distances": [
+    "42.2 km",
+    "21.1 km"
+  ],
+  "endDate": null,
+  "featured": false,
+  "fees": [],
+  "links": [],
+  "location": {
+    "city": "Valentine",
+    "country": "United States",
+    "countryCode": "US",
+    "region": "NE"
+  },
+  "manual": false,
+  "name": "Sandhills Marathon",
+  "registrationUrl": "https://runsignup.com/Race/NE/Valentine/SandhillsMarathon?aflt_token=mBX3jPRzwidCz6YqBWNr5yajv4IQmFEf",
+  "slug": "sandhills-marathon-us",
+  "source": {
+    "fetchedAt": "2027-01-01T15:08:56.544Z",
+    "id": "runraceusa",
+    "ref": "sandhills-marathon-ne",
+    "url": "https://runsignup.com/Race/NE/Valentine/SandhillsMarathon?aflt_token=mBX3jPRzwidCz6YqBWNr5yajv4IQmFEf"
+  },
+  "start": {
+    "lat": 42.81,
+    "lon": -100.62,
+    "name": null,
+    "precision": "exact"
+  },
+  "tags": [
+    "road",
+    "runraceusa"
+  ],
+  "type": "road",
+  "updatedAt": "2027-01-01T15:08:48.693Z",
+  "website": "https://runsignup.com/Race/NE/Valentine/SandhillsMarathon?aflt_token=mBX3jPRzwidCz6YqBWNr5yajv4IQmFEf"
+}

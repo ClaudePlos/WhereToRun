@@ -1,0 +1,52 @@
+{
+  "content": {
+    "en": {
+      "description": "Two Hollows Monster Marathon and Half Marathon is a road race. Location: Virgil, United States. Date: Sunday, 29 August 2027. Distances: 42.2 km, 21.1 km. Entry fee: check with the organiser. The start location is marked on the map below.",
+      "summary": "Road race — Virgil, United States, Sunday, 29 August 2027"
+    },
+    "pl": {
+      "description": "Two Hollows Monster Marathon and Half Marathon to bieg uliczny. Lokalizacja: Virgil, Stany Zjednoczone. Termin: niedziela, 29 sierpnia 2027. Dystanse: 42.2 km, 21.1 km. Opłata startowa: sprawdź na stronie organizatora. Miejsce startu zaznaczone na mapie poniżej.",
+      "summary": "Bieg uliczny — Virgil, Stany Zjednoczone, niedziela, 29 sierpnia 2027"
+    }
+  },
+  "createdAt": "2027-01-01T15:08:48.693Z",
+  "date": "2027-08-29",
+  "dateStatus": "confirmed",
+  "distances": [
+    "42.2 km",
+    "21.1 km"
+  ],
+  "endDate": null,
+  "featured": false,
+  "fees": [],
+  "links": [],
+  "location": {
+    "city": "Virgil",
+    "country": "United States",
+    "countryCode": "US",
+    "region": "NY"
+  },
+  "manual": false,
+  "name": "Two Hollows Monster Marathon and Half Marathon",
+  "registrationUrl": "https://ultrasignup.com/register.aspx?eid=15989",
+  "slug": "two-hollows-monster-marathon-and-half-marathon-us",
+  "source": {
+    "fetchedAt": "2027-01-01T15:08:56.544Z",
+    "id": "runraceusa",
+    "ref": "two-hollows-monster-marathon-and-half-marathon-ny",
+    "url": "https://ultrasignup.com/register.aspx?eid=15989"
+  },
+  "start": {
+    "lat": 42.46,
+    "lon": -76.22,
+    "name": null,
+    "precision": "exact"
+  },
+  "tags": [
+    "road",
+    "runraceusa"
+  ],
+  "type": "road",
+  "updatedAt": "2027-01-01T15:08:48.693Z",
+  "website": "https://ultrasignup.com/register.aspx?eid=15989"
+}

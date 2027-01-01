@@ -31,14 +31,14 @@
   "registrationUrl": "https://ultrasignup.com/register.aspx?did=68076",
   "slug": "cow-ford-100-50-miler-us",
   "source": {
-    "fetchedAt": "2026-12-02T11:48:45.641Z",
+    "fetchedAt": "2027-01-01T15:08:55.952Z",
     "id": "ultrasignup",
     "ref": "19813",
     "url": "https://ultrasignup.com/register.aspx?did=68076"
   },
   "start": {
-    "lat": 30.3249,
-    "lon": -81.6547,
+    "lat": 30.3229,
+    "lon": -81.6508,
     "name": null,
     "precision": "exact"
   },
@@ -47,6 +47,6 @@
     "ultrasignup"
   ],
   "type": "ultra",
-  "updatedAt": "2026-12-02T11:48:38.381Z",
+  "updatedAt": "2027-01-01T15:08:48.693Z",
   "website": "https://sombrerorunning.com/events"
 }

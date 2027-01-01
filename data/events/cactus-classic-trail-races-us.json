@@ -14,7 +14,8 @@
   "dateStatus": "confirmed",
   "distances": [
     "42.2 km",
-    "21.1 km",
+    "1",
+    "2 Marathon",
     "10 km"
   ],
   "endDate": null,
@@ -29,25 +30,25 @@
   },
   "manual": false,
   "name": "Cactus Classic Trail Races",
-  "registrationUrl": "https://ultrasignup.com/register.aspx?eid=6200",
+  "registrationUrl": "https://ultrasignup.com/register.aspx?did=69672",
   "slug": "cactus-classic-trail-races-us",
   "source": {
-    "fetchedAt": "2026-10-30T13:10:21.919Z",
-    "id": "runraceusa",
-    "ref": "cactus-classic-trail-races-il",
-    "url": "https://ultrasignup.com/register.aspx?eid=6200"
+    "fetchedAt": "2027-01-01T15:08:55.952Z",
+    "id": "ultrasignup",
+    "ref": "6200",
+    "url": "https://ultrasignup.com/register.aspx?did=69672"
   },
   "start": {
-    "lat": 40.41,
-    "lon": -89.87,
+    "lat": 40.4114,
+    "lon": -89.8662,
     "name": null,
     "precision": "exact"
   },
   "tags": [
-    "runraceusa",
-    "trail"
+    "trail",
+    "ultrasignup"
   ],
   "type": "trail",
-  "updatedAt": "2026-10-30T13:10:12.084Z",
-  "website": "https://ultrasignup.com/register.aspx?eid=6200"
+  "updatedAt": "2027-01-01T15:08:48.693Z",
+  "website": "https://www.mayhemracemanagement.com/cactus-classic/"
 }

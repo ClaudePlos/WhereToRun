@@ -1,0 +1,53 @@
+{
+  "content": {
+    "en": {
+      "description": "NCTRaces: Palmers is a road race. Location: Solon Springs, United States. Date: Saturday, 17 July 2027. Distances: 42.2 km, 21.1 km, 5 km. Entry fee: check with the organiser. The start location is marked on the map below.",
+      "summary": "Road race — Solon Springs, United States, Saturday, 17 July 2027"
+    },
+    "pl": {
+      "description": "NCTRaces: Palmers to bieg uliczny. Lokalizacja: Solon Springs, Stany Zjednoczone. Termin: sobota, 17 lipca 2027. Dystanse: 42.2 km, 21.1 km, 5 km. Opłata startowa: sprawdź na stronie organizatora. Miejsce startu zaznaczone na mapie poniżej.",
+      "summary": "Bieg uliczny — Solon Springs, Stany Zjednoczone, sobota, 17 lipca 2027"
+    }
+  },
+  "createdAt": "2027-01-01T15:08:48.693Z",
+  "date": "2027-07-17",
+  "dateStatus": "confirmed",
+  "distances": [
+    "42.2 km",
+    "21.1 km",
+    "5 km"
+  ],
+  "endDate": null,
+  "featured": false,
+  "fees": [],
+  "links": [],
+  "location": {
+    "city": "Solon Springs",
+    "country": "United States",
+    "countryCode": "US",
+    "region": "WI"
+  },
+  "manual": false,
+  "name": "NCTRaces: Palmers",
+  "registrationUrl": "https://ultrasignup.com/register.aspx?eid=9329",
+  "slug": "nctraces-palmers-us",
+  "source": {
+    "fetchedAt": "2027-01-01T15:08:56.544Z",
+    "id": "runraceusa",
+    "ref": "nctraces-palmers-wi",
+    "url": "https://ultrasignup.com/register.aspx?eid=9329"
+  },
+  "start": {
+    "lat": 46.38,
+    "lon": -91.78,
+    "name": null,
+    "precision": "exact"
+  },
+  "tags": [
+    "road",
+    "runraceusa"
+  ],
+  "type": "road",
+  "updatedAt": "2027-01-01T15:08:48.693Z",
+  "website": "https://ultrasignup.com/register.aspx?eid=9329"
+}
