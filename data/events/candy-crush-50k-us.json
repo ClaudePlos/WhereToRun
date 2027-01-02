@@ -1,0 +1,51 @@
+{
+  "content": {
+    "en": {
+      "description": "Candy Crush 50k is a ultramarathon. Location: Richland, United States. Date: Saturday, 20 February 2027. Distances: 50 km. Entry fee: check with the organiser. The start location is marked on the map below.",
+      "summary": "Ultramarathon — Richland, United States, Saturday, 20 February 2027"
+    },
+    "pl": {
+      "description": "Candy Crush 50k to ultramaraton. Lokalizacja: Richland, Stany Zjednoczone. Termin: sobota, 20 lutego 2027. Dystanse: 50 km. Opłata startowa: sprawdź na stronie organizatora. Miejsce startu zaznaczone na mapie poniżej.",
+      "summary": "Ultramaraton — Richland, Stany Zjednoczone, sobota, 20 lutego 2027"
+    }
+  },
+  "createdAt": "2027-01-02T01:11:43.828Z",
+  "date": "2027-02-20",
+  "dateStatus": "confirmed",
+  "distances": [
+    "50 km"
+  ],
+  "endDate": null,
+  "featured": false,
+  "fees": [],
+  "links": [],
+  "location": {
+    "city": "Richland",
+    "country": "United States",
+    "countryCode": "US",
+    "region": "WA"
+  },
+  "manual": false,
+  "name": "Candy Crush 50k",
+  "registrationUrl": "https://ultrasignup.com/register.aspx?did=71103",
+  "slug": "candy-crush-50k-us",
+  "source": {
+    "fetchedAt": "2027-01-02T01:11:50.743Z",
+    "id": "ultrasignup",
+    "ref": "16087",
+    "url": "https://ultrasignup.com/register.aspx?did=71103"
+  },
+  "start": {
+    "lat": 46.2468,
+    "lon": -119.348,
+    "name": null,
+    "precision": "exact"
+  },
+  "tags": [
+    "ultra",
+    "ultrasignup"
+  ],
+  "type": "ultra",
+  "updatedAt": "2027-01-02T01:11:43.828Z",
+  "website": "http://www.badgermountainchallenge.com"
+}
