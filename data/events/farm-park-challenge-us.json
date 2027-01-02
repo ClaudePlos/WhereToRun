@@ -1,0 +1,53 @@
+{
+  "content": {
+    "en": {
+      "description": "Farm Park Challenge is a road race. Location: Derwood, United States. Date: Saturday, 1 May 2027. Distances: 42.2 km, other, ultra. Entry fee: check with the organiser. The start location is marked on the map below.",
+      "summary": "Road race — Derwood, United States, Saturday, 1 May 2027"
+    },
+    "pl": {
+      "description": "Farm Park Challenge to bieg uliczny. Lokalizacja: Derwood, Stany Zjednoczone. Termin: sobota, 1 maja 2027. Dystanse: 42.2 km, other, ultra. Opłata startowa: sprawdź na stronie organizatora. Miejsce startu zaznaczone na mapie poniżej.",
+      "summary": "Bieg uliczny — Derwood, Stany Zjednoczone, sobota, 1 maja 2027"
+    }
+  },
+  "createdAt": "2027-01-02T13:54:07.188Z",
+  "date": "2027-05-01",
+  "dateStatus": "confirmed",
+  "distances": [
+    "42.2 km",
+    "other",
+    "ultra"
+  ],
+  "endDate": null,
+  "featured": false,
+  "fees": [],
+  "links": [],
+  "location": {
+    "city": "Derwood",
+    "country": "United States",
+    "countryCode": "US",
+    "region": "MD"
+  },
+  "manual": false,
+  "name": "Farm Park Challenge",
+  "registrationUrl": "https://ultrasignup.com/register.aspx?eid=3137",
+  "slug": "farm-park-challenge-us",
+  "source": {
+    "fetchedAt": "2027-01-02T13:54:14.723Z",
+    "id": "runraceusa",
+    "ref": "farm-park-challenge-md",
+    "url": "https://ultrasignup.com/register.aspx?eid=3137"
+  },
+  "start": {
+    "lat": 39.16,
+    "lon": -77.13,
+    "name": null,
+    "precision": "exact"
+  },
+  "tags": [
+    "road",
+    "runraceusa"
+  ],
+  "type": "road",
+  "updatedAt": "2027-01-02T13:54:07.188Z",
+  "website": "https://ultrasignup.com/register.aspx?eid=3137"
+}

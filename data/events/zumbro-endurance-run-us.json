@@ -10,12 +10,10 @@
     }
   },
   "createdAt": "2027-01-01T15:08:48.693Z",
-  "date": "2027-04-10",
+  "date": "2027-04-09",
   "dateStatus": "confirmed",
   "distances": [
-    "80.5 km",
-    "54.7 km",
-    "27.4 km"
+    "160.9 km"
   ],
   "endDate": "2027-04-10",
   "featured": false,
@@ -32,7 +30,7 @@
   "registrationUrl": "https://ultrasignup.com/register.aspx?did=70465",
   "slug": "zumbro-endurance-run-us",
   "source": {
-    "fetchedAt": "2027-01-02T01:11:50.743Z",
+    "fetchedAt": "2027-01-02T13:54:14.043Z",
     "id": "ultrasignup",
     "ref": "1755",
     "url": "https://ultrasignup.com/register.aspx?did=70465"
@@ -48,6 +46,6 @@
     "ultrasignup"
   ],
   "type": "ultra",
-  "updatedAt": "2027-01-02T01:11:43.828Z",
+  "updatedAt": "2027-01-02T13:54:07.188Z",
   "website": "http://www.zumbroendurancerun.com/"
 }

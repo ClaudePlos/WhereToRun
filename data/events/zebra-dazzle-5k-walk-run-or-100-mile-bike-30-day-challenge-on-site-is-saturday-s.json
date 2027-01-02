@@ -10,7 +10,7 @@
     }
   },
   "createdAt": "2026-12-02T11:48:38.381Z",
-  "date": "2027-01-01",
+  "date": "2027-08-11",
   "dateStatus": "confirmed",
   "distances": [
     "5 km",
@@ -31,7 +31,7 @@
   "registrationUrl": "https://runsignup.com/Race/DC/Washington/ZebraDazzle5kWalkRunor100MileBike30DayChallenge?aflt_token=mBX3jPRzwidCz6YqBWNr5yajv4IQmFEf",
   "slug": "zebra-dazzle-5k-walk-run-or-100-mile-bike-30-day-challenge-on-site-is-saturday-s",
   "source": {
-    "fetchedAt": "2026-12-02T11:48:46.215Z",
+    "fetchedAt": "2027-01-02T13:54:14.723Z",
     "id": "runraceusa",
     "ref": "zebra-dazzle-5k-walk-run-or-100-mile-bike-30-day-challenge-on-site-is",
     "url": "https://runsignup.com/Race/DC/Washington/ZebraDazzle5kWalkRunor100MileBike30DayChallenge?aflt_token=mBX3jPRzwidCz6YqBWNr5yajv4IQmFEf"
@@ -47,6 +47,6 @@
     "runraceusa"
   ],
   "type": "road",
-  "updatedAt": "2026-12-02T11:48:38.381Z",
+  "updatedAt": "2027-01-02T13:54:07.188Z",
   "website": "https://runsignup.com/Race/DC/Washington/ZebraDazzle5kWalkRunor100MileBike30DayChallenge?aflt_token=mBX3jPRzwidCz6YqBWNr5yajv4IQmFEf"
 }

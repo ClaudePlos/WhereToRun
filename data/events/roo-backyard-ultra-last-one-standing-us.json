@@ -1,0 +1,51 @@
+{
+  "content": {
+    "en": {
+      "description": "ROO Backyard Ultra (Last One Standing) is a ultramarathon. Location: Clancy, United States. Date: Saturday, 26 June 2027. Distances: ultra. Entry fee: check with the organiser. The start location is marked on the map below.",
+      "summary": "Ultramarathon — Clancy, United States, Saturday, 26 June 2027"
+    },
+    "pl": {
+      "description": "ROO Backyard Ultra (Last One Standing) to ultramaraton. Lokalizacja: Clancy, Stany Zjednoczone. Termin: sobota, 26 czerwca 2027. Dystanse: ultra. Opłata startowa: sprawdź na stronie organizatora. Miejsce startu zaznaczone na mapie poniżej.",
+      "summary": "Ultramaraton — Clancy, Stany Zjednoczone, sobota, 26 czerwca 2027"
+    }
+  },
+  "createdAt": "2027-01-02T13:54:07.188Z",
+  "date": "2027-06-26",
+  "dateStatus": "confirmed",
+  "distances": [
+    "ultra"
+  ],
+  "endDate": null,
+  "featured": false,
+  "fees": [],
+  "links": [],
+  "location": {
+    "city": "Clancy",
+    "country": "United States",
+    "countryCode": "US",
+    "region": "MT"
+  },
+  "manual": false,
+  "name": "ROO Backyard Ultra (Last One Standing)",
+  "registrationUrl": "https://ultrasignup.com/register.aspx?eid=20880",
+  "slug": "roo-backyard-ultra-last-one-standing-us",
+  "source": {
+    "fetchedAt": "2027-01-02T13:54:14.723Z",
+    "id": "runraceusa",
+    "ref": "roo-backyard-ultra-last-one-standing-mt",
+    "url": "https://ultrasignup.com/register.aspx?eid=20880"
+  },
+  "start": {
+    "lat": 46.47,
+    "lon": -111.99,
+    "name": null,
+    "precision": "exact"
+  },
+  "tags": [
+    "runraceusa",
+    "ultra"
+  ],
+  "type": "ultra",
+  "updatedAt": "2027-01-02T13:54:07.188Z",
+  "website": "https://ultrasignup.com/register.aspx?eid=20880"
+}

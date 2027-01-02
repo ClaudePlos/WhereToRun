@@ -10,17 +10,16 @@
     }
   },
   "createdAt": "2026-09-11T11:31:46.015Z",
-  "date": "2026-10-31",
+  "date": "2027-03-21",
   "dateStatus": "confirmed",
   "distances": [
     "Virtual virtuoso",
     "Virtual long legs",
-    "In-person long legs",
     "Virtual shorties",
-    "Double trouble WA",
-    "Dou"
+    "In-person shorties",
+    "In-person Long Legs"
   ],
-  "endDate": null,
+  "endDate": "2027-10-31",
   "featured": false,
   "fees": [],
   "links": [],
@@ -32,13 +31,13 @@
   },
   "manual": false,
   "name": "Endless Trails Series Registrations",
-  "registrationUrl": "https://ultrasignup.com/register.aspx?did=64540",
+  "registrationUrl": "https://ultrasignup.com/register.aspx?did=70615",
   "slug": "endless-trails-series-registrations-us",
   "source": {
-    "fetchedAt": "2026-09-11T11:31:52.328Z",
+    "fetchedAt": "2027-01-02T13:54:14.043Z",
     "id": "ultrasignup",
     "ref": "18253",
-    "url": "https://ultrasignup.com/register.aspx?did=64540"
+    "url": "https://ultrasignup.com/register.aspx?did=70615"
   },
   "start": {
     "lat": 44.9181,
@@ -51,6 +50,6 @@
     "ultrasignup"
   ],
   "type": "trail",
-  "updatedAt": "2026-09-11T11:31:46.015Z",
+  "updatedAt": "2027-01-02T13:54:07.188Z",
   "website": "http://www.endlesstrails.us/series.html"
 }

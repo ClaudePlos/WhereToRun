@@ -1,0 +1,52 @@
+{
+  "content": {
+    "en": {
+      "description": "Frozen Trash Panda 1/2 Marathon and 10K is a road race. Location: Huntsville, United States. Date: Saturday, 2 January 2027. Distances: 10 km, 21.1 km. Entry fee: check with the organiser. The start location is marked on the map below.",
+      "summary": "Road race — Huntsville, United States, Saturday, 2 January 2027"
+    },
+    "pl": {
+      "description": "Frozen Trash Panda 1/2 Marathon and 10K to bieg uliczny. Lokalizacja: Huntsville, Stany Zjednoczone. Termin: sobota, 2 stycznia 2027. Dystanse: 10 km, 21.1 km. Opłata startowa: sprawdź na stronie organizatora. Miejsce startu zaznaczone na mapie poniżej.",
+      "summary": "Bieg uliczny — Huntsville, Stany Zjednoczone, sobota, 2 stycznia 2027"
+    }
+  },
+  "createdAt": "2027-01-02T13:54:07.188Z",
+  "date": "2027-01-02",
+  "dateStatus": "confirmed",
+  "distances": [
+    "10 km",
+    "21.1 km"
+  ],
+  "endDate": null,
+  "featured": false,
+  "fees": [],
+  "links": [],
+  "location": {
+    "city": "Huntsville",
+    "country": "United States",
+    "countryCode": "US",
+    "region": "AL"
+  },
+  "manual": false,
+  "name": "Frozen Trash Panda 1/2 Marathon and 10K",
+  "registrationUrl": "https://runsignup.com/Race/AL/Huntsville/FrozenTrashPandaHalfMarathonAnd10K?aflt_token=mBX3jPRzwidCz6YqBWNr5yajv4IQmFEf",
+  "slug": "frozen-trash-panda-1-2-marathon-and-10k-us",
+  "source": {
+    "fetchedAt": "2027-01-02T13:54:14.723Z",
+    "id": "runraceusa",
+    "ref": "frozen-trash-panda-1-2-marathon-and-10k-al",
+    "url": "https://runsignup.com/Race/AL/Huntsville/FrozenTrashPandaHalfMarathonAnd10K?aflt_token=mBX3jPRzwidCz6YqBWNr5yajv4IQmFEf"
+  },
+  "start": {
+    "lat": 34.73,
+    "lon": -86.57,
+    "name": null,
+    "precision": "exact"
+  },
+  "tags": [
+    "road",
+    "runraceusa"
+  ],
+  "type": "road",
+  "updatedAt": "2027-01-02T13:54:07.188Z",
+  "website": "https://runsignup.com/Race/AL/Huntsville/FrozenTrashPandaHalfMarathonAnd10K?aflt_token=mBX3jPRzwidCz6YqBWNr5yajv4IQmFEf"
+}

@@ -13,14 +13,14 @@
   "date": "2027-09-09",
   "dateStatus": "confirmed",
   "distances": [
-    "21.1 km",
     "42.2 km",
-    "10 km",
-    "5 km",
     "u50k",
     "u50m",
     "ultra",
-    "other"
+    "other",
+    "21.1 km",
+    "10 km",
+    "5 km"
   ],
   "endDate": null,
   "featured": false,
@@ -37,7 +37,7 @@
   "registrationUrl": "https://runsignup.com/Race/NY/OldForge/OldForgeHalfMarathon5K?aflt_token=mBX3jPRzwidCz6YqBWNr5yajv4IQmFEf",
   "slug": "old-forge-marathon-weekend-marathon-usatf-certified-half-marathon-10k-5k-ultra-5",
   "source": {
-    "fetchedAt": "2026-12-30T14:31:20.776Z",
+    "fetchedAt": "2027-01-02T13:54:14.723Z",
     "id": "runraceusa",
     "ref": "old-forge-marathon-weekend-marathon-usatf-certified-half-marathon-10k",
     "url": "https://runsignup.com/Race/NY/OldForge/OldForgeHalfMarathon5K?aflt_token=mBX3jPRzwidCz6YqBWNr5yajv4IQmFEf"
@@ -53,6 +53,6 @@
     "ultra"
   ],
   "type": "ultra",
-  "updatedAt": "2026-12-30T14:31:14.197Z",
+  "updatedAt": "2027-01-02T13:54:07.188Z",
   "website": "https://runsignup.com/Race/NY/OldForge/OldForgeHalfMarathon5K?aflt_token=mBX3jPRzwidCz6YqBWNr5yajv4IQmFEf"
 }

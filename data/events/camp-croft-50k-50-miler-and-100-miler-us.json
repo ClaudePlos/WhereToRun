@@ -13,10 +13,10 @@
   "date": "2027-04-10",
   "dateStatus": "confirmed",
   "distances": [
-    "u100m",
-    "u50m",
-    "u50k",
-    "other"
+    "160.9 km",
+    "80.5 km",
+    "50 km",
+    "16.1 km"
   ],
   "endDate": null,
   "featured": false,
@@ -30,25 +30,25 @@
   },
   "manual": false,
   "name": "Camp Croft 50K, 50 Miler, and 100 Miler",
-  "registrationUrl": "https://ultrasignup.com/register.aspx?eid=16534",
+  "registrationUrl": "https://ultrasignup.com/register.aspx?did=68149",
   "slug": "camp-croft-50k-50-miler-and-100-miler-us",
   "source": {
-    "fetchedAt": "2026-09-17T17:38:23.476Z",
-    "id": "runraceusa",
-    "ref": "camp-croft-50k-50-miler-and-100-miler-sc",
-    "url": "https://ultrasignup.com/register.aspx?eid=16534"
+    "fetchedAt": "2027-01-02T13:54:14.043Z",
+    "id": "ultrasignup",
+    "ref": "16534",
+    "url": "https://ultrasignup.com/register.aspx?did=68149"
   },
   "start": {
-    "lat": 34.87,
-    "lon": -81.85,
+    "lat": 34.8688,
+    "lon": -81.8513,
     "name": null,
     "precision": "exact"
   },
   "tags": [
-    "road",
-    "runraceusa"
+    "ultra",
+    "ultrasignup"
   ],
-  "type": "road",
-  "updatedAt": "2026-09-17T17:38:14.220Z",
-  "website": "https://ultrasignup.com/register.aspx?eid=16534"
+  "type": "ultra",
+  "updatedAt": "2027-01-02T13:54:07.188Z",
+  "website": "https://www.facebook.com/people/Mountaineer-Rumble/100063462642786/"
 }
